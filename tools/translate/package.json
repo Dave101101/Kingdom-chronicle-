@@ -1,0 +1,9 @@
+{
+  "name": "kingdom-chronicle-translate",
+  "private": true,
+  "type": "module",
+  "description": "Machine translation of news headlines and summaries with open-source Opus-MT models (runs in GitHub Actions only).",
+  "dependencies": {
+    "@huggingface/transformers": "3.7.6"
+  }
+}
