@@ -1,0 +1,397 @@
+{
+  "topics": [
+    {
+      "slug": "creation", "testament": "ot", "era": "1. Mose 1–2",
+      "title": "Die Schöpfung",
+      "summary": "Der Anfang der Bibel: Gott erschafft Himmel und Erde, nennt sie gut und macht den Menschen nach seinem Bild.",
+      "background": ["Das erste Buch Mose (Genesis) eröffnet die Tora, die ersten fünf Bücher der Bibel, die traditionell Mose zugeschrieben werden. Es entstand in einer Welt, in der benachbarte Völker Schöpfungsgeschichten mit rivalisierenden Göttern erzählten, etwa das babylonische Enuma Elisch."],
+      "explanation": [
+        "1. Mose 1 beschreibt, wie Gott durch sein Wort in sechs Tagen erschafft – das Licht, Himmel und Meer, Land und Pflanzen, Sonne, Mond und Sterne, die Tiere des Meeres und der Luft und die Landtiere – und jeden Schritt „gut“ nennt. Am sechsten Tag erschafft Gott den Menschen, Mann und Frau, „zu seinem Bilde“ (1,27), und am siebten Tag ruht er und segnet den Sabbat.",
+        "1. Mose 2 bietet eine zweite, persönlichere Erzählung mit dem Menschen im Mittelpunkt: Gott formt den Menschen aus Erde vom Acker, haucht ihm Leben ein, pflanzt einen Garten in Eden und erschafft die Frau als Gegenüber, das ihm entspricht. Christen lesen beide Erzählungen als einander ergänzend."
+      ],
+      "passages": [
+        { "ref": "GEN.1.1-5", "note": "Im Anfang" },
+        { "ref": "GEN.1.26-31", "note": "Der Mensch als Bild Gottes" },
+        { "ref": "GEN.2.1-3", "note": "Der siebte Tag" },
+        { "ref": "PSA.104.24-30", "note": "Die Schöpfung lobt Gott" },
+        { "ref": "JOH.1.1-5", "note": "Alles ist durch das Wort gemacht" }
+      ],
+      "people": [["Gott", "Der Schöpfer, der die Welt durch sein Wort ins Dasein ruft"], ["Adam und Eva", "Die ersten Menschen, nach Gottes Bild geschaffen"]],
+      "significance": ["Die Schöpfungsberichte legen Grundüberzeugungen fest, die Juden und Christen teilen: Es gibt einen Gott, die materielle Welt ist gut, jeder Mensch trägt Gottes Bild und hat Würde, und der Menschheit ist die Sorge für die Schöpfung anvertraut. Das Neue Testament stellt Christus als den dar, durch den alles geschaffen ist (Johannes 1,3; Kolosser 1,16)."],
+      "history": [
+        "1. Mose 1 ist kein historischer Bericht, der sich an anderen Quellen überprüfen ließe; es ist theologische Erzählung. Christen deuten sie unterschiedlich: als Beschreibung buchstäblicher Tage (Kurzzeit-Kreationismus), langer Zeitalter, als literarischen Rahmen oder als vereinbar mit der Evolutionstheorie (theistische Evolution). Die katholische Kirche, die orthodoxen Kirchen und viele evangelische Kirchen halten wissenschaftliche Erkenntnisse über das Alter des Universums für vereinbar mit dem Glauben an Gott als Schöpfer.",
+        "Der Vergleich mit altorientalischen Texten zeigt gemeinsame Bilder und zugleich auffallende Unterschiede: In der Genesis sind Sonne, Mond und Meer Geschöpfe, keine Götter."
+      ],
+      "related": ["adam-and-eve", "noah-and-the-flood"]
+    },
+    {
+      "slug": "adam-and-eve", "testament": "ot", "era": "1. Mose 2–3",
+      "title": "Adam und Eva",
+      "summary": "Der erste Mann und die erste Frau im Garten Eden, ihr Ungehorsam und seine Folgen – und die erste Verheißung der Hoffnung.",
+      "background": ["Die Erzählung folgt auf den Schöpfungsbericht. „Adam“ bedeutet „Mensch“ oder „Erdling“ (von adama, Erdboden), und „Eva“ (Chawa) hängt mit „Leben“ zusammen, denn sie ist „die Mutter aller, die da leben“ (1. Mose 3,20)."],
+      "explanation": [
+        "Gott setzt Adam in den Garten Eden, damit er ihn bebaue und bewahre, mit einem einzigen Gebot: nicht vom Baum der Erkenntnis des Guten und Bösen zu essen. Die Schlange überredet Eva, Gott enthalte ihr etwas Gutes vor; sie isst und gibt Adam, der ebenfalls isst. Ihnen werden die Augen aufgetan, sie schämen sich und verstecken sich vor Gott.",
+        "Gott stellt sie zur Rede und spricht die Folgen aus: Schmerzen bei der Geburt, Mühsal bei der Arbeit, Konflikte in den Beziehungen und schließlich den Tod – „denn du bist Erde und sollst zu Erde werden“ (3,19). Doch Gott bekleidet sie auch und spricht vom Nachkommen der Frau, der der Schlange den Kopf zertreten wird (3,15). Sie werden aus dem Garten vertrieben, fort vom Baum des Lebens."
+      ],
+      "passages": [
+        { "ref": "GEN.2.15-25", "note": "Der Garten und die Erschaffung der Frau" },
+        { "ref": "GEN.3.1-7", "note": "Die Versuchung" },
+        { "ref": "GEN.3.14-19", "note": "Das Urteil und die erste Verheißung" },
+        { "ref": "ROM.5.12-19", "note": "Adam und Christus" },
+        { "ref": "1CO.15.21-22", "note": "In Adam sterben alle, in Christus werden alle lebendig" }
+      ],
+      "people": [["Adam", "Der erste Mann"], ["Eva", "Die erste Frau, „Mutter aller Lebenden“"], ["Die Schlange", "Der Versucher, von Christen später mit Satan gleichgesetzt (Offenbarung 12,9)"]],
+      "significance": ["Die Erzählung erklärt die Gebrochenheit menschlichen Lebens – die Entfremdung von Gott, voneinander und von der Schöpfung. Das westliche Christentum entwickelte aus der Auslegung des Paulus in Römer 5 die Lehre von der Erbsünde; die orthodoxe Tradition spricht eher von ererbter Sterblichkeit und der Verderbnis der menschlichen Natur, nicht von ererbter Schuld. Christen sehen in Christus den „letzten Adam“, der wiederherstellt, was verloren war."],
+      "history": ["Die Erzählung lässt sich historisch nicht überprüfen. Die Deutungen reichen von Adam und Eva als buchstäblichen Stammeltern der ganzen Menschheit über ihre Sicht als historische Repräsentanten früher Menschen bis zu einer symbolischen Darstellung der menschlichen Grundsituation. Genetische Forschung zeigt, dass die menschliche Population nie auf ein einziges Paar geschrumpft ist; Theologen haben darauf auf verschiedene Weise reagiert."],
+      "related": ["creation", "noah-and-the-flood"]
+    },
+    {
+      "slug": "noah-and-the-flood", "testament": "ot", "era": "1. Mose 6–9",
+      "title": "Noah und die Sintflut",
+      "summary": "Gott richtet eine gewalttätige Welt durch eine Flut, rettet Noahs Familie und die Tiere in der Arche und schließt einen Bund, die Erde nie wieder durch Wasser zu vernichten.",
+      "background": ["In 1. Mose 6 ist die Erde „voller Frevel“, und es reut Gott, dass er den Menschen gemacht hat. Noah wird als „ein frommer Mann und ohne Tadel zu seinen Zeiten“ beschrieben, der „mit Gott wandelte“ (6,9)."],
+      "explanation": [
+        "Gott weist Noah an, eine Arche zu bauen und seine Familie sowie Tierpaare hineinzubringen. Der Regen dauert vierzig Tage, und die Wasser bedecken die Erde. Schließlich setzt die Arche auf dem Gebirge Ararat auf; Noah lässt einen Raben und eine Taube fliegen, die mit einem Ölblatt zurückkehrt.",
+        "Nach dem Verlassen der Arche baut Noah einen Altar. Gott schließt einen Bund mit Noah, seinen Nachkommen und allen Lebewesen: Nie wieder soll eine Flut die Erde verderben. Der Regenbogen ist das Zeichen dieses Bundes (9,12–17)."
+      ],
+      "passages": [
+        { "ref": "GEN.6.5-14", "note": "Gottes Schmerz und der Auftrag zum Bau der Arche" },
+        { "ref": "GEN.7.11-24", "note": "Die Sintflut" },
+        { "ref": "GEN.8.6-12", "note": "Der Rabe und die Taube" },
+        { "ref": "GEN.9.8-17", "note": "Der Bund und der Regenbogen" },
+        { "ref": "1PE.3.18-22", "note": "Die Flut und die Taufe" }
+      ],
+      "people": [["Noah", "Ein gerechter Mann, der Gott gehorchte"], ["Sem, Ham und Jafet", "Noahs Söhne, Stammväter der Völker (1. Mose 10)"]],
+      "significance": ["Die Erzählung zeigt sowohl Gottes Gericht über das Böse als auch seine Treue in der Bewahrung des Lebens. Der Bund mit Noah ist universal und schließt die ganze Menschheit und die Schöpfung ein. Das Neue Testament nutzt die Flut als Bild für die Taufe und für die Bereitschaft zur Wiederkunft Christi (Matthäus 24,37–39)."],
+      "history": ["Flutgeschichten finden sich im ganzen Alten Orient, besonders im mesopotamischen Gilgamesch-Epos und im Atrahasis-Epos, die Einzelheiten wie ein Schiff und ausgesandte Vögel teilen. Die Geologie stützt keine einzige weltweite Flut in der Menschheitsgeschichte; Belege für große regionale Überschwemmungen in Mesopotamien gibt es. Manche Christen lesen die Erzählung als buchstäbliches globales Ereignis, andere als regionale Katastrophe, wieder andere als theologische Erzählung mit überlieferten Bildern."],
+      "related": ["creation", "abraham-covenant"]
+    },
+    {
+      "slug": "abraham-covenant", "testament": "ot", "era": "1. Mose 12–22",
+      "title": "Abraham und Gottes Bund",
+      "summary": "Gott ruft Abram, seine Heimat zu verlassen, und verheißt ihm Land, Nachkommen und Segen für alle Völker durch ihn.",
+      "background": ["Abram stammte aus Ur in Chaldäa in Mesopotamien und ließ sich in Haran nieder. Die Erzväterzählungen werden traditionell in den Anfang des 2. Jahrtausends v. Chr. datiert."],
+      "explanation": [
+        "Gott spricht zu Abram: „Geh aus deinem Vaterland … in ein Land, das ich dir zeigen will. Ich will dich zum großen Volk machen … und in dir sollen gesegnet werden alle Geschlechter auf Erden“ (12,1–3). Abram gehorcht. Obwohl er und Sarai alt und kinderlos sind, glaubt er Gottes Verheißung von Nachkommen so zahlreich wie die Sterne, „und das rechnete er ihm zur Gerechtigkeit“ (15,6).",
+        "Gott schließt einen Bund mit ihm, ändert seinen Namen in Abraham („Vater vieler“) und gibt die Beschneidung als Bundeszeichen (Kapitel 17). Isaak wird in ihrem Alter geboren. In Kapitel 22 prüft Gott Abraham, indem er ihn auffordert, Isaak zu opfern; im letzten Augenblick hält Gott ihn zurück und stellt stattdessen einen Widder bereit."
+      ],
+      "passages": [
+        { "ref": "GEN.12.1-4", "note": "Die Berufung Abrams" },
+        { "ref": "GEN.15.1-6", "note": "Abram glaubte dem Herrn" },
+        { "ref": "GEN.17.1-8", "note": "Der Bund und der neue Name" },
+        { "ref": "GEN.22.1-14", "note": "Die Bindung Isaaks" },
+        { "ref": "GAL.3.6-9", "note": "Abraham, Vater aller Glaubenden" },
+        { "ref": "HEB.11.8-12", "note": "Abrahams Glaube" }
+      ],
+      "people": [["Abraham", "Erzvater und „Vater des Glaubens“"], ["Sara", "Seine Frau, Mutter Isaaks"], ["Hagar und Ismael", "Saras Magd und Abrahams erster Sohn"], ["Isaak", "Der Sohn der Verheißung"], ["Lot", "Abrahams Neffe"]],
+      "significance": ["Abraham wird von Juden, Christen und Muslimen verehrt. In der Bibel beginnt mit dem Bund mit Abraham Gottes Plan, alle Völker zu segnen. Paulus stellt Abraham als Vorbild des Glaubens und als Vater aller Glaubenden dar, ob Juden oder Nichtjuden (Römer 4). Christen lesen die Bindung Isaaks als Vorausbild für das Opfer Christi."],
+      "history": ["Es gibt keinen direkten archäologischen Nachweis für Abraham als Person. Manche Bräuche und Namen in den Erzählungen passen ins 2. Jahrtausend v. Chr., während andere Einzelheiten (etwa domestizierte Kamele und Philister) spätere Zeiten widerspiegeln; das deutet darauf hin, dass die Überlieferungen über einen längeren Zeitraum aufgeschrieben wurden. Forscher sind uneins, wie viel historische Erinnerung die Erzählungen bewahren."],
+      "related": ["joseph-in-egypt", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "joseph-in-egypt", "testament": "ot", "era": "1. Mose 37–50",
+      "title": "Josef in Ägypten",
+      "summary": "Von seinen Brüdern in die Sklaverei verkauft, steigt Josef in Ägypten zur Macht auf, rettet viele vor dem Hunger und vergibt seiner Familie.",
+      "background": ["Josef ist der Lieblingssohn Jakobs (Israels) und Rahels. Der bunte Rock, den der Vater ihm schenkt, und Josefs Träume, in denen sich seine Brüder vor ihm verneigen, wecken ihren Neid."],
+      "explanation": [
+        "Die Brüder verkaufen Josef an Händler auf dem Weg nach Ägypten und lassen Jakob glauben, er sei getötet worden. In Ägypten dient Josef Potifar, wird fälschlich beschuldigt und eingekerkert und deutet dort Träume. Als der Pharao von sieben fetten und sieben mageren Kühen träumt, erklärt Josef, dass auf sieben Jahre des Überflusses sieben Jahre Hungersnot folgen werden. Der Pharao setzt ihn als Verwalter über Ägypten.",
+        "Während der Hungersnot kommen Josefs Brüder, um Getreide zu kaufen. Nachdem er sie geprüft hat, gibt Josef sich zu erkennen und vergibt ihnen: „Ihr gedachtet es böse mit mir zu machen, aber Gott gedachte es gut zu machen, um … am Leben zu erhalten ein großes Volk“ (50,20). Jakobs Familie lässt sich in Ägypten nieder."
+      ],
+      "passages": [
+        { "ref": "GEN.37.3-11", "note": "Josefs Rock und Träume" },
+        { "ref": "GEN.37.23-28", "note": "Von seinen Brüdern verkauft" },
+        { "ref": "GEN.41.25-41", "note": "Pharaos Träume und Josefs Aufstieg" },
+        { "ref": "GEN.45.1-8", "note": "Josef gibt sich zu erkennen" },
+        { "ref": "GEN.50.15-21", "note": "„Gott gedachte es gut zu machen“" }
+      ],
+      "people": [["Josef", "Sohn Jakobs, Verwalter Ägyptens"], ["Jakob (Israel)", "Sein Vater"], ["Juda und Ruben", "Brüder, die sich für Josef und Benjamin einsetzen"], ["Der Pharao", "König von Ägypten"]],
+      "significance": ["Die Erzählung ist eine tiefgründige Betrachtung über Vorsehung, Vergebung und Versöhnung. Sie erklärt, wie Israel nach Ägypten kam, und bereitet den Auszug vor. Christliche Autoren sahen in Josef – von seinen Brüdern verworfen und doch ihr Retter – seit Langem eine Gestalt, die auf Christus hinweist."],
+      "history": ["Die Josefsgeschichte enthält echtes ägyptisches Kolorit – Titel, Bräuche und Namen –, auch wenn manche Einzelheiten zu späteren Epochen der ägyptischen Geschichte passen. Semitische Gruppen siedelten tatsächlich im östlichen Nildelta, besonders in der Hyksoszeit (um 1650–1550 v. Chr.). Kein ägyptisches Dokument nennt Josef."],
+      "related": ["abraham-covenant", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "moses-and-the-exodus", "testament": "ot", "era": "2. Mose 1–15",
+      "title": "Mose und der Auszug aus Ägypten",
+      "summary": "Gott hört den Schrei der versklavten Israeliten, beruft Mose am brennenden Dornbusch und führt sein Volk durch das Meer aus Ägypten.",
+      "background": ["Nach Josefs Zeit versklavt ein neuer Pharao die Israeliten und befiehlt, ihre neugeborenen Söhne zu töten. Mose wird in einem Kästchen am Nil versteckt, von der Tochter des Pharao gefunden und aufgezogen."],
+      "explanation": [
+        "Als Erwachsener flieht Mose aus Ägypten, nachdem er einen Ägypter erschlagen hat, der einen Hebräer schlug. In Midian spricht Gott zu ihm aus einem Dornbusch, der brennt und doch nicht verbrennt, offenbart seinen Namen – „Ich werde sein, der ich sein werde“ (3,14) – und sendet ihn, dem Pharao zu sagen: „Lass mein Volk ziehen.“",
+        "Der Pharao weigert sich, und zehn Plagen treffen Ägypten. Vor der letzten, dem Tod der Erstgeborenen, bestreichen die Israeliten ihre Türen mit dem Blut eines Lammes und essen das Passamahl. Der Pharao lässt sie ziehen, verfolgt sie dann aber; Gott teilt das Meer, Israel zieht auf trockenem Boden hindurch, und das ägyptische Heer ertrinkt. Mose und Mirjam stimmen ein Siegeslied an."
+      ],
+      "passages": [
+        { "ref": "EXO.1.8-14", "note": "Unterdrückung in Ägypten" },
+        { "ref": "EXO.3.1-14", "note": "Der brennende Dornbusch" },
+        { "ref": "EXO.12.21-28", "note": "Das Passa" },
+        { "ref": "EXO.14.21-31", "note": "Der Durchzug durch das Meer" },
+        { "ref": "EXO.15.1-3", "note": "Das Lied des Mose" },
+        { "ref": "1CO.5.7", "note": "Christus, unser Passalamm" }
+      ],
+      "people": [["Mose", "Prophet und Anführer Israels"], ["Aaron", "Sein Bruder und Sprecher, später Hoherpriester"], ["Mirjam", "Ihre Schwester, eine Prophetin"], ["Der Pharao", "Der König Ägyptens, der sich Gott widersetzt"]],
+      "significance": ["Der Auszug ist die grundlegende Rettungstat des Alten Testaments und wird jedes Jahr beim Passafest erinnert. Er offenbart Gott als Befreier der Unterdrückten. Für Christen ist Jesu Tod am Passafest der neue Exodus, und Christus ist das Passalamm; der Exodus inspirierte auch Freiheitsbewegungen, etwa unter versklavten Afrikanern in Amerika."],
+      "history": ["Keine ägyptischen Quellen erwähnen die Versklavung der Israeliten oder den Auszug, und die Archäologie hat keine Spuren einer großen Bevölkerung im Sinai gefunden. Viele Forscher nehmen an, dass eine kleinere Gruppe aus Ägypten entkam und ihre Erinnerung zur Nationalgeschichte Israels wurde; andere vertreten ein größeres historisches Ereignis, meist ins 15. oder 13. Jahrhundert v. Chr. datiert. Die Merenptah-Stele (um 1208 v. Chr.) ist der früheste Beleg für ein Volk namens Israel in Kanaan."],
+      "related": ["ten-commandments", "promised-land", "last-supper"]
+    },
+    {
+      "slug": "ten-commandments", "testament": "ot", "era": "2. Mose 19–20",
+      "title": "Die Zehn Gebote",
+      "summary": "Am Berg Sinai gibt Gott Israel die Zehn Gebote und schließt mit dem befreiten Volk einen Bund.",
+      "background": ["Drei Monate nach dem Auszug aus Ägypten lagern die Israeliten am Berg Sinai (auch Horeb genannt). Gott spricht: „Ihr sollt mir ein Königreich von Priestern und ein heiliges Volk sein“ (19,6)."],
+      "explanation": [
+        "Unter Donner, Blitzen und dichter Wolke spricht Gott die „zehn Worte“ (2. Mose 20; wiederholt in 5. Mose 5). Sie beginnen nicht mit einer Forderung, sondern mit Gnade: „Ich bin der Herr, dein Gott, der ich dich aus Ägyptenland, aus der Knechtschaft, geführt habe.“ Sie verbieten andere Götter und Bilder, den Missbrauch des Namens Gottes und gebieten den Sabbat; dann gebieten sie, die Eltern zu ehren, und verbieten Mord, Ehebruch, Diebstahl, falsches Zeugnis und Begehren.",
+        "Mose empfängt die Gebote auf zwei steinernen Tafeln. Während er auf dem Berg ist, macht das Volk ein goldenes Kalb; Mose zerbricht die Tafeln, tritt für das Volk ein, und der Bund wird mit neuen Tafeln erneuert (2. Mose 32–34)."
+      ],
+      "passages": [
+        { "ref": "EXO.19.3-6", "note": "Ein Königreich von Priestern" },
+        { "ref": "EXO.20.1-17", "note": "Die Zehn Gebote" },
+        { "ref": "DEU.5.6-21", "note": "Die Gebote wiederholt" },
+        { "ref": "EXO.32.1-8", "note": "Das goldene Kalb" },
+        { "ref": "MAT.22.36-40", "note": "Das höchste Gebot" }
+      ],
+      "people": [["Mose", "Mittler des Bundes"], ["Aaron", "Hoherpriester, der das goldene Kalb machte"], ["Die Israeliten", "Das Bundesvolk"]],
+      "significance": ["Die Gebote haben die jüdische und christliche Ethik und durch sie das westliche Recht und Denken geprägt. Jesus fasste das Gesetz in der Liebe zu Gott und zum Nächsten zusammen. Die Traditionen zählen die Gebote unterschiedlich: Juden und die meisten Protestanten (außer Lutheranern) zählen das Bilderverbot als zweites Gebot, während Katholiken und Lutheraner es mit dem ersten verbinden und das Verbot des Begehrens in zwei Gebote teilen."],
+      "history": ["Die Lage des Berges Sinai ist ungewiss; der traditionelle Ort, der Dschebel Musa im südlichen Sinai, wird mindestens seit dem 4. Jahrhundert n. Chr. verehrt, als dort das Katharinenkloster gegründet wurde. Die Bundesform der Sinaitexte ähnelt altorientalischen Verträgen. Forscher diskutieren, wann die Gesetze ihre schriftliche Gestalt erhielten."],
+      "related": ["moses-and-the-exodus", "promised-land"]
+    },
+    {
+      "slug": "promised-land", "testament": "ot", "era": "4. Mose – Josua – Richter",
+      "title": "Die Israeliten und das Gelobte Land",
+      "summary": "Vierzig Jahre in der Wüste, der Zug über den Jordan unter Josua und die Besiedlung Kanaans.",
+      "background": ["Weil die Generation des Auszugs nach dem Bericht der Kundschafter Gott nicht vertraute, wandert sie vierzig Jahre in der Wüste (4. Mose 14). Mose stirbt auf dem Berg Nebo, nachdem er das Land von Ferne gesehen hat (5. Mose 34)."],
+      "explanation": [
+        "Josua führt das Volk durch den Jordan, der aufhört zu fließen, als die Priester mit der Lade hineintreten (Josua 3). Jericho fällt, nachdem die Israeliten die Stadt sieben Tage lang umrundet haben (Josua 6). Das Buch Josua beschreibt Feldzüge und die Verteilung des Landes an die zwölf Stämme und endet mit Josuas Aufruf: „Erwählt euch heute, wem ihr dienen wollt“ (24,15).",
+        "Das Richterbuch zeichnet ein vielschichtigeres Bild einer allmählichen Landnahme und wiederkehrender Zyklen: Das Volk wendet sich von Gott ab, wird unterdrückt, schreit zu Gott, und Gott beruft Richter wie Debora, Gideon und Simson, um es zu befreien."
+      ],
+      "passages": [
+        { "ref": "NUM.14.6-9", "note": "Der Glaube Josuas und Kalebs" },
+        { "ref": "DEU.34.1-8", "note": "Der Tod des Mose" },
+        { "ref": "JOS.1.1-9", "note": "„Sei getrost und unverzagt“" },
+        { "ref": "JOS.6.15-20", "note": "Der Fall Jerichos" },
+        { "ref": "JOS.24.14-15", "note": "Erwählt, wem ihr dienen wollt" },
+        { "ref": "JDG.2.16-19", "note": "Der Kreislauf der Richterzeit" }
+      ],
+      "people": [["Josua", "Nachfolger des Mose"], ["Kaleb", "Ein treuer Kundschafter"], ["Rahab", "Frau aus Jericho, die die Kundschafter versteckte"], ["Debora", "Prophetin und Richterin"], ["Gideon und Simson", "Richter Israels"]],
+      "significance": ["Das Land steht für Gottes Treue zu seiner Verheißung an Abraham und für den Ruf, als heiliges Volk zu leben. Die Eroberungserzählungen werfen ernste ethische Fragen auf, die jüdische und christliche Ausleger seit Langem diskutieren. Der Hebräerbrief verwendet das Land und die Sabbatruhe als Bilder für die Ruhe, die Gott seinem Volk schenkt (Hebräer 4)."],
+      "history": ["Die Archäologie legt nahe, dass Israel im späten 13. und im 12. Jahrhundert v. Chr. allmählich im zentralen Bergland Kanaans entstand, als Hunderte neuer Dörfer auftauchten. Ausgrabungen in Jericho ergaben, dass die Stadt in der Spätbronzezeit weitgehend unbewohnt war, was zu Debatten über Datierung oder Deutung geführt hat; manche Forscher lesen die Eroberungsberichte als idealisierte Zusammenfassungen. Viele Einzelheiten des Richterbuchs passen in die frühe Eisenzeit."],
+      "related": ["ten-commandments", "the-prophets"]
+    },
+    {
+      "slug": "the-prophets", "testament": "ot", "era": "1. Samuel – Maleachi",
+      "title": "Das Leben der Propheten",
+      "summary": "Samuel, Elia, Jesaja, Jeremia, Hesekiel und andere: Gottes Boten, die Könige und Volk zum Bund zurückriefen.",
+      "background": ["Propheten treten in der gesamten Königszeit Israels auf, die mit Saul beginnt und unter David und Salomo ihren Höhepunkt erreicht. Nach Salomo zerfällt das Reich in Israel (Norden) und Juda (Süden). Assyrien zerstört Israel 722 v. Chr., Babylon zerstört Jerusalem 586 v. Chr."],
+      "explanation": [
+        "Samuel salbte Israels erste Könige. Nathan stellte König David wegen seines Ehebruchs mit Batseba zur Rede. Elia forderte die Baalspropheten auf dem Berg Karmel heraus und hörte Gott in „einem stillen, sanften Sausen“ (1. Könige 19,12); sein Nachfolger Elisa wirkte viele Wunder.",
+        "Die Schriftpropheten hinterließen Bücher unter ihrem Namen. Amos und Hosea warnten das Nordreich; Jesaja beriet die Könige Judas und sprach von einem kommenden König und einem leidenden Gottesknecht; Jeremia erlebte den Fall Jerusalems und verhieß einen neuen Bund; Hesekiel schaute Visionen unter den Verbannten in Babylon; Daniel diente an fremden Höfen; Haggai und Sacharja ermutigten nach dem Exil zum Wiederaufbau des Tempels; Maleachi ist das letzte Buch des christlichen Alten Testaments."
+      ],
+      "passages": [
+        { "ref": "1SA.3.1-10", "note": "Die Berufung Samuels" },
+        { "ref": "2SA.12.1-7", "note": "Nathan stellt David zur Rede" },
+        { "ref": "1KI.18.36-39", "note": "Elia auf dem Karmel" },
+        { "ref": "1KI.19.11-13", "note": "Das stille, sanfte Sausen" },
+        { "ref": "ISA.6.1-8", "note": "Jesajas Vision" },
+        { "ref": "JER.1.4-10", "note": "Die Berufung Jeremias" }
+      ],
+      "people": [["Samuel", "Prophet und letzter Richter"], ["Elia und Elisa", "Propheten des Nordreichs"], ["Jesaja", "Prophet in Jerusalem (8. Jahrhundert v. Chr.)"], ["Jeremia", "Prophet des Falls Jerusalems"], ["Hesekiel", "Prophet unter den Verbannten"]],
+      "significance": ["Die Propheten bestanden darauf, dass Gottesdienst ohne Gerechtigkeit leer ist, dass Gott Herrscher zur Rechenschaft zieht und dass das Gericht nie Gottes letztes Wort ist. Ihre Hoffnung auf Wiederherstellung und einen messianischen König prägte die jüdische Erwartung und das Neue Testament, in dem Johannes der Täufer als letzter Prophet vor Christus erscheint."],
+      "history": ["Die Propheten stehen vor dem Hintergrund von Ereignissen, die außerhalb der Bibel gut belegt sind. Assyrische Inschriften nennen Könige Israels und Judas, darunter Jehu, Ahab und Hiskia; die Annalen Sanheribs beschreiben die Belagerung Jerusalems (701 v. Chr.); die Babylonischen Chroniken berichten von Nebukadnezars Einnahme Jerusalems 597 v. Chr.; und der Kyros-Zylinder spiegelt die persische Politik wider, die den Verbannten die Rückkehr erlaubte. Forscher diskutieren, wie manche Prophetenbücher über längere Zeit zusammengestellt wurden."],
+      "related": ["promised-land", "birth-of-jesus"]
+    },
+    {
+      "slug": "birth-of-jesus", "testament": "nt", "era": "Matthäus 1–2 · Lukas 1–2",
+      "title": "Die Geburt Jesu",
+      "summary": "Die Verkündigung des Engels an Maria, die Geburt in Bethlehem, die Hirten und die Weisen – das Ereignis, das Christen an Weihnachten feiern.",
+      "background": ["Judäa wurde unter römischer Oberhoheit von Herodes dem Großen regiert, und Augustus war Kaiser. Viele Juden hofften auf einen Messias aus dem Geschlecht Davids."],
+      "explanation": [
+        "Lukas erzählt, wie der Engel Gabriel Maria, einer jungen Frau aus Nazaret, die mit Josef verlobt war, verkündete, dass sie durch den Heiligen Geist empfangen und einen Sohn, Jesus, gebären werde, der Sohn Gottes genannt werden würde. Wegen einer Volkszählung reisten Josef und Maria nach Bethlehem, wo Jesus geboren und in eine Krippe gelegt wurde. Engel verkündeten den Hirten die Geburt: „Euch ist heute der Heiland geboren … in der Stadt Davids“ (2,11).",
+        "Matthäus erzählt von Josefs Traum, von den Weisen aus dem Morgenland, die einem Stern folgten und Gold, Weihrauch und Myrrhe brachten, von Herodes’ Versuch, das Kind zu töten, von der Flucht nach Ägypten und der späteren Niederlassung der Familie in Nazaret."
+      ],
+      "passages": [
+        { "ref": "LUK.1.26-38", "note": "Die Verkündigung" },
+        { "ref": "LUK.2.1-7", "note": "Die Geburt in Bethlehem" },
+        { "ref": "LUK.2.8-14", "note": "Die Hirten und die Engel" },
+        { "ref": "MAT.1.18-25", "note": "Josefs Traum" },
+        { "ref": "MAT.2.1-12", "note": "Die Weisen aus dem Morgenland" },
+        { "ref": "JOH.1.14", "note": "Das Wort ward Fleisch" }
+      ],
+      "people": [["Jesus", "Der Sohn Gottes, geboren von Maria"], ["Maria", "Seine Mutter"], ["Josef", "Marias Mann, aus dem Geschlecht Davids"], ["Die Weisen", "Sterndeuter aus dem Osten"], ["Herodes der Große", "König von Judäa"]],
+      "significance": ["Christen bekennen die Menschwerdung: In Jesus wurde Gott ganz Mensch und blieb doch ganz Gott. Die jungfräuliche Empfängnis wird im Apostolischen und im Nicänischen Glaubensbekenntnis bezeugt. Weihnachten wird in den meisten westlichen Kirchen am 25. Dezember und von orthodoxen Kirchen, die dem julianischen Kalender folgen, am 7. Januar gefeiert."],
+      "history": ["Historiker sind sich einig, dass Jesus von Nazaret eine reale jüdische Gestalt des frühen 1. Jahrhunderts war. Seine Geburt wird meist auf etwa 6–4 v. Chr. datiert, vor dem Tod des Herodes. Die von Lukas erwähnte römische Volkszählung unter Quirinius wird von Josephus auf 6 n. Chr. datiert – eine seit Langem diskutierte Schwierigkeit. Die jungfräuliche Empfängnis, der Stern und die Engel sind Gegenstand des Glaubens, nicht historischen Nachweises."],
+      "related": ["miracles-of-jesus", "crucifixion"]
+    },
+    {
+      "slug": "miracles-of-jesus", "testament": "nt", "era": "Die Evangelien",
+      "title": "Die Wunder Jesu",
+      "summary": "Heilungen, Dämonenaustreibungen und Zeichen über die Natur, die die Evangelien als Zeichen des anbrechenden Reiches Gottes darstellen.",
+      "background": ["Jesu öffentliches Wirken, vor allem in Galiläa und später in Jerusalem, dauerte etwa ein bis drei Jahre. Die Evangelien beschreiben mehr als dreißig einzelne Wunder und fassen viele weitere zusammen."],
+      "explanation": [
+        "Die Evangelien berichten von der Heilung Blinder, Gelähmter, Aussätziger und Kranker; von der Austreibung von Dämonen; von der Auferweckung Toter – der Tochter des Jaïrus, des Sohnes der Witwe von Nain und des Lazarus; und von Zeichen über die Natur wie der Stillung des Sturms, dem Gehen auf dem Wasser, der Speisung der Fünftausend und der Verwandlung von Wasser in Wein in Kana.",
+        "Johannes nennt die Wunder „Zeichen“, die offenbaren, wer Jesus ist. In den anderen Evangelien zeigen die Wunder, dass „das Reich Gottes zu euch gekommen“ ist (Matthäus 12,28). Sie antworten oft auf Glauben und stellen Menschen in ihre Gemeinschaft wieder her. Jesus lehnte es ab, Wunder nur zu wirken, um zu beeindrucken (Matthäus 12,38–39)."
+      ],
+      "passages": [
+        { "ref": "JOH.2.1-11", "note": "Wasser zu Wein in Kana" },
+        { "ref": "MAR.4.35-41", "note": "Die Stillung des Sturms" },
+        { "ref": "MAR.5.21-43", "note": "Die Tochter des Jaïrus und die Frau, die sein Gewand berührte" },
+        { "ref": "MAT.14.13-21", "note": "Die Speisung der Fünftausend" },
+        { "ref": "JOH.11.38-44", "note": "Die Auferweckung des Lazarus" },
+        { "ref": "LUK.7.18-23", "note": "Jesu Antwort an Johannes den Täufer" }
+      ],
+      "people": [["Jesus", "Heiler und Lehrer"], ["Die Zwölf", "Seine Jünger"], ["Jaïrus", "Synagogenvorsteher"], ["Lazarus, Marta und Maria", "Freunde Jesu in Betanien"], ["Bartimäus", "Blinder, der bei Jericho geheilt wurde"]],
+      "significance": ["Für Christen offenbaren die Wunder Jesu Identität und Erbarmen und weisen auf die Erneuerung der Schöpfung voraus. Viele christliche Traditionen heute, besonders Pfingstkirchen und charismatische Gemeinden, betonen das Gebet um Heilung; andere betonen die Fürsorge für Kranke durch Medizin und Dienst als Teil derselben Berufung."],
+      "history": ["Die meisten Historiker, auch skeptische, nehmen an, dass Jesus zu Lebzeiten als Heiler und Exorzist bekannt war – ein Ruf, den selbst seine Gegner anerkannten (Markus 3,22) und den der jüdische Historiker Josephus erwähnt, der ihn einen Vollbringer „erstaunlicher Taten“ nennt. Ob die Wunder übernatürliche Ereignisse waren, kann die historische Methode nicht entscheiden; Glaubende und Skeptiker deuten die Belege unterschiedlich."],
+      "related": ["parables-of-jesus", "resurrection"]
+    },
+    {
+      "slug": "parables-of-jesus", "testament": "nt", "era": "Die Evangelien",
+      "title": "Die Gleichnisse Jesu",
+      "summary": "Die Geschichten, die Jesus erzählte – vom verlorenen Sohn, vom barmherzigen Samariter, vom Sämann –, um das Reich Gottes zu offenbaren.",
+      "background": ["Gleichnisse waren eine vertraute Lehrform in der jüdischen Tradition. Jesus nahm seine Bilder aus dem Alltag in Galiläa: Landwirtschaft, Fischerei, Haushalt, Hochzeiten, Schulden und Löhne. Etwa vierzig Gleichnisse sind bei Matthäus, Markus und Lukas überliefert."],
+      "explanation": [
+        "Die Gleichnisse beschreiben das Reich Gottes als Senfkorn, das zu einer großen Pflanze wird, als Sauerteig, der den Teig durchsäuert, als Schatz im Acker und als kostbare Perle. Das Gleichnis vom Sämann erklärt, wie Menschen Gottes Wort unterschiedlich aufnehmen.",
+        "Andere offenbaren Gottes Barmherzigkeit und durchkreuzen Erwartungen: der barmherzige Samariter, in dem ein verachteter Außenseiter wahre Nächstenliebe zeigt; das verlorene Schaf, der verlorene Groschen und der verlorene Sohn, dessen Vater ihm entgegenläuft; die Arbeiter im Weinberg, die gleichen Lohn erhalten; und das Weltgericht, in dem Christus sich mit den Hungrigen, Fremden und Gefangenen identifiziert."
+      ],
+      "passages": [
+        { "ref": "MAT.13.1-9", "note": "Der Sämann" },
+        { "ref": "MAT.13.31-33", "note": "Senfkorn und Sauerteig" },
+        { "ref": "LUK.10.25-37", "note": "Der barmherzige Samariter" },
+        { "ref": "LUK.15.11-24", "note": "Der verlorene Sohn" },
+        { "ref": "MAT.20.1-16", "note": "Die Arbeiter im Weinberg" },
+        { "ref": "MAR.4.10-12", "note": "Warum Jesus in Gleichnissen lehrte" }
+      ],
+      "people": [["Jesus", "Der Lehrer"], ["Die Jünger und die Menge", "Seine Zuhörer"], ["Pharisäer und Schriftgelehrte", "Oft von den Gleichnissen angesprochen"]],
+      "significance": ["Die Gleichnisse gehören zu den einflussreichsten Geschichten, die je erzählt wurden; Begriffe wie „barmherziger Samariter“ und „verlorener Sohn“ sind in viele Sprachen eingegangen. Sie laden ein, die Welt mit Gottes Augen zu sehen und zu antworten. Ausleger haben sie allegorisch gelesen (wie viele Kirchenväter), als Geschichten mit einer Hauptaussage oder als subversive Erzählungen, die soziale und religiöse Annahmen infrage stellen."],
+      "history": ["Historiker halten die Gleichnisse weithin für einige der am sichersten echten Bestandteile der Lehre Jesu, wegen ihres eigenen Stils und ihres palästinischen Hintergrunds. Manche Gleichnisse erscheinen in den Evangelien in verschiedenen Fassungen; das außerkanonische Thomasevangelium enthält ebenfalls Versionen mehrerer Gleichnisse."],
+      "related": ["miracles-of-jesus", "last-supper"]
+    },
+    {
+      "slug": "last-supper", "testament": "nt", "era": "Matthäus 26 · Markus 14 · Lukas 22 · Johannes 13–17 · 1. Korinther 11",
+      "title": "Das letzte Abendmahl",
+      "summary": "Jesu letztes Mahl mit seinen Jüngern, bei dem er Brot und Wein als seinen Leib und sein Blut gab – der Ursprung der Eucharistie.",
+      "background": ["Jesus kam zum Passafest nach Jerusalem, das an den Auszug aus Ägypten erinnerte. Er zog unter Jubel in die Stadt ein, reinigte die Vorhöfe des Tempels und lehrte dort, während die religiösen Autoritäten seine Verhaftung betrieben."],
+      "explanation": [
+        "In der Nacht, in der er verraten wurde, aß Jesus mit den Zwölf. Er nahm das Brot, dankte, brach es und sprach: „Das ist mein Leib, der für euch gegeben wird; das tut zu meinem Gedächtnis.“ Dann nahm er den Kelch: „Dieser Kelch ist der neue Bund in meinem Blut, das für euch vergossen wird“ (Lukas 22,19–20). Er sagte voraus, dass einer von ihnen ihn verraten und Petrus ihn verleugnen würde.",
+        "Das Johannesevangelium beschreibt, wie Jesus seinen Jüngern die Füße wusch, als Beispiel demütigen Dienens, und das „neue Gebot“ gab: „Liebt euch untereinander, wie ich euch geliebt habe“ (13,34). Nach dem Mahl gingen sie in den Garten Gethsemane, wo Jesus in Angst betete und verhaftet wurde."
+      ],
+      "passages": [
+        { "ref": "LUK.22.14-20", "note": "Brot und Kelch" },
+        { "ref": "MAR.14.17-26", "note": "Die Ankündigung des Verrats und das Mahl" },
+        { "ref": "JOH.13.1-15", "note": "Die Fußwaschung" },
+        { "ref": "JOH.13.34-35", "note": "Das neue Gebot" },
+        { "ref": "1CO.11.23-26", "note": "Der Bericht des Paulus vom Herrenmahl" },
+        { "ref": "MAT.26.36-46", "note": "Gethsemane" }
+      ],
+      "people": [["Jesus", "Gastgeber des Mahls"], ["Petrus", "Der ihn verleugnen würde"], ["Judas Iskariot", "Der ihn verriet"], ["Johannes („der Jünger, den Jesus liebte“)", "Neben Jesus bei Tisch"]],
+      "significance": ["Das letzte Abendmahl ist der Ursprung der Eucharistie, des Abendmahls oder Herrenmahls, das fast alle Christen feiern. Die Traditionen verstehen es unterschiedlich: Katholiken und Orthodoxe glauben, dass Brot und Wein zu Leib und Blut Christi werden; Lutheraner sprechen von der Realpräsenz Christi „in, mit und unter“ den Gaben; Reformierte von einer wirklichen geistlichen Gegenwart; viele evangelikale Gemeinden betonen das Gedächtnis. Der Gründonnerstag erinnert an dieses Mahl."],
+      "history": ["Der Bericht des Paulus im 1. Korintherbrief, um 53–55 n. Chr. geschrieben, ist das älteste schriftliche Zeugnis und sagt, er habe die Überlieferung „empfangen“ – ein Hinweis, dass sie aus den frühesten Jahren stammt. Die synoptischen Evangelien stellen das Mahl als Passamahl dar, während Johannes die Kreuzigung auf den Rüsttag des Passafestes legt; die Forschung diskutiert diesen Unterschied weiterhin."],
+      "related": ["crucifixion", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "crucifixion", "testament": "nt", "era": "Die Evangelien",
+      "title": "Die Kreuzigung",
+      "summary": "Jesu Verhaftung, die Verhöre, sein Tod an einem römischen Kreuz vor Jerusalem und sein Begräbnis – das Ereignis im Zentrum des christlichen Glaubens.",
+      "background": ["Judäa wurde vom römischen Präfekten Pontius Pilatus (26–36 n. Chr.) verwaltet. Die Kreuzigung war eine römische Strafe für Aufrührer und Sklaven, öffentlich und entwürdigend."],
+      "explanation": [
+        "Nach seiner Verhaftung wurde Jesus vom Hohenpriester Kaiphas und dem Hohen Rat verhört und der Gotteslästerung beschuldigt. Er wurde Pilatus übergeben, der ihn unter dem Druck der Menge zur Kreuzigung verurteilte. Soldaten verspotteten ihn mit einer Dornenkrone. Simon von Kyrene wurde gezwungen, sein Kreuz nach Golgota zu tragen, zur „Schädelstätte“.",
+        "Die Evangelien überliefern Worte Jesu am Kreuz, darunter „Vater, vergib ihnen; denn sie wissen nicht, was sie tun“ (Lukas 23,34), „Mein Gott, mein Gott, warum hast du mich verlassen?“ (Markus 15,34) und „Es ist vollbracht“ (Johannes 19,30). Finsternis kam über das Land, und der Vorhang im Tempel zerriss. Josef von Arimathäa legte seinen Leichnam in ein Felsengrab."
+      ],
+      "passages": [
+        { "ref": "MAR.15.1-15", "note": "Jesus vor Pilatus" },
+        { "ref": "LUK.23.33-46", "note": "Die Kreuzigung" },
+        { "ref": "JOH.19.25-30", "note": "„Es ist vollbracht“" },
+        { "ref": "MAT.27.57-61", "note": "Das Begräbnis" },
+        { "ref": "ISA.53.4-6", "note": "Der leidende Gottesknecht" },
+        { "ref": "1CO.15.3-4", "note": "Christus ist für unsere Sünden gestorben" }
+      ],
+      "people": [["Jesus", "Gekreuzigt als „König der Juden“"], ["Pontius Pilatus", "Römischer Präfekt"], ["Kaiphas", "Hoherpriester"], ["Maria, seine Mutter, und Maria Magdalena", "Unter dem Kreuz"], ["Josef von Arimathäa", "Der ihn begrub"]],
+      "significance": ["Christen glauben, dass Jesu Tod keine Niederlage war, sondern der Weg zur Versöhnung zwischen Gott und den Menschen. Die Traditionen beschreiben dies mit unterschiedlichen Akzenten: Christus als Opfer und Lösegeld, Sieger über Sünde und Tod, Stellvertreter, der unsere Sünden trug, und höchste Offenbarung der Liebe Gottes. Das Kreuz wurde zum universalen Zeichen des Christentums; der Karfreitag erinnert an die Kreuzigung."],
+      "history": ["Die Kreuzigung Jesu unter Pontius Pilatus gehört zu den am besten bezeugten Tatsachen über ihn. Sie wird vom römischen Historiker Tacitus (Annalen 15,44), von Josephus und in den ältesten christlichen Schriften erwähnt. Eine 1961 in Caesarea gefundene Inschrift bestätigt Pilatus als Präfekten Judäas, und das Ossuar eines Gekreuzigten namens Jehohanan, 1968 in Jerusalem gefunden, veranschaulicht die Praxis. Der Tod wird meist auf das Jahr 30 oder 33 datiert."],
+      "related": ["last-supper", "resurrection"]
+    },
+    {
+      "slug": "resurrection", "testament": "nt", "era": "Die Evangelien · 1. Korinther 15",
+      "title": "Die Auferstehung",
+      "summary": "Am dritten Tag wurde das Grab leer gefunden, und der auferstandene Jesus erschien seinen Anhängern – das Fundament des christlichen Glaubens.",
+      "background": ["Viele Juden zur Zeit Jesu, besonders die Pharisäer, glaubten an eine allgemeine Auferstehung der Toten am Ende der Zeit (Daniel 12,2). Niemand erwartete, dass ein Einzelner vorher auferweckt würde."],
+      "explanation": [
+        "Früh am ersten Tag der Woche gingen Frauen, die Jesus gefolgt waren – darunter Maria Magdalena –, mit wohlriechenden Ölen zum Grab und fanden den Stein weggewälzt und das Grab leer. Engel sagten ihnen: „Er ist nicht hier, er ist auferstanden“ (Lukas 24,6).",
+        "Der Auferstandene erschien Maria Magdalena im Garten, zwei Jüngern auf dem Weg nach Emmaus, den Elf in einem verschlossenen Raum, dem zweifelnden Thomas und am See Genezareth. Paulus nennt Erscheinungen vor Petrus, den Zwölf, mehr als fünfhundert Menschen zugleich, Jakobus und zuletzt vor ihm selbst (1. Korinther 15,5–8). Der auferstandene Leib war erkennbar und doch verwandelt."
+      ],
+      "passages": [
+        { "ref": "MAT.28.1-10", "note": "Das leere Grab" },
+        { "ref": "LUK.24.13-35", "note": "Der Weg nach Emmaus" },
+        { "ref": "JOH.20.11-18", "note": "Maria Magdalena begegnet dem Auferstandenen" },
+        { "ref": "JOH.20.24-29", "note": "Thomas" },
+        { "ref": "1CO.15.3-8", "note": "Die älteste Liste der Zeugen" },
+        { "ref": "1CO.15.12-20", "note": "Ist aber Christus nicht auferstanden …" }
+      ],
+      "people": [["Maria Magdalena", "Erste Zeugin des Auferstandenen"], ["Petrus", "Sprecher der Apostel"], ["Thomas", "Der zweifelte und dann glaubte"], ["Kleopas", "Jünger auf dem Weg nach Emmaus"], ["Paulus", "Dem der Auferstandene vor Damaskus erschien"]],
+      "significance": ["Paulus schrieb: „Ist Christus aber nicht auferstanden, so ist euer Glaube nichtig“ (1. Korinther 15,17). Die Auferstehung bestätigt Jesus, besiegt den Tod und ist der „Erstling“ der Auferstehung aller. Ostern ist das älteste und größte christliche Fest; der Sonntag, der „Tag des Herrn“, wurde ihm zu Ehren zum Tag des christlichen Gottesdienstes."],
+      "history": ["Historiker sind sich weithin einig, dass Jesu Anhänger aufrichtig glaubten, ihn nach seinem Tod lebendig gesehen zu haben, dass dieser Glaube sehr früh entstand (das Bekenntnis in 1. Korinther 15 wird meist wenige Jahre nach der Kreuzigung datiert) und dass er verängstigte Jünger in mutige Zeugen verwandelte, von denen manche für ihren Glauben starben. Ob Jesus tatsächlich von den Toten auferweckt wurde, liegt jenseits dessen, was die historische Methode allein entscheiden kann; Christen bejahen es im Glauben, gestützt auf diese Zeugnisse."],
+      "related": ["crucifixion", "ascension"]
+    },
+    {
+      "slug": "ascension", "testament": "nt", "era": "Lukas 24 · Apostelgeschichte 1",
+      "title": "Die Himmelfahrt",
+      "summary": "Vierzig Tage nach Ostern wird Jesus in den Himmel aufgenommen, verheißt den Heiligen Geist und sendet seine Nachfolger bis an die Enden der Erde.",
+      "background": ["Nach der Apostelgeschichte erschien der Auferstandene den Aposteln vierzig Tage lang und „redete mit ihnen vom Reich Gottes“ (Apostelgeschichte 1,3)."],
+      "explanation": [
+        "Auf dem Ölberg bei Betanien sagte Jesus den Aposteln, sie sollten in Jerusalem auf die Gabe des Heiligen Geistes warten: „Ihr werdet die Kraft des Heiligen Geistes empfangen … und werdet meine Zeugen sein in Jerusalem und in ganz Judäa und Samarien und bis an das Ende der Erde“ (Apostelgeschichte 1,8). Dann wurde er emporgehoben, und eine Wolke nahm ihn vor ihren Augen weg.",
+        "Zwei Männer in weißen Gewändern sagten ihnen, Jesus werde auf dieselbe Weise wiederkommen (Apostelgeschichte 1,11). Das Lukasevangelium endet damit, dass die Jünger ihn anbeteten und „mit großer Freude“ nach Jerusalem zurückkehrten (24,52)."
+      ],
+      "passages": [
+        { "ref": "ACT.1.6-11", "note": "Die Himmelfahrt" },
+        { "ref": "LUK.24.50-53", "note": "Er segnet seine Jünger" },
+        { "ref": "MAT.28.18-20", "note": "Der Missionsbefehl" },
+        { "ref": "EPH.1.19-23", "note": "Zur Rechten Gottes" },
+        { "ref": "HEB.4.14-16", "note": "Unser großer Hoherpriester" }
+      ],
+      "people": [["Jesus", "Der auferstandene Herr"], ["Die elf Apostel", "Zeugen der Himmelfahrt"], ["Maria, die Mutter Jesu", "Danach mit den Aposteln im Gebet (Apostelgeschichte 1,14)"]],
+      "significance": ["Die Glaubensbekenntnisse bekennen, dass Christus „aufgefahren ist in den Himmel und sitzt zur Rechten des Vaters“. Die Himmelfahrt markiert seine Einsetzung als Herr, den Beginn seiner Fürsprache als Hoherpriester für sein Volk und die Sendung der Kirche in die Welt. Sie wird vierzig Tage nach Ostern gefeiert."],
+      "history": ["Die Himmelfahrt ist nur in christlichen Quellen bezeugt (Lukas, Apostelgeschichte und der längere Markusschluss, mit Anspielungen in den Briefen). Sie ist eine Frage des Glaubens, nicht historischer Überprüfung. Theologen betonen, dass „Himmel“ hier Gottes Gegenwart und Herrschaft meint, nicht einen Ort am Himmelsgewölbe."],
+      "related": ["resurrection", "pentecost"]
+    },
+    {
+      "slug": "pentecost", "testament": "nt", "era": "Apostelgeschichte 2",
+      "title": "Pfingsten",
+      "summary": "Der Heilige Geist kommt auf die Jünger in Jerusalem, Petrus predigt, und etwa dreitausend werden getauft – die Geburt der Kirche.",
+      "background": ["Pfingsten (von griechisch „der fünfzigste“) war das jüdische Wochenfest (Schawuot), fünfzig Tage nach dem Passafest, ein Erntefest, das Pilger aus der ganzen jüdischen Diaspora nach Jerusalem führte."],
+      "explanation": [
+        "Die Jünger waren beieinander, als „plötzlich ein Brausen vom Himmel kam wie von einem gewaltigen Wind“ und „Zungen wie von Feuer“ sich auf jeden von ihnen setzten. Sie wurden vom Heiligen Geist erfüllt und begannen in anderen Sprachen zu reden, sodass Pilger aus vielen Völkern sie die großen Taten Gottes in ihrer eigenen Sprache verkünden hörten.",
+        "Petrus erklärte, dies erfülle die Prophezeiung Joels – „Ich will ausgießen von meinem Geist auf alles Fleisch“ – und verkündete den gekreuzigten und auferstandenen Jesus als Herrn und Christus. Etwa dreitausend ließen sich taufen, und die neue Gemeinschaft „blieb beständig in der Lehre der Apostel und in der Gemeinschaft und im Brotbrechen und im Gebet“ und teilte ihren Besitz (Apostelgeschichte 2,42–47)."
+      ],
+      "passages": [
+        { "ref": "ACT.2.1-13", "note": "Das Kommen des Geistes" },
+        { "ref": "ACT.2.14-21", "note": "Petrus zitiert Joel" },
+        { "ref": "ACT.2.36-41", "note": "Tut Buße und lasst euch taufen" },
+        { "ref": "ACT.2.42-47", "note": "Das Leben der ersten Gläubigen" },
+        { "ref": "JOE.2.28-29", "note": "Die Weissagung Joels" },
+        { "ref": "JOH.14.15-17", "note": "Jesus verheißt den Tröster" }
+      ],
+      "people": [["Petrus", "Der die erste Predigt hielt"], ["Die Apostel und Jünger", "Etwa 120 Gläubige (Apostelgeschichte 1,15)"], ["Pilger aus vielen Völkern", "Parther, Meder, Ägypter, Römer, Araber und andere"]],
+      "significance": ["Pfingsten gilt als Geburtstag der Kirche. Die Gabe der Sprachen wird oft als Umkehrung der Verwirrung von Babel gesehen (1. Mose 11): Das Evangelium gilt jedem Volk und jeder Sprache. Pfingstliche und charismatische Bewegungen, weltweit Hunderte Millionen Gläubige, verdanken diesem Ereignis ihren Namen und ihre Betonung der Gaben des Geistes."],
+      "history": ["Das Ereignis wird nur in der Apostelgeschichte beschrieben, die vom Verfasser des Lukasevangeliums wahrscheinlich im späten 1. Jahrhundert geschrieben wurde. Die Existenz einer Jesusbewegung in Jerusalem kurz nach seinem Tod ist gut belegt, auch durch die Briefe des Paulus, der seine Besuche bei Petrus und Jakobus in Jerusalem erwähnt (Galater 1–2)."],
+      "related": ["ascension", "apostles-early-church"]
+    },
+    {
+      "slug": "apostles-early-church", "testament": "nt", "era": "Apostelgeschichte · Briefe",
+      "title": "Die Apostel und die Urkirche",
+      "summary": "Von Jerusalem nach Rom: die Mission der Apostel, die Bekehrung des Paulus, die Aufnahme der Nichtjuden und die Ausbreitung des Christentums in der römischen Welt.",
+      "background": ["Das Römische Reich mit seinen Straßen, der gemeinsamen griechischen Sprache und jüdischen Gemeinden in vielen Städten bildete den Rahmen, in dem sich die frühchristliche Botschaft ausbreitete."],
+      "explanation": [
+        "Die Apostelgeschichte beschreibt das Wachstum der Jerusalemer Gemeinde, das Martyrium des Stephanus, die Mission des Philippus in Samarien und die Bekehrung des Saulus von Tarsus, eines Verfolgers, dem der Auferstandene auf dem Weg nach Damaskus begegnete und der zum Apostel Paulus wurde. Die Begegnung des Petrus mit dem römischen Hauptmann Kornelius öffnete die Gemeinschaft für Nichtjuden.",
+        "Das Apostelkonzil in Jerusalem (Apostelgeschichte 15) entschied, dass nichtjüdische Gläubige sich nicht beschneiden lassen müssen. Die Missionsreisen des Paulus gründeten Gemeinden in Kleinasien und Griechenland, an die er Briefe schrieb, die einen großen Teil des Neuen Testaments bilden. Die Apostelgeschichte endet damit, dass Paulus in Rom unter Hausarrest predigt. Nach früher Überlieferung erlitten Petrus und Paulus unter Nero in Rom das Martyrium, und andere Apostel trugen das Evangelium bis nach Ägypten, Äthiopien, Persien und Indien."
+      ],
+      "passages": [
+        { "ref": "ACT.6.8-15", "note": "Stephanus" },
+        { "ref": "ACT.9.1-9", "note": "Die Bekehrung des Saulus" },
+        { "ref": "ACT.10.34-48", "note": "Petrus und Kornelius" },
+        { "ref": "ACT.15.6-11", "note": "Das Apostelkonzil" },
+        { "ref": "ACT.28.28-31", "note": "Paulus in Rom" },
+        { "ref": "GAL.3.26-28", "note": "Alle sind einer in Christus Jesus" }
+      ],
+      "people": [["Petrus", "Sprecher der Zwölf"], ["Paulus", "Apostel der Völker"], ["Jakobus", "Bruder des Herrn, Leiter der Jerusalemer Gemeinde"], ["Stephanus", "Der erste christliche Märtyrer"], ["Priszilla und Aquila, Barnabas, Timotheus, Lydia, Phöbe", "Mitarbeitende in der Mission"]],
+      "significance": ["Die Urkirche prägte Grundformen, die bis heute zentral sind: die Verkündigung des gekreuzigten und auferstandenen Christus, Taufe, Eucharistie, Fürsorge für die Armen und eine Gemeinschaft über ethnische und soziale Grenzen hinweg. Alle großen christlichen Traditionen führen ihre Wurzeln auf die apostolische Kirche zurück – Katholiken und Orthodoxe über die apostolische Sukzession der Bischöfe, Protestanten über die in der Schrift bewahrte apostolische Lehre."],
+      "history": ["Die sieben unbestrittenen Paulusbriefe (um 50–60 n. Chr. geschrieben) sind die ältesten christlichen Dokumente und bestätigen viele Einzelheiten der Apostelgeschichte. Römische Autoren – Tacitus, Sueton und Plinius der Jüngere (um 112 n. Chr.) – erwähnen die Christen und ihre Verfolgung. Die Archäologie hat viele Städte der Paulusreisen erhellt, darunter eine Inschrift aus Delphi, die hilft, seinen Aufenthalt in Korinth auf etwa 51 n. Chr. zu datieren."],
+      "related": ["pentecost", "resurrection"]
+    }
+  ]
+}
