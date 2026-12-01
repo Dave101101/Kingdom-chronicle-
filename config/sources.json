@@ -1,106 +1,635 @@
 {
   "_comment": "Kingdom Chronicle news sources. kind: christian = dedicated Christian newsroom; official = church body or Christian organisation; advocacy = persecution / religious-freedom monitor; general = general news search (stricter relevance filter). tier: 1 = highest editorial priority when duplicates are merged. homeCountry is only used when a story names no place at all and the outlet is local in focus. Add or remove feeds here; failures are logged and skipped.",
   "feeds": [
-    { "id": "ct", "name": "Christianity Today", "url": "https://www.christianitytoday.com/feed/", "homepage": "https://www.christianitytoday.com", "kind": "christian", "tier": 1 },
-    { "id": "rns", "name": "Religion News Service", "url": "https://religionnews.com/feed/", "homepage": "https://religionnews.com", "kind": "christian", "tier": 1 },
-    { "id": "rns-opinion", "name": "Religion News Service", "url": "https://religionnews.com/category/opinion/feed/", "homepage": "https://religionnews.com", "kind": "christian", "tier": 2, "section": "opinion" },
-    { "id": "christianpost", "name": "The Christian Post", "url": "https://www.christianpost.com/rss", "homepage": "https://www.christianpost.com", "kind": "christian", "tier": 2 },
-    { "id": "christiandaily", "name": "Christian Daily International", "url": "https://www.christiandaily.com/rss", "homepage": "https://www.christiandaily.com", "kind": "christian", "tier": 2 },
-    { "id": "baptistpress", "name": "Baptist Press", "url": "https://www.baptistpress.com/feed/", "homepage": "https://www.baptistpress.com", "kind": "christian", "tier": 2 },
-    { "id": "mnn", "name": "Mission Network News", "url": "https://www.mnnonline.org/feed/", "homepage": "https://www.mnnonline.org", "kind": "christian", "tier": 2 },
-    { "id": "premier", "name": "Premier Christian News", "url": "https://premierchristian.news/en/news/rss", "homepage": "https://premierchristian.news", "kind": "christian", "tier": 2, "homeCountry": "United Kingdom" },
-    { "id": "christiantoday", "name": "Christian Today", "url": "https://www.christiantoday.com/rss.xml", "homepage": "https://www.christiantoday.com", "kind": "christian", "tier": 2, "homeCountry": "United Kingdom" },
-    { "id": "churchtimes", "name": "Church Times", "url": "https://www.churchtimes.co.uk/rss", "homepage": "https://www.churchtimes.co.uk", "kind": "christian", "tier": 2, "homeCountry": "United Kingdom" },
-    { "id": "christian-institute", "name": "The Christian Institute", "url": "https://www.christian.org.uk/feed/", "homepage": "https://www.christian.org.uk", "kind": "christian", "tier": 3, "homeCountry": "United Kingdom" },
-    { "id": "evangelicalfocus", "name": "Evangelical Focus", "url": "https://evangelicalfocus.com/rss", "homepage": "https://evangelicalfocus.com", "kind": "christian", "tier": 2 },
-    { "id": "eternity", "name": "Eternity News", "url": "https://www.eternitynews.com.au/feed/", "homepage": "https://www.eternitynews.com.au", "kind": "christian", "tier": 2, "homeCountry": "Australia" },
-    { "id": "cna", "name": "Catholic News Agency", "url": "https://www.catholicnewsagency.com/feed", "homepage": "https://www.catholicnewsagency.com", "kind": "christian", "tier": 1 },
-    { "id": "crux", "name": "Crux", "url": "https://cruxnow.com/feed", "homepage": "https://cruxnow.com", "kind": "christian", "tier": 1 },
-    { "id": "aleteia", "name": "Aleteia", "url": "https://aleteia.org/feed/", "homepage": "https://aleteia.org", "kind": "christian", "tier": 3 },
-    { "id": "cwr", "name": "Catholic World Report", "url": "https://www.catholicworldreport.com/feed/", "homepage": "https://www.catholicworldreport.com", "kind": "christian", "tier": 2 },
-    { "id": "pillar", "name": "The Pillar", "url": "https://www.pillarcatholic.com/feed", "homepage": "https://www.pillarcatholic.com", "kind": "christian", "tier": 2 },
-    { "id": "ucanews", "name": "UCA News", "url": "https://www.ucanews.com/rss/news", "homepage": "https://www.ucanews.com", "kind": "christian", "tier": 1 },
-    { "id": "aciafrica", "name": "ACI Africa", "url": "https://www.aciafrica.org/rss", "homepage": "https://www.aciafrica.org", "kind": "christian", "tier": 1 },
-    { "id": "cathnews-nz", "name": "CathNews New Zealand", "url": "https://cathnews.co.nz/feed/", "homepage": "https://cathnews.co.nz", "kind": "christian", "tier": 2, "homeCountry": "New Zealand" },
-    { "id": "catholicweekly", "name": "The Catholic Weekly", "url": "https://www.catholicweekly.com.au/feed/", "homepage": "https://www.catholicweekly.com.au", "kind": "christian", "tier": 3, "homeCountry": "Australia" },
-    { "id": "anglican-ink", "name": "Anglican Ink", "url": "https://anglican.ink/feed/", "homepage": "https://anglican.ink", "kind": "christian", "tier": 3 },
-    { "id": "orthodoxtimes", "name": "Orthodox Times", "url": "https://orthodoxtimes.com/feed/", "homepage": "https://orthodoxtimes.com", "kind": "christian", "tier": 2 },
-    { "id": "anabaptistworld", "name": "Anabaptist World", "url": "https://anabaptistworld.org/feed/", "homepage": "https://anabaptistworld.org", "kind": "christian", "tier": 3 },
-    { "id": "adventistreview", "name": "Adventist Review", "url": "https://adventistreview.org/feed/", "homepage": "https://adventistreview.org", "kind": "christian", "tier": 3 },
-
-    { "id": "vaticannews", "name": "Vatican News", "url": "https://www.vaticannews.va/en.rss.xml", "homepage": "https://www.vaticannews.va", "kind": "official", "tier": 1 },
-    { "id": "fides", "name": "Agenzia Fides", "url": "https://www.fides.org/en/rss", "homepage": "https://www.fides.org", "kind": "official", "tier": 1 },
-    { "id": "acns", "name": "Anglican Communion News Service", "url": "https://www.anglicannews.org/rss.aspx", "homepage": "https://www.anglicannews.org", "kind": "official", "tier": 1 },
-    { "id": "episcopal", "name": "Episcopal News Service", "url": "https://www.episcopalnewsservice.org/feed/", "homepage": "https://www.episcopalnewsservice.org", "kind": "official", "tier": 2, "homeCountry": "United States" },
-    { "id": "umnews", "name": "UM News", "url": "https://www.umnews.org/en/rss", "homepage": "https://www.umnews.org", "kind": "official", "tier": 2 },
-    { "id": "wcc", "name": "World Council of Churches", "url": "https://www.oikoumene.org/rss.xml", "homepage": "https://www.oikoumene.org", "kind": "official", "tier": 1 },
-    { "id": "lwf", "name": "Lutheran World Federation", "url": "https://lutheranworld.org/rss.xml", "homepage": "https://lutheranworld.org", "kind": "official", "tier": 2 },
-    { "id": "bwa", "name": "Baptist World Alliance", "url": "https://baptistworld.org/feed/", "homepage": "https://baptistworld.org", "kind": "official", "tier": 2 },
-    { "id": "anglicanchurch-uk", "name": "Church of England", "url": "https://www.churchofengland.org/rss.xml", "homepage": "https://www.churchofengland.org", "kind": "official", "tier": 2, "homeCountry": "United Kingdom" },
-
-    { "id": "icc", "name": "International Christian Concern", "url": "https://www.persecution.org/feed/", "homepage": "https://www.persecution.org", "kind": "advocacy", "tier": 2 },
-    { "id": "morningstar", "name": "Morning Star News", "url": "https://morningstarnews.org/feed/", "homepage": "https://morningstarnews.org", "kind": "advocacy", "tier": 1 },
-    { "id": "acn", "name": "Aid to the Church in Need", "url": "https://acninternational.org/feed/", "homepage": "https://acninternational.org", "kind": "advocacy", "tier": 2 },
-    { "id": "article18", "name": "Article 18", "url": "https://articleeighteen.com/feed/", "homepage": "https://articleeighteen.com", "kind": "advocacy", "tier": 2, "focusCountry": "Iran" },
-    { "id": "chinaaid", "name": "ChinaAid", "url": "https://chinaaid.org/feed/", "homepage": "https://chinaaid.org", "kind": "advocacy", "tier": 2, "focusCountry": "China" },
-    { "id": "forum18", "name": "Forum 18", "url": "https://www.forum18.org/feed.php", "homepage": "https://www.forum18.org", "kind": "advocacy", "tier": 1 },
-    { "id": "csw", "name": "Christian Solidarity Worldwide", "url": "https://www.csw.org.uk/rss.xml", "homepage": "https://www.csw.org.uk", "kind": "advocacy", "tier": 2 }
+    {
+      "id": "ct",
+      "name": "Christianity Today",
+      "url": "https://www.christianitytoday.com/feed/",
+      "homepage": "https://www.christianitytoday.com",
+      "kind": "christian",
+      "tier": 1
+    },
+    {
+      "id": "rns",
+      "name": "Religion News Service",
+      "url": "https://religionnews.com/feed/",
+      "homepage": "https://religionnews.com",
+      "kind": "christian",
+      "tier": 1
+    },
+    {
+      "id": "rns-opinion",
+      "name": "Religion News Service",
+      "url": "https://religionnews.com/category/opinion/feed/",
+      "homepage": "https://religionnews.com",
+      "kind": "christian",
+      "tier": 2,
+      "section": "opinion"
+    },
+    {
+      "id": "christianpost",
+      "name": "The Christian Post",
+      "url": "https://www.christianpost.com/rss",
+      "homepage": "https://www.christianpost.com",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "christiandaily",
+      "name": "Christian Daily International",
+      "url": "https://www.christiandaily.com/rss.xml",
+      "homepage": "https://www.christiandaily.com",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "baptistpress",
+      "name": "Baptist Press",
+      "url": "https://www.baptistpress.com/feed/",
+      "homepage": "https://www.baptistpress.com",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "mnn",
+      "name": "Mission Network News",
+      "url": "https://www.mnnonline.org/feed/",
+      "homepage": "https://www.mnnonline.org",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "christiantoday",
+      "name": "Christian Today",
+      "url": "https://www.christiantoday.com/rss.xml",
+      "homepage": "https://www.christiantoday.com",
+      "kind": "christian",
+      "tier": 2,
+      "homeCountry": "United Kingdom"
+    },
+    {
+      "id": "cna",
+      "name": "EWTN News (Catholic News Agency)",
+      "url": "https://feeds.feedburner.com/catholicnewsagency/dailynews",
+      "homepage": "https://www.ewtnnews.com",
+      "kind": "christian",
+      "tier": 1
+    },
+    {
+      "id": "crux",
+      "name": "Crux",
+      "url": "https://cruxnow.com/feed",
+      "homepage": "https://cruxnow.com",
+      "kind": "christian",
+      "tier": 1
+    },
+    {
+      "id": "aleteia",
+      "name": "Aleteia",
+      "url": "https://aleteia.org/feed/",
+      "homepage": "https://aleteia.org",
+      "kind": "christian",
+      "tier": 3
+    },
+    {
+      "id": "cwr",
+      "name": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/feed/",
+      "homepage": "https://www.catholicworldreport.com",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "pillar",
+      "name": "The Pillar",
+      "url": "https://www.pillarcatholic.com/feed",
+      "homepage": "https://www.pillarcatholic.com",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "ucanews",
+      "name": "UCA News",
+      "url": "https://www.ucanews.com/rss/news",
+      "homepage": "https://www.ucanews.com",
+      "kind": "christian",
+      "tier": 1
+    },
+    {
+      "id": "aciafrica",
+      "name": "ACI Africa",
+      "url": "https://www.aciafrica.org/rss",
+      "homepage": "https://www.aciafrica.org",
+      "kind": "christian",
+      "tier": 1
+    },
+    {
+      "id": "catholicweekly",
+      "name": "The Catholic Weekly",
+      "url": "https://www.catholicweekly.com.au/feed/",
+      "homepage": "https://www.catholicweekly.com.au",
+      "kind": "christian",
+      "tier": 3,
+      "homeCountry": "Australia"
+    },
+    {
+      "id": "anglican-ink",
+      "name": "Anglican Ink",
+      "url": "https://anglican.ink/feed/",
+      "homepage": "https://anglican.ink",
+      "kind": "christian",
+      "tier": 3
+    },
+    {
+      "id": "orthodoxtimes",
+      "name": "Orthodox Times",
+      "url": "https://orthodoxtimes.com/feed/",
+      "homepage": "https://orthodoxtimes.com",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "anabaptistworld",
+      "name": "Anabaptist World",
+      "url": "https://anabaptistworld.org/feed/",
+      "homepage": "https://anabaptistworld.org",
+      "kind": "christian",
+      "tier": 3
+    },
+    {
+      "id": "adventistreview",
+      "name": "Adventist Review",
+      "url": "https://adventistreview.org/feed/",
+      "homepage": "https://adventistreview.org",
+      "kind": "christian",
+      "tier": 3
+    },
+    {
+      "id": "osv",
+      "name": "OSV News",
+      "url": "https://www.osvnews.com/feed/",
+      "homepage": "https://www.osvnews.com",
+      "kind": "christian",
+      "tier": 1
+    },
+    {
+      "id": "ncr",
+      "name": "National Catholic Reporter",
+      "url": "https://www.ncronline.org/rss.xml",
+      "homepage": "https://www.ncronline.org",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "catholicherald",
+      "name": "The Catholic Herald",
+      "url": "https://thecatholicherald.com/feed",
+      "homepage": "https://thecatholicherald.com",
+      "kind": "christian",
+      "tier": 2,
+      "homeCountry": "United Kingdom"
+    },
+    {
+      "id": "licas",
+      "name": "LiCAS.news",
+      "url": "https://www.licas.news/feed/",
+      "homepage": "https://www.licas.news",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "livingchurch",
+      "name": "The Living Church",
+      "url": "https://livingchurch.org/feed/",
+      "homepage": "https://livingchurch.org",
+      "kind": "christian",
+      "tier": 3
+    },
+    {
+      "id": "bng",
+      "name": "Baptist News Global",
+      "url": "https://baptistnews.com/feed/",
+      "homepage": "https://baptistnews.com",
+      "kind": "christian",
+      "tier": 3
+    },
+    {
+      "id": "religionunplugged",
+      "name": "Religion Unplugged",
+      "url": "https://religionunplugged.com/news?format=rss",
+      "homepage": "https://religionunplugged.com",
+      "kind": "christian",
+      "tier": 2
+    },
+    {
+      "id": "crosswalk",
+      "name": "Crosswalk Headlines",
+      "url": "https://www.crosswalk.com/headlines/rss.xml",
+      "homepage": "https://www.crosswalk.com/headlines/",
+      "kind": "christian",
+      "tier": 3
+    },
+    {
+      "id": "vaticannews",
+      "name": "Vatican News",
+      "url": "https://www.vaticannews.va/en.rss.xml",
+      "homepage": "https://www.vaticannews.va",
+      "kind": "official",
+      "tier": 1
+    },
+    {
+      "id": "fides",
+      "name": "Agenzia Fides",
+      "url": "https://www.fides.org/en/news/rss",
+      "homepage": "https://www.fides.org",
+      "kind": "official",
+      "tier": 1
+    },
+    {
+      "id": "acns",
+      "name": "Anglican Communion News Service",
+      "url": "https://www.anglicannews.org/rss.aspx",
+      "homepage": "https://www.anglicannews.org",
+      "kind": "official",
+      "tier": 1
+    },
+    {
+      "id": "episcopal",
+      "name": "Episcopal News Service",
+      "url": "https://www.episcopalnewsservice.org/feed/",
+      "homepage": "https://www.episcopalnewsservice.org",
+      "kind": "official",
+      "tier": 2,
+      "homeCountry": "United States"
+    },
+    {
+      "id": "wcc",
+      "name": "World Council of Churches",
+      "url": "https://www.oikoumene.org/rss.xml",
+      "homepage": "https://www.oikoumene.org",
+      "kind": "official",
+      "tier": 1
+    },
+    {
+      "id": "lwf",
+      "name": "Lutheran World Federation",
+      "url": "https://lutheranworld.org/rss.xml",
+      "homepage": "https://lutheranworld.org",
+      "kind": "official",
+      "tier": 2
+    },
+    {
+      "id": "bwa",
+      "name": "Baptist World Alliance",
+      "url": "https://baptistworld.org/feed/",
+      "homepage": "https://baptistworld.org",
+      "kind": "official",
+      "tier": 2
+    },
+    {
+      "id": "cbcp",
+      "name": "CBCP News",
+      "url": "https://cbcpnews.net/cbcpnews/feed/",
+      "homepage": "https://cbcpnews.net",
+      "kind": "official",
+      "tier": 2,
+      "homeCountry": "Philippines"
+    },
+    {
+      "id": "sat7",
+      "name": "SAT-7",
+      "url": "https://sat7.org/feed/",
+      "homepage": "https://sat7.org",
+      "kind": "official",
+      "tier": 3
+    },
+    {
+      "id": "samaritanspurse",
+      "name": "Samaritan's Purse",
+      "url": "https://www.samaritanspurse.org/feed/",
+      "homepage": "https://www.samaritanspurse.org",
+      "kind": "official",
+      "tier": 3
+    },
+    {
+      "id": "worldvision",
+      "name": "World Vision",
+      "url": "https://www.worldvision.org/feed",
+      "homepage": "https://www.worldvision.org",
+      "kind": "official",
+      "tier": 3
+    },
+    {
+      "id": "crs",
+      "name": "Catholic Relief Services",
+      "url": "https://www.crs.org/rss.xml",
+      "homepage": "https://www.crs.org",
+      "kind": "official",
+      "tier": 3
+    },
+    {
+      "id": "icc",
+      "name": "International Christian Concern",
+      "url": "https://www.persecution.org/feed/",
+      "homepage": "https://www.persecution.org",
+      "kind": "advocacy",
+      "tier": 2
+    },
+    {
+      "id": "morningstar",
+      "name": "Morning Star News",
+      "url": "https://morningstarnews.org/feed/",
+      "homepage": "https://morningstarnews.org",
+      "kind": "advocacy",
+      "tier": 1
+    },
+    {
+      "id": "acn",
+      "name": "Aid to the Church in Need",
+      "url": "https://www.churchinneed.org/feed/",
+      "homepage": "https://www.churchinneed.org",
+      "kind": "advocacy",
+      "tier": 2
+    },
+    {
+      "id": "article18",
+      "name": "Article 18",
+      "url": "https://articleeighteen.com/feed/",
+      "homepage": "https://articleeighteen.com",
+      "kind": "advocacy",
+      "tier": 2,
+      "focusCountry": "Iran"
+    },
+    {
+      "id": "csw",
+      "name": "Christian Solidarity Worldwide",
+      "url": "https://www.csw.org.uk/feed/",
+      "homepage": "https://www.csw.org.uk",
+      "kind": "advocacy",
+      "tier": 2
+    },
+    {
+      "id": "opendoors-au",
+      "name": "Open Doors",
+      "url": "https://www.opendoors.org.au/feed/",
+      "homepage": "https://www.opendoors.org.au",
+      "kind": "advocacy",
+      "tier": 2
+    }
   ],
-
   "bing": {
     "_comment": "Bing News RSS search (free, no key). Links are decoded to the original publisher. hintCountry is used only if the story text names no place.",
     "endpoint": "https://www.bing.com/news/search?format=rss&setlang=en-US&q=",
     "queries": [
-      { "q": "Christians Nigeria church", "hintCountry": "Nigeria" },
-      { "q": "church Kenya", "hintCountry": "Kenya" },
-      { "q": "church South Africa", "hintCountry": "South Africa" },
-      { "q": "church Ghana OR Uganda OR Zambia", "hintRegion": "africa" },
-      { "q": "Christians Ethiopia OR Egypt Coptic", "hintRegion": "africa" },
-      { "q": "Catholic church Congo OR Cameroon OR Burkina Faso", "hintRegion": "africa" },
-      { "q": "Church of England", "hintCountry": "United Kingdom" },
-      { "q": "church Ireland OR Scotland", "hintRegion": "europe" },
-      { "q": "Christians Europe church", "hintRegion": "europe" },
-      { "q": "Orthodox Church Ukraine OR Russia", "hintRegion": "europe" },
-      { "q": "church Germany OR France OR Italy OR Spain", "hintRegion": "europe" },
-      { "q": "Christians India church", "hintCountry": "India" },
-      { "q": "Christians China church", "hintCountry": "China" },
-      { "q": "Christians Pakistan", "hintCountry": "Pakistan" },
-      { "q": "church Philippines", "hintCountry": "Philippines" },
-      { "q": "church South Korea", "hintCountry": "South Korea" },
-      { "q": "Christians Middle East church", "hintRegion": "asia" },
-      { "q": "church Indonesia OR Vietnam OR Myanmar", "hintRegion": "asia" },
-      { "q": "Catholic church Brazil", "hintCountry": "Brazil" },
-      { "q": "evangelical church Latin America", "hintRegion": "south-america" },
-      { "q": "church Argentina OR Colombia OR Peru OR Chile", "hintRegion": "south-america" },
-      { "q": "church Mexico", "hintCountry": "Mexico" },
-      { "q": "church Canada", "hintCountry": "Canada" },
-      { "q": "church Nicaragua OR Cuba OR Haiti", "hintRegion": "north-america" },
-      { "q": "church Australia", "hintCountry": "Australia" },
-      { "q": "church New Zealand", "hintCountry": "New Zealand" },
-      { "q": "church Papua New Guinea OR Fiji OR Samoa OR Tonga", "hintRegion": "oceania" },
-      { "q": "Pope Leo Vatican" },
-      { "q": "Christian persecution" },
-      { "q": "religious freedom Christians" },
-      { "q": "Christian missionaries" },
-      { "q": "Christian charity humanitarian aid" },
-      { "q": "Christian university seminary" },
-      { "q": "evangelical leaders" },
-      { "q": "Pentecostal church" },
-      { "q": "Anglican Communion" }
+      {
+        "q": "Christians Nigeria church",
+        "hintCountry": "Nigeria"
+      },
+      {
+        "q": "church Kenya",
+        "hintCountry": "Kenya"
+      },
+      {
+        "q": "church South Africa",
+        "hintCountry": "South Africa"
+      },
+      {
+        "q": "church Ghana OR Uganda OR Zambia",
+        "hintRegion": "africa"
+      },
+      {
+        "q": "Christians Ethiopia OR Egypt Coptic",
+        "hintRegion": "africa"
+      },
+      {
+        "q": "Catholic church Congo OR Cameroon OR Burkina Faso",
+        "hintRegion": "africa"
+      },
+      {
+        "q": "Church of England",
+        "hintCountry": "United Kingdom"
+      },
+      {
+        "q": "church Ireland OR Scotland",
+        "hintRegion": "europe"
+      },
+      {
+        "q": "Christians Europe church",
+        "hintRegion": "europe"
+      },
+      {
+        "q": "Orthodox Church Ukraine OR Russia",
+        "hintRegion": "europe"
+      },
+      {
+        "q": "church Germany OR France OR Italy OR Spain",
+        "hintRegion": "europe"
+      },
+      {
+        "q": "Christians India church",
+        "hintCountry": "India"
+      },
+      {
+        "q": "Christians China church",
+        "hintCountry": "China"
+      },
+      {
+        "q": "Christians Pakistan",
+        "hintCountry": "Pakistan"
+      },
+      {
+        "q": "church Philippines",
+        "hintCountry": "Philippines"
+      },
+      {
+        "q": "church South Korea",
+        "hintCountry": "South Korea"
+      },
+      {
+        "q": "Christians Middle East church",
+        "hintRegion": "asia"
+      },
+      {
+        "q": "church Indonesia OR Vietnam OR Myanmar",
+        "hintRegion": "asia"
+      },
+      {
+        "q": "Catholic church Brazil",
+        "hintCountry": "Brazil"
+      },
+      {
+        "q": "evangelical church Latin America",
+        "hintRegion": "south-america"
+      },
+      {
+        "q": "church Argentina OR Colombia OR Peru OR Chile",
+        "hintRegion": "south-america"
+      },
+      {
+        "q": "church Mexico",
+        "hintCountry": "Mexico"
+      },
+      {
+        "q": "church Canada",
+        "hintCountry": "Canada"
+      },
+      {
+        "q": "church Nicaragua OR Cuba OR Haiti",
+        "hintRegion": "north-america"
+      },
+      {
+        "q": "church Australia",
+        "hintCountry": "Australia"
+      },
+      {
+        "q": "church New Zealand",
+        "hintCountry": "New Zealand"
+      },
+      {
+        "q": "church Papua New Guinea OR Fiji OR Samoa OR Tonga",
+        "hintRegion": "oceania"
+      },
+      {
+        "q": "Pope Leo Vatican"
+      },
+      {
+        "q": "Christian persecution"
+      },
+      {
+        "q": "religious freedom Christians"
+      },
+      {
+        "q": "Christian missionaries"
+      },
+      {
+        "q": "Christian charity humanitarian aid"
+      },
+      {
+        "q": "Christian university seminary"
+      },
+      {
+        "q": "evangelical leaders"
+      },
+      {
+        "q": "Pentecostal church"
+      },
+      {
+        "q": "Anglican Communion"
+      },
+      {
+        "q": "Christians Australia",
+        "hintCountry": "Australia"
+      },
+      {
+        "q": "church Sydney OR Melbourne OR Brisbane",
+        "hintCountry": "Australia"
+      },
+      {
+        "q": "Catholic bishops Venezuela OR Nicaragua OR Ecuador",
+        "hintRegion": "south-america"
+      },
+      {
+        "q": "evangelicals Brazil",
+        "hintCountry": "Brazil"
+      },
+      {
+        "q": "church Zimbabwe OR Malawi OR Rwanda",
+        "hintRegion": "africa"
+      },
+      {
+        "q": "Christians Iran OR Iraq OR Syria",
+        "hintRegion": "asia"
+      },
+      {
+        "q": "Christians Vietnam OR Laos OR Nepal",
+        "hintRegion": "asia"
+      }
     ]
   },
-
   "gdelt": {
     "_comment": "GDELT DOC 2.0 API (free, no key, 1 request / 5 s). English-language coverage worldwide, grouped by region of the publishing outlet.",
     "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
     "query": "(church OR christians OR christian OR pastor OR bishop OR catholic OR evangelical)",
     "groups": [
-      { "region": "africa", "countries": ["nigeria", "kenya", "southafrica", "ghana", "uganda", "zimbabwe", "zambia", "tanzania", "ethiopia", "egypt", "cameroon"] },
-      { "region": "asia", "countries": ["india", "philippines", "pakistan", "singapore", "malaysia", "southkorea", "indonesia", "israel", "lebanon", "srilanka", "bangladesh", "hongkong"] },
-      { "region": "europe", "countries": ["unitedkingdom", "ireland", "ukraine", "germany", "france", "italy", "poland", "netherlands", "spain", "russia"] },
-      { "region": "oceania", "countries": ["australia", "newzealand", "papuanewguinea", "fiji"] },
-      { "region": "south-america", "countries": ["brazil", "argentina", "colombia", "chile", "peru", "venezuela"] },
-      { "region": "north-america", "countries": ["canada", "mexico", "jamaica", "trinidadandtobago", "bahamas", "unitedstates"] }
+      {
+        "region": "africa",
+        "countries": [
+          "nigeria",
+          "kenya",
+          "southafrica",
+          "ghana",
+          "uganda",
+          "zimbabwe",
+          "zambia",
+          "tanzania",
+          "ethiopia",
+          "egypt",
+          "cameroon"
+        ]
+      },
+      {
+        "region": "asia",
+        "countries": [
+          "india",
+          "philippines",
+          "pakistan",
+          "singapore",
+          "malaysia",
+          "southkorea",
+          "indonesia",
+          "israel",
+          "lebanon",
+          "srilanka",
+          "bangladesh",
+          "hongkong"
+        ]
+      },
+      {
+        "region": "europe",
+        "countries": [
+          "unitedkingdom",
+          "ireland",
+          "ukraine",
+          "germany",
+          "france",
+          "italy",
+          "poland",
+          "netherlands",
+          "spain",
+          "russia"
+        ]
+      },
+      {
+        "region": "oceania",
+        "countries": [
+          "australia",
+          "newzealand",
+          "papuanewguinea",
+          "fiji"
+        ]
+      },
+      {
+        "region": "south-america",
+        "countries": [
+          "brazil",
+          "argentina",
+          "colombia",
+          "chile",
+          "peru",
+          "venezuela"
+        ]
+      },
+      {
+        "region": "north-america",
+        "countries": [
+          "canada",
+          "mexico",
+          "jamaica",
+          "trinidadandtobago",
+          "bahamas",
+          "unitedstates"
+        ]
+      }
     ]
   }
 }

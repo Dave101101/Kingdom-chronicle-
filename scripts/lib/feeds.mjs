@@ -73,6 +73,12 @@ export function pickImage(item) {
   return '';
 }
 
+// Some feeds (e.g. Drupal sites) omit <pubDate> but embed <time datetime="…"> in the item body.
+function embeddedDate(it) {
+  const m = /datetime=["'](\d{4}-\d{2}-\d{2}T[^"']+)["']/i.exec(decodeEntities(`${txt(it.description)} ${txt(it['content:encoded'])}`));
+  return m ? m[1] : '';
+}
+
 function atomLink(links) {
   const arr = [].concat(links || []);
   const alt = arr.find((l) => (l?.['@rel'] || 'alternate') === 'alternate' && l?.['@href']) || arr.find((l) => l?.['@href']);
@@ -95,7 +101,7 @@ export function parseFeed(xml) {
       title: cleanTitle(txt(it.title)),
       url: decodeEntities((doc?.feed ? atomLink(it.link) : txt(it.link) || txt(it.guid)) || '').trim(),
       description: txt(it.description) || txt(it.summary) || txt(it['content:encoded']) || txt(it.content),
-      date: txt(it.pubDate) || txt(it['dc:date']) || txt(it.published) || txt(it.updated) || '',
+      date: txt(it.pubDate) || txt(it['dc:date']) || txt(it.published) || txt(it.updated) || embeddedDate(it),
       image: pickImage(it),
       author: cleanTitle(txt(it['dc:creator']) || txt(it.author?.name || it.author)),
       sourceName: cleanTitle(txt(it.source) || txt(it['News:Source'])),

@@ -25,7 +25,9 @@ export function stripHtml(html = '') {
   // Some feeds HTML-escape their markup (&lt;p&gt;…); unescape it first so the tags can be removed.
   if (/&lt;\/?[a-z][^&]{0,200}&gt;/i.test(s)) s = decodeEntities(s);
   s = s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
-  s = s.replace(/<(script|style|figure|figcaption|iframe|noscript)[\s\S]*?<\/\1>/gi, ' ');
+  s = s.replace(/<(script|style|figure|figcaption|iframe|noscript|time)[\s\S]*?<\/\1>/gi, ' ');
+  // Drupal "submitted by" markup: author profile links.
+  s = s.replace(/<a[^>]*title=["']View user profile\.?["'][^>]*>[\s\S]*?<\/a>/gi, ' ');
   s = s.replace(/<br\s*\/?>|<\/p>|<\/div>|<\/li>|<\/h\d>/gi, '\n');
   s = s.replace(/<[^>]+>/g, ' ');
   s = decodeEntities(decodeEntities(s)); // some feeds double-encode
@@ -39,7 +41,7 @@ export function cleanTitle(title = '') {
 // Remove feed boilerplate such as "The post X appeared first on Y."
 const BOILERPLATE = [
   /The post .{0,300}? appeared first on .{0,120}?\.?$/is,
-  /\b(Continue reading|Read more|Read the full (story|article)|Click here)\b.*$/is,
+  /\b(Continue reading|Read more|Read all|Read the full (story|article)|Click here|Learn more)\b.*$/is,
   /\[(…|\.\.\.|&hellip;)\]\s*$/,
   /\(\s*(Photo|Image)[^)]{0,120}\)/gi,
   /^(By|From)\s+[A-Z][^\n]{0,60}\n/,
@@ -61,6 +63,10 @@ export function summarize(description = '', title = '', maxWords = 48) {
   if (!s) return '';
   // Drop a leading dateline like "LAGOS, Nigeria (CNA) —"
   s = s.replace(/^[A-Z][A-Z .'’-]{2,30}(,\s*[A-Z][\p{L} .'’-]{2,30}?)?\s*(\([^)]{1,40}\))?\s*[—–]\s*/u, '');
+  // Drop a leading repetition of the headline.
+  if (title && normalizeForCompare(s).startsWith(normalizeForCompare(title)) && s.length > title.length + 25) {
+    s = s.slice(title.length).replace(/^[\s"”’:.,–—-]+/, '');
+  }
   // If description merely repeats the title, it is not a summary.
   if (normalizeForCompare(s) === normalizeForCompare(title)) return '';
   if (normalizeForCompare(s).startsWith(normalizeForCompare(title)) && s.length < title.length + 25) return '';
