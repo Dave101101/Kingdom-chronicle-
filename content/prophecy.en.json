@@ -1,0 +1,539 @@
+{
+  "topics": [
+    {
+      "slug": "signs-of-the-end-times",
+      "title": "Signs of the End Times",
+      "summary": "What Jesus and the apostles said would precede the end of the age, and why Christians read these signs so differently.",
+      "explanation": [
+        "When the disciples asked Jesus, “What will be the sign of your coming and of the end of the age?” (Matthew 24:3), he described wars and rumours of wars, famines, earthquakes, false messiahs, persecution of believers, the cooling of love, and the proclamation of the gospel to all nations. He added that “the end is not yet” and that these things are “the beginning of birth pains” (Matthew 24:6–8).",
+        "The apostles spoke of “the last days” as a period that had already begun with Christ’s resurrection and the outpouring of the Spirit at Pentecost (Acts 2:16–17; Hebrews 1:2). Paul warned of growing godlessness (2 Timothy 3:1–5) and of a coming “man of lawlessness” and “rebellion” before the Day of the Lord (2 Thessalonians 2:3).",
+        "The same passages also insist that the timing is unknown: “About that day and hour no one knows” (Matthew 24:36), and the Day will come “like a thief in the night” (1 Thessalonians 5:2). The emphasis of the texts is on watchfulness, faithfulness and endurance rather than calculation."
+      ],
+      "context": [
+        "Jesus spoke these words in the Olivet Discourse on the Mount of Olives, days before his crucifixion, after predicting that the Temple in Jerusalem would be destroyed (Matthew 24:1–2). The Romans destroyed the Temple in AD 70, about forty years later.",
+        "Jewish apocalyptic writing of the period commonly described the end of the present age as preceded by distress. Many Christians throughout history have believed that the signs pointed to their own generation; the texts themselves warn against setting dates."
+      ],
+      "passages": [
+        { "ref": "MAT.24.3-14", "note": "The Olivet Discourse: the beginning of birth pains" },
+        { "ref": "MAT.24.36-44", "note": "No one knows the day or hour" },
+        { "ref": "LUK.21.25-28", "note": "Signs in sun, moon and stars" },
+        { "ref": "2TI.3.1-5", "note": "Difficult times in the last days" },
+        { "ref": "2TH.2.1-4", "note": "The rebellion and the man of lawlessness" },
+        { "ref": "ACT.2.16-21", "note": "Peter: the last days have begun" }
+      ],
+      "events": ["The prediction and destruction of the Second Temple (AD 70)", "Pentecost as the beginning of “the last days”", "The persecution of the early Church"],
+      "interpretations": [
+        ["Catholic and Orthodox", "The “last days” span the whole time between Christ’s first and second comings. The signs recur throughout history; the Church calls believers to vigilance and conversion without predicting dates (Catechism of the Catholic Church 668–677)."],
+        ["Preterist reading", "Many of the signs in Matthew 24:1–35 were fulfilled in the generation of the apostles, culminating in the fall of Jerusalem in AD 70, while verses 36 and following concern Christ’s final return."],
+        ["Futurist and dispensational", "The signs will intensify and converge in a final period before Christ’s return; many futurists see the restoration of the State of Israel as significant, though they differ on details and timing."],
+        ["Historicist", "The signs have been unfolding progressively through Church history and remain relevant to every generation."]
+      ],
+      "related": ["second-coming", "great-tribulation", "antichrist"]
+    },
+    {
+      "slug": "second-coming",
+      "title": "The Second Coming of Jesus Christ",
+      "summary": "The shared Christian hope that Jesus will return in glory to raise the dead, judge the world and establish God’s kingdom in fullness.",
+      "explanation": [
+        "The return of Christ is affirmed by every historic Christian creed. The Nicene Creed confesses that “he will come again in glory to judge the living and the dead, and his kingdom will have no end.” At the Ascension the angels told the disciples that “this same Jesus… will come back in the same way you have seen him go into heaven” (Acts 1:11).",
+        "The New Testament describes the return as personal, visible and glorious: the Son of Man “coming on the clouds of heaven with power and great glory” (Matthew 24:30), accompanied by the resurrection of the dead (1 Thessalonians 4:16), the transformation of believers (1 Corinthians 15:51–52), judgment (Matthew 25:31–46) and the renewal of creation (Romans 8:19–21).",
+        "The Greek words used include parousia (presence, arrival), epiphaneia (appearing) and apokalypsis (revelation). The early Christian prayer “Maranatha” — “Come, Lord!” (1 Corinthians 16:22; Revelation 22:20) — expresses the longing with which the first believers awaited it."
+      ],
+      "context": [
+        "The imagery draws on Daniel 7:13–14, where “one like a son of man” comes with the clouds of heaven and receives everlasting dominion. Jesus applied this vision to himself at his trial (Mark 14:62).",
+        "Early Christians expected the return eagerly; when it did not come quickly, 2 Peter 3:8–9 explained that “with the Lord a day is like a thousand years” and that God’s patience gives time for repentance."
+      ],
+      "passages": [
+        { "ref": "ACT.1.9-11", "note": "“He will come back in the same way”" },
+        { "ref": "MAT.24.29-31", "note": "The Son of Man coming on the clouds" },
+        { "ref": "1TH.4.13-18", "note": "The dead in Christ will rise" },
+        { "ref": "DAN.7.13-14", "note": "One like a son of man" },
+        { "ref": "REV.19.11-16", "note": "The rider on the white horse" },
+        { "ref": "2PE.3.8-13", "note": "Why the Lord has not yet come" }
+      ],
+      "events": ["The Ascension of Jesus", "The trial of Jesus before the Sanhedrin", "The promise of the resurrection"],
+      "interpretations": [
+        ["Common Christian confession", "All historic traditions — Catholic, Orthodox, Protestant — affirm a future, personal and visible return of Christ in glory, followed by resurrection and judgment."],
+        ["Amillennial and postmillennial", "The Second Coming is a single event at the end of history, bringing the general resurrection, the final judgment and the new creation at once."],
+        ["Premillennial", "Christ returns before a thousand-year reign on earth (Revelation 20). Dispensational premillennialists usually distinguish a prior Rapture from the visible return; historic premillennialists see one return."],
+        ["Full preterism (a minority view)", "Some hold that the return occurred in AD 70. This position is rejected by all major churches because it denies a future bodily resurrection and return."]
+      ],
+      "related": ["rapture", "millennium", "final-judgment"]
+    },
+    {
+      "slug": "rapture",
+      "title": "The Rapture",
+      "summary": "Paul’s teaching that living believers will be “caught up” to meet the Lord — and the very different ways Christians understand its timing.",
+      "explanation": [
+        "The word “rapture” comes from the Latin rapiemur, used in the Vulgate to translate 1 Thessalonians 4:17: believers who are alive “will be caught up together with them in the clouds to meet the Lord in the air.” Paul wrote to comfort Christians grieving for those who had died, assuring them that the dead in Christ would rise first.",
+        "Paul describes the same moment in 1 Corinthians 15:51–52: “We will not all sleep, but we will all be changed — in a flash, in the twinkling of an eye, at the last trumpet.” Jesus spoke of one being taken and another left (Matthew 24:40–41).",
+        "Christians agree that believers will be gathered to Christ at his coming. They disagree about whether this gathering is a separate event before a period of tribulation, or part of Christ’s single, visible return."
+      ],
+      "context": [
+        "The Greek word for “meet” (apantēsis) was used for citizens going out of a city to welcome an arriving dignitary and escort him back. Many scholars therefore read the passage as believers rising to welcome Christ as he comes to earth.",
+        "The idea of a separate, secret pre-tribulation rapture was systematised in the 1830s by John Nelson Darby and popularised by the Scofield Reference Bible (1909) and later by popular books and films. Earlier Christian writers generally spoke of one return of Christ."
+      ],
+      "passages": [
+        { "ref": "1TH.4.13-18", "note": "Caught up to meet the Lord in the air" },
+        { "ref": "1CO.15.50-54", "note": "Changed in the twinkling of an eye" },
+        { "ref": "MAT.24.36-42", "note": "One will be taken, the other left" },
+        { "ref": "JOH.14.1-3", "note": "“I will come back and take you to be with me”" },
+        { "ref": "REV.3.10", "note": "Kept from the hour of trial" },
+        { "ref": "2TH.2.1-3", "note": "Our being gathered to him" }
+      ],
+      "events": ["The Ascension (Acts 1)", "The resurrection of Jesus as the “firstfruits”", "Enoch and Elijah taken up (Genesis 5:24; 2 Kings 2:11)"],
+      "interpretations": [
+        ["Pre-tribulation", "Believers will be removed before a seven-year tribulation; Christ later returns visibly with them. Common in dispensational evangelical and many Pentecostal churches."],
+        ["Mid-tribulation and pre-wrath", "The Church is gathered partway through the tribulation, before God’s final wrath is poured out."],
+        ["Post-tribulation", "The Church passes through the tribulation and is gathered at Christ’s single, visible return. Held by many evangelical and historic premillennial scholars."],
+        ["Catholic, Orthodox and most Reformed, Lutheran and Anglican theology", "The “catching up” describes the faithful meeting Christ at his one Second Coming; there is no separate rapture event."]
+      ],
+      "related": ["second-coming", "great-tribulation", "signs-of-the-end-times"]
+    },
+    {
+      "slug": "great-tribulation",
+      "title": "The Great Tribulation",
+      "summary": "A time of unparalleled distress foretold by Jesus and the prophets — understood as past, future, or the experience of the Church in every age.",
+      "explanation": [
+        "Jesus warned of “great distress, unequalled from the beginning of the world until now” (Matthew 24:21), linked to “the abomination that causes desolation” spoken of by Daniel (Matthew 24:15). Daniel 12:1 speaks of “a time of distress such as has not happened from the beginning of nations.”",
+        "Revelation describes a multitude “who have come out of the great tribulation” and washed their robes in the blood of the Lamb (Revelation 7:14). It also refers to periods of 42 months, 1,260 days and “a time, times and half a time” (Revelation 11:2–3; 12:6, 14; 13:5), echoing Daniel 7:25 and 12:7.",
+        "The texts present tribulation as real suffering for God’s people, but also as limited in time and under God’s sovereignty: “If those days had not been cut short, no one would survive, but for the sake of the elect those days will be shortened” (Matthew 24:22)."
+      ],
+      "context": [
+        "Daniel’s “abomination of desolation” was widely associated with the desecration of the Jerusalem Temple by the Seleucid king Antiochus IV Epiphanes in 167 BC (1 Maccabees 1:54). Jesus spoke of a further fulfilment, and Luke’s parallel speaks of Jerusalem surrounded by armies (Luke 21:20).",
+        "Dispensational teaching links the Tribulation to Daniel’s “seventieth week” (Daniel 9:24–27), reading it as a future seven-year period. Other interpreters see the seventy weeks fulfilled in the first century."
+      ],
+      "passages": [
+        { "ref": "MAT.24.15-22", "note": "Great distress, cut short for the elect" },
+        { "ref": "DAN.12.1", "note": "A time of distress" },
+        { "ref": "DAN.9.24-27", "note": "The seventy weeks" },
+        { "ref": "LUK.21.20-24", "note": "Jerusalem surrounded by armies" },
+        { "ref": "REV.7.9-14", "note": "Those who came out of the great tribulation" },
+        { "ref": "JOH.16.33", "note": "“In this world you will have trouble”" }
+      ],
+      "events": ["The desecration of the Temple by Antiochus IV (167 BC)", "The Roman siege and destruction of Jerusalem (AD 70)", "The persecution of Christians under Roman emperors"],
+      "interpretations": [
+        ["Futurist and dispensational", "A future seven-year period of judgment, with the Antichrist rising to power; often linked with a pre-tribulation rapture."],
+        ["Preterist", "The great tribulation of Matthew 24 was fulfilled in the Jewish–Roman war and the destruction of Jerusalem in AD 70."],
+        ["Amillennial and idealist", "Tribulation characterises the whole Church age (John 16:33; Acts 14:22), perhaps intensifying before Christ’s return."],
+        ["Catholic and Orthodox", "Before Christ’s coming the Church must pass through a final trial that will shake the faith of many (Catechism 675); no timetable is defined."]
+      ],
+      "related": ["antichrist", "daniel", "rapture"]
+    },
+    {
+      "slug": "antichrist",
+      "title": "The Antichrist",
+      "summary": "The figure opposed to Christ in Scripture: a spirit already at work, a coming “man of lawlessness” and the beast of Revelation.",
+      "explanation": [
+        "The word “antichrist” appears only in the letters of John. John writes that “many antichrists have come” and defines an antichrist as anyone who denies that Jesus is the Christ or that he has come in the flesh (1 John 2:18–22; 4:3; 2 John 7). For John, the “spirit of the antichrist” was already present in his day.",
+        "Paul describes a coming “man of lawlessness” who “opposes and exalts himself over everything that is called God” and sets himself up in God’s temple, before being destroyed by the Lord at his coming (2 Thessalonians 2:3–8). Revelation 13 portrays a beast from the sea who receives authority from the dragon and makes war on the saints.",
+        "Christians have traditionally drawn these passages together with Daniel’s “little horn” (Daniel 7:8, 24–25) to speak of a final opponent of God, while the texts themselves keep the focus on discernment and faithfulness."
+      ],
+      "context": [
+        "First-century readers knew rulers who demanded worship, such as the emperor Caligula, who in AD 40 ordered his statue placed in the Jerusalem Temple, and Nero, who persecuted Christians in Rome.",
+        "Throughout history Christians have identified various figures as the Antichrist — emperors, popes, reformers, dictators. Mainstream traditions today caution strongly against such identifications, many of which proved mistaken."
+      ],
+      "passages": [
+        { "ref": "1JO.2.18-22", "note": "Many antichrists have come" },
+        { "ref": "1JO.4.1-3", "note": "The spirit of the antichrist" },
+        { "ref": "2TH.2.3-12", "note": "The man of lawlessness" },
+        { "ref": "DAN.7.7-8", "note": "The little horn" },
+        { "ref": "REV.13.1-8", "note": "The beast from the sea" },
+        { "ref": "MAT.24.23-26", "note": "False messiahs and false prophets" }
+      ],
+      "events": ["Antiochus IV Epiphanes and the Maccabean revolt", "Emperor worship and persecution under Nero and Domitian", "False messiahs before the fall of Jerusalem"],
+      "interpretations": [
+        ["Futurist", "A single individual will arise in the last days as a world ruler who opposes God, often linked to a revived empire and a seven-year tribulation."],
+        ["Preterist", "The beast and the man of lawlessness referred chiefly to first-century figures, often Nero, whose name in Hebrew letters can yield the number 666."],
+        ["Historicist (Reformation era)", "Many Reformers, including Luther and Calvin, identified the papacy as the Antichrist — a view later Protestant scholarship has largely abandoned and which Catholics reject."],
+        ["Catholic, Orthodox and idealist", "Antichrist represents a recurring spirit of deception and self-exaltation against God, which may culminate in a final figure or system; the Catechism speaks of “a religious deception offering men an apparent solution to their problems at the price of apostasy” (675)."]
+      ],
+      "related": ["mark-of-the-beast", "great-tribulation", "daniel"]
+    },
+    {
+      "slug": "mark-of-the-beast",
+      "title": "The Mark of the Beast",
+      "summary": "The mark of Revelation 13 that no one could buy or sell without — and why most interpreters read it as a matter of allegiance rather than technology.",
+      "explanation": [
+        "Revelation 13:16–18 describes a second beast who forces “all people, great and small, rich and poor, free and slave” to receive a mark on the right hand or forehead, “so that they could not buy or sell unless they had the mark, which is the name of the beast or the number of its name.” The number is 666 (some early manuscripts read 616).",
+        "The mark stands in deliberate contrast to the seal of God placed on the foreheads of God’s servants (Revelation 7:3; 14:1). Revelation warns that those who worship the beast and receive its mark face God’s judgment (Revelation 14:9–11), while those who refused it reign with Christ (Revelation 20:4).",
+        "The image draws on Deuteronomy 6:8, where God’s commandments were to be bound on the hand and forehead — symbols of what governs a person’s actions and thoughts. The mark therefore represents ultimate allegiance: to God or to the beast."
+      ],
+      "context": [
+        "In the Roman world, slaves and soldiers could be branded, coins bore the emperor’s image and title, and trade guilds involved honouring patron gods and the emperor. Christians who refused emperor worship could face economic exclusion and persecution.",
+        "In Hebrew and Greek, letters also served as numbers (gematria). “Nero Caesar” written in Hebrew letters totals 666, and a variant spelling totals 616 — matching the variant reading. Many scholars find this significant; others read 666 symbolically as falling short of the perfect number seven."
+      ],
+      "passages": [
+        { "ref": "REV.13.11-18", "note": "The mark and the number 666" },
+        { "ref": "REV.7.2-4", "note": "The seal of God on his servants" },
+        { "ref": "REV.14.1", "note": "The Lamb’s name on their foreheads" },
+        { "ref": "REV.14.9-12", "note": "A warning to those who take the mark" },
+        { "ref": "REV.20.4", "note": "Those who did not receive the mark" },
+        { "ref": "DEU.6.6-8", "note": "God’s words on hand and forehead" }
+      ],
+      "events": ["Emperor worship in the Roman province of Asia", "Daniel’s friends refusing to worship the golden image (Daniel 3)"],
+      "interpretations": [
+        ["Futurist", "A literal mark or identification system will be imposed in a final world economy under the Antichrist. Many popular writers have speculated about technologies; serious futurist scholars caution against identifying any present technology with the mark."],
+        ["Preterist", "The mark referred to participation in Roman emperor worship and the economic pressure on first-century Christians; 666 points to Nero."],
+        ["Idealist, Catholic, Orthodox and many Protestant scholars", "The mark symbolises giving one’s ultimate loyalty — in thought (forehead) and action (hand) — to any power that sets itself against God. It is a call to faithful worship in every age."]
+      ],
+      "related": ["antichrist", "book-of-revelation", "great-tribulation"]
+    },
+    {
+      "slug": "four-horsemen",
+      "title": "The Four Horsemen of the Apocalypse",
+      "summary": "The riders released by the first four seals of Revelation 6 — conquest, war, famine and death.",
+      "explanation": [
+        "When the Lamb opens the first four of seven seals, four living creatures summon four riders (Revelation 6:1–8). A white horse whose rider holds a bow and goes out “conquering and to conquer”; a red horse whose rider takes peace from the earth; a black horse whose rider holds scales, while a voice announces famine prices for wheat and barley; and a pale horse whose rider is named Death, with Hades following.",
+        "They are given authority over a quarter of the earth “to kill by sword, famine and plague, and by the wild beasts of the earth” (6:8) — a list that echoes the judgments named in Ezekiel 14:21. The riders act only when the Lamb opens the seals: Revelation presents even these disasters as limited and under God’s sovereignty."
+      ],
+      "context": [
+        "The image of coloured horses comes from Zechariah 1:8–11 and 6:1–8, where horses patrol the earth on God’s behalf. Jesus listed similar woes — wars, famines and plagues — as “the beginning of birth pains” (Matthew 24:6–8; Luke 21:10–11).",
+        "First-century readers knew conquering armies, including the Parthian mounted archers on Rome’s eastern frontier, civil war after Nero’s death, and grain shortages that drove up prices."
+      ],
+      "passages": [
+        { "ref": "REV.6.1-8", "note": "The four horsemen" },
+        { "ref": "ZEC.6.1-8", "note": "The four chariots and coloured horses" },
+        { "ref": "ZEC.1.8-11", "note": "Horses that patrol the earth" },
+        { "ref": "EZE.14.21", "note": "Sword, famine, wild beasts and plague" },
+        { "ref": "MAT.24.6-8", "note": "The beginning of birth pains" }
+      ],
+      "events": ["Zechariah’s night visions after the return from exile", "The Jewish–Roman war and famine in besieged Jerusalem"],
+      "interpretations": [
+        ["Futurist", "The riders describe judgments at the start of a future tribulation; the white rider is often seen as the Antichrist imitating Christ."],
+        ["Preterist", "The horsemen depict the conquest, war, famine and death that came upon the Roman world and Judea in the first century."],
+        ["Historicist", "The seals represent successive eras of Roman or Church history."],
+        ["Idealist and many Catholic and Orthodox commentators", "The riders portray the recurring calamities of human history. Some ancient writers, such as Irenaeus, saw the white rider as Christ or the gospel going out victoriously."]
+      ],
+      "related": ["seven-seals", "book-of-revelation", "signs-of-the-end-times"]
+    },
+    {
+      "slug": "seven-seals",
+      "title": "The Seven Seals",
+      "summary": "The scroll that only the Lamb is worthy to open, and the visions released as each seal is broken.",
+      "explanation": [
+        "In Revelation 5 John sees a scroll in God’s right hand, written on both sides and sealed with seven seals. No one in heaven or on earth is worthy to open it — until the Lamb who was slain, the Lion of the tribe of Judah, takes it. The heavenly worship that follows celebrates his death as the means by which he purchased people “from every tribe and language and people and nation” (5:9).",
+        "The first four seals release the four horsemen (6:1–8). The fifth reveals the souls of martyrs beneath the altar crying “How long?” (6:9–11). The sixth brings cosmic upheaval as people hide from “the wrath of the Lamb” (6:12–17). Between the sixth and seventh seals comes an interlude: the sealing of 144,000 servants and a great multitude from every nation (chapter 7). The seventh seal brings silence in heaven for about half an hour, and then the seven trumpets (8:1–6)."
+      ],
+      "context": [
+        "Legal documents in the Roman world, such as wills, were sealed with seven seals by witnesses and could be opened only by an authorised person. The scroll recalls Ezekiel 2:9–10, a scroll written on both sides with lament and woe, and Daniel 12:4, where the words are sealed until the time of the end.",
+        "Revelation’s sevens — seals, trumpets and bowls — structure much of the book. Their relationship is debated: they may be consecutive, or they may describe the same period from different angles with increasing intensity."
+      ],
+      "passages": [
+        { "ref": "REV.5.1-10", "note": "The Lamb is worthy to open the scroll" },
+        { "ref": "REV.6.9-17", "note": "The fifth and sixth seals" },
+        { "ref": "REV.7.1-4", "note": "The sealing of God’s servants" },
+        { "ref": "REV.7.9-10", "note": "A great multitude from every nation" },
+        { "ref": "REV.8.1-5", "note": "The seventh seal: silence in heaven" },
+        { "ref": "EZE.2.9-10", "note": "A scroll written on both sides" }
+      ],
+      "events": ["Ezekiel’s commissioning vision", "Daniel’s sealed vision (Daniel 12)"],
+      "interpretations": [
+        ["Futurist", "The seals are the first wave of judgments in the future tribulation, followed in sequence by the trumpets and bowls."],
+        ["Recapitulation (common in amillennial and idealist readings)", "Seals, trumpets and bowls describe the same span — from Christ’s ascension to his return — each time ending at the final judgment."],
+        ["Historicist", "The seals correspond to stages of history, often the decline of the Roman Empire."],
+        ["Shared emphasis across traditions", "The central message of chapter 5 is that history is in the hands of the crucified and risen Christ, and that worship belongs to him."]
+      ],
+      "related": ["four-horsemen", "seven-trumpets", "book-of-revelation"]
+    },
+    {
+      "slug": "seven-trumpets",
+      "title": "The Seven Trumpets",
+      "summary": "Seven angels sound trumpets of warning in Revelation 8–11, echoing the plagues of Egypt and calling the world to repentance.",
+      "explanation": [
+        "After the seventh seal, seven angels receive seven trumpets (Revelation 8:2). The first four bring partial judgments — a third of the land, sea, fresh water and heavenly lights is struck (8:7–12). The fifth releases locust-like creatures from the Abyss (9:1–11), and the sixth releases a vast army from the Euphrates (9:13–19).",
+        "The judgments are deliberately partial — “a third” — functioning as warnings. Yet Revelation observes that “the rest of mankind… still did not repent” (9:20–21). Between the sixth and seventh trumpets come the little scroll and the two witnesses (chapters 10–11). The seventh trumpet announces: “The kingdom of the world has become the kingdom of our Lord and of his Messiah, and he will reign for ever and ever” (11:15)."
+      ],
+      "context": [
+        "Trumpets in Israel summoned worship, announced feasts, sounded alarms and accompanied battle — most memorably at Jericho (Joshua 6). Prophets used the trumpet as a signal of the Day of the Lord (Joel 2:1; Zephaniah 1:16).",
+        "Several trumpet judgments recall the plagues of Egypt: hail and fire, water turned to blood, darkness and locusts (Exodus 7–10). The parallel presents God as again acting to free his people and confront oppressive powers."
+      ],
+      "passages": [
+        { "ref": "REV.8.6-13", "note": "The first four trumpets" },
+        { "ref": "REV.9.1-6", "note": "The fifth trumpet" },
+        { "ref": "REV.9.20-21", "note": "They still did not repent" },
+        { "ref": "REV.11.15-19", "note": "The seventh trumpet: the kingdom of our Lord" },
+        { "ref": "JOE.2.1-11", "note": "Blow the trumpet in Zion" },
+        { "ref": "EXO.10.12-15", "note": "The plague of locusts in Egypt" }
+      ],
+      "events": ["The plagues of Egypt and the Exodus", "The fall of Jericho", "The locust plague in Joel"],
+      "interpretations": [
+        ["Futurist", "Literal or semi-literal judgments in the middle of a future tribulation, following the seals."],
+        ["Historicist", "The trumpets have often been linked to the barbarian invasions of Rome and the rise of Islam (fifth and sixth trumpets)."],
+        ["Preterist", "The trumpets portray judgments on Jerusalem and the Roman world in the first century."],
+        ["Idealist, Catholic and Orthodox", "The trumpets are repeated warnings throughout history calling humanity to repentance, culminating in God’s final victory."]
+      ],
+      "related": ["seven-seals", "seven-bowls", "book-of-revelation"]
+    },
+    {
+      "slug": "seven-bowls",
+      "title": "The Seven Bowls of God’s Wrath",
+      "summary": "The final series of judgments in Revelation 15–16, ending with the declaration “It is done.”",
+      "explanation": [
+        "Revelation 15 introduces “seven last plagues — last, because with them God’s wrath is completed” (15:1). Before they are poured out, the victorious saints sing “the song of God’s servant Moses and of the Lamb”: “Just and true are your ways, King of the nations” (15:3).",
+        "Unlike the partial trumpet judgments, the bowls affect the whole: sores on those who bear the mark of the beast, the sea and rivers turned to blood, scorching heat, darkness over the beast’s kingdom, the drying of the Euphrates to prepare for the gathering at Armageddon, and a great earthquake as the seventh bowl is poured out and a loud voice declares, “It is done!” (16:17).",
+        "Even here the text notes that people “refused to repent” (16:9, 11). An angel and the altar affirm that God’s judgments are “true and just” (16:5–7)."
+      ],
+      "context": [
+        "The bowls (phialai) are the shallow vessels used in Temple worship; earlier in Revelation golden bowls hold “the prayers of God’s people” (5:8). The same imagery links the prayers of the persecuted to God’s answering justice.",
+        "Like the trumpets, the bowls echo the Exodus plagues — sores, blood, darkness — presenting the judgments as God’s liberation of his people from a new Egypt and a new Pharaoh."
+      ],
+      "passages": [
+        { "ref": "REV.15.1-4", "note": "The song of Moses and of the Lamb" },
+        { "ref": "REV.16.1-7", "note": "The first three bowls" },
+        { "ref": "REV.16.12-16", "note": "The sixth bowl and Armageddon" },
+        { "ref": "REV.16.17-21", "note": "The seventh bowl: “It is done”" },
+        { "ref": "EXO.9.8-11", "note": "The plague of boils" },
+        { "ref": "EXO.15.1-2", "note": "The first song of Moses" }
+      ],
+      "events": ["The Exodus and the crossing of the Red Sea", "The fall of Babylon in history (539 BC)"],
+      "interpretations": [
+        ["Futurist", "The bowls are the final, intensified judgments at the close of the tribulation, immediately before Christ’s return."],
+        ["Recapitulation", "The bowls retell the same span as the seals and trumpets with greater intensity, ending at the final judgment."],
+        ["Preterist", "The bowls depict God’s judgment on first-century persecutors, sometimes specifically on Jerusalem or on Rome."],
+        ["Theological emphasis across traditions", "God’s judgment is presented not as arbitrary anger but as the just response to persistent evil and the vindication of the oppressed."]
+      ],
+      "related": ["seven-trumpets", "armageddon", "final-judgment"]
+    },
+    {
+      "slug": "armageddon",
+      "title": "The Battle of Armageddon",
+      "summary": "The gathering of the kings of the earth at “Har-Magedon” and Christ’s decisive victory over the powers opposed to God.",
+      "explanation": [
+        "The name Armageddon appears only once in the Bible: evil spirits gather “the kings of the whole world… for the battle on the great day of God Almighty… to the place that in Hebrew is called Armageddon” (Revelation 16:14–16). The battle itself is described in Revelation 19:11–21: Christ, called Faithful and True and the Word of God, rides out from heaven, and the beast and the false prophet are captured.",
+        "Notably, Revelation describes no drawn-out combat. The victory is won by the sword that comes “out of his mouth” (19:15, 21) — his word. Many interpreters see this as consistent with Revelation’s claim that the decisive victory was already won through the Lamb’s death (5:5–6; 12:11)."
+      ],
+      "context": [
+        "“Har-Magedon” is usually understood as “mountain of Megiddo.” Megiddo, overlooking the Jezreel Valley in northern Israel, was the site of many famous battles, including Deborah and Barak’s victory (Judges 5:19) and the death of King Josiah (2 Kings 23:29). It had become a symbol of decisive conflict.",
+        "Old Testament prophets foresaw nations gathering against God’s people and being defeated by God (Joel 3:2, 12–16; Zechariah 14:1–4; Ezekiel 38–39)."
+      ],
+      "passages": [
+        { "ref": "REV.16.12-16", "note": "The kings gathered to Armageddon" },
+        { "ref": "REV.19.11-21", "note": "The rider called Faithful and True" },
+        { "ref": "ZEC.14.1-4", "note": "The nations gathered against Jerusalem" },
+        { "ref": "JOE.3.9-16", "note": "The valley of decision" },
+        { "ref": "JDG.5.19-21", "note": "The kings fought at Megiddo" },
+        { "ref": "2KI.23.29", "note": "Josiah killed at Megiddo" }
+      ],
+      "events": ["Deborah and Barak’s victory", "The death of King Josiah at Megiddo (609 BC)", "Ezekiel’s vision of Gog and Magog"],
+      "interpretations": [
+        ["Futurist", "A literal final battle in or near the Jezreel Valley, when armies of the nations gather against Israel and Christ returns to defeat them."],
+        ["Idealist, Catholic and Orthodox", "Armageddon symbolises the final confrontation between God and all powers opposed to him; the location is symbolic, and the victory belongs wholly to Christ."],
+        ["Preterist", "The imagery describes God’s judgment on first-century persecuting powers."],
+        ["Common caution", "Across traditions, scholars warn against linking Armageddon to specific modern conflicts or using it to predict wars."]
+      ],
+      "related": ["seven-bowls", "second-coming", "millennium"]
+    },
+    {
+      "slug": "millennium",
+      "title": "The Millennium",
+      "summary": "The “thousand years” of Revelation 20 and the three main ways Christians have understood Christ’s reign.",
+      "explanation": [
+        "Revelation 20:1–6 describes an angel binding Satan for a thousand years so that he can no longer deceive the nations. Those who were faithful — including martyrs who refused the mark of the beast — “came to life and reigned with Christ a thousand years.” This is called “the first resurrection.” Afterward Satan is released, gathers the nations (“Gog and Magog”) and is finally defeated and thrown into the lake of fire (20:7–10).",
+        "The word “millennium” (Latin for “a thousand years”) does not appear in the text. No other passage in the Bible speaks explicitly of a thousand-year reign, which is one reason the chapter has been read in such different ways."
+      ],
+      "context": [
+        "Some early Christian writers, such as Justin Martyr and Irenaeus in the second century, expected a literal earthly kingdom. Augustine (early fifth century) taught that the thousand years symbolise the present age of the Church, and his view became dominant in Western Christianity.",
+        "Old Testament prophecies of peace — wolves living with lambs, swords beaten into ploughshares (Isaiah 2:4; 11:6–9; 65:17–25) — are read either as describing the Millennium, the present spiritual reign of Christ, or the new creation."
+      ],
+      "passages": [
+        { "ref": "REV.20.1-6", "note": "Satan bound; the saints reign a thousand years" },
+        { "ref": "REV.20.7-10", "note": "Satan’s release and final defeat" },
+        { "ref": "ISA.11.6-9", "note": "The wolf will live with the lamb" },
+        { "ref": "ISA.2.2-4", "note": "Swords into ploughshares" },
+        { "ref": "MAT.12.28-29", "note": "Binding the strong man" },
+        { "ref": "1CO.15.24-26", "note": "Christ must reign until all enemies are defeated" }
+      ],
+      "events": ["Jesus’ victory over evil spirits in his ministry", "The resurrection of Jesus"],
+      "interpretations": [
+        ["Amillennialism", "The thousand years symbolise the present Church age; Satan was “bound” by Christ’s victory (Matthew 12:29), and believers reign with Christ now. Taught by Augustine and held by Catholic, Orthodox, Lutheran and many Reformed and Anglican Christians."],
+        ["Historic premillennialism", "After his return Christ will reign on earth for a long period before the final judgment. Held by some early Church Fathers and many evangelical scholars."],
+        ["Dispensational premillennialism", "A literal thousand-year reign from Jerusalem fulfilling promises to ethnic Israel, preceded by a rapture and a seven-year tribulation."],
+        ["Postmillennialism", "The spread of the gospel will usher in a long golden age of Christian influence, after which Christ returns. Influential in the 17th–19th centuries."]
+      ],
+      "related": ["second-coming", "final-judgment", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "final-judgment",
+      "title": "The Final Judgment",
+      "summary": "The universal judgment before God’s throne, when the dead are raised and every life is weighed with justice and mercy.",
+      "explanation": [
+        "Christian faith confesses that Christ “will come to judge the living and the dead.” Revelation 20:11–15 describes a great white throne before which the dead, great and small, stand; books are opened, including the book of life, and each is judged “according to what they had done.” Death and Hades are themselves thrown into the lake of fire.",
+        "In Jesus’ parable of the sheep and the goats, the Son of Man separates the nations and judges according to how people treated “the least of these brothers and sisters of mine” — the hungry, the stranger, the sick and the prisoner (Matthew 25:31–46). Paul writes that “we must all appear before the judgment seat of Christ” (2 Corinthians 5:10).",
+        "The New Testament holds together two truths: salvation is by God’s grace through faith (Ephesians 2:8–9), and judgment takes account of the deeds that reveal a person’s life (Romans 2:6–8; James 2:14–17). For the faithful, the judgment is also vindication: God will “wipe every tear from their eyes” (Revelation 21:4)."
+      ],
+      "context": [
+        "The Old Testament anticipates a day when God judges the nations and raises the dead, “some to everlasting life, others to shame and everlasting contempt” (Daniel 12:2). Daniel 7:9–10 depicts the Ancient of Days enthroned with “the books opened.”",
+        "Jesus described judgment in strong images, including “outer darkness” and “Gehenna.” Christians have long debated how to understand final punishment and the scope of salvation."
+      ],
+      "passages": [
+        { "ref": "REV.20.11-15", "note": "The great white throne" },
+        { "ref": "MAT.25.31-46", "note": "The sheep and the goats" },
+        { "ref": "DAN.12.2-3", "note": "The resurrection to life or shame" },
+        { "ref": "2CO.5.10", "note": "The judgment seat of Christ" },
+        { "ref": "ROM.2.5-11", "note": "God will repay each according to their deeds" },
+        { "ref": "JOH.5.24-29", "note": "Those who hear will live" }
+      ],
+      "events": ["Daniel’s vision of the Ancient of Days", "Jesus’ teaching on the Mount of Olives"],
+      "interpretations": [
+        ["Catholic", "Each person faces a particular judgment at death and the general Last Judgment at Christ’s return; the Church teaches heaven, purgatory as purification for those dying in God’s grace, and the possibility of hell as self-exclusion from God (Catechism 1020–1060)."],
+        ["Orthodox", "The Last Judgment is often described as the encounter of all with the love of God, experienced as light by those open to it and as fire by those who reject it; Orthodoxy does not define purgatory."],
+        ["Protestant", "Justification by grace through faith gives assurance before God’s judgment; believers’ works are evaluated for reward (1 Corinthians 3:12–15). Most hold to eternal conscious punishment; some hold conditional immortality (annihilationism)."],
+        ["A minority hope", "Some theologians across traditions express hope for universal reconciliation; this is not the official teaching of the major churches."]
+      ],
+      "related": ["second-coming", "millennium", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "new-heaven-new-earth",
+      "title": "The New Heaven and New Earth",
+      "summary": "The Bible’s final vision: God dwelling with his people in a renewed creation where there is no more death, mourning or pain.",
+      "explanation": [
+        "Revelation 21–22 closes the Bible with “a new heaven and a new earth, for the first heaven and the first earth had passed away” (21:1). The holy city, the new Jerusalem, comes down out of heaven, and a voice declares: “God’s dwelling place is now among the people… He will wipe every tear from their eyes. There will be no more death or mourning or crying or pain” (21:3–4).",
+        "The city has no temple, “because the Lord God Almighty and the Lamb are its temple” (21:22). The river of the water of life flows from the throne, and the tree of life — last seen in Eden — stands on its banks, its leaves “for the healing of the nations” (22:1–2). The story that began in a garden ends in a garden-city.",
+        "The hope is not merely of souls escaping to heaven, but of resurrection life in a creation set free from decay (Romans 8:19–23)."
+      ],
+      "context": [
+        "The vision fulfils Isaiah’s prophecy: “See, I will create new heavens and a new earth” (Isaiah 65:17; 66:22). It also recalls Ezekiel’s river flowing from the Temple, bringing life wherever it goes (Ezekiel 47:1–12).",
+        "Christians debate whether the present creation will be destroyed and replaced or purified and renewed; 2 Peter 3:10–13 speaks of elements melting with fire, while Romans 8 speaks of creation being liberated."
+      ],
+      "passages": [
+        { "ref": "REV.21.1-5", "note": "“I am making everything new”" },
+        { "ref": "REV.21.22-27", "note": "The city needs no temple or sun" },
+        { "ref": "REV.22.1-5", "note": "The river and the tree of life" },
+        { "ref": "ISA.65.17-25", "note": "New heavens and a new earth" },
+        { "ref": "ROM.8.18-23", "note": "Creation set free from decay" },
+        { "ref": "2PE.3.10-13", "note": "A new heaven and earth, the home of righteousness" }
+      ],
+      "events": ["Creation and the Garden of Eden", "The Resurrection of Jesus as the beginning of new creation"],
+      "interpretations": [
+        ["Renewal", "Many Catholic, Orthodox and Protestant theologians emphasise the transformation and glorification of this creation — continuity as well as newness, as with Christ’s risen body."],
+        ["Replacement", "Some read 2 Peter 3 as teaching the destruction of the present universe and the creation of a wholly new one."],
+        ["Orthodox emphasis", "The goal of salvation is theosis — participation in the life of God — in a cosmos transfigured by divine glory."],
+        ["Shared hope", "All traditions confess “the resurrection of the dead and the life of the world to come” (Nicene Creed)."]
+      ],
+      "related": ["final-judgment", "millennium", "book-of-revelation"]
+    },
+    {
+      "slug": "book-of-revelation",
+      "title": "The Book of Revelation",
+      "summary": "Introducing the last book of the Bible: its author, setting, literary form, structure and the four main ways of reading it.",
+      "explanation": [
+        "Revelation (Greek apokalypsis, “unveiling”) presents itself as “the revelation from Jesus Christ” given to his servant John, who was on the island of Patmos “because of the word of God and the testimony of Jesus” (1:1, 9). It is at once an apocalypse, a prophecy (1:3) and a letter to seven churches in the Roman province of Asia (1:4; chapters 2–3).",
+        "Its main movements are: the vision of the risen Christ and letters to seven churches (1–3); the throne room and the Lamb (4–5); the seals, trumpets and bowls with interludes (6–16); the fall of Babylon (17–18); Christ’s victory, the thousand years and the final judgment (19–20); and the new creation (21–22).",
+        "Revelation draws heavily on the Old Testament — especially Daniel, Ezekiel, Isaiah, Zechariah and Exodus — and is full of symbolic numbers (seven, twelve, a thousand) and images. Its central figure is the Lamb who was slain and who conquers by his death."
+      ],
+      "context": [
+        "Most scholars date the book to the reign of Emperor Domitian (around AD 95), as Irenaeus reported; others date it to the 60s, under Nero. Christians in Asia faced pressure to participate in emperor worship and local cults.",
+        "Tradition identifies the author with the apostle John; some ancient and modern scholars attribute it to another John, “John the Elder.” Revelation was accepted slowly in parts of the East and is still not read in the Orthodox liturgical cycle, though it is part of the canon."
+      ],
+      "passages": [
+        { "ref": "REV.1.1-3", "note": "The revelation of Jesus Christ" },
+        { "ref": "REV.1.9-18", "note": "John on Patmos and the vision of Christ" },
+        { "ref": "REV.2.1-7", "note": "The letter to Ephesus" },
+        { "ref": "REV.4.1-11", "note": "The throne room of heaven" },
+        { "ref": "REV.5.6-10", "note": "The Lamb who was slain" },
+        { "ref": "REV.22.16-21", "note": "“Come, Lord Jesus”" }
+      ],
+      "events": ["The exile of John on Patmos", "Persecution under Nero and Domitian"],
+      "interpretations": [
+        ["Futurist", "Chapters 4–22 primarily describe events of the end time still to come. Widespread among evangelicals since the 19th century."],
+        ["Preterist", "Revelation chiefly addresses first-century realities — the fall of Jerusalem or the struggle with Rome. Common among many modern biblical scholars, often combined with a future hope."],
+        ["Historicist", "Revelation surveys Church history from the first century to the end. Dominant among Protestants from the Reformation to the 19th century."],
+        ["Idealist", "Revelation portrays timeless spiritual truths about the conflict between God and evil. Often combined with the others; widely used in Catholic and Orthodox teaching."]
+      ],
+      "related": ["seven-seals", "daniel", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "daniel",
+      "title": "Prophecies in the Book of Daniel",
+      "summary": "The great image, the four beasts, the son of man and the seventy weeks — Daniel’s visions and their interpretations.",
+      "explanation": [
+        "Daniel combines stories of faithful Jews at the Babylonian and Persian courts (chapters 1–6) with apocalyptic visions (chapters 7–12). In chapter 2, King Nebuchadnezzar dreams of a statue of gold, silver, bronze and iron mixed with clay, struck down by a stone “cut out, but not by human hands” that becomes a mountain filling the earth — a kingdom that “will never be destroyed” (2:44).",
+        "In chapter 7, Daniel sees four beasts rising from the sea, followed by the Ancient of Days enthroned and “one like a son of man” receiving everlasting dominion (7:13–14). Chapter 8 describes a ram and a goat, identified as Media-Persia and Greece (8:20–21). Chapter 9 contains the prophecy of “seventy weeks” (literally “seventy sevens”) for Jerusalem, and chapters 10–12 describe conflicts between the “king of the north” and the “king of the south”, ending with the resurrection of the dead (12:2).",
+        "Jesus’ favourite title for himself, “the Son of Man”, comes from Daniel 7, and he referred to Daniel’s “abomination that causes desolation” (Matthew 24:15)."
+      ],
+      "context": [
+        "The book is set in the sixth century BC, during the exile in Babylon. Many modern scholars date its final form to around 165 BC, during the persecution by Antiochus IV Epiphanes, because chapter 11 matches the history of that period in detail; traditional Jewish and Christian scholarship holds that the prophecies were given to Daniel in the sixth century.",
+        "In the Hebrew Bible, Daniel is placed among the Writings rather than the Prophets. Greek versions include additional material — the Prayer of Azariah, Susanna, and Bel and the Dragon — which Catholic and Orthodox Bibles include."
+      ],
+      "passages": [
+        { "ref": "DAN.2.31-45", "note": "The statue and the stone" },
+        { "ref": "DAN.7.1-14", "note": "The four beasts and the son of man" },
+        { "ref": "DAN.8.19-25", "note": "The ram and the goat explained" },
+        { "ref": "DAN.9.24-27", "note": "The seventy weeks" },
+        { "ref": "DAN.11.31-35", "note": "The abomination and the faithful" },
+        { "ref": "DAN.12.1-4", "note": "Resurrection and the time of the end" }
+      ],
+      "events": ["The Babylonian exile", "The fall of Babylon to Persia (539 BC)", "Alexander the Great and the division of his empire", "The Maccabean revolt (167–164 BC)"],
+      "interpretations": [
+        ["Traditional Christian reading of the four kingdoms", "Babylon, Media-Persia, Greece and Rome, with God’s kingdom arriving through Christ during the Roman era."],
+        ["Critical scholarship", "Babylon, Media, Persia and Greece, with the climax in the crisis under Antiochus IV and the expectation of God’s deliverance."],
+        ["Dispensational", "The seventy weeks run to the Messiah, with a gap before a future seventieth week — the seven-year tribulation."],
+        ["Messianic fulfilment", "Many Christian interpreters see the seventy weeks fulfilled in Christ’s ministry and death and the destruction of Jerusalem."]
+      ],
+      "related": ["antichrist", "great-tribulation", "old-testament-prophecy"]
+    },
+    {
+      "slug": "old-testament-prophecy",
+      "title": "Prophecies in the Old Testament",
+      "summary": "Who the prophets were, what they proclaimed, and how prophecy can address its own time and point beyond it.",
+      "explanation": [
+        "The Hebrew prophets were above all messengers of God to their own generation. Their words typically begin “Thus says the Lord.” They called Israel and Judah back to covenant faithfulness, condemned idolatry and injustice — “let justice roll on like a river” (Amos 5:24) — and warned of judgment through foreign powers such as Assyria and Babylon.",
+        "The prophets also spoke of hope beyond judgment: a return from exile, a new covenant written on the heart (Jeremiah 31:31–34), a new spirit (Ezekiel 36:26–27), the outpouring of God’s Spirit on all people (Joel 2:28–29), a coming king from David’s line, and the renewal of creation (Isaiah 65:17).",
+        "Christians read many of these promises as fulfilled, or beginning to be fulfilled, in Jesus Christ and the Church, while some still await their full completion. Jewish tradition reads them within the ongoing story of Israel and the messianic age still to come."
+      ],
+      "context": [
+        "Prophetic books are grouped as the “major” prophets (Isaiah, Jeremiah, Ezekiel, plus Lamentations and Daniel in Christian Bibles) and the twelve “minor” prophets (shorter books from Hosea to Malachi). Their ministries span roughly from the eighth to the fifth centuries BC.",
+        "The Bible gives a test for prophets: a word that does not come true is not from the Lord (Deuteronomy 18:21–22). Many prophecies were conditional, inviting repentance — as in Jonah, where Nineveh repented and was spared."
+      ],
+      "passages": [
+        { "ref": "DEU.18.15-22", "note": "A prophet like Moses; the test of a prophet" },
+        { "ref": "AMO.5.21-24", "note": "Let justice roll on" },
+        { "ref": "JER.31.31-34", "note": "The new covenant" },
+        { "ref": "EZE.37.1-14", "note": "The valley of dry bones" },
+        { "ref": "JOE.2.28-32", "note": "I will pour out my Spirit" },
+        { "ref": "JON.3.4-10", "note": "Nineveh repents and is spared" }
+      ],
+      "events": ["The fall of Samaria to Assyria (722 BC)", "The fall of Jerusalem and the exile to Babylon (586 BC)", "The return from exile under Persia"],
+      "interpretations": [
+        ["Historical fulfilment", "Many prophecies were fulfilled in Israel’s history — the exile and the return — and should first be read in that context."],
+        ["Christological reading", "The Church Fathers and Reformers alike read the prophets as pointing to Christ (Luke 24:27), often seeing layered or “double” fulfilment."],
+        ["Jewish interpretation", "The prophets address Israel’s covenant life and a messianic age still awaited; their promises are not read as fulfilled in Jesus."],
+        ["Dispensational", "Promises to Israel concerning land and kingdom await a future literal fulfilment, distinct from the Church."]
+      ],
+      "related": ["messianic-prophecies", "daniel", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "messianic-prophecies",
+      "title": "Prophecies Concerning the Messiah",
+      "summary": "The Old Testament passages Christians have read as pointing to Jesus — from the seed of the woman to the suffering servant.",
+      "explanation": [
+        "“Messiah” (Hebrew mashiach) and “Christ” (Greek christos) both mean “anointed one.” In Israel, kings and priests were anointed; the prophets came to speak of a future anointed king from David’s line who would establish justice and peace (2 Samuel 7:12–16; Isaiah 9:6–7; 11:1–5).",
+        "The New Testament presents Jesus as the fulfilment of these hopes. After his resurrection, Jesus explained “what was said in all the Scriptures concerning himself” (Luke 24:27). Matthew repeatedly notes that events happened “to fulfil what the Lord had said through the prophet.”",
+        "Passages frequently cited include a ruler from Bethlehem (Micah 5:2), the virgin or young woman who will bear Immanuel (Isaiah 7:14), the king coming on a donkey (Zechariah 9:9), the suffering servant who “was pierced for our transgressions” (Isaiah 53:5), and the righteous sufferer of Psalm 22, whose opening words Jesus cried from the cross."
+      ],
+      "context": [
+        "Some passages are explicit predictions; others are patterns or “types” — such as the Passover lamb or the bronze serpent (John 3:14) — that Christians see completed in Christ. The New Testament often uses the Greek Septuagint; for example, Isaiah 7:14 has almah (“young woman”) in Hebrew and parthenos (“virgin”) in Greek.",
+        "Jewish interpreters generally read texts such as Isaiah 53 as referring to Israel or a righteous remnant, and they hold that the messianic age of universal peace has not yet arrived. These differences have been central to Jewish–Christian dialogue."
+      ],
+      "passages": [
+        { "ref": "GEN.3.15", "note": "The seed of the woman" },
+        { "ref": "2SA.7.12-16", "note": "An everlasting throne for David’s offspring" },
+        { "ref": "ISA.9.6-7", "note": "“To us a child is born”" },
+        { "ref": "ISA.53.3-6", "note": "The suffering servant" },
+        { "ref": "MIC.5.2", "note": "A ruler from Bethlehem" },
+        { "ref": "ZEC.9.9", "note": "Your king comes on a donkey" },
+        { "ref": "PSA.22.1", "note": "“My God, my God, why have you forsaken me?”" },
+        { "ref": "LUK.24.25-27", "note": "Jesus explains the Scriptures" }
+      ],
+      "events": ["The birth of Jesus", "The triumphal entry into Jerusalem", "The Crucifixion", "The Resurrection"],
+      "interpretations": [
+        ["Christian (all traditions)", "Jesus of Nazareth is the promised Messiah, the Son of David, whose death and resurrection fulfil the Scriptures; his second coming will complete what remains."],
+        ["Typological reading", "Catholic, Orthodox and many Protestant interpreters see fulfilment not only in direct predictions but in patterns of persons, events and institutions."],
+        ["Historical-critical scholarship", "Many passages first addressed their own historical setting; the New Testament authors read them afresh in the light of Jesus."],
+        ["Jewish reading", "The Messiah is a future human king who will rebuild the Temple, gather the exiles and bring universal peace; Jesus is not seen as fulfilling these expectations."]
+      ],
+      "related": ["old-testament-prophecy", "second-coming", "daniel"]
+    }
+  ]
+}

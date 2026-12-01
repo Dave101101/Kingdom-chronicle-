@@ -319,3 +319,28 @@ export function detectPlace({ title = '', summary = '', hintCountry, hintRegion,
   if (hintRegion && REGIONS[hintRegion]) return { country: REGIONS[hintRegion], region: hintRegion, countries: [] };
   return { country: 'International', region: 'global', countries: [] };
 }
+
+// ISO 3166 codes, used to show country names in the reader's language (Intl.DisplayNames).
+export const COUNTRY_ISO = {
+  Nigeria: 'NG', Kenya: 'KE', 'South Africa': 'ZA', Ghana: 'GH', Uganda: 'UG', Tanzania: 'TZ', Ethiopia: 'ET', Eritrea: 'ER', Egypt: 'EG', Libya: 'LY',
+  Tunisia: 'TN', Algeria: 'DZ', Morocco: 'MA', Sudan: 'SD', 'South Sudan': 'SS', Somalia: 'SO', Djibouti: 'DJ', 'Democratic Republic of the Congo': 'CD',
+  'Republic of the Congo': 'CG', Cameroon: 'CM', 'Central African Republic': 'CF', Chad: 'TD', Niger: 'NE', Mali: 'ML', 'Burkina Faso': 'BF', Senegal: 'SN',
+  Gambia: 'GM', 'Guinea-Bissau': 'GW', 'Equatorial Guinea': 'GQ', Guinea: 'GN', 'Sierra Leone': 'SL', Liberia: 'LR', "Côte d'Ivoire": 'CI', Togo: 'TG', Benin: 'BJ',
+  Mauritania: 'MR', 'Cape Verde': 'CV', Gabon: 'GA', 'São Tomé and Príncipe': 'ST', Angola: 'AO', Zambia: 'ZM', Zimbabwe: 'ZW', Malawi: 'MW', Mozambique: 'MZ',
+  Madagascar: 'MG', Mauritius: 'MU', Seychelles: 'SC', Comoros: 'KM', Botswana: 'BW', Namibia: 'NA', Lesotho: 'LS', Eswatini: 'SZ', Rwanda: 'RW', Burundi: 'BI',
+  'United Kingdom': 'GB', Ireland: 'IE', France: 'FR', Germany: 'DE', Italy: 'IT', 'Vatican City': 'VA', Spain: 'ES', Portugal: 'PT', Netherlands: 'NL', Belgium: 'BE',
+  Luxembourg: 'LU', Switzerland: 'CH', Austria: 'AT', Poland: 'PL', 'Czech Republic': 'CZ', Slovakia: 'SK', Hungary: 'HU', Romania: 'RO', Moldova: 'MD', Bulgaria: 'BG',
+  Greece: 'GR', Cyprus: 'CY', Malta: 'MT', Serbia: 'RS', Croatia: 'HR', 'Bosnia and Herzegovina': 'BA', Slovenia: 'SI', Montenegro: 'ME', 'North Macedonia': 'MK',
+  Albania: 'AL', Kosovo: 'XK', Ukraine: 'UA', Russia: 'RU', Belarus: 'BY', Lithuania: 'LT', Latvia: 'LV', Estonia: 'EE', Finland: 'FI', Sweden: 'SE', Norway: 'NO',
+  Denmark: 'DK', Iceland: 'IS', India: 'IN', Pakistan: 'PK', Bangladesh: 'BD', 'Sri Lanka': 'LK', Nepal: 'NP', Bhutan: 'BT', Maldives: 'MV', Afghanistan: 'AF',
+  China: 'CN', 'Hong Kong': 'HK', Taiwan: 'TW', Japan: 'JP', 'North Korea': 'KP', 'South Korea': 'KR', Mongolia: 'MN', Philippines: 'PH', Indonesia: 'ID',
+  Malaysia: 'MY', Singapore: 'SG', Brunei: 'BN', Thailand: 'TH', Vietnam: 'VN', Cambodia: 'KH', Laos: 'LA', Myanmar: 'MM', 'Timor-Leste': 'TL', Israel: 'IL',
+  Palestine: 'PS', Lebanon: 'LB', Syria: 'SY', Iraq: 'IQ', Iran: 'IR', Jordan: 'JO', 'Saudi Arabia': 'SA', 'United Arab Emirates': 'AE', Qatar: 'QA', Kuwait: 'KW',
+  Bahrain: 'BH', Oman: 'OM', Yemen: 'YE', Turkey: 'TR', Armenia: 'AM', Azerbaijan: 'AZ', Georgia: 'GE', Kazakhstan: 'KZ', Uzbekistan: 'UZ', Kyrgyzstan: 'KG',
+  Tajikistan: 'TJ', Turkmenistan: 'TM', 'United States': 'US', Canada: 'CA', Mexico: 'MX', Guatemala: 'GT', Honduras: 'HN', 'El Salvador': 'SV', Nicaragua: 'NI',
+  'Costa Rica': 'CR', Panama: 'PA', Belize: 'BZ', Cuba: 'CU', Haiti: 'HT', 'Dominican Republic': 'DO', Jamaica: 'JM', 'Puerto Rico': 'PR', 'Trinidad and Tobago': 'TT',
+  Bahamas: 'BS', Barbados: 'BB', Grenada: 'GD', 'Saint Lucia': 'LC', 'Antigua and Barbuda': 'AG', Dominica: 'DM', Brazil: 'BR', Argentina: 'AR', Chile: 'CL',
+  Colombia: 'CO', Peru: 'PE', Venezuela: 'VE', Ecuador: 'EC', Bolivia: 'BO', Paraguay: 'PY', Uruguay: 'UY', Guyana: 'GY', Suriname: 'SR', Australia: 'AU',
+  'New Zealand': 'NZ', 'Papua New Guinea': 'PG', Fiji: 'FJ', Samoa: 'WS', Tonga: 'TO', Vanuatu: 'VU', 'Solomon Islands': 'SB', Kiribati: 'KI', Tuvalu: 'TV',
+  Nauru: 'NR', Micronesia: 'FM', 'Marshall Islands': 'MH', Palau: 'PW',
+};

@@ -16,6 +16,14 @@
   var REG = {};
   Array.prototype.forEach.call(f.region.options, function (o) { if (o.value) REG[o.value] = o.textContent; });
   var data = [], page = 1, PER = 30, results = [];
+  var I = {};
+  try { I = JSON.parse(document.getElementById('kc-search-i18n').textContent); } catch (e) { /* defaults below */ }
+  var pr = window.Intl && Intl.PluralRules ? new Intl.PluralRules(I.intl) : null;
+  function plural(obj, n) {
+    if (!obj || typeof obj === 'string') return String(obj || '').replace('{n}', n);
+    var form = pr ? pr.select(n) : (n === 1 ? 'one' : 'other');
+    return String(obj[form] || obj.other).replace('{n}', n.toLocaleString(I.intl));
+  }
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, ''); }
@@ -65,7 +73,7 @@
       if (sec && (a.se || []).indexOf(sec) < 0) continue;
       var score = 0;
       if (ts.length) {
-        var title = a._t || (a._t = norm(a.t)), sum = a._s || (a._s = norm(a.s)), meta = a._m || (a._m = norm(a.p + ' ' + a.co + ' ' + (CAT[a.c] || '')));
+        var title = a._t || (a._t = norm(a.t + ' ' + (a.o || ''))), sum = a._s || (a._s = norm(a.s)), meta = a._m || (a._m = norm(a.p + ' ' + a.co + ' ' + (a.cl || '') + ' ' + (CAT[a.c] || '')));
         var all = true;
         for (var j = 0; j < ts.length; j++) {
           var w = ts[j], hit = 0;
@@ -88,11 +96,11 @@
   }
 
   function itemHtml(a, ts) {
-    var place = a.r === 'global' ? 'International' : a.co;
-    return '<article class="river-item"><div class="river-time"><time class="rel" datetime="' + esc(a.d) + '">' + esc(new Date(a.d).toLocaleDateString()) + '</time></div>' +
+    var place = a.cl || a.co;
+    return '<article class="river-item"' + (a.mt ? '' : ' lang="en"') + '><div class="river-time"><time class="rel" datetime="' + esc(a.d) + '">' + esc(new Date(a.d).toLocaleDateString(I.intl)) + '</time></div>' +
       '<div class="river-body"><p class="kicker"><span class="k-cat">' + esc(CAT[a.c] || '') + '</span><span class="k-place">' + esc(place) + '</span></p>' +
       '<h3 class="headline sm"><a href="' + esc(a.u) + '">' + highlight(a.t, ts) + '</a></h3>' + (a.s ? '<p class="dek">' + highlight(a.s, ts) + '</p>' : '') +
-      '<p class="byline"><span class="pub">' + esc(a.p) + '</span>' + (a.n > 1 ? '<span class="cov">+' + (a.n - 1) + ' sources</span>' : '') + '</p></div>' +
+      '<p class="byline"><span class="pub">' + esc(a.p) + '</span>' + (a.n > 1 ? '<span class="cov">' + esc(plural(I.sources, a.n - 1)) + '</span>' : '') + (a.mt ? '<span class="mt-tag">' + esc(I.mt) + '</span>' : '') + '</p></div>' +
       (a.m ? '<a class="river-thumb" href="' + esc(a.u) + '" tabindex="-1" aria-hidden="true"><div class="media media-sm"><span class="ph"><span>' + esc(place) + '</span></span><img src="' + esc(a.m) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"></div></a>' : '') +
       '</article>';
   }
@@ -102,7 +110,7 @@
     out.innerHTML = shown.map(function (r) { return itemHtml(r.a, ts || terms(f.q.value)); }).join('');
     var n = results.length;
     var filtered = f.q.value || f.region.value || f.country.value || f.category.value || f.when.value;
-    status.textContent = n ? (n.toLocaleString() + (n === 1 ? ' story' : ' stories') + (filtered ? ' match your search.' : ' in the archive, newest first.')) : 'No stories match. Try fewer words or wider filters.';
+    status.textContent = n ? plural(filtered ? I.match : I.all, n) : (I.none || 'No stories match.');
     moreBtn.hidden = shown.length >= n;
     if (window.kcRelTime) window.kcRelTime();
   }
@@ -115,8 +123,8 @@
   moreBtn.addEventListener('click', function () { page++; render(); });
 
   readParams();
-  fetch('/data/search-index.json').then(function (r) { return r.json(); }).then(function (d) {
+  fetch(I.index || '/data/search-en.json').then(function (r) { return r.json(); }).then(function (d) {
     data = d;
     run();
-  }).catch(function () { status.textContent = 'The search archive could not be loaded. Please try again.'; });
+  }).catch(function () { status.textContent = I.error || 'The search archive could not be loaded.'; });
 })();
