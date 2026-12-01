@@ -76,11 +76,14 @@ async function collectBing(cfg) {
 async function collectGdelt(cfg) {
   const status = [];
   const items = [];
+  let consecutiveFailures = 0;
   for (const g of cfg.groups) {
+    // GDELT often rate-limits shared CI addresses; stop early instead of spending minutes on back-off.
+    if (consecutiveFailures >= 2) { status.push({ region: g.region, ok: false, error: 'skipped after repeated rate limiting' }); continue; }
     const query = `${cfg.query} sourcelang:english (${g.countries.map((c) => `sourcecountry:${c}`).join(' OR ')})`;
     const url = `${cfg.endpoint}?query=${encodeURIComponent(query)}&mode=artlist&format=json&maxrecords=75&timespan=3d&sort=datedesc`;
     let ok = false;
-    for (let attempt = 0; attempt < 4 && !ok; attempt++) {
+    for (let attempt = 0; attempt < 2 && !ok; attempt++) {
       try {
         const { text } = await fetchText(url, { accept: 'application/json', timeout: 30000 });
         const raw = parseGdelt(text);
@@ -89,11 +92,12 @@ async function collectGdelt(cfg) {
         status.push({ region: g.region, ok: true, items: raw.length });
         ok = true;
       } catch (e) {
-        if (attempt === 3) status.push({ region: g.region, ok: false, error: String(e.message || e).slice(0, 120) });
+        if (attempt === 1) status.push({ region: g.region, ok: false, error: String(e.message || e).slice(0, 120) });
         else await sleep(15000 * (attempt + 1)); // GDELT rate-limits shared runner IPs; back off generously
       }
     }
-    await sleep(10000); // GDELT asks for at most one request every five seconds
+    consecutiveFailures = ok ? 0 : consecutiveFailures + 1;
+    await sleep(8000); // GDELT asks for at most one request every five seconds
   }
   return { items, status };
 }
