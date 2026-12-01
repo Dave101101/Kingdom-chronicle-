@@ -16,7 +16,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -29,6 +29,22 @@ jobs:
 
       - name: Discover and classify news
         run: npm run fetch
+
+      - name: Cache translation models
+        uses: actions/cache@v4
+        with:
+          path: tools/translate/.cache
+          key: opus-mt-v1
+
+      - name: Machine-translate new headlines and summaries (open-source Opus-MT)
+        continue-on-error: true
+        timeout-minutes: 18
+        working-directory: tools/translate
+        env:
+          KC_MT_MINUTES: "14"
+        run: |
+          npm ci --no-audit --no-fund
+          node translate-news.mjs
 
       - name: Test and build (safety check before publishing)
         run: |
