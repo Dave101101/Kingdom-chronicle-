@@ -1,0 +1,397 @@
+{
+  "topics": [
+    {
+      "slug": "creation", "testament": "ot", "era": "Genèse 1–2",
+      "title": "La Création",
+      "summary": "L’ouverture de la Bible : Dieu crée les cieux et la terre, les déclare bons et fait l’humanité à son image.",
+      "background": ["La Genèse ouvre la Torah, les cinq premiers livres de la Bible, traditionnellement attribués à Moïse. Elle a été écrite dans un monde où les peuples voisins racontaient des récits de création mettant en scène des dieux rivaux, comme l’Enuma Elish babylonien."],
+      "explanation": [
+        "Genèse 1 décrit Dieu créant par sa parole en six jours — la lumière, le ciel et la mer, la terre et les plantes, le soleil, la lune et les étoiles, les créatures de la mer et des airs, et les animaux terrestres — et déclarant chaque étape « bonne ». Le sixième jour, Dieu crée l’être humain, homme et femme, « à son image » (1:27), et le septième jour il se repose et bénit le sabbat.",
+        "Genèse 2 offre un second récit, plus intime, centré sur l’humanité : Dieu forme l’homme de la poussière du sol, lui insuffle la vie, plante un jardin en Éden et forme la femme comme une aide qui lui corresponde. Les chrétiens lisent ces deux récits comme complémentaires."
+      ],
+      "passages": [
+        { "ref": "GEN.1.1-5", "note": "Au commencement" },
+        { "ref": "GEN.1.26-31", "note": "L’être humain à l’image de Dieu" },
+        { "ref": "GEN.2.1-3", "note": "Le septième jour" },
+        { "ref": "PSA.104.24-30", "note": "La création loue Dieu" },
+        { "ref": "JOH.1.1-5", "note": "Toutes choses ont été faites par la Parole" }
+      ],
+      "people": [["Dieu", "Le Créateur, qui appelle le monde à l’existence par sa parole"], ["Adam et Ève", "Les premiers humains, faits à l’image de Dieu"]],
+      "significance": ["Les récits de la création posent des convictions fondamentales partagées par juifs et chrétiens : il y a un seul Dieu, le monde matériel est bon, chaque être humain porte l’image de Dieu et possède une dignité, et l’humanité a la charge de prendre soin de la création. Le Nouveau Testament présente le Christ comme celui par qui toutes choses ont été faites (Jean 1:3 ; Colossiens 1:16)."],
+      "history": [
+        "Genèse 1 n’est pas un compte rendu historique que l’on pourrait vérifier par d’autres sources ; c’est un récit théologique. Les chrétiens l’interprètent de différentes manières : comme décrivant des jours littéraux (créationnisme « jeune Terre »), de longues périodes (vues « Terre ancienne »), un cadre littéraire, ou comme compatible avec la science de l’évolution (évolution théiste). L’Église catholique, les Églises orthodoxes et de nombreuses Églises protestantes admettent que les données scientifiques sur l’âge de l’univers peuvent se concilier avec la foi en Dieu créateur.",
+        "La comparaison avec les textes du Proche-Orient ancien montre à la fois des images communes et des différences frappantes : dans la Genèse, le soleil, la lune et la mer sont des créatures, et non des dieux."
+      ],
+      "related": ["adam-and-eve", "noah-and-the-flood"]
+    },
+    {
+      "slug": "adam-and-eve", "testament": "ot", "era": "Genèse 2–3",
+      "title": "Adam et Ève",
+      "summary": "Le premier homme et la première femme dans le jardin d’Éden, leur désobéissance et ses conséquences — et la première promesse d’espérance.",
+      "background": ["Le récit suit celui de la création. « Adam » signifie « humain » ou « terrien » (de adamah, le sol), et « Ève » (Hava) est liée à « vivant », car elle est « la mère de tous les vivants » (Genèse 3:20)."],
+      "explanation": [
+        "Dieu place Adam en Éden pour le cultiver et le garder, avec un seul commandement : ne pas manger de l’arbre de la connaissance du bien et du mal. Le serpent persuade Ève que Dieu la prive d’un bien ; elle mange et en donne à Adam, qui mange aussi. Leurs yeux s’ouvrent, ils ont honte et se cachent devant Dieu.",
+        "Dieu les interroge et annonce les conséquences : douleur dans l’enfantement, peine dans le travail, conflits dans les relations et, finalement, la mort — « tu es poussière, et tu retourneras dans la poussière » (3:19). Mais Dieu les revêt aussi d’habits et parle de la descendance de la femme qui écrasera la tête du serpent (3:15). Ils sont chassés du jardin, loin de l’arbre de vie."
+      ],
+      "passages": [
+        { "ref": "GEN.2.15-25", "note": "Le jardin et la création de la femme" },
+        { "ref": "GEN.3.1-7", "note": "La tentation" },
+        { "ref": "GEN.3.14-19", "note": "Le jugement et la première promesse" },
+        { "ref": "ROM.5.12-19", "note": "Adam et le Christ" },
+        { "ref": "1CO.15.21-22", "note": "En Adam tous meurent, en Christ tous revivront" }
+      ],
+      "people": [["Adam", "Le premier homme"], ["Ève", "La première femme, « mère de tous les vivants »"], ["Le serpent", "Le tentateur, identifié plus tard par les chrétiens à Satan (Apocalypse 12:9)"]],
+      "significance": ["Le récit explique la brisure de la vie humaine — l’éloignement de Dieu, des autres et de la création. Le christianisme occidental a développé la doctrine du péché originel à partir de la lecture de Paul en Romains 5 ; la tradition orthodoxe parle plutôt d’une mortalité héritée et d’une corruption de la nature humaine, et non d’une culpabilité héritée. Les chrétiens voient dans le Christ le « dernier Adam » qui restaure ce qui avait été perdu."],
+      "history": ["Le récit ne peut pas être vérifié historiquement. Les interprétations vont d’une lecture d’Adam et Ève comme premiers parents littéraux de toute l’humanité, à leur compréhension comme représentants historiques des premiers humains, jusqu’à une lecture symbolique de la condition humaine. La recherche génétique indique que la population humaine ne s’est jamais réduite à un seul couple ; les théologiens y ont répondu de diverses manières."],
+      "related": ["creation", "noah-and-the-flood"]
+    },
+    {
+      "slug": "noah-and-the-flood", "testament": "ot", "era": "Genèse 6–9",
+      "title": "Noé et le Déluge",
+      "summary": "Dieu juge un monde violent par un déluge, sauve la famille de Noé et les animaux dans l’arche, et fait alliance pour ne plus jamais détruire la terre par les eaux.",
+      "background": ["Au chapitre 6 de la Genèse, la terre est « pleine de violence » et Dieu regrette d’avoir fait l’être humain. Noé est décrit comme « un homme juste et intègre dans son temps », qui « marchait avec Dieu » (6:9)."],
+      "explanation": [
+        "Dieu ordonne à Noé de construire une arche et d’y faire entrer sa famille et des couples d’animaux. La pluie dure quarante jours, et les eaux recouvrent la terre. L’arche s’arrête enfin sur les montagnes d’Ararat ; Noé lâche un corbeau, puis une colombe qui revient avec une feuille d’olivier.",
+        "En sortant de l’arche, Noé bâtit un autel. Dieu fait alliance avec Noé, ses descendants et tous les êtres vivants : plus jamais un déluge ne détruira la terre. L’arc-en-ciel est le signe de cette alliance (9:12–17)."
+      ],
+      "passages": [
+        { "ref": "GEN.6.5-14", "note": "La peine de Dieu et l’ordre de construire l’arche" },
+        { "ref": "GEN.7.11-24", "note": "Le Déluge" },
+        { "ref": "GEN.8.6-12", "note": "Le corbeau et la colombe" },
+        { "ref": "GEN.9.8-17", "note": "L’alliance et l’arc-en-ciel" },
+        { "ref": "1PE.3.18-22", "note": "Le Déluge et le baptême" }
+      ],
+      "people": [["Noé", "Un homme juste qui obéit à Dieu"], ["Sem, Cham et Japhet", "Les fils de Noé, ancêtres des nations (Genèse 10)"]],
+      "significance": ["Le récit révèle à la fois le jugement de Dieu sur le mal et son engagement à préserver la vie. L’alliance avec Noé est universelle : elle inclut toute l’humanité et la création. Le Nouveau Testament se sert du Déluge comme image du baptême et de la vigilance en vue du retour du Christ (Matthieu 24:37–39)."],
+      "history": ["On trouve des récits de déluge dans tout le Proche-Orient ancien, notamment dans l’Épopée de Gilgamesh et le mythe d’Atrahasis en Mésopotamie, qui partagent des détails comme un bateau et des oiseaux envoyés. La géologie ne confirme pas un déluge universel unique dans l’histoire humaine ; des traces de grandes inondations régionales existent en Mésopotamie. Certains chrétiens lisent le récit comme un événement mondial littéral, d’autres comme une catastrophe régionale, d’autres encore comme un récit théologique reprenant des images héritées."],
+      "related": ["creation", "abraham-covenant"]
+    },
+    {
+      "slug": "abraham-covenant", "testament": "ot", "era": "Genèse 12–22",
+      "title": "Abraham et l’alliance de Dieu",
+      "summary": "Dieu appelle Abram à quitter son pays et lui promet une terre, une descendance et la bénédiction de toutes les nations par lui.",
+      "background": ["Abram venait d’Ur des Chaldéens en Mésopotamie et s’était établi à Harân. Les récits des patriarches sont traditionnellement situés au début du IIe millénaire av. J.-C."],
+      "explanation": [
+        "Dieu dit à Abram : « Va-t’en de ton pays… dans le pays que je te montrerai. Je ferai de toi une grande nation… et toutes les familles de la terre seront bénies en toi » (12:1–3). Abram obéit. Bien que Saraï et lui soient âgés et sans enfant, il croit à la promesse de Dieu d’une descendance nombreuse comme les étoiles, « et l’Éternel le lui imputa à justice » (15:6).",
+        "Dieu conclut une alliance avec lui, change son nom en Abraham (« père d’une multitude ») et lui donne la circoncision comme signe (chapitre 17). Isaac naît dans leur vieillesse. Au chapitre 22, Dieu éprouve Abraham en lui demandant d’offrir Isaac ; au dernier moment, Dieu l’arrête et pourvoit un bélier à sa place."
+      ],
+      "passages": [
+        { "ref": "GEN.12.1-4", "note": "L’appel d’Abram" },
+        { "ref": "GEN.15.1-6", "note": "Abram crut à l’Éternel" },
+        { "ref": "GEN.17.1-8", "note": "L’alliance et le nouveau nom" },
+        { "ref": "GEN.22.1-14", "note": "La ligature d’Isaac" },
+        { "ref": "GAL.3.6-9", "note": "Abraham, père de tous les croyants" },
+        { "ref": "HEB.11.8-12", "note": "La foi d’Abraham" }
+      ],
+      "people": [["Abraham", "Patriarche et « père des croyants »"], ["Sara", "Son épouse, mère d’Isaac"], ["Agar et Ismaël", "La servante de Sara et le premier fils d’Abraham"], ["Isaac", "Le fils de la promesse"], ["Lot", "Le neveu d’Abraham"]],
+      "significance": ["Abraham est honoré par les juifs, les chrétiens et les musulmans. Dans la Bible, l’alliance avec Abraham inaugure le projet de Dieu de bénir toutes les nations. Paul présente Abraham comme le modèle de la foi et le père de tous les croyants, juifs et non-juifs (Romains 4). Les chrétiens lisent la ligature d’Isaac comme une préfiguration du sacrifice du Christ."],
+      "history": ["Il n’existe aucune preuve archéologique directe d’Abraham en tant qu’individu. Certains usages et noms des récits correspondent au IIe millénaire av. J.-C., tandis que d’autres détails (comme les chameaux domestiqués et les Philistins) reflètent des époques plus tardives, ce qui suggère que les traditions ont été mises par écrit au fil du temps. Les spécialistes divergent sur la part de mémoire historique que ces récits conservent."],
+      "related": ["joseph-in-egypt", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "joseph-in-egypt", "testament": "ot", "era": "Genèse 37–50",
+      "title": "Joseph en Égypte",
+      "summary": "Vendu comme esclave par ses frères, Joseph accède au pouvoir en Égypte, sauve de nombreuses vies de la famine et pardonne à sa famille.",
+      "background": ["Joseph est le fils préféré de Jacob (Israël) et de Rachel. La tunique richement ornée que lui offre son père et les rêves où ses frères se prosternent devant lui provoquent leur jalousie."],
+      "explanation": [
+        "Les frères vendent Joseph à des marchands en route pour l’Égypte et font croire à Jacob qu’il a été tué. En Égypte, Joseph sert Potiphar, est faussement accusé et emprisonné, et y interprète des rêves. Quand Pharaon rêve de sept vaches grasses et de sept vaches maigres, Joseph explique que sept années d’abondance seront suivies de sept années de famine. Pharaon l’établit gouverneur.",
+        "Pendant la famine, les frères de Joseph viennent acheter du grain. Après les avoir mis à l’épreuve, Joseph se fait reconnaître et leur pardonne : « Vous aviez médité de me faire du mal ; Dieu l’a changé en bien, pour… sauver la vie à un peuple nombreux » (50:20). La famille de Jacob s’installe en Égypte."
+      ],
+      "passages": [
+        { "ref": "GEN.37.3-11", "note": "La tunique et les rêves de Joseph" },
+        { "ref": "GEN.37.23-28", "note": "Vendu par ses frères" },
+        { "ref": "GEN.41.25-41", "note": "Les rêves de Pharaon et l’élévation de Joseph" },
+        { "ref": "GEN.45.1-8", "note": "Joseph se fait reconnaître" },
+        { "ref": "GEN.50.15-21", "note": "« Dieu l’a changé en bien »" }
+      ],
+      "people": [["Joseph", "Fils de Jacob, gouverneur de l’Égypte"], ["Jacob (Israël)", "Son père"], ["Juda et Ruben", "Frères qui interviennent pour Joseph et Benjamin"], ["Pharaon", "Le roi d’Égypte"]],
+      "significance": ["Le récit est une profonde méditation sur la providence, le pardon et la réconciliation. Il explique comment Israël s’est trouvé en Égypte et prépare l’Exode. Les auteurs chrétiens ont longtemps vu en Joseph — rejeté par ses frères mais devenu leur sauveur — une figure annonçant le Christ."],
+      "history": ["L’histoire de Joseph présente une authentique couleur égyptienne — titres, coutumes et noms — même si plusieurs détails correspondent à des périodes plus tardives de l’histoire égyptienne. Des populations sémitiques se sont bien installées dans l’est du delta du Nil, notamment à l’époque des Hyksos (vers 1650–1550 av. J.-C.). Aucun document égyptien ne mentionne Joseph."],
+      "related": ["abraham-covenant", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "moses-and-the-exodus", "testament": "ot", "era": "Exode 1–15",
+      "title": "Moïse et l’Exode",
+      "summary": "Dieu entend le cri des Israélites asservis, appelle Moïse au buisson ardent et fait sortir son peuple d’Égypte à travers la mer.",
+      "background": ["Après l’époque de Joseph, un nouveau Pharaon asservit les Israélites et ordonne de tuer leurs nouveau-nés garçons. Moïse est caché dans une corbeille sur le Nil, puis trouvé et élevé par la fille de Pharaon."],
+      "explanation": [
+        "Adulte, Moïse s’enfuit d’Égypte après avoir tué un Égyptien qui frappait un Hébreu. En Madian, Dieu lui parle depuis un buisson qui brûle sans se consumer, lui révèle son nom — « Je suis celui qui suis » (3:14) — et l’envoie dire à Pharaon : « Laisse aller mon peuple. »",
+        "Pharaon refuse, et dix plaies frappent l’Égypte. Avant la dernière, la mort des premiers-nés, les Israélites marquent leurs portes du sang d’un agneau et mangent le repas de la Pâque. Pharaon les laisse partir puis les poursuit ; Dieu ouvre la mer, Israël la traverse à pied sec, et l’armée égyptienne est engloutie. Moïse et Miriam entonnent un chant de victoire."
+      ],
+      "passages": [
+        { "ref": "EXO.1.8-14", "note": "L’oppression en Égypte" },
+        { "ref": "EXO.3.1-14", "note": "Le buisson ardent" },
+        { "ref": "EXO.12.21-28", "note": "La Pâque" },
+        { "ref": "EXO.14.21-31", "note": "La traversée de la mer" },
+        { "ref": "EXO.15.1-3", "note": "Le cantique de Moïse" },
+        { "ref": "1CO.5.7", "note": "Christ, notre Pâque" }
+      ],
+      "people": [["Moïse", "Prophète et chef d’Israël"], ["Aaron", "Son frère et porte-parole, plus tard grand prêtre"], ["Miriam", "Leur sœur, prophétesse"], ["Pharaon", "Le roi d’Égypte qui résiste à Dieu"]],
+      "significance": ["L’Exode est l’acte de salut fondateur de l’Ancien Testament, rappelé chaque année à la Pâque. Il révèle Dieu comme le libérateur des opprimés. Pour les chrétiens, la mort de Jésus à la Pâque est le nouvel exode, et le Christ est l’agneau pascal ; l’Exode a aussi inspiré des mouvements de libération, notamment chez les Africains réduits en esclavage dans les Amériques."],
+      "history": ["Aucun document égyptien ne mentionne l’asservissement des Israélites ni l’Exode, et l’archéologie n’a pas trouvé de traces d’une population nombreuse dans le Sinaï. Beaucoup de spécialistes pensent qu’un groupe plus restreint s’est échappé d’Égypte et que son souvenir est devenu le récit national d’Israël ; d’autres défendent un événement historique plus vaste, généralement daté du XVe ou du XIIIe siècle av. J.-C. La stèle de Mérenptah (vers 1208 av. J.-C.) est la plus ancienne mention d’un peuple appelé Israël en Canaan."],
+      "related": ["ten-commandments", "promised-land", "last-supper"]
+    },
+    {
+      "slug": "ten-commandments", "testament": "ot", "era": "Exode 19–20",
+      "title": "Les Dix Commandements",
+      "summary": "Au mont Sinaï, Dieu donne à Israël les Dix Commandements et fait alliance avec le peuple qu’il a libéré.",
+      "background": ["Trois mois après la sortie d’Égypte, les Israélites campent au pied du mont Sinaï (appelé aussi Horeb). Dieu déclare : « Vous serez pour moi un royaume de prêtres et une nation sainte » (19:6)."],
+      "explanation": [
+        "Au milieu du tonnerre, des éclairs et d’une épaisse nuée, Dieu prononce les « dix paroles » (Exode 20 ; reprises en Deutéronome 5). Elles commencent non par une exigence mais par la grâce : « Je suis l’Éternel, ton Dieu, qui t’ai fait sortir du pays d’Égypte, de la maison de servitude. » Elles interdisent les autres dieux et les idoles, l’usage abusif du nom de Dieu, et prescrivent le sabbat ; puis elles commandent d’honorer ses parents et interdisent le meurtre, l’adultère, le vol, le faux témoignage et la convoitise.",
+        "Moïse reçoit les commandements sur deux tables de pierre. Pendant qu’il est sur la montagne, le peuple fabrique un veau d’or ; Moïse brise les tables, intercède pour le peuple, et l’alliance est renouvelée avec de nouvelles tables (Exode 32–34)."
+      ],
+      "passages": [
+        { "ref": "EXO.19.3-6", "note": "Un royaume de prêtres" },
+        { "ref": "EXO.20.1-17", "note": "Les Dix Commandements" },
+        { "ref": "DEU.5.6-21", "note": "Les commandements répétés" },
+        { "ref": "EXO.32.1-8", "note": "Le veau d’or" },
+        { "ref": "MAT.22.36-40", "note": "Les plus grands commandements" }
+      ],
+      "people": [["Moïse", "Médiateur de l’alliance"], ["Aaron", "Le grand prêtre qui fit le veau d’or"], ["Les Israélites", "Le peuple de l’alliance"]],
+      "significance": ["Les commandements ont façonné l’éthique juive et chrétienne et, à travers elles, le droit et la pensée morale occidentaux. Jésus a résumé la loi par l’amour de Dieu et du prochain. Les traditions numérotent les commandements différemment : les juifs et la plupart des protestants (hors luthériens) font de l’interdiction des idoles le deuxième commandement, tandis que catholiques et luthériens la joignent au premier et divisent en deux l’interdiction de convoiter."],
+      "history": ["L’emplacement du mont Sinaï est incertain ; le site traditionnel, le Djebel Moussa dans le sud du Sinaï, est vénéré au moins depuis le IVe siècle apr. J.-C., quand le monastère Sainte-Catherine y fut fondé. La forme d’alliance des textes du Sinaï ressemble aux traités du Proche-Orient ancien. Les spécialistes débattent de l’époque à laquelle les lois ont atteint leur forme écrite."],
+      "related": ["moses-and-the-exodus", "promised-land"]
+    },
+    {
+      "slug": "promised-land", "testament": "ot", "era": "Nombres – Josué – Juges",
+      "title": "Les Israélites et la Terre promise",
+      "summary": "Quarante ans au désert, la traversée du Jourdain sous Josué et l’installation en Canaan.",
+      "background": ["Parce que la génération sortie d’Égypte refusa de faire confiance à Dieu après le rapport des espions, elle erre quarante ans dans le désert (Nombres 14). Moïse meurt sur le mont Nebo après avoir vu le pays de loin (Deutéronome 34)."],
+      "explanation": [
+        "Josué conduit le peuple à travers le Jourdain, qui cesse de couler lorsque les prêtres portant l’arche y posent le pied (Josué 3). Jéricho tombe après que les Israélites en ont fait le tour pendant sept jours (Josué 6). Le livre de Josué décrit des campagnes et le partage du pays entre les douze tribus, et se termine par l’appel de Josué : « Choisissez aujourd’hui qui vous voulez servir » (24:15).",
+        "Le livre des Juges présente un tableau plus complexe d’une installation progressive et de cycles répétés : le peuple se détourne de Dieu, il est opprimé, il crie vers Dieu, et Dieu suscite des juges comme Débora, Gédéon et Samson pour le délivrer."
+      ],
+      "passages": [
+        { "ref": "NUM.14.6-9", "note": "La foi de Josué et Caleb" },
+        { "ref": "DEU.34.1-8", "note": "La mort de Moïse" },
+        { "ref": "JOS.1.1-9", "note": "« Fortifie-toi et prends courage »" },
+        { "ref": "JOS.6.15-20", "note": "La chute de Jéricho" },
+        { "ref": "JOS.24.14-15", "note": "Choisissez qui vous voulez servir" },
+        { "ref": "JDG.2.16-19", "note": "Le cycle des juges" }
+      ],
+      "people": [["Josué", "Le successeur de Moïse"], ["Caleb", "Un espion fidèle"], ["Rahab", "Femme de Jéricho qui cacha les espions"], ["Débora", "Prophétesse et juge"], ["Gédéon et Samson", "Juges d’Israël"]],
+      "significance": ["La terre représente la fidélité de Dieu à sa promesse faite à Abraham et l’appel à vivre comme un peuple saint. Les récits de conquête soulèvent de sérieuses questions éthiques, longuement discutées par les interprètes juifs et chrétiens. L’épître aux Hébreux se sert de la terre et du repos du sabbat comme images du repos que Dieu offre à son peuple (Hébreux 4)."],
+      "history": ["L’archéologie suggère qu’Israël est apparu progressivement dans les hautes terres du centre de Canaan à la fin du XIIIe et au XIIe siècle av. J.-C., avec l’apparition de centaines de nouveaux villages. Les fouilles de Jéricho ont montré que la ville était largement inoccupée à la fin de l’âge du Bronze, ce qui a suscité des débats sur la datation ou l’interprétation ; certains spécialistes lisent les récits de conquête comme des synthèses idéalisées. De nombreux détails des Juges correspondent au début de l’âge du Fer."],
+      "related": ["ten-commandments", "the-prophets"]
+    },
+    {
+      "slug": "the-prophets", "testament": "ot", "era": "1 Samuel – Malachie",
+      "title": "La vie des prophètes",
+      "summary": "Samuel, Élie, Ésaïe, Jérémie, Ézéchiel et d’autres : les messagers de Dieu qui rappelèrent rois et peuple à l’alliance.",
+      "background": ["Des prophètes apparaissent tout au long de l’histoire d’Israël sous la monarchie, qui commence avec Saül et atteint son apogée sous David et Salomon. Après Salomon, le royaume se divise entre Israël (au nord) et Juda (au sud). L’Assyrie détruit Israël en 722 av. J.-C., et Babylone détruit Jérusalem en 586 av. J.-C."],
+      "explanation": [
+        "Samuel oignit les premiers rois d’Israël. Nathan confronta le roi David à son adultère avec Bath-Schéba. Élie défia les prophètes de Baal sur le mont Carmel et entendit Dieu dans « un murmure doux et léger » (1 Rois 19:12) ; son successeur Élisée accomplit de nombreux miracles.",
+        "Les prophètes écrivains ont laissé des livres portant leur nom. Amos et Osée avertirent le royaume du Nord ; Ésaïe conseilla les rois de Juda et parla d’un roi à venir et d’un serviteur souffrant ; Jérémie vécut la chute de Jérusalem et promit une nouvelle alliance ; Ézéchiel eut des visions parmi les exilés à Babylone ; Daniel servit dans des cours étrangères ; Aggée et Zacharie encouragèrent la reconstruction du Temple après l’exil ; Malachie est le dernier livre de l’Ancien Testament chrétien."
+      ],
+      "passages": [
+        { "ref": "1SA.3.1-10", "note": "L’appel de Samuel" },
+        { "ref": "2SA.12.1-7", "note": "Nathan confronte David" },
+        { "ref": "1KI.18.36-39", "note": "Élie sur le mont Carmel" },
+        { "ref": "1KI.19.11-13", "note": "Le murmure doux et léger" },
+        { "ref": "ISA.6.1-8", "note": "La vision d’Ésaïe" },
+        { "ref": "JER.1.4-10", "note": "L’appel de Jérémie" }
+      ],
+      "people": [["Samuel", "Prophète et dernier juge"], ["Élie et Élisée", "Prophètes du royaume du Nord"], ["Ésaïe", "Prophète à Jérusalem (VIIIe siècle av. J.-C.)"], ["Jérémie", "Prophète de la chute de Jérusalem"], ["Ézéchiel", "Prophète parmi les exilés"]],
+      "significance": ["Les prophètes ont affirmé qu’un culte sans justice est vain, que Dieu demande des comptes aux dirigeants et que le jugement n’est jamais le dernier mot de Dieu. Leur espérance de restauration et d’un roi messianique a façonné l’attente juive et le Nouveau Testament, où Jean-Baptiste est présenté comme le dernier des prophètes avant le Christ."],
+      "history": ["Les prophètes s’inscrivent dans des événements bien attestés en dehors de la Bible. Les annales assyriennes mentionnent des rois d’Israël et de Juda, dont Jéhu, Achab et Ézéchias ; celles de Sennachérib décrivent le siège de Jérusalem (701 av. J.-C.) ; les Chroniques babyloniennes rapportent la prise de Jérusalem par Nabuchodonosor en 597 av. J.-C. ; et le cylindre de Cyrus reflète la politique perse qui permit aux exilés de revenir. Les spécialistes débattent de la manière dont certains livres prophétiques ont été rassemblés au fil du temps."],
+      "related": ["promised-land", "birth-of-jesus"]
+    },
+    {
+      "slug": "birth-of-jesus", "testament": "nt", "era": "Matthieu 1–2 · Luc 1–2",
+      "title": "La naissance de Jésus",
+      "summary": "L’annonce de l’ange à Marie, la naissance à Bethléem, les bergers et les mages — l’événement que les chrétiens célèbrent à Noël.",
+      "background": ["La Judée était gouvernée par Hérode le Grand sous l’autorité romaine, et Auguste était empereur. Beaucoup de Juifs espéraient un messie de la lignée de David."],
+      "explanation": [
+        "Luc raconte comment l’ange Gabriel annonça à Marie, une jeune femme de Nazareth fiancée à Joseph, qu’elle concevrait par l’Esprit Saint et enfanterait un fils, Jésus, qui serait appelé Fils de Dieu. À cause d’un recensement, Joseph et Marie se rendirent à Bethléem, où Jésus naquit et fut couché dans une crèche. Des anges annoncèrent la naissance à des bergers : « Aujourd’hui, dans la ville de David, il vous est né un Sauveur » (2:11).",
+        "Matthieu raconte le songe de Joseph, les mages venus d’Orient qui suivirent une étoile et offrirent de l’or, de l’encens et de la myrrhe, la tentative d’Hérode de tuer l’enfant, la fuite en Égypte et l’installation ultérieure de la famille à Nazareth."
+      ],
+      "passages": [
+        { "ref": "LUK.1.26-38", "note": "L’Annonciation" },
+        { "ref": "LUK.2.1-7", "note": "La naissance à Bethléem" },
+        { "ref": "LUK.2.8-14", "note": "Les bergers et les anges" },
+        { "ref": "MAT.1.18-25", "note": "Le songe de Joseph" },
+        { "ref": "MAT.2.1-12", "note": "Les mages" },
+        { "ref": "JOH.1.14", "note": "La Parole a été faite chair" }
+      ],
+      "people": [["Jésus", "Le Fils de Dieu, né de Marie"], ["Marie", "Sa mère"], ["Joseph", "L’époux de Marie, de la lignée de David"], ["Les mages", "Des sages venus d’Orient"], ["Hérode le Grand", "Roi de Judée"]],
+      "significance": ["Les chrétiens confessent l’Incarnation : en Jésus, Dieu s’est fait pleinement homme tout en restant pleinement Dieu. La conception virginale est affirmée par le Symbole des apôtres et le Symbole de Nicée. Noël est célébré le 25 décembre dans la plupart des Églises occidentales et le 7 janvier par les Églises orthodoxes qui suivent le calendrier julien."],
+      "history": ["Les historiens s’accordent à dire que Jésus de Nazareth fut une figure juive réelle du début du Ier siècle. Sa naissance est généralement datée vers 6–4 av. J.-C., avant la mort d’Hérode. Le recensement romain sous Quirinius mentionné par Luc est daté par Flavius Josèphe de l’an 6 apr. J.-C., une difficulté débattue de longue date. La conception virginale, l’étoile et les anges relèvent de la foi plutôt que de la démonstration historique."],
+      "related": ["miracles-of-jesus", "crucifixion"]
+    },
+    {
+      "slug": "miracles-of-jesus", "testament": "nt", "era": "Les Évangiles",
+      "title": "Les miracles de Jésus",
+      "summary": "Guérisons, exorcismes et signes sur la nature, que les Évangiles présentent comme les signes du Royaume de Dieu qui fait irruption.",
+      "background": ["Le ministère public de Jésus, surtout en Galilée puis à Jérusalem, dura environ un à trois ans. Les Évangiles décrivent plus de trente miracles précis et en résument beaucoup d’autres."],
+      "explanation": [
+        "Les Évangiles rapportent la guérison d’aveugles, de paralysés, de lépreux et de malades ; l’expulsion de démons ; la résurrection de morts — la fille de Jaïrus, le fils de la veuve de Naïn et Lazare ; et des signes sur la nature, comme la tempête apaisée, la marche sur les eaux, la multiplication des pains pour cinq mille personnes et l’eau changée en vin à Cana.",
+        "Jean appelle les miracles des « signes » qui révèlent qui est Jésus. Dans les autres Évangiles, les miracles montrent que « le royaume de Dieu est venu jusqu’à vous » (Matthieu 12:28). Ils répondent souvent à la foi et réintègrent les personnes dans leur communauté. Jésus refusa de faire des miracles simplement pour impressionner (Matthieu 12:38–39)."
+      ],
+      "passages": [
+        { "ref": "JOH.2.1-11", "note": "L’eau changée en vin à Cana" },
+        { "ref": "MAR.4.35-41", "note": "La tempête apaisée" },
+        { "ref": "MAR.5.21-43", "note": "La fille de Jaïrus et la femme qui toucha son vêtement" },
+        { "ref": "MAT.14.13-21", "note": "La multiplication des pains" },
+        { "ref": "JOH.11.38-44", "note": "La résurrection de Lazare" },
+        { "ref": "LUK.7.18-23", "note": "La réponse de Jésus à Jean-Baptiste" }
+      ],
+      "people": [["Jésus", "Guérisseur et maître"], ["Les Douze", "Ses disciples"], ["Jaïrus", "Chef de synagogue"], ["Lazare, Marthe et Marie", "Amis de Jésus à Béthanie"], ["Bartimée", "Aveugle guéri près de Jéricho"]],
+      "significance": ["Pour les chrétiens, les miracles révèlent l’identité et la compassion de Jésus et annoncent le renouvellement de la création. Beaucoup de traditions chrétiennes aujourd’hui, en particulier les Églises pentecôtistes et charismatiques, insistent sur la prière pour la guérison ; d’autres mettent l’accent sur le soin des malades par la médecine et le service, comme expression de la même vocation."],
+      "history": ["La plupart des historiens, y compris sceptiques, admettent que Jésus était connu de son vivant comme guérisseur et exorciste — une réputation reconnue même par ses adversaires (Marc 3:22) et mentionnée par l’historien juif Flavius Josèphe, qui le qualifie d’auteur d’« œuvres étonnantes ». La méthode historique ne permet pas de trancher si les miracles furent des événements surnaturels ; croyants et sceptiques interprètent les indices différemment."],
+      "related": ["parables-of-jesus", "resurrection"]
+    },
+    {
+      "slug": "parables-of-jesus", "testament": "nt", "era": "Les Évangiles",
+      "title": "Les paraboles de Jésus",
+      "summary": "Les récits de Jésus — le fils prodigue, le bon Samaritain, le semeur — pour révéler le Royaume de Dieu.",
+      "background": ["Les paraboles étaient une forme d’enseignement familière dans la tradition juive. Jésus puisait ses images dans la vie quotidienne en Galilée : l’agriculture, la pêche, la maison, les noces, les dettes et les salaires. Une quarantaine de paraboles sont rapportées par Matthieu, Marc et Luc."],
+      "explanation": [
+        "Les paraboles décrivent le Royaume de Dieu comme un grain de sénevé qui devient une grande plante, un levain qui fait lever la pâte, un trésor caché dans un champ et une perle de grand prix. La parabole du semeur explique comment chacun reçoit différemment la parole de Dieu.",
+        "D’autres révèlent la miséricorde de Dieu et bousculent les attentes : le bon Samaritain, où un étranger méprisé montre le véritable amour du prochain ; la brebis perdue, la drachme perdue et le fils prodigue, où un père court accueillir son fils qui revient ; les ouvriers de la onzième heure, payés de la même façon ; et le jugement des nations, où le Christ s’identifie à l’affamé, à l’étranger et au prisonnier."
+      ],
+      "passages": [
+        { "ref": "MAT.13.1-9", "note": "Le semeur" },
+        { "ref": "MAT.13.31-33", "note": "Le grain de sénevé et le levain" },
+        { "ref": "LUK.10.25-37", "note": "Le bon Samaritain" },
+        { "ref": "LUK.15.11-24", "note": "Le fils prodigue" },
+        { "ref": "MAT.20.1-16", "note": "Les ouvriers de la vigne" },
+        { "ref": "MAR.4.10-12", "note": "Pourquoi Jésus enseignait en paraboles" }
+      ],
+      "people": [["Jésus", "Le maître"], ["Les disciples et les foules", "Ses auditeurs"], ["Pharisiens et scribes", "Souvent visés par les paraboles"]],
+      "significance": ["Les paraboles comptent parmi les récits les plus influents jamais racontés ; des expressions comme « bon Samaritain » et « fils prodigue » sont entrées dans de nombreuses langues. Elles invitent l’auditeur à voir le monde avec le regard de Dieu et à y répondre. Les interprètes les ont lues de façon allégorique (comme beaucoup de Pères de l’Église), comme portant une idée principale, ou comme des récits subversifs remettant en cause les présupposés sociaux et religieux."],
+      "history": ["Les historiens considèrent largement les paraboles comme parmi les éléments les plus sûrement authentiques de l’enseignement de Jésus, en raison de leur style particulier et de leur cadre palestinien. Certaines paraboles apparaissent sous des formes différentes selon les Évangiles ; l’Évangile non canonique de Thomas en contient aussi plusieurs versions."],
+      "related": ["miracles-of-jesus", "last-supper"]
+    },
+    {
+      "slug": "last-supper", "testament": "nt", "era": "Matthieu 26 · Marc 14 · Luc 22 · Jean 13–17 · 1 Corinthiens 11",
+      "title": "La Cène",
+      "summary": "Le dernier repas de Jésus avec ses disciples, au cours duquel il donna le pain et le vin comme son corps et son sang — l’origine de l’Eucharistie.",
+      "background": ["Jésus monta à Jérusalem pour la fête de la Pâque, qui commémorait l’Exode. Il entra dans la ville acclamé, chassa les marchands des parvis du Temple et y enseigna, tandis que les autorités religieuses cherchaient à l’arrêter."],
+      "explanation": [
+        "La nuit où il fut livré, Jésus partagea un repas avec les Douze. Il prit du pain, rendit grâces, le rompit et dit : « Ceci est mon corps, qui est donné pour vous ; faites ceci en mémoire de moi. » Puis il prit la coupe : « Cette coupe est la nouvelle alliance en mon sang, qui est répandu pour vous » (Luc 22:19–20). Il annonça que l’un d’eux le trahirait et que Pierre le renierait.",
+        "L’Évangile de Jean décrit Jésus lavant les pieds de ses disciples en exemple de service humble et donnant le « commandement nouveau » : « Aimez-vous les uns les autres ; comme je vous ai aimés » (13:34). Après le repas, ils allèrent au jardin de Gethsémané, où Jésus pria dans l’angoisse et fut arrêté."
+      ],
+      "passages": [
+        { "ref": "LUK.22.14-20", "note": "Le pain et la coupe" },
+        { "ref": "MAR.14.17-26", "note": "La trahison annoncée et le repas" },
+        { "ref": "JOH.13.1-15", "note": "Le lavement des pieds" },
+        { "ref": "JOH.13.34-35", "note": "Le commandement nouveau" },
+        { "ref": "1CO.11.23-26", "note": "Le récit de Paul sur le repas du Seigneur" },
+        { "ref": "MAT.26.36-46", "note": "Gethsémané" }
+      ],
+      "people": [["Jésus", "Celui qui préside le repas"], ["Pierre", "Qui allait le renier"], ["Judas Iscariot", "Qui le livra"], ["Jean (« le disciple que Jésus aimait »)", "À table à côté de Jésus"]],
+      "significance": ["La Cène est à l’origine de l’Eucharistie, de la Sainte Communion ou du repas du Seigneur, célébrés par presque tous les chrétiens. Les traditions la comprennent différemment : catholiques et orthodoxes croient que le pain et le vin deviennent le corps et le sang du Christ ; les luthériens parlent d’une présence réelle du Christ « dans, avec et sous » les éléments ; les réformés parlent d’une présence spirituelle réelle ; beaucoup d’Églises évangéliques insistent sur le mémorial. Le Jeudi saint commémore ce repas."],
+      "history": ["Le récit de Paul en 1 Corinthiens, écrit vers 53–55 apr. J.-C., est le plus ancien témoignage écrit et dit qu’il a « reçu » cette tradition — ce qui indique qu’elle remonte aux toutes premières années. Les Évangiles synoptiques présentent le repas comme un repas pascal, tandis que Jean situe la crucifixion le jour de la préparation de la Pâque ; les spécialistes continuent de discuter cette différence."],
+      "related": ["crucifixion", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "crucifixion", "testament": "nt", "era": "Les Évangiles",
+      "title": "La Crucifixion",
+      "summary": "L’arrestation de Jésus, ses procès, sa mort sur une croix romaine hors de Jérusalem et sa mise au tombeau — l’événement au cœur de la foi chrétienne.",
+      "background": ["La Judée était gouvernée par le préfet romain Ponce Pilate (26–36 apr. J.-C.). La crucifixion était un châtiment romain réservé aux rebelles et aux esclaves, conçu pour être public et humiliant."],
+      "explanation": [
+        "Après son arrestation, Jésus fut interrogé par le grand prêtre Caïphe et le conseil, et accusé de blasphème. Il fut livré à Pilate qui, sous la pression de la foule, le condamna à la crucifixion. Les soldats se moquèrent de lui avec une couronne d’épines. Simon de Cyrène fut contraint de porter sa croix jusqu’au Golgotha, « le lieu du crâne ».",
+        "Les Évangiles rapportent des paroles de Jésus sur la croix, dont « Père, pardonne-leur, car ils ne savent ce qu’ils font » (Luc 23:34), « Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ? » (Marc 15:34) et « Tout est accompli » (Jean 19:30). Les ténèbres couvrirent le pays et le voile du Temple se déchira. Joseph d’Arimathée déposa son corps dans un tombeau taillé dans le roc."
+      ],
+      "passages": [
+        { "ref": "MAR.15.1-15", "note": "Jésus devant Pilate" },
+        { "ref": "LUK.23.33-46", "note": "La crucifixion" },
+        { "ref": "JOH.19.25-30", "note": "« Tout est accompli »" },
+        { "ref": "MAT.27.57-61", "note": "La mise au tombeau" },
+        { "ref": "ISA.53.4-6", "note": "Le serviteur souffrant" },
+        { "ref": "1CO.15.3-4", "note": "Christ est mort pour nos péchés" }
+      ],
+      "people": [["Jésus", "Crucifié comme « roi des Juifs »"], ["Ponce Pilate", "Préfet romain"], ["Caïphe", "Grand prêtre"], ["Marie, sa mère, et Marie de Magdala", "Présentes au pied de la croix"], ["Joseph d’Arimathée", "Qui l’ensevelit"]],
+      "significance": ["Les chrétiens croient que la mort de Jésus ne fut pas une défaite mais le moyen de la réconciliation entre Dieu et l’humanité. Les traditions l’expriment avec des accents divers : le Christ comme sacrifice et rançon, vainqueur du péché et de la mort, substitut qui a porté nos péchés, et révélation suprême de l’amour de Dieu. La croix est devenue le symbole universel du christianisme, et le Vendredi saint commémore la crucifixion."],
+      "history": ["La crucifixion de Jésus sous Ponce Pilate est l’un des faits les mieux attestés à son sujet. Elle est mentionnée par l’historien romain Tacite (Annales 15.44), par Flavius Josèphe et dans les plus anciens écrits chrétiens. Une inscription trouvée à Césarée en 1961 confirme que Pilate était préfet de Judée, et l’ossuaire d’un crucifié nommé Yehohanan, découvert à Jérusalem en 1968, illustre cette pratique. La mort est généralement datée de l’an 30 ou 33."],
+      "related": ["last-supper", "resurrection"]
+    },
+    {
+      "slug": "resurrection", "testament": "nt", "era": "Les Évangiles · 1 Corinthiens 15",
+      "title": "La Résurrection",
+      "summary": "Le troisième jour, le tombeau fut trouvé vide et Jésus ressuscité apparut à ses disciples — le fondement de la foi chrétienne.",
+      "background": ["Beaucoup de Juifs du temps de Jésus, en particulier les pharisiens, croyaient à une résurrection générale des morts à la fin des temps (Daniel 12:2). Personne ne s’attendait à ce qu’un seul individu soit ressuscité avant cela."],
+      "explanation": [
+        "Très tôt le premier jour de la semaine, des femmes qui avaient suivi Jésus — dont Marie de Magdala — se rendirent au tombeau avec des aromates et trouvèrent la pierre roulée et le tombeau vide. Des anges leur dirent : « Il n’est point ici, mais il est ressuscité » (Luc 24:6).",
+        "Jésus ressuscité apparut à Marie de Magdala dans le jardin, à deux disciples sur la route d’Emmaüs, aux Onze dans une pièce fermée, à Thomas qui doutait, et au bord du lac de Galilée. Paul énumère des apparitions à Pierre, aux Douze, à plus de cinq cents personnes à la fois, à Jacques et enfin à lui-même (1 Corinthiens 15:5–8). Le corps ressuscité était reconnaissable et pourtant transformé."
+      ],
+      "passages": [
+        { "ref": "MAT.28.1-10", "note": "Le tombeau vide" },
+        { "ref": "LUK.24.13-35", "note": "La route d’Emmaüs" },
+        { "ref": "JOH.20.11-18", "note": "Marie de Magdala rencontre Jésus ressuscité" },
+        { "ref": "JOH.20.24-29", "note": "Thomas" },
+        { "ref": "1CO.15.3-8", "note": "La plus ancienne liste des témoins" },
+        { "ref": "1CO.15.12-20", "note": "Si Christ n’est pas ressuscité…" }
+      ],
+      "people": [["Marie de Magdala", "Premier témoin de Jésus ressuscité"], ["Pierre", "Chef des apôtres"], ["Thomas", "Qui douta, puis crut"], ["Cléopas", "Disciple sur la route d’Emmaüs"], ["Paul", "Qui vit le Christ ressuscité sur le chemin de Damas"]],
+      "significance": ["Paul écrit : « Si Christ n’est pas ressuscité, votre foi est vaine » (1 Corinthiens 15:17). La résurrection justifie Jésus, triomphe de la mort et constitue les « prémices » de la résurrection de tous. Pâques est la fête chrétienne la plus ancienne et la plus grande ; le dimanche, « jour du Seigneur », est devenu en son honneur le jour du culte chrétien."],
+      "history": ["Les historiens s’accordent largement à reconnaître que les disciples de Jésus crurent sincèrement l’avoir vu vivant après sa mort, que cette conviction apparut très tôt (le credo de 1 Corinthiens 15 est généralement daté de quelques années après la crucifixion) et qu’elle transforma des disciples effrayés en témoins audacieux, dont certains moururent pour leur foi. La question de savoir si Jésus est réellement ressuscité dépasse ce que la seule méthode historique peut trancher ; les chrétiens l’affirment par la foi, appuyée sur ces témoignages."],
+      "related": ["crucifixion", "ascension"]
+    },
+    {
+      "slug": "ascension", "testament": "nt", "era": "Luc 24 · Actes 1",
+      "title": "L’Ascension",
+      "summary": "Quarante jours après Pâques, Jésus est élevé au ciel, promet l’Esprit Saint et envoie ses disciples jusqu’aux extrémités de la terre.",
+      "background": ["Selon les Actes, Jésus ressuscité apparut aux apôtres pendant quarante jours, « parlant des choses qui concernent le royaume de Dieu » (Actes 1:3)."],
+      "explanation": [
+        "Au mont des Oliviers, près de Béthanie, Jésus dit aux apôtres d’attendre à Jérusalem le don de l’Esprit Saint : « Vous recevrez une puissance, le Saint-Esprit survenant sur vous, et vous serez mes témoins à Jérusalem, dans toute la Judée, dans la Samarie, et jusqu’aux extrémités de la terre » (Actes 1:8). Puis il fut élevé, et une nuée le déroba à leurs yeux.",
+        "Deux hommes vêtus de blanc leur dirent que Jésus reviendrait de la même manière (Actes 1:11). L’Évangile de Luc se termine sur les disciples qui se prosternent et retournent à Jérusalem « avec une grande joie » (24:52)."
+      ],
+      "passages": [
+        { "ref": "ACT.1.6-11", "note": "L’Ascension" },
+        { "ref": "LUK.24.50-53", "note": "Jésus bénit ses disciples" },
+        { "ref": "MAT.28.18-20", "note": "La grande mission" },
+        { "ref": "EPH.1.19-23", "note": "Assis à la droite de Dieu" },
+        { "ref": "HEB.4.14-16", "note": "Notre grand prêtre" }
+      ],
+      "people": [["Jésus", "Le Seigneur ressuscité"], ["Les onze apôtres", "Témoins de l’Ascension"], ["Marie, la mère de Jésus", "Avec les apôtres en prière ensuite (Actes 1:14)"]],
+      "significance": ["Les symboles de foi confessent que le Christ « est monté au ciel et est assis à la droite du Père ». L’Ascension marque son intronisation comme Seigneur, le début de son intercession pour son peuple en tant que grand prêtre, et l’envoi de l’Église dans le monde. Elle est célébrée quarante jours après Pâques."],
+      "history": ["L’Ascension n’est attestée que dans des sources chrétiennes (Luc, les Actes et la finale longue de Marc, avec des allusions dans les lettres). Elle relève de la foi plutôt que de la vérification historique. Les théologiens soulignent que « le ciel » désigne ici la présence et l’autorité de Dieu plutôt qu’un lieu dans le ciel."],
+      "related": ["resurrection", "pentecost"]
+    },
+    {
+      "slug": "pentecost", "testament": "nt", "era": "Actes 2",
+      "title": "La Pentecôte",
+      "summary": "L’Esprit Saint descend sur les disciples à Jérusalem, Pierre prêche, et environ trois mille personnes sont baptisées — la naissance de l’Église.",
+      "background": ["La Pentecôte (« cinquantième ») était la fête juive des Semaines (Chavouot), cinquante jours après la Pâque, une fête des moissons qui attirait à Jérusalem des pèlerins de toute la diaspora juive."],
+      "explanation": [
+        "Les disciples étaient réunis lorsque « tout à coup il vint du ciel un bruit comme celui d’un vent impétueux » et que « des langues, semblables à des langues de feu » se posèrent sur chacun d’eux. Ils furent remplis du Saint-Esprit et se mirent à parler en d’autres langues, si bien que des pèlerins de nombreuses nations les entendaient proclamer les merveilles de Dieu dans leur propre langue.",
+        "Pierre expliqua que cela accomplissait la prophétie de Joël — « je répandrai de mon Esprit sur toute chair » — et proclama Jésus crucifié et ressuscité comme Seigneur et Christ. Environ trois mille personnes furent baptisées, et la nouvelle communauté « persévérait dans l’enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain et dans les prières », partageant ses biens (Actes 2:42–47)."
+      ],
+      "passages": [
+        { "ref": "ACT.2.1-13", "note": "La venue de l’Esprit" },
+        { "ref": "ACT.2.14-21", "note": "Pierre cite Joël" },
+        { "ref": "ACT.2.36-41", "note": "Repentez-vous et soyez baptisés" },
+        { "ref": "ACT.2.42-47", "note": "La vie des premiers croyants" },
+        { "ref": "JOE.2.28-29", "note": "La prophétie de Joël" },
+        { "ref": "JOH.14.15-17", "note": "Jésus promet le Consolateur" }
+      ],
+      "people": [["Pierre", "Qui prononça le premier sermon"], ["Les apôtres et les disciples", "Environ 120 croyants (Actes 1:15)"], ["Des pèlerins de nombreuses nations", "Parthes, Mèdes, Égyptiens, Romains, Arabes et d’autres"]],
+      "significance": ["La Pentecôte est considérée comme l’anniversaire de l’Église. Le don des langues est souvent vu comme l’inverse de la confusion de Babel (Genèse 11) : l’Évangile est pour toute nation et toute langue. Les mouvements pentecôtistes et charismatiques, qui comptent des centaines de millions de fidèles dans le monde, tirent de cet événement leur nom et leur accent sur les dons de l’Esprit."],
+      "history": ["L’événement n’est décrit que dans les Actes, écrits par l’auteur de l’Évangile de Luc, probablement à la fin du Ier siècle. L’existence d’un mouvement de disciples de Jésus à Jérusalem peu après sa mort est bien attestée, notamment par les lettres de Paul, qui mentionnent ses visites à Pierre et à Jacques à Jérusalem (Galates 1–2)."],
+      "related": ["ascension", "apostles-early-church"]
+    },
+    {
+      "slug": "apostles-early-church", "testament": "nt", "era": "Actes · Épîtres",
+      "title": "Les apôtres et l’Église primitive",
+      "summary": "De Jérusalem à Rome : la mission des apôtres, la conversion de Paul, l’accueil des non-Juifs et l’expansion du christianisme dans le monde romain.",
+      "background": ["L’Empire romain, avec ses routes, sa langue grecque commune et ses communautés juives dans de nombreuses villes, fournit le cadre dans lequel le message chrétien se répandit."],
+      "explanation": [
+        "Les Actes décrivent la croissance de l’Église de Jérusalem, le martyre d’Étienne, la mission de Philippe en Samarie et la conversion de Saul de Tarse, un persécuteur qui rencontra le Christ ressuscité sur le chemin de Damas et devint l’apôtre Paul. La rencontre de Pierre avec le centurion romain Corneille ouvrit la communauté aux non-Juifs.",
+        "Le concile de Jérusalem (Actes 15) décida que les croyants d’origine païenne n’avaient pas à être circoncis. Les voyages missionnaires de Paul fondèrent des Églises en Asie Mineure et en Grèce, auxquelles il adressa des lettres qui forment une grande partie du Nouveau Testament. Les Actes s’achèvent sur Paul prêchant à Rome en résidence surveillée. Selon une tradition ancienne, Pierre et Paul furent martyrisés à Rome sous Néron, et d’autres apôtres portèrent l’Évangile jusqu’en Égypte, en Éthiopie, en Perse et en Inde."
+      ],
+      "passages": [
+        { "ref": "ACT.6.8-15", "note": "Étienne" },
+        { "ref": "ACT.9.1-9", "note": "La conversion de Saul" },
+        { "ref": "ACT.10.34-48", "note": "Pierre et Corneille" },
+        { "ref": "ACT.15.6-11", "note": "Le concile de Jérusalem" },
+        { "ref": "ACT.28.28-31", "note": "Paul à Rome" },
+        { "ref": "GAL.3.26-28", "note": "Tous un en Jésus-Christ" }
+      ],
+      "people": [["Pierre", "Chef des Douze"], ["Paul", "Apôtre des nations"], ["Jacques", "Frère du Seigneur, responsable de l’Église de Jérusalem"], ["Étienne", "Le premier martyr chrétien"], ["Priscille et Aquilas, Barnabas, Timothée, Lydie, Phœbé", "Collaborateurs de la mission"]],
+      "significance": ["L’Église primitive a établi des repères qui demeurent essentiels : l’annonce du Christ crucifié et ressuscité, le baptême, l’Eucharistie, le soin des pauvres et une communauté qui dépasse les divisions ethniques et sociales. Toutes les grandes traditions chrétiennes font remonter leurs racines à l’Église apostolique — catholiques et orthodoxes par la succession apostolique des évêques, protestants par l’enseignement apostolique conservé dans l’Écriture."],
+      "history": ["Les sept lettres incontestées de Paul (écrites vers 50–60 apr. J.-C.) sont les plus anciens documents chrétiens et confirment de nombreux détails des Actes. Des auteurs romains — Tacite, Suétone et Pline le Jeune (vers 112 apr. J.-C.) — mentionnent les chrétiens et leur persécution. L’archéologie a éclairé de nombreuses villes des voyages de Paul, dont une inscription de Delphes qui permet de dater son séjour à Corinthe vers 51 apr. J.-C."],
+      "related": ["pentecost", "resurrection"]
+    }
+  ]
+}
