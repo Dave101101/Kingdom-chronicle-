@@ -1,0 +1,54 @@
+name: Update news
+
+on:
+  schedule:
+    # Every two hours, at 17 minutes past (avoids the top-of-hour rush on GitHub's scheduler).
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Discover and classify news
+        run: npm run fetch
+
+      - name: Test and build (safety check before publishing)
+        run: |
+          npm test
+          npm run build
+
+      - name: Commit updated news
+        run: |
+          git config user.name "Kingdom Chronicle Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          TOTAL=$(node -e "console.log(require('./data/meta.json').stats.total)")
+          ADDED=$(node -e "console.log(require('./data/meta.json').stats.added)")
+          git commit -m "News update: ${ADDED} new stories (${TOTAL} in archive)"
+          for i in 1 2 3; do
+            git pull --rebase --strategy-option=theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
