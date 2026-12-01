@@ -68,6 +68,22 @@
   var today = document.querySelector('[data-today]');
   if (today) today.textContent = new Date().toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
+  // Scroll reveal for page sections
+  if ('IntersectionObserver' in window && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var targets = document.querySelectorAll('main .band, main .grid > *, main .river > li, main .topic-grid > li, main .study-block, main .day');
+    if (targets.length) {
+      root.classList.add('js-reveal');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      Array.prototype.forEach.call(targets, function (t, i) {
+        t.classList.add('reveal');
+        if (t.getBoundingClientRect().top < window.innerHeight) t.classList.add('in');
+        else { t.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(t); }
+      });
+    }
+  }
+
   // Ticker: speed proportional to length, pausable
   var ticker = document.querySelector('.ticker');
   if (ticker) {
