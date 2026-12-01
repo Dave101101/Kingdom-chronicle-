@@ -1,0 +1,539 @@
+{
+  "topics": [
+    {
+      "slug": "signs-of-the-end-times",
+      "title": "Zeichen der Endzeit",
+      "summary": "Was Jesus und die Apostel über die Zeit vor dem Ende dieses Zeitalters sagten – und warum Christen diese Zeichen so unterschiedlich deuten.",
+      "explanation": [
+        "Als die Jünger Jesus fragten: „Was wird das Zeichen sein für dein Kommen und für das Ende der Welt?“ (Matthäus 24,3), sprach er von Kriegen und Kriegsgeschrei, Hungersnöten, Erdbeben, falschen Messiassen, der Verfolgung der Gläubigen, dem Erkalten der Liebe und der Verkündigung des Evangeliums unter allen Völkern. Er fügte hinzu, dass „das Ende noch nicht da“ sei und dies „der Anfang der Wehen“ sei (Matthäus 24,6–8).",
+        "Die Apostel sprachen von den „letzten Tagen“ als einer Zeit, die mit der Auferstehung Christi und der Ausgießung des Geistes zu Pfingsten bereits begonnen hatte (Apostelgeschichte 2,16–17; Hebräer 1,2). Paulus warnte vor zunehmender Gottlosigkeit (2. Timotheus 3,1–5) und kündigte vor dem Tag des Herrn einen „Abfall“ und den „Menschen der Gesetzlosigkeit“ an (2. Thessalonicher 2,3).",
+        "Dieselben Texte betonen zugleich, dass der Zeitpunkt unbekannt ist: „Von jenem Tag aber und von der Stunde weiß niemand“ (Matthäus 24,36), und der Tag kommt „wie ein Dieb in der Nacht“ (1. Thessalonicher 5,2). Im Vordergrund stehen Wachsamkeit, Treue und Ausdauer – nicht Berechnung."
+      ],
+      "context": [
+        "Jesus sprach diese Worte in der Endzeitrede auf dem Ölberg, wenige Tage vor seiner Kreuzigung, nachdem er die Zerstörung des Tempels in Jerusalem angekündigt hatte (Matthäus 24,1–2). Die Römer zerstörten den Tempel im Jahr 70 n. Chr., etwa vierzig Jahre später.",
+        "Jüdische apokalyptische Schriften jener Zeit beschrieben das Ende des gegenwärtigen Zeitalters häufig als Zeit der Bedrängnis. Viele Christen glaubten im Lauf der Geschichte, die Zeichen deuteten auf ihre eigene Generation; die Texte selbst warnen davor, Termine festzulegen."
+      ],
+      "passages": [
+        { "ref": "MAT.24.3-14", "note": "Die Endzeitrede: der Anfang der Wehen" },
+        { "ref": "MAT.24.36-44", "note": "Tag und Stunde kennt niemand" },
+        { "ref": "LUK.21.25-28", "note": "Zeichen an Sonne, Mond und Sternen" },
+        { "ref": "2TI.3.1-5", "note": "Schwere Zeiten in den letzten Tagen" },
+        { "ref": "2TH.2.1-4", "note": "Der Abfall und der Mensch der Gesetzlosigkeit" },
+        { "ref": "ACT.2.16-21", "note": "Petrus: Die letzten Tage haben begonnen" }
+      ],
+      "events": ["Die Ankündigung und Zerstörung des Zweiten Tempels (70 n. Chr.)", "Pfingsten als Beginn der „letzten Tage“", "Die Verfolgung der frühen Kirche"],
+      "interpretations": [
+        ["Katholisch und orthodox", "Die „letzten Tage“ umfassen die gesamte Zeit zwischen dem ersten und dem zweiten Kommen Christi. Die Zeichen kehren in der Geschichte immer wieder; die Kirche ruft zu Wachsamkeit und Umkehr auf, ohne Termine vorherzusagen (Katechismus der Katholischen Kirche 668–677)."],
+        ["Präteristische Lesart", "Viele Zeichen aus Matthäus 24,1–35 erfüllten sich in der Generation der Apostel bis zum Fall Jerusalems im Jahr 70, während die Verse ab 36 die endgültige Wiederkunft Christi betreffen."],
+        ["Futuristisch und dispensationalistisch", "Die Zeichen werden sich in einer letzten Zeit vor der Wiederkunft Christi verdichten; viele Futuristen sehen in der Wiederentstehung des Staates Israel ein bedeutsames Ereignis, wobei sie in Einzelheiten und Zeitplan voneinander abweichen."],
+        ["Kirchengeschichtlich (historizistisch)", "Die Zeichen entfalten sich fortschreitend im Verlauf der Kirchengeschichte und betreffen jede Generation."]
+      ],
+      "related": ["second-coming", "great-tribulation", "antichrist"]
+    },
+    {
+      "slug": "second-coming",
+      "title": "Die Wiederkunft Jesu Christi",
+      "summary": "Die gemeinsame christliche Hoffnung, dass Jesus in Herrlichkeit wiederkommt, um die Toten aufzuerwecken, die Welt zu richten und Gottes Reich in Fülle aufzurichten.",
+      "explanation": [
+        "Die Wiederkunft Christi wird von allen historischen christlichen Bekenntnissen bezeugt. Das Nicänische Glaubensbekenntnis bekennt: „Er wird wiederkommen in Herrlichkeit, zu richten die Lebenden und die Toten; seiner Herrschaft wird kein Ende sein.“ Bei der Himmelfahrt sagten die Engel zu den Jüngern: „Dieser Jesus … wird so wiederkommen, wie ihr ihn habt gen Himmel fahren sehen“ (Apostelgeschichte 1,11).",
+        "Das Neue Testament beschreibt die Wiederkunft als persönlich, sichtbar und herrlich: der Menschensohn, „kommend auf den Wolken des Himmels mit großer Kraft und Herrlichkeit“ (Matthäus 24,30), begleitet von der Auferstehung der Toten (1. Thessalonicher 4,16), der Verwandlung der Gläubigen (1. Korinther 15,51–52), dem Gericht (Matthäus 25,31–46) und der Erneuerung der Schöpfung (Römer 8,19–21).",
+        "Die griechischen Begriffe dafür sind parousia (Gegenwart, Ankunft), epiphaneia (Erscheinung) und apokalypsis (Offenbarung). Das urchristliche Gebet „Maranatha“ – „Komm, Herr!“ (1. Korinther 16,22; Offenbarung 22,20) – bringt die Sehnsucht der ersten Christen zum Ausdruck."
+      ],
+      "context": [
+        "Die Bildsprache stammt aus Daniel 7,13–14, wo „einer wie ein Menschensohn“ mit den Wolken des Himmels kommt und ewige Herrschaft empfängt. Jesus bezog diese Vision bei seinem Prozess auf sich selbst (Markus 14,62).",
+        "Die ersten Christen erwarteten die Wiederkunft sehnlich; als sie ausblieb, erklärte 2. Petrus 3,8–9, dass „ein Tag vor dem Herrn wie tausend Jahre“ ist und Gottes Geduld Zeit zur Umkehr gibt."
+      ],
+      "passages": [
+        { "ref": "ACT.1.9-11", "note": "„Er wird so wiederkommen“" },
+        { "ref": "MAT.24.29-31", "note": "Der Menschensohn kommt auf den Wolken" },
+        { "ref": "1TH.4.13-18", "note": "Die Toten in Christus werden auferstehen" },
+        { "ref": "DAN.7.13-14", "note": "Einer wie ein Menschensohn" },
+        { "ref": "REV.19.11-16", "note": "Der Reiter auf dem weißen Pferd" },
+        { "ref": "2PE.3.8-13", "note": "Warum der Herr noch nicht gekommen ist" }
+      ],
+      "events": ["Die Himmelfahrt Jesu", "Der Prozess Jesu vor dem Hohen Rat", "Die Verheißung der Auferstehung"],
+      "interpretations": [
+        ["Gemeinsames christliches Bekenntnis", "Alle historischen Traditionen – katholisch, orthodox, evangelisch – bekennen eine künftige, persönliche und sichtbare Wiederkunft Christi in Herrlichkeit, gefolgt von Auferstehung und Gericht."],
+        ["Amillennialistisch und postmillennialistisch", "Die Wiederkunft ist ein einziges Ereignis am Ende der Geschichte, das allgemeine Auferstehung, Jüngstes Gericht und neue Schöpfung zugleich bringt."],
+        ["Prämillennialistisch", "Christus kommt vor einer tausendjährigen Herrschaft auf Erden wieder (Offenbarung 20). Dispensationalistische Prämillennialisten unterscheiden meist eine vorausgehende Entrückung von der sichtbaren Wiederkunft; historische Prämillennialisten sehen eine einzige Wiederkunft."],
+        ["Vollpräterismus (Minderheitsposition)", "Einige meinen, die Wiederkunft habe im Jahr 70 stattgefunden. Alle großen Kirchen lehnen diese Sicht ab, weil sie eine künftige leibliche Auferstehung und Wiederkunft leugnet."]
+      ],
+      "related": ["rapture", "millennium", "final-judgment"]
+    },
+    {
+      "slug": "rapture",
+      "title": "Die Entrückung",
+      "summary": "Die Lehre des Paulus, dass lebende Gläubige dem Herrn „entgegengerückt“ werden – und die sehr unterschiedlichen Vorstellungen über den Zeitpunkt.",
+      "explanation": [
+        "Das englische Wort „rapture“ geht auf das lateinische rapiemur zurück, mit dem die Vulgata 1. Thessalonicher 4,17 übersetzt: Die lebenden Gläubigen „werden zugleich mit ihnen entrückt werden auf den Wolken in die Luft, dem Herrn entgegen“. Paulus schrieb, um trauernde Christen zu trösten, und versicherte ihnen, dass die Toten in Christus zuerst auferstehen werden.",
+        "Denselben Augenblick beschreibt Paulus in 1. Korinther 15,51–52: „Wir werden nicht alle entschlafen, wir werden aber alle verwandelt werden; und das plötzlich, in einem Augenblick, zur Zeit der letzten Posaune.“ Jesus sprach davon, dass einer angenommen und der andere zurückgelassen wird (Matthäus 24,40–41).",
+        "Christen sind sich einig, dass die Gläubigen bei seinem Kommen zu Christus versammelt werden. Uneins sind sie darüber, ob dies ein eigenes Ereignis vor einer Zeit der Trübsal ist oder Teil der einen, sichtbaren Wiederkunft Christi."
+      ],
+      "context": [
+        "Das griechische Wort für „entgegen“ (apantēsis) bezeichnete Bürger, die einem ankommenden Würdenträger vor die Stadt entgegengingen, um ihn hineinzugeleiten. Viele Forscher lesen die Stelle daher so, dass die Gläubigen Christus entgegengehen, wenn er auf die Erde kommt.",
+        "Die Vorstellung einer eigenen, verborgenen Entrückung vor der Trübsal wurde in den 1830er-Jahren von John Nelson Darby systematisiert und durch die Scofield-Bibel (1909) sowie später durch populäre Bücher und Filme verbreitet. Frühere christliche Autoren sprachen in der Regel von einer einzigen Wiederkunft Christi."
+      ],
+      "passages": [
+        { "ref": "1TH.4.13-18", "note": "Dem Herrn entgegen in die Luft" },
+        { "ref": "1CO.15.50-54", "note": "Verwandelt in einem Augenblick" },
+        { "ref": "MAT.24.36-42", "note": "Einer wird angenommen, der andere zurückgelassen" },
+        { "ref": "JOH.14.1-3", "note": "„Ich will wiederkommen und euch zu mir nehmen“" },
+        { "ref": "REV.3.10", "note": "Bewahrt vor der Stunde der Versuchung" },
+        { "ref": "2TH.2.1-3", "note": "Unsere Vereinigung mit ihm" }
+      ],
+      "events": ["Die Himmelfahrt (Apostelgeschichte 1)", "Die Auferstehung Jesu als „Erstling“", "Henoch und Elia werden entrückt (1. Mose 5,24; 2. Könige 2,11)"],
+      "interpretations": [
+        ["Vor der Trübsal (Prätribulationismus)", "Die Gläubigen werden vor einer siebenjährigen Trübsal weggenommen; danach kommt Christus sichtbar mit ihnen zurück. Verbreitet in dispensationalistischen evangelikalen und vielen Pfingstgemeinden."],
+        ["Mitte der Trübsal und „vor dem Zorn“", "Die Gemeinde wird im Verlauf der Trübsal versammelt, bevor Gottes letzter Zorn ausgegossen wird."],
+        ["Nach der Trübsal (Posttribulationismus)", "Die Gemeinde geht durch die Trübsal und wird bei der einen, sichtbaren Wiederkunft Christi versammelt. Vertreten von vielen evangelikalen und historisch-prämillennialistischen Theologen."],
+        ["Katholische, orthodoxe und die meisten reformierten, lutherischen und anglikanischen Theologien", "Die „Entrückung“ beschreibt die Begegnung der Gläubigen mit Christus bei seiner einen Wiederkunft; ein gesondertes Entrückungsereignis gibt es nicht."]
+      ],
+      "related": ["second-coming", "great-tribulation", "signs-of-the-end-times"]
+    },
+    {
+      "slug": "great-tribulation",
+      "title": "Die große Trübsal",
+      "summary": "Eine von Jesus und den Propheten angekündigte Zeit beispielloser Bedrängnis – verstanden als vergangen, zukünftig oder als Erfahrung der Kirche in jeder Zeit.",
+      "explanation": [
+        "Jesus warnte vor „einer großen Bedrängnis, wie sie nicht gewesen ist vom Anfang der Welt bis jetzt“ (Matthäus 24,21), verbunden mit dem „Gräuel der Verwüstung“, von dem Daniel spricht (Matthäus 24,15). Daniel 12,1 spricht von „einer Zeit so großer Trübsal, wie sie nicht gewesen ist, seitdem es Völker gibt“.",
+        "Die Offenbarung beschreibt eine Schar, „die gekommen ist aus der großen Trübsal“ und ihre Kleider im Blut des Lammes gewaschen hat (Offenbarung 7,14). Sie nennt auch Zeiträume von 42 Monaten, 1260 Tagen und „einer Zeit und zwei Zeiten und einer halben Zeit“ (Offenbarung 11,2–3; 12,6.14; 13,5) – ein Echo auf Daniel 7,25 und 12,7.",
+        "Die Texte stellen die Trübsal als wirkliches Leiden des Volkes Gottes dar, aber als zeitlich begrenzt und unter Gottes Herrschaft: „Wenn diese Tage nicht verkürzt würden, so würde kein Mensch selig werden; aber um der Auserwählten willen werden diese Tage verkürzt“ (Matthäus 24,22)."
+      ],
+      "context": [
+        "Daniels „Gräuel der Verwüstung“ wurde weithin mit der Entweihung des Jerusalemer Tempels durch den Seleukidenkönig Antiochos IV. Epiphanes im Jahr 167 v. Chr. verbunden (1. Makkabäer 1,54). Jesus sprach von einer weiteren Erfüllung, und die Parallele bei Lukas spricht von Jerusalem, das von Heeren umzingelt ist (Lukas 21,20).",
+        "Die dispensationalistische Lehre verbindet die Trübsal mit Daniels „siebzigster Woche“ (Daniel 9,24–27) und versteht sie als künftigen Zeitraum von sieben Jahren. Andere Ausleger sehen die siebzig Wochen im ersten Jahrhundert erfüllt."
+      ],
+      "passages": [
+        { "ref": "MAT.24.15-22", "note": "Große Bedrängnis, um der Auserwählten willen verkürzt" },
+        { "ref": "DAN.12.1", "note": "Eine Zeit der Trübsal" },
+        { "ref": "DAN.9.24-27", "note": "Die siebzig Wochen" },
+        { "ref": "LUK.21.20-24", "note": "Jerusalem von Heeren umzingelt" },
+        { "ref": "REV.7.9-14", "note": "Die aus der großen Trübsal kommen" },
+        { "ref": "JOH.16.33", "note": "„In der Welt habt ihr Angst“" }
+      ],
+      "events": ["Die Entweihung des Tempels durch Antiochos IV. (167 v. Chr.)", "Die römische Belagerung und Zerstörung Jerusalems (70 n. Chr.)", "Die Christenverfolgung unter römischen Kaisern"],
+      "interpretations": [
+        ["Futuristisch und dispensationalistisch", "Eine künftige siebenjährige Gerichtszeit, in der der Antichrist zur Macht aufsteigt; oft verbunden mit einer Entrückung vor der Trübsal."],
+        ["Präteristisch", "Die große Trübsal aus Matthäus 24 erfüllte sich im Jüdischen Krieg und in der Zerstörung Jerusalems im Jahr 70."],
+        ["Amillennialistisch und idealistisch", "Trübsal kennzeichnet die gesamte Zeit der Kirche (Johannes 16,33; Apostelgeschichte 14,22) und kann sich vor der Wiederkunft Christi verschärfen."],
+        ["Katholisch und orthodox", "Vor der Ankunft Christi muss die Kirche durch eine letzte Prüfung gehen, die den Glauben vieler erschüttern wird (Katechismus 675); ein Zeitplan wird nicht festgelegt."]
+      ],
+      "related": ["antichrist", "daniel", "rapture"]
+    },
+    {
+      "slug": "antichrist",
+      "title": "Der Antichrist",
+      "summary": "Die Gegenfigur zu Christus in der Schrift: ein bereits wirkender Geist, ein kommender „Mensch der Gesetzlosigkeit“ und das Tier der Offenbarung.",
+      "explanation": [
+        "Das Wort „Antichrist“ kommt nur in den Johannesbriefen vor. Johannes schreibt, dass „viele Antichristen gekommen sind“, und bezeichnet als Antichrist jeden, der leugnet, dass Jesus der Christus ist oder dass er im Fleisch gekommen ist (1. Johannes 2,18–22; 4,3; 2. Johannes 7). Für Johannes war der „Geist des Antichrists“ schon zu seiner Zeit wirksam.",
+        "Paulus beschreibt einen kommenden „Menschen der Gesetzlosigkeit“, der „sich erhebt über alles, was Gott oder Gottesdienst heißt“, und sich in den Tempel Gottes setzt, bevor der Herr ihn bei seinem Kommen vernichtet (2. Thessalonicher 2,3–8). Offenbarung 13 zeigt ein Tier aus dem Meer, das vom Drachen Macht empfängt und gegen die Heiligen Krieg führt.",
+        "Christen haben diese Stellen traditionell mit Daniels „kleinem Horn“ (Daniel 7,8.24–25) verbunden, um von einem letzten Widersacher Gottes zu sprechen; die Texte selbst stellen dabei Unterscheidungsvermögen und Treue in den Mittelpunkt."
+      ],
+      "context": [
+        "Leser im ersten Jahrhundert kannten Herrscher, die Anbetung forderten – etwa Kaiser Caligula, der im Jahr 40 n. Chr. befahl, sein Standbild im Jerusalemer Tempel aufzustellen, oder Nero, der die Christen in Rom verfolgte.",
+        "Im Lauf der Geschichte haben Christen verschiedenste Personen als Antichrist bezeichnet – Kaiser, Päpste, Reformatoren, Diktatoren. Die großen Traditionen warnen heute ausdrücklich vor solchen Gleichsetzungen, von denen sich viele als falsch erwiesen haben."
+      ],
+      "passages": [
+        { "ref": "1JO.2.18-22", "note": "Viele Antichristen sind gekommen" },
+        { "ref": "1JO.4.1-3", "note": "Der Geist des Antichrists" },
+        { "ref": "2TH.2.3-12", "note": "Der Mensch der Gesetzlosigkeit" },
+        { "ref": "DAN.7.7-8", "note": "Das kleine Horn" },
+        { "ref": "REV.13.1-8", "note": "Das Tier aus dem Meer" },
+        { "ref": "MAT.24.23-26", "note": "Falsche Christusse und falsche Propheten" }
+      ],
+      "events": ["Antiochos IV. Epiphanes und der Makkabäeraufstand", "Kaiserkult und Verfolgung unter Nero und Domitian", "Falsche Messiasse vor dem Fall Jerusalems"],
+      "interpretations": [
+        ["Futuristisch", "Eine einzelne Person wird in der Endzeit als Weltherrscher auftreten, der sich Gott widersetzt; oft verbunden mit einem wiedererstandenen Reich und einer siebenjährigen Trübsal."],
+        ["Präteristisch", "Das Tier und der Mensch der Gesetzlosigkeit bezogen sich vor allem auf Gestalten des ersten Jahrhunderts, häufig Nero, dessen Name in hebräischen Buchstaben die Zahl 666 ergeben kann."],
+        ["Kirchengeschichtlich (Reformationszeit)", "Viele Reformatoren, darunter Luther und Calvin, sahen im Papsttum den Antichrist – eine Sicht, die spätere evangelische Forschung weitgehend aufgegeben hat und die Katholiken zurückweisen."],
+        ["Katholisch, orthodox und idealistisch", "Der Antichrist steht für einen wiederkehrenden Geist der Täuschung und Selbstüberhebung gegen Gott, der in einer letzten Gestalt oder einem System gipfeln kann; der Katechismus spricht von einem „religiösen Lügenwahn, der den Menschen um den Preis ihres Abfalls von der Wahrheit eine Scheinlösung ihrer Probleme bringt“ (675)."]
+      ],
+      "related": ["mark-of-the-beast", "great-tribulation", "daniel"]
+    },
+    {
+      "slug": "mark-of-the-beast",
+      "title": "Das Malzeichen des Tieres",
+      "summary": "Das Zeichen aus Offenbarung 13, ohne das niemand kaufen oder verkaufen konnte – und warum die meisten Ausleger darin eine Frage der Loyalität statt der Technik sehen.",
+      "explanation": [
+        "Offenbarung 13,16–18 beschreibt ein zweites Tier, das „alle, die Kleinen und Großen, die Reichen und Armen, die Freien und Sklaven“ dazu bringt, ein Zeichen an ihre rechte Hand oder an ihre Stirn zu machen, „dass niemand kaufen oder verkaufen kann, wenn er nicht das Zeichen hat, nämlich den Namen des Tieres oder die Zahl seines Namens“. Die Zahl ist 666 (einige frühe Handschriften lesen 616).",
+        "Das Zeichen steht im bewussten Gegensatz zum Siegel Gottes auf der Stirn seiner Knechte (Offenbarung 7,3; 14,1). Die Offenbarung warnt, dass wer das Tier anbetet und sein Zeichen annimmt, unter Gottes Gericht fällt (Offenbarung 14,9–11), während die, die es verweigerten, mit Christus herrschen (Offenbarung 20,4).",
+        "Das Bild greift 5. Mose 6,8 auf, wo die Gebote Gottes an Hand und Stirn gebunden werden sollten – Sinnbilder dafür, was Handeln und Denken eines Menschen bestimmt. Das Zeichen steht also für die letzte Loyalität: gegenüber Gott oder gegenüber dem Tier."
+      ],
+      "context": [
+        "In der römischen Welt konnten Sklaven und Soldaten gebrandmarkt werden, Münzen trugen Bild und Titel des Kaisers, und Handwerkszünfte ehrten Schutzgötter und den Kaiser. Christen, die den Kaiserkult verweigerten, drohten wirtschaftlicher Ausschluss und Verfolgung.",
+        "Im Hebräischen und Griechischen dienten Buchstaben zugleich als Zahlen (Gematrie). „Kaiser Nero“ in hebräischen Buchstaben ergibt 666, eine andere Schreibweise 616 – passend zur Lesart der Handschriften. Viele Forscher halten das für bedeutsam; andere lesen 666 symbolisch als das, was hinter der vollkommenen Zahl Sieben zurückbleibt."
+      ],
+      "passages": [
+        { "ref": "REV.13.11-18", "note": "Das Zeichen und die Zahl 666" },
+        { "ref": "REV.7.2-4", "note": "Das Siegel Gottes an seinen Knechten" },
+        { "ref": "REV.14.1", "note": "Der Name des Lammes auf ihren Stirnen" },
+        { "ref": "REV.14.9-12", "note": "Eine Warnung an alle, die das Zeichen annehmen" },
+        { "ref": "REV.20.4", "note": "Die das Zeichen nicht angenommen hatten" },
+        { "ref": "DEU.6.6-8", "note": "Gottes Worte an Hand und Stirn" }
+      ],
+      "events": ["Der Kaiserkult in der römischen Provinz Asia", "Daniels Freunde verweigern die Anbetung des goldenen Bildes (Daniel 3)"],
+      "interpretations": [
+        ["Futuristisch", "Ein buchstäbliches Zeichen oder Identifikationssystem wird in einer letzten Weltwirtschaft unter dem Antichrist eingeführt. Viele populäre Autoren haben über Technologien spekuliert; seriöse futuristische Ausleger warnen davor, eine heutige Technik mit dem Zeichen gleichzusetzen."],
+        ["Präteristisch", "Das Zeichen bezeichnete die Teilnahme am römischen Kaiserkult und den wirtschaftlichen Druck auf die Christen des ersten Jahrhunderts; 666 verweist auf Nero."],
+        ["Idealistisch, katholisch, orthodox und viele evangelische Forscher", "Das Zeichen symbolisiert, die letzte Treue – im Denken (Stirn) und Handeln (Hand) – einer Macht zu schenken, die sich gegen Gott stellt. Es ruft in jeder Zeit zu treuer Anbetung auf."]
+      ],
+      "related": ["antichrist", "book-of-revelation", "great-tribulation"]
+    },
+    {
+      "slug": "four-horsemen",
+      "title": "Die vier apokalyptischen Reiter",
+      "summary": "Die Reiter, die beim Öffnen der ersten vier Siegel in Offenbarung 6 ausziehen – Eroberung, Krieg, Hunger und Tod.",
+      "explanation": [
+        "Als das Lamm die ersten vier von sieben Siegeln öffnet, rufen vier Lebewesen vier Reiter herbei (Offenbarung 6,1–8): ein weißes Pferd, dessen Reiter einen Bogen hat und auszieht „sieghaft und um zu siegen“; ein feuerrotes Pferd, dessen Reiter den Frieden von der Erde nimmt; ein schwarzes Pferd, dessen Reiter eine Waage hält, während eine Stimme Hungerpreise für Weizen und Gerste ausruft; und ein fahles Pferd, dessen Reiter „der Tod“ heißt, und das Totenreich folgt ihm.",
+        "Ihnen wird Macht gegeben über den vierten Teil der Erde, „zu töten mit Schwert und Hunger und Pest und durch die wilden Tiere auf Erden“ (6,8) – eine Aufzählung, die an die Gerichte aus Hesekiel 14,21 erinnert. Die Reiter handeln erst, wenn das Lamm die Siegel öffnet: Die Offenbarung stellt selbst diese Katastrophen als begrenzt und Gottes Herrschaft unterworfen dar."
+      ],
+      "context": [
+        "Das Bild der farbigen Pferde stammt aus Sacharja 1,8–11 und 6,1–8, wo Pferde im Auftrag Gottes die Erde durchstreifen. Jesus nannte ähnliche Nöte – Kriege, Hungersnöte und Seuchen – „den Anfang der Wehen“ (Matthäus 24,6–8; Lukas 21,10–11).",
+        "Leser im ersten Jahrhundert kannten erobernde Heere, darunter die berittenen Bogenschützen der Parther an Roms Ostgrenze, den Bürgerkrieg nach Neros Tod und Getreideknappheit, die die Preise in die Höhe trieb."
+      ],
+      "passages": [
+        { "ref": "REV.6.1-8", "note": "Die vier Reiter" },
+        { "ref": "ZEC.6.1-8", "note": "Die vier Wagen und die farbigen Pferde" },
+        { "ref": "ZEC.1.8-11", "note": "Pferde, die die Erde durchziehen" },
+        { "ref": "EZE.14.21", "note": "Schwert, Hunger, wilde Tiere und Pest" },
+        { "ref": "MAT.24.6-8", "note": "Der Anfang der Wehen" }
+      ],
+      "events": ["Sacharjas Nachtgesichte nach der Rückkehr aus dem Exil", "Der Jüdische Krieg und die Hungersnot im belagerten Jerusalem"],
+      "interpretations": [
+        ["Futuristisch", "Die Reiter beschreiben Gerichte zu Beginn einer künftigen Trübsal; der weiße Reiter wird oft als Antichrist gesehen, der Christus nachahmt."],
+        ["Präteristisch", "Die Reiter schildern Eroberung, Krieg, Hunger und Tod, die im ersten Jahrhundert über die römische Welt und Judäa kamen."],
+        ["Kirchengeschichtlich (historizistisch)", "Die Siegel stehen für aufeinanderfolgende Epochen der römischen oder der Kirchengeschichte."],
+        ["Idealistisch sowie viele katholische und orthodoxe Ausleger", "Die Reiter zeigen die immer wiederkehrenden Katastrophen der Menschheitsgeschichte. Manche alten Autoren wie Irenäus sahen im weißen Reiter Christus oder das siegreich voranschreitende Evangelium."]
+      ],
+      "related": ["seven-seals", "book-of-revelation", "signs-of-the-end-times"]
+    },
+    {
+      "slug": "seven-seals",
+      "title": "Die sieben Siegel",
+      "summary": "Die Buchrolle, die nur das Lamm öffnen darf, und die Visionen, die beim Brechen jedes Siegels freigesetzt werden.",
+      "explanation": [
+        "In Offenbarung 5 sieht Johannes in der rechten Hand Gottes ein Buch, innen und außen beschrieben und mit sieben Siegeln versiegelt. Niemand im Himmel oder auf Erden ist würdig, es zu öffnen – bis das geschlachtete Lamm, der Löwe aus dem Stamm Juda, es nimmt. Die himmlische Anbetung, die folgt, feiert seinen Tod, durch den er Menschen „aus allen Stämmen und Sprachen und Völkern und Nationen“ erkauft hat (5,9).",
+        "Die ersten vier Siegel setzen die vier Reiter frei (6,1–8). Das fünfte zeigt die Seelen der Märtyrer unter dem Altar, die rufen: „Wie lange?“ (6,9–11). Das sechste bringt kosmische Erschütterungen, und die Menschen verbergen sich vor „dem Zorn des Lammes“ (6,12–17). Zwischen dem sechsten und siebten Siegel liegt ein Zwischenspiel: die Versiegelung von 144 000 Knechten und eine große Schar aus allen Nationen (Kapitel 7). Das siebte Siegel bringt eine Stille im Himmel von etwa einer halben Stunde, dann die sieben Posaunen (8,1–6)."
+      ],
+      "context": [
+        "Rechtsdokumente wie Testamente wurden in der römischen Welt von Zeugen mit sieben Siegeln versiegelt und konnten nur von einer berechtigten Person geöffnet werden. Die Rolle erinnert an Hesekiel 2,9–10, eine Schriftrolle, auf beiden Seiten mit Klage und Weh beschrieben, und an Daniel 12,4, wo die Worte bis zur Zeit des Endes versiegelt werden.",
+        "Die Siebenerreihen der Offenbarung – Siegel, Posaunen und Schalen – gliedern einen großen Teil des Buches. Ihr Verhältnis ist umstritten: Sie können aufeinander folgen oder denselben Zeitraum aus verschiedenen Blickwinkeln mit zunehmender Intensität beschreiben."
+      ],
+      "passages": [
+        { "ref": "REV.5.1-10", "note": "Das Lamm ist würdig, das Buch zu öffnen" },
+        { "ref": "REV.6.9-17", "note": "Das fünfte und sechste Siegel" },
+        { "ref": "REV.7.1-4", "note": "Die Versiegelung der Knechte Gottes" },
+        { "ref": "REV.7.9-10", "note": "Eine große Schar aus allen Nationen" },
+        { "ref": "REV.8.1-5", "note": "Das siebte Siegel: Stille im Himmel" },
+        { "ref": "EZE.2.9-10", "note": "Eine auf beiden Seiten beschriebene Rolle" }
+      ],
+      "events": ["Hesekiels Berufungsvision", "Daniels versiegelte Vision (Daniel 12)"],
+      "interpretations": [
+        ["Futuristisch", "Die Siegel sind die erste Welle von Gerichten in der künftigen Trübsal, gefolgt von den Posaunen und Schalen."],
+        ["Rekapitulation (häufig in amillennialistischen und idealistischen Lesarten)", "Siegel, Posaunen und Schalen beschreiben denselben Zeitraum – von der Himmelfahrt Christi bis zu seiner Wiederkunft – und enden jeweils mit dem Endgericht."],
+        ["Kirchengeschichtlich (historizistisch)", "Die Siegel entsprechen geschichtlichen Abschnitten, oft dem Niedergang des Römischen Reiches."],
+        ["Gemeinsamer Schwerpunkt aller Traditionen", "Die zentrale Botschaft von Kapitel 5 ist, dass die Geschichte in den Händen des gekreuzigten und auferstandenen Christus liegt und ihm die Anbetung gebührt."]
+      ],
+      "related": ["four-horsemen", "seven-trumpets", "book-of-revelation"]
+    },
+    {
+      "slug": "seven-trumpets",
+      "title": "Die sieben Posaunen",
+      "summary": "Sieben Engel blasen in Offenbarung 8–11 Warnposaunen, die an die Plagen Ägyptens erinnern und die Welt zur Umkehr rufen.",
+      "explanation": [
+        "Nach dem siebten Siegel empfangen sieben Engel sieben Posaunen (Offenbarung 8,2). Die ersten vier bringen Teilgerichte – ein Drittel des Landes, des Meeres, des Süßwassers und der Himmelslichter wird getroffen (8,7–12). Die fünfte lässt heuschreckenartige Wesen aus dem Abgrund heraus (9,1–11), die sechste ein gewaltiges Heer vom Euphrat (9,13–19).",
+        "Die Gerichte sind bewusst begrenzt – „ein Drittel“ – und dienen als Warnung. Doch die Offenbarung stellt fest: „Die übrigen Menschen … bekehrten sich nicht“ (9,20–21). Zwischen der sechsten und siebten Posaune stehen das kleine Buch und die zwei Zeugen (Kapitel 10–11). Die siebte Posaune verkündet: „Es sind die Reiche der Welt unseres Herrn und seines Christus geworden, und er wird regieren von Ewigkeit zu Ewigkeit“ (11,15)."
+      ],
+      "context": [
+        "Posaunen riefen in Israel zum Gottesdienst, kündigten Feste an, gaben Alarm und begleiteten die Schlacht – am bekanntesten in Jericho (Josua 6). Die Propheten gebrauchten die Posaune als Signal für den Tag des Herrn (Joel 2,1; Zefanja 1,16).",
+        "Mehrere Posaunengerichte erinnern an die Plagen Ägyptens: Hagel und Feuer, Wasser, das zu Blut wird, Finsternis und Heuschrecken (2. Mose 7–10). Die Parallele zeigt Gott, der erneut handelt, um sein Volk zu befreien und unterdrückende Mächte zu konfrontieren."
+      ],
+      "passages": [
+        { "ref": "REV.8.6-13", "note": "Die ersten vier Posaunen" },
+        { "ref": "REV.9.1-6", "note": "Die fünfte Posaune" },
+        { "ref": "REV.9.20-21", "note": "Sie bekehrten sich nicht" },
+        { "ref": "REV.11.15-19", "note": "Die siebte Posaune: das Reich unseres Herrn" },
+        { "ref": "JOE.2.1-11", "note": "Blast die Posaune zu Zion" },
+        { "ref": "EXO.10.12-15", "note": "Die Heuschreckenplage in Ägypten" }
+      ],
+      "events": ["Die Plagen Ägyptens und der Auszug", "Der Fall Jerichos", "Die Heuschreckenplage bei Joel"],
+      "interpretations": [
+        ["Futuristisch", "Buchstäbliche oder teilweise buchstäbliche Gerichte in der Mitte einer künftigen Trübsal, nach den Siegeln."],
+        ["Kirchengeschichtlich (historizistisch)", "Die Posaunen wurden oft mit den Einfällen der Barbaren ins Römische Reich und dem Aufkommen des Islam (fünfte und sechste Posaune) verbunden."],
+        ["Präteristisch", "Die Posaunen schildern Gerichte über Jerusalem und die römische Welt im ersten Jahrhundert."],
+        ["Idealistisch, katholisch und orthodox", "Die Posaunen sind wiederholte Warnungen im Lauf der Geschichte, die die Menschheit zur Umkehr rufen und in Gottes endgültigem Sieg münden."]
+      ],
+      "related": ["seven-seals", "seven-bowls", "book-of-revelation"]
+    },
+    {
+      "slug": "seven-bowls",
+      "title": "Die sieben Schalen des Zorns Gottes",
+      "summary": "Die letzte Reihe von Gerichten in Offenbarung 15–16, die mit dem Ruf endet: „Es ist geschehen.“",
+      "explanation": [
+        "Offenbarung 15 kündigt „sieben Plagen, die letzten; denn mit ihnen ist vollendet der Zorn Gottes“ an (15,1). Bevor sie ausgegossen werden, singen die siegreichen Heiligen „das Lied des Mose, des Knechtes Gottes, und das Lied des Lammes“: „Gerecht und wahrhaftig sind deine Wege, du König der Völker“ (15,3).",
+        "Anders als die begrenzten Posaunengerichte treffen die Schalen das Ganze: Geschwüre an denen, die das Zeichen des Tieres tragen, Meer und Flüsse, die zu Blut werden, sengende Hitze, Finsternis über dem Reich des Tieres, das Austrocknen des Euphrat zur Vorbereitung der Versammlung bei Harmagedon und ein großes Erdbeben, als die siebte Schale ausgegossen wird und eine laute Stimme ruft: „Es ist geschehen!“ (16,17).",
+        "Selbst hier vermerkt der Text, dass die Menschen „nicht Buße taten“ (16,9.11). Ein Engel und der Altar bekräftigen, dass Gottes Gerichte „wahrhaftig und gerecht“ sind (16,5–7)."
+      ],
+      "context": [
+        "Die Schalen (phialai) sind die flachen Gefäße des Tempelgottesdienstes; früher in der Offenbarung enthalten goldene Schalen „die Gebete der Heiligen“ (5,8). Das Bild verbindet die Gebete der Verfolgten mit Gottes antwortender Gerechtigkeit.",
+        "Wie die Posaunen erinnern die Schalen an die Plagen des Auszugs – Geschwüre, Blut, Finsternis – und stellen die Gerichte als Befreiung des Volkes Gottes aus einem neuen Ägypten und von einem neuen Pharao dar."
+      ],
+      "passages": [
+        { "ref": "REV.15.1-4", "note": "Das Lied des Mose und des Lammes" },
+        { "ref": "REV.16.1-7", "note": "Die ersten drei Schalen" },
+        { "ref": "REV.16.12-16", "note": "Die sechste Schale und Harmagedon" },
+        { "ref": "REV.16.17-21", "note": "Die siebte Schale: „Es ist geschehen“" },
+        { "ref": "EXO.9.8-11", "note": "Die Plage der Geschwüre" },
+        { "ref": "EXO.15.1-2", "note": "Das erste Lied des Mose" }
+      ],
+      "events": ["Der Auszug aus Ägypten und der Durchzug durch das Rote Meer", "Der Fall Babylons in der Geschichte (539 v. Chr.)"],
+      "interpretations": [
+        ["Futuristisch", "Die Schalen sind die letzten, verschärften Gerichte am Ende der Trübsal, unmittelbar vor der Wiederkunft Christi."],
+        ["Rekapitulation", "Die Schalen erzählen denselben Zeitraum wie Siegel und Posaunen mit größerer Intensität und enden mit dem Endgericht."],
+        ["Präteristisch", "Die Schalen schildern Gottes Gericht über Verfolger des ersten Jahrhunderts, mitunter konkret über Jerusalem oder Rom."],
+        ["Theologischer Schwerpunkt aller Traditionen", "Gottes Gericht erscheint nicht als willkürlicher Zorn, sondern als gerechte Antwort auf beharrliches Unrecht und als Rechtfertigung der Unterdrückten."]
+      ],
+      "related": ["seven-trumpets", "armageddon", "final-judgment"]
+    },
+    {
+      "slug": "armageddon",
+      "title": "Die Schlacht von Harmagedon",
+      "summary": "Die Versammlung der Könige der Erde bei „Har-Magedon“ und Christi entscheidender Sieg über die Mächte, die sich Gott widersetzen.",
+      "explanation": [
+        "Der Name Harmagedon kommt in der Bibel nur einmal vor: Böse Geister versammeln „die Könige der ganzen Welt … zum Kampf am großen Tag Gottes, des Allmächtigen … an einen Ort, der auf Hebräisch Harmagedon heißt“ (Offenbarung 16,14–16). Die Schlacht selbst wird in Offenbarung 19,11–21 geschildert: Christus, genannt Treu und Wahrhaftig und das Wort Gottes, reitet aus dem Himmel hervor, und das Tier und der falsche Prophet werden ergriffen.",
+        "Bemerkenswerterweise beschreibt die Offenbarung keinen langen Kampf. Der Sieg wird durch das Schwert errungen, das „aus seinem Mund“ hervorgeht (19,15.21) – sein Wort. Viele Ausleger sehen darin die Übereinstimmung mit der Aussage der Offenbarung, dass der entscheidende Sieg bereits durch den Tod des Lammes errungen ist (5,5–6; 12,11)."
+      ],
+      "context": [
+        "„Har-Magedon“ wird meist als „Berg von Megiddo“ verstanden. Megiddo, oberhalb der Jesreel-Ebene im Norden Israels, war Schauplatz vieler berühmter Schlachten, darunter des Sieges von Debora und Barak (Richter 5,19) und des Todes König Josias (2. Könige 23,29). Es war zum Sinnbild der entscheidenden Auseinandersetzung geworden.",
+        "Propheten des Alten Testaments sahen Völker, die sich gegen Gottes Volk versammeln und von Gott besiegt werden (Joel 3,2.12–16; Sacharja 14,1–4; Hesekiel 38–39)."
+      ],
+      "passages": [
+        { "ref": "REV.16.12-16", "note": "Die Könige werden nach Harmagedon versammelt" },
+        { "ref": "REV.19.11-21", "note": "Der Reiter, genannt Treu und Wahrhaftig" },
+        { "ref": "ZEC.14.1-4", "note": "Die Völker gegen Jerusalem versammelt" },
+        { "ref": "JOE.3.9-16", "note": "Das Tal der Entscheidung" },
+        { "ref": "JDG.5.19-21", "note": "Die Könige kämpften bei Megiddo" },
+        { "ref": "2KI.23.29", "note": "Josia fällt bei Megiddo" }
+      ],
+      "events": ["Der Sieg von Debora und Barak", "Der Tod König Josias bei Megiddo (609 v. Chr.)", "Hesekiels Vision von Gog und Magog"],
+      "interpretations": [
+        ["Futuristisch", "Eine buchstäbliche Endschlacht in oder bei der Jesreel-Ebene, wenn Heere der Völker sich gegen Israel versammeln und Christus wiederkommt, um sie zu besiegen."],
+        ["Idealistisch, katholisch und orthodox", "Harmagedon symbolisiert die letzte Konfrontation zwischen Gott und allen Mächten, die sich ihm widersetzen; der Ort ist symbolisch, und der Sieg gehört ganz Christus."],
+        ["Präteristisch", "Die Bilder beschreiben Gottes Gericht über verfolgende Mächte des ersten Jahrhunderts."],
+        ["Gemeinsame Mahnung", "In allen Traditionen warnen Fachleute davor, Harmagedon mit bestimmten modernen Konflikten zu verbinden oder daraus Kriege vorherzusagen."]
+      ],
+      "related": ["seven-bowls", "second-coming", "millennium"]
+    },
+    {
+      "slug": "millennium",
+      "title": "Das Tausendjährige Reich",
+      "summary": "Die „tausend Jahre“ aus Offenbarung 20 und die drei wichtigsten Weisen, wie Christen die Herrschaft Christi verstanden haben.",
+      "explanation": [
+        "Offenbarung 20,1–6 beschreibt einen Engel, der den Satan für tausend Jahre bindet, damit er die Völker nicht mehr verführt. Die Treuen – darunter die Märtyrer, die das Zeichen des Tieres verweigerten – „wurden lebendig und regierten mit Christus tausend Jahre“. Dies heißt „die erste Auferstehung“. Danach wird Satan losgelassen, versammelt die Völker („Gog und Magog“) und wird schließlich besiegt und in den Feuersee geworfen (20,7–10).",
+        "Das Wort „Millennium“ (lateinisch „tausend Jahre“) kommt im Text nicht vor. Keine andere Bibelstelle spricht ausdrücklich von einer tausendjährigen Herrschaft – ein Grund, warum das Kapitel so unterschiedlich gelesen wird."
+      ],
+      "context": [
+        "Manche frühchristlichen Autoren wie Justin der Märtyrer und Irenäus im 2. Jahrhundert erwarteten ein buchstäbliches irdisches Reich. Augustinus (Anfang des 5. Jahrhunderts) lehrte, dass die tausend Jahre die gegenwärtige Zeit der Kirche symbolisieren; diese Sicht wurde im westlichen Christentum vorherrschend.",
+        "Alttestamentliche Friedensverheißungen – der Wolf wohnt beim Lamm, Schwerter werden zu Pflugscharen (Jesaja 2,4; 11,6–9; 65,17–25) – werden entweder auf das Tausendjährige Reich, die gegenwärtige geistliche Herrschaft Christi oder die neue Schöpfung bezogen."
+      ],
+      "passages": [
+        { "ref": "REV.20.1-6", "note": "Satan gebunden; die Heiligen regieren tausend Jahre" },
+        { "ref": "REV.20.7-10", "note": "Satans Freilassung und endgültige Niederlage" },
+        { "ref": "ISA.11.6-9", "note": "Der Wolf wird beim Lamm wohnen" },
+        { "ref": "ISA.2.2-4", "note": "Schwerter zu Pflugscharen" },
+        { "ref": "MAT.12.28-29", "note": "Den Starken binden" },
+        { "ref": "1CO.15.24-26", "note": "Christus muss herrschen, bis alle Feinde besiegt sind" }
+      ],
+      "events": ["Jesu Sieg über böse Geister in seinem Wirken", "Die Auferstehung Jesu"],
+      "interpretations": [
+        ["Amillennialismus", "Die tausend Jahre symbolisieren die gegenwärtige Zeit der Kirche; Satan wurde durch Christi Sieg „gebunden“ (Matthäus 12,29), und die Gläubigen herrschen schon jetzt mit Christus. Gelehrt von Augustinus und vertreten von Katholiken, Orthodoxen, Lutheranern und vielen Reformierten und Anglikanern."],
+        ["Historischer Prämillennialismus", "Nach seiner Wiederkunft wird Christus für eine lange Zeit auf Erden herrschen, bevor das Endgericht kommt. Vertreten von einigen Kirchenvätern und vielen evangelikalen Theologen."],
+        ["Dispensationalistischer Prämillennialismus", "Eine buchstäbliche tausendjährige Herrschaft von Jerusalem aus, die Verheißungen an das Volk Israel erfüllt, vorausgegangen von einer Entrückung und einer siebenjährigen Trübsal."],
+        ["Postmillennialismus", "Die Ausbreitung des Evangeliums wird ein langes goldenes Zeitalter christlichen Einflusses herbeiführen, nach dem Christus wiederkommt. Einflussreich vom 17. bis 19. Jahrhundert."]
+      ],
+      "related": ["second-coming", "final-judgment", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "final-judgment",
+      "title": "Das Jüngste Gericht",
+      "summary": "Das allgemeine Gericht vor Gottes Thron, wenn die Toten auferstehen und jedes Leben mit Gerechtigkeit und Barmherzigkeit gewogen wird.",
+      "explanation": [
+        "Der christliche Glaube bekennt, dass Christus „kommen wird, zu richten die Lebenden und die Toten“. Offenbarung 20,11–15 beschreibt einen großen weißen Thron, vor dem die Toten, Große und Kleine, stehen; Bücher werden aufgetan, darunter das Buch des Lebens, und jeder wird gerichtet „nach seinen Werken“. Tod und Totenreich werden selbst in den Feuersee geworfen.",
+        "Im Gleichnis von den Schafen und Böcken scheidet der Menschensohn die Völker und richtet danach, wie Menschen „einem von diesen meinen geringsten Brüdern“ begegnet sind – den Hungrigen, Fremden, Kranken und Gefangenen (Matthäus 25,31–46). Paulus schreibt: „Wir müssen alle offenbar werden vor dem Richterstuhl Christi“ (2. Korinther 5,10).",
+        "Das Neue Testament hält zwei Wahrheiten zusammen: Die Rettung geschieht aus Gottes Gnade durch den Glauben (Epheser 2,8–9), und das Gericht berücksichtigt die Werke, in denen sich ein Leben zeigt (Römer 2,6–8; Jakobus 2,14–17). Für die Treuen ist das Gericht zugleich Rechtfertigung: Gott „wird abwischen alle Tränen von ihren Augen“ (Offenbarung 21,4)."
+      ],
+      "context": [
+        "Das Alte Testament erwartet einen Tag, an dem Gott die Völker richtet und die Toten auferweckt, „die einen zum ewigen Leben, die andern zu ewiger Schmach und Schande“ (Daniel 12,2). Daniel 7,9–10 zeigt den Hochbetagten auf seinem Thron, und „die Bücher wurden aufgetan“.",
+        "Jesus beschrieb das Gericht in starken Bildern, darunter die „äußerste Finsternis“ und die „Gehenna“. Christen diskutieren seit Langem, wie die endgültige Strafe und die Reichweite der Erlösung zu verstehen sind."
+      ],
+      "passages": [
+        { "ref": "REV.20.11-15", "note": "Der große weiße Thron" },
+        { "ref": "MAT.25.31-46", "note": "Die Schafe und die Böcke" },
+        { "ref": "DAN.12.2-3", "note": "Die Auferstehung zum Leben oder zur Schmach" },
+        { "ref": "2CO.5.10", "note": "Der Richterstuhl Christi" },
+        { "ref": "ROM.2.5-11", "note": "Gott gibt jedem nach seinen Werken" },
+        { "ref": "JOH.5.24-29", "note": "Die sie hören, werden leben" }
+      ],
+      "events": ["Daniels Vision des Hochbetagten", "Jesu Rede auf dem Ölberg"],
+      "interpretations": [
+        ["Katholisch", "Jeder Mensch steht beim Tod vor einem besonderen Gericht und bei der Wiederkunft Christi vor dem allgemeinen Jüngsten Gericht; die Kirche lehrt den Himmel, das Fegefeuer als Läuterung derer, die in Gottes Gnade sterben, und die Möglichkeit der Hölle als Selbstausschluss von Gott (Katechismus 1020–1060)."],
+        ["Orthodox", "Das Jüngste Gericht wird oft als Begegnung aller mit der Liebe Gottes beschrieben, die von denen, die sich ihr öffnen, als Licht und von denen, die sie zurückweisen, als Feuer erfahren wird; ein Fegefeuer wird nicht definiert."],
+        ["Evangelisch", "Die Rechtfertigung aus Gnade durch den Glauben gibt Gewissheit vor Gottes Gericht; die Werke der Gläubigen werden im Blick auf Lohn beurteilt (1. Korinther 3,12–15). Die meisten halten an ewiger bewusster Strafe fest; manche an bedingter Unsterblichkeit (Annihilationismus)."],
+        ["Eine Minderheitenhoffnung", "Einige Theologen verschiedener Traditionen hoffen auf eine Allversöhnung; dies ist nicht die offizielle Lehre der großen Kirchen."]
+      ],
+      "related": ["second-coming", "millennium", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "new-heaven-new-earth",
+      "title": "Der neue Himmel und die neue Erde",
+      "summary": "Die abschließende Vision der Bibel: Gott wohnt bei seinem Volk in einer erneuerten Schöpfung, in der es keinen Tod, kein Leid und keinen Schmerz mehr gibt.",
+      "explanation": [
+        "Offenbarung 21–22 schließt die Bibel mit „einem neuen Himmel und einer neuen Erde; denn der erste Himmel und die erste Erde sind vergangen“ (21,1). Die heilige Stadt, das neue Jerusalem, kommt aus dem Himmel herab, und eine Stimme ruft: „Siehe da, die Hütte Gottes bei den Menschen! … Gott wird abwischen alle Tränen von ihren Augen, und der Tod wird nicht mehr sein, noch Leid noch Geschrei noch Schmerz“ (21,3–4).",
+        "Die Stadt hat keinen Tempel, „denn der Herr, der allmächtige Gott, ist ihr Tempel, er und das Lamm“ (21,22). Der Strom des lebendigen Wassers geht vom Thron aus, und der Baum des Lebens – zuletzt in Eden genannt – steht an seinen Ufern; seine Blätter dienen „zur Heilung der Völker“ (22,1–2). Die Geschichte, die in einem Garten begann, endet in einer Gartenstadt.",
+        "Die Hoffnung richtet sich nicht nur auf Seelen, die in den Himmel entkommen, sondern auf Auferstehungsleben in einer Schöpfung, die von der Vergänglichkeit befreit ist (Römer 8,19–23)."
+      ],
+      "context": [
+        "Die Vision erfüllt die Verheißung Jesajas: „Siehe, ich will einen neuen Himmel und eine neue Erde schaffen“ (Jesaja 65,17; 66,22). Sie erinnert auch an Hesekiels Strom, der aus dem Tempel fließt und Leben bringt, wohin er kommt (Hesekiel 47,1–12).",
+        "Christen diskutieren, ob die jetzige Schöpfung vernichtet und ersetzt oder gereinigt und erneuert wird; 2. Petrus 3,10–13 spricht von Elementen, die vor Hitze zerschmelzen, Römer 8 von einer befreiten Schöpfung."
+      ],
+      "passages": [
+        { "ref": "REV.21.1-5", "note": "„Siehe, ich mache alles neu“" },
+        { "ref": "REV.21.22-27", "note": "Die Stadt braucht weder Tempel noch Sonne" },
+        { "ref": "REV.22.1-5", "note": "Der Strom und der Baum des Lebens" },
+        { "ref": "ISA.65.17-25", "note": "Ein neuer Himmel und eine neue Erde" },
+        { "ref": "ROM.8.18-23", "note": "Die Schöpfung wird frei von der Vergänglichkeit" },
+        { "ref": "2PE.3.10-13", "note": "Ein neuer Himmel und eine neue Erde, in denen Gerechtigkeit wohnt" }
+      ],
+      "events": ["Die Schöpfung und der Garten Eden", "Die Auferstehung Jesu als Beginn der neuen Schöpfung"],
+      "interpretations": [
+        ["Erneuerung", "Viele katholische, orthodoxe und evangelische Theologen betonen die Verwandlung und Verherrlichung dieser Schöpfung – Kontinuität ebenso wie Neuheit, wie beim auferstandenen Leib Christi."],
+        ["Ersetzung", "Manche lesen 2. Petrus 3 als Lehre von der Vernichtung des jetzigen Universums und der Erschaffung eines völlig neuen."],
+        ["Orthodoxer Schwerpunkt", "Das Ziel der Erlösung ist die Theosis – die Teilhabe am Leben Gottes – in einem Kosmos, der von göttlicher Herrlichkeit verklärt ist."],
+        ["Gemeinsame Hoffnung", "Alle Traditionen bekennen „die Auferstehung der Toten und das Leben der kommenden Welt“ (Nicänisches Glaubensbekenntnis)."]
+      ],
+      "related": ["final-judgment", "millennium", "book-of-revelation"]
+    },
+    {
+      "slug": "book-of-revelation",
+      "title": "Die Offenbarung des Johannes",
+      "summary": "Eine Einführung in das letzte Buch der Bibel: Verfasser, Entstehungssituation, literarische Form, Aufbau und die vier wichtigsten Lesarten.",
+      "explanation": [
+        "Die Offenbarung (griechisch apokalypsis, „Enthüllung“) stellt sich vor als „die Offenbarung Jesu Christi“, gegeben seinem Knecht Johannes, der auf der Insel Patmos war „um des Wortes Gottes willen und des Zeugnisses von Jesus“ (1,1.9). Sie ist zugleich Apokalypse, Prophetie (1,3) und Brief an sieben Gemeinden in der römischen Provinz Asia (1,4; Kapitel 2–3).",
+        "Ihre großen Abschnitte sind: die Vision des auferstandenen Christus und die Sendschreiben an sieben Gemeinden (1–3); der Thronsaal und das Lamm (4–5); Siegel, Posaunen und Schalen mit Zwischenstücken (6–16); der Fall Babylons (17–18); Christi Sieg, die tausend Jahre und das Endgericht (19–20); die neue Schöpfung (21–22).",
+        "Die Offenbarung schöpft reich aus dem Alten Testament – besonders aus Daniel, Hesekiel, Jesaja, Sacharja und Exodus – und ist voller symbolischer Zahlen (sieben, zwölf, tausend) und Bilder. Ihre zentrale Gestalt ist das geschlachtete Lamm, das durch seinen Tod siegt."
+      ],
+      "context": [
+        "Die meisten Forscher datieren das Buch in die Regierungszeit Kaiser Domitians (um 95 n. Chr.), wie Irenäus berichtet; andere in die 60er-Jahre unter Nero. Christen in Asia standen unter Druck, am Kaiserkult und an örtlichen Kulten teilzunehmen.",
+        "Die Überlieferung sieht im Verfasser den Apostel Johannes; manche antiken und modernen Forscher schreiben das Buch einem anderen Johannes zu, „Johannes dem Presbyter“. Die Offenbarung wurde in Teilen des Ostens nur langsam anerkannt und wird bis heute nicht in der orthodoxen Leseordnung gelesen, obwohl sie zum Kanon gehört."
+      ],
+      "passages": [
+        { "ref": "REV.1.1-3", "note": "Die Offenbarung Jesu Christi" },
+        { "ref": "REV.1.9-18", "note": "Johannes auf Patmos und die Vision Christi" },
+        { "ref": "REV.2.1-7", "note": "Das Sendschreiben an Ephesus" },
+        { "ref": "REV.4.1-11", "note": "Der himmlische Thronsaal" },
+        { "ref": "REV.5.6-10", "note": "Das geschlachtete Lamm" },
+        { "ref": "REV.22.16-21", "note": "„Komm, Herr Jesus“" }
+      ],
+      "events": ["Die Verbannung des Johannes auf Patmos", "Die Verfolgungen unter Nero und Domitian"],
+      "interpretations": [
+        ["Futuristisch", "Die Kapitel 4–22 beschreiben vor allem noch ausstehende Ereignisse der Endzeit. Seit dem 19. Jahrhundert unter Evangelikalen verbreitet."],
+        ["Präteristisch", "Die Offenbarung behandelt vor allem Wirklichkeiten des ersten Jahrhunderts – den Fall Jerusalems oder den Kampf mit Rom. Verbreitet unter vielen modernen Bibelwissenschaftlern, oft verbunden mit einer Zukunftshoffnung."],
+        ["Kirchengeschichtlich (historizistisch)", "Die Offenbarung überblickt die Kirchengeschichte vom ersten Jahrhundert bis zum Ende. Unter Protestanten von der Reformation bis ins 19. Jahrhundert vorherrschend."],
+        ["Idealistisch", "Die Offenbarung zeigt zeitlose geistliche Wahrheiten über den Kampf zwischen Gott und dem Bösen. Oft mit den anderen verbunden; in katholischer und orthodoxer Lehre weit verbreitet."]
+      ],
+      "related": ["seven-seals", "daniel", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "daniel",
+      "title": "Die Prophetien im Buch Daniel",
+      "summary": "Das große Standbild, die vier Tiere, der Menschensohn und die siebzig Wochen – Daniels Visionen und ihre Deutungen.",
+      "explanation": [
+        "Das Buch Daniel verbindet Erzählungen von treuen Juden am babylonischen und persischen Hof (Kapitel 1–6) mit apokalyptischen Visionen (Kapitel 7–12). In Kapitel 2 träumt König Nebukadnezar von einem Standbild aus Gold, Silber, Bronze und Eisen mit Ton vermischt, das von einem Stein zerschlagen wird, der „ohne Zutun von Menschenhänden“ losbricht und zu einem Berg wird, der die ganze Erde füllt – ein Reich, das „nimmermehr zerstört wird“ (2,44).",
+        "In Kapitel 7 sieht Daniel vier Tiere aus dem Meer steigen, danach den Hochbetagten auf seinem Thron und „einen wie eines Menschen Sohn“, der ewige Herrschaft empfängt (7,13–14). Kapitel 8 beschreibt einen Widder und einen Ziegenbock, gedeutet als Medien-Persien und Griechenland (8,20–21). Kapitel 9 enthält die Weissagung von den „siebzig Wochen“ (wörtlich „siebzig Siebenern“) für Jerusalem, und die Kapitel 10–12 beschreiben Kämpfe zwischen dem „König des Nordens“ und dem „König des Südens“ bis zur Auferstehung der Toten (12,2).",
+        "Jesu liebste Selbstbezeichnung, „der Menschensohn“, stammt aus Daniel 7, und er bezog sich auf Daniels „Gräuel der Verwüstung“ (Matthäus 24,15)."
+      ],
+      "context": [
+        "Das Buch spielt im 6. Jahrhundert v. Chr., während des Exils in Babylon. Viele moderne Forscher datieren seine Endgestalt um 165 v. Chr., in die Verfolgung unter Antiochos IV. Epiphanes, weil Kapitel 11 die Geschichte dieser Zeit genau wiedergibt; die traditionelle jüdische und christliche Auslegung hält daran fest, dass die Prophetien Daniel im 6. Jahrhundert gegeben wurden.",
+        "In der hebräischen Bibel steht Daniel unter den Schriften, nicht unter den Propheten. Griechische Fassungen enthalten Zusätze – das Gebet Asarjas, Susanna sowie Bel und der Drache –, die in katholischen und orthodoxen Bibeln stehen."
+      ],
+      "passages": [
+        { "ref": "DAN.2.31-45", "note": "Das Standbild und der Stein" },
+        { "ref": "DAN.7.1-14", "note": "Die vier Tiere und der Menschensohn" },
+        { "ref": "DAN.8.19-25", "note": "Widder und Ziegenbock gedeutet" },
+        { "ref": "DAN.9.24-27", "note": "Die siebzig Wochen" },
+        { "ref": "DAN.11.31-35", "note": "Der Gräuel und die Treuen" },
+        { "ref": "DAN.12.1-4", "note": "Auferstehung und die Zeit des Endes" }
+      ],
+      "events": ["Das Babylonische Exil", "Der Fall Babylons an Persien (539 v. Chr.)", "Alexander der Große und die Teilung seines Reiches", "Der Makkabäeraufstand (167–164 v. Chr.)"],
+      "interpretations": [
+        ["Traditionelle christliche Deutung der vier Reiche", "Babylon, Medien-Persien, Griechenland und Rom, wobei Gottes Reich durch Christus in der römischen Zeit anbricht."],
+        ["Historisch-kritische Forschung", "Babylon, Medien, Persien und Griechenland, mit dem Höhepunkt in der Krise unter Antiochos IV. und der Erwartung der Befreiung durch Gott."],
+        ["Dispensationalistisch", "Die siebzig Wochen reichen bis zum Messias, mit einer Lücke vor einer künftigen siebzigsten Woche – der siebenjährigen Trübsal."],
+        ["Messianische Erfüllung", "Viele christliche Ausleger sehen die siebzig Wochen im Wirken und Tod Christi und in der Zerstörung Jerusalems erfüllt."]
+      ],
+      "related": ["antichrist", "great-tribulation", "old-testament-prophecy"]
+    },
+    {
+      "slug": "old-testament-prophecy",
+      "title": "Prophetien im Alten Testament",
+      "summary": "Wer die Propheten waren, was sie verkündeten und wie Prophetie ihre eigene Zeit anspricht und zugleich über sie hinausweist.",
+      "explanation": [
+        "Die hebräischen Propheten waren vor allem Boten Gottes an ihre eigene Generation. Ihre Worte beginnen oft mit „So spricht der Herr“. Sie riefen Israel und Juda zur Bundestreue zurück, verurteilten Götzendienst und Ungerechtigkeit – „Es ströme aber das Recht wie Wasser“ (Amos 5,24) – und warnten vor dem Gericht durch fremde Mächte wie Assyrien und Babylon.",
+        "Die Propheten sprachen auch von Hoffnung jenseits des Gerichts: von der Rückkehr aus dem Exil, einem neuen Bund, der ins Herz geschrieben wird (Jeremia 31,31–34), einem neuen Geist (Hesekiel 36,26–27), der Ausgießung des Geistes Gottes über alles Fleisch (Joel 2,28–29 bzw. 3,1–2), einem kommenden König aus Davids Geschlecht und der Erneuerung der Schöpfung (Jesaja 65,17).",
+        "Christen lesen viele dieser Verheißungen als in Jesus Christus und der Kirche erfüllt oder im Begriff, erfüllt zu werden, während andere noch auf ihre volle Vollendung warten. Die jüdische Tradition liest sie im Rahmen der fortlaufenden Geschichte Israels und des noch ausstehenden messianischen Zeitalters."
+      ],
+      "context": [
+        "Die prophetischen Bücher werden in die „großen“ Propheten (Jesaja, Jeremia, Hesekiel sowie in christlichen Bibeln Klagelieder und Daniel) und die zwölf „kleinen“ Propheten (kürzere Bücher von Hosea bis Maleachi) eingeteilt. Ihr Wirken erstreckt sich etwa vom 8. bis zum 5. Jahrhundert v. Chr.",
+        "Die Bibel nennt einen Prüfstein für Propheten: Ein Wort, das nicht eintrifft, ist nicht vom Herrn (5. Mose 18,21–22). Viele Prophetien waren bedingt und luden zur Umkehr ein – wie bei Jona, wo Ninive Buße tat und verschont wurde."
+      ],
+      "passages": [
+        { "ref": "DEU.18.15-22", "note": "Ein Prophet wie Mose; der Prüfstein des Propheten" },
+        { "ref": "AMO.5.21-24", "note": "Es ströme das Recht wie Wasser" },
+        { "ref": "JER.31.31-34", "note": "Der neue Bund" },
+        { "ref": "EZE.37.1-14", "note": "Das Tal der Totengebeine" },
+        { "ref": "JOE.2.28-32", "note": "Ich will meinen Geist ausgießen" },
+        { "ref": "JON.3.4-10", "note": "Ninive tut Buße und wird verschont" }
+      ],
+      "events": ["Der Fall Samarias an Assyrien (722 v. Chr.)", "Der Fall Jerusalems und das Exil in Babylon (586 v. Chr.)", "Die Rückkehr aus dem Exil unter persischer Herrschaft"],
+      "interpretations": [
+        ["Geschichtliche Erfüllung", "Viele Prophetien erfüllten sich in der Geschichte Israels – im Exil und in der Rückkehr – und sind zuerst in diesem Zusammenhang zu lesen."],
+        ["Christologische Lesart", "Kirchenväter und Reformatoren lasen die Propheten gleichermaßen als Hinweis auf Christus (Lukas 24,27) und sahen oft eine mehrschichtige oder „doppelte“ Erfüllung."],
+        ["Jüdische Auslegung", "Die Propheten sprechen das Bundesleben Israels und ein noch erwartetes messianisches Zeitalter an; ihre Verheißungen gelten nicht als in Jesus erfüllt."],
+        ["Dispensationalistisch", "Verheißungen an Israel über Land und Reich warten auf eine künftige buchstäbliche Erfüllung, getrennt von der Kirche."]
+      ],
+      "related": ["messianic-prophecies", "daniel", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "messianic-prophecies",
+      "title": "Prophetien über den Messias",
+      "summary": "Die alttestamentlichen Stellen, die Christen auf Jesus bezogen haben – vom Nachkommen der Frau bis zum leidenden Gottesknecht.",
+      "explanation": [
+        "„Messias“ (hebräisch maschiach) und „Christus“ (griechisch christos) bedeuten beide „Gesalbter“. In Israel wurden Könige und Priester gesalbt; die Propheten sprachen zunehmend von einem künftigen gesalbten König aus Davids Geschlecht, der Recht und Frieden aufrichten würde (2. Samuel 7,12–16; Jesaja 9,5–6; 11,1–5).",
+        "Das Neue Testament stellt Jesus als Erfüllung dieser Hoffnungen dar. Nach seiner Auferstehung legte Jesus aus, „was in der ganzen Schrift von ihm gesagt war“ (Lukas 24,27). Matthäus betont immer wieder, dass Ereignisse geschahen, „damit erfüllt würde, was der Herr durch den Propheten gesagt hat“.",
+        "Häufig zitiert werden ein Herrscher aus Bethlehem (Micha 5,1), die Jungfrau oder junge Frau, die Immanuel gebären wird (Jesaja 7,14), der König, der auf einem Esel kommt (Sacharja 9,9), der leidende Gottesknecht, „um unsrer Missetat willen verwundet“ (Jesaja 53,5), und der leidende Gerechte aus Psalm 22, dessen erste Worte Jesus am Kreuz ausrief."
+      ],
+      "context": [
+        "Manche Stellen sind ausdrückliche Vorhersagen; andere sind Vorbilder oder „Typen“ – wie das Passalamm oder die eherne Schlange (Johannes 3,14) –, die Christen in Christus erfüllt sehen. Das Neue Testament zitiert oft die griechische Septuaginta; so steht in Jesaja 7,14 im Hebräischen almah („junge Frau“), im Griechischen parthenos („Jungfrau“).",
+        "Jüdische Ausleger beziehen Texte wie Jesaja 53 in der Regel auf Israel oder einen gerechten Rest und halten fest, dass das messianische Zeitalter universalen Friedens noch nicht gekommen ist. Diese Unterschiede stehen im Zentrum des jüdisch-christlichen Dialogs."
+      ],
+      "passages": [
+        { "ref": "GEN.3.15", "note": "Der Nachkomme der Frau" },
+        { "ref": "2SA.7.12-16", "note": "Ein ewiger Thron für Davids Nachkommen" },
+        { "ref": "ISA.9.6-7", "note": "„Uns ist ein Kind geboren“" },
+        { "ref": "ISA.53.3-6", "note": "Der leidende Gottesknecht" },
+        { "ref": "MIC.5.2", "note": "Ein Herrscher aus Bethlehem" },
+        { "ref": "ZEC.9.9", "note": "Dein König kommt auf einem Esel" },
+        { "ref": "PSA.22.1", "note": "„Mein Gott, mein Gott, warum hast du mich verlassen?“" },
+        { "ref": "LUK.24.25-27", "note": "Jesus legt die Schrift aus" }
+      ],
+      "events": ["Die Geburt Jesu", "Der Einzug in Jerusalem", "Die Kreuzigung", "Die Auferstehung"],
+      "interpretations": [
+        ["Christlich (alle Traditionen)", "Jesus von Nazaret ist der verheißene Messias, der Sohn Davids, dessen Tod und Auferstehung die Schrift erfüllen; seine Wiederkunft wird vollenden, was noch aussteht."],
+        ["Typologische Lesart", "Katholische, orthodoxe und viele evangelische Ausleger sehen Erfüllung nicht nur in direkten Vorhersagen, sondern auch in Mustern von Personen, Ereignissen und Institutionen."],
+        ["Historisch-kritische Forschung", "Viele Stellen sprachen zunächst in ihre eigene geschichtliche Situation; die neutestamentlichen Autoren lasen sie im Licht Jesu neu."],
+        ["Jüdische Lesart", "Der Messias ist ein künftiger menschlicher König, der den Tempel wieder aufbauen, die Verbannten sammeln und universalen Frieden bringen wird; Jesus gilt nicht als Erfüllung dieser Erwartungen."]
+      ],
+      "related": ["old-testament-prophecy", "second-coming", "daniel"]
+    }
+  ]
+}

@@ -329,6 +329,25 @@ ${all.slice(0, 60).map((a) => `<item><title>${x(T.title(a))}</title><link>${site
   }
 
   await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((p) => `<url><loc>${site.url}${p}</loc></url>`).join('\n')}\n</urlset>`);
+  // PWA: service worker at the root (versioned per build), manifest per language, offline page.
+  await write('sw.js', (await readFile(path.join(ROOT, 'site/sw.js'), 'utf8')).replace(/__VERSION__/g, site.assetVersion));
+  await write('offline.html', await readFile(path.join(ROOT, 'site/offline.html'), 'utf8'));
+  for (const code of LOCALE_CODES) {
+    const L = getLocale(code);
+    const shortcuts = [['nav.bible', '/bible/'], ['nav.prophecy', '/prophecy/'], ['nav.events', '/bible-events/'], ['nav.latest', '/latest/']]
+      .map(([k, p]) => ({ name: L.t(k), url: L.url(p), icons: [{ src: '/assets/icon-192.png', sizes: '192x192', type: 'image/png' }] }));
+    await write(code === 'en' ? 'manifest.webmanifest' : `${code}/manifest.webmanifest`, JSON.stringify({
+      name: 'Kingdom Chronicle', short_name: 'Kingdom Chronicle', description: L.t('site.description'), lang: code, dir: 'ltr',
+      id: '/', start_url: L.url('/') + '?source=pwa', scope: '/', display: 'standalone', display_override: ['standalone', 'minimal-ui'],
+      orientation: 'any', background_color: '#15140f', theme_color: '#15140f', categories: ['news', 'books', 'education'],
+      icons: [
+        { src: '/assets/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+        { src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+        { src: '/assets/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      ],
+      shortcuts,
+    }, null, 1));
+  }
   await write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
   console.log(`Built ${all.length} articles × ${ONLY.length} languages, ${countryCounts.size} countries, ${fileCount} files in ${((Date.now() - t0) / 1000).toFixed(1)}s → dist/ (${site.url})`);
 }
