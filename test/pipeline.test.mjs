@@ -94,3 +94,8 @@ test('location heuristics for papal news and single-country monitors', () => {
   assert.equal(detectPlace({ title: 'Priest in Catalonia accused' }).country, 'Spain');
   assert.equal(summarize('&lt;p&gt;Escaped &lt;b&gt;markup&lt;/b&gt; is removed.&lt;/p&gt;', 'x'), 'Escaped markup is removed.');
 });
+
+test('Drupal feed markup and repeated headlines are removed from summaries', () => {
+  const d = '&lt;span&gt;Global Prayer for Peace&lt;/span&gt; &lt;span&gt;&lt;a title="View user profile." href="/user/1"&gt;albin&lt;/a&gt;&lt;/span&gt; &lt;time datetime="2026-12-01T10:00:00Z"&gt;Tue&lt;/time&gt; &lt;p&gt;Churches around the world will pray for peace in Ukraine this Sunday.&lt;/p&gt;';
+  assert.equal(summarize(d, 'Global Prayer for Peace'), 'Churches around the world will pray for peace in Ukraine this Sunday.');
+});

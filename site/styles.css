@@ -112,7 +112,7 @@ main { display: block; outline: none; min-height: 50vh; }
 .kicker { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 8px; font: 700 11px/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
 .k-cat { color: var(--accent); }
 .k-place { color: var(--muted); }
-.k-place::before { content: ''; display: inline-block; width: 1px; height: 9px; background: var(--rule); margin-right: 10px; vertical-align: -1px; }
+.k-cat + .k-place::before { content: ''; display: inline-block; width: 1px; height: 9px; background: var(--rule); margin-right: 10px; vertical-align: -1px; }
 .headline { font: 600 21px/1.2 var(--serif); letter-spacing: -.01em; margin: 0 0 8px; font-variation-settings: 'opsz' 36; text-wrap: balance; }
 .headline a { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size .3s ease, color .2s; }
 .headline a:hover { background-size: 100% 1px; color: var(--ink); }

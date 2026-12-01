@@ -164,7 +164,7 @@ export function kicker(a, { withCategory = true } = {}) {
 
 export function byline(a) {
   const more = (a.alsoReportedBy || []).length;
-  return `<p class="byline"><span class="pub">${esc(a.publisher)}</span>${time(a.date)}${more ? `<span class="cov" title="Reported by ${more + 1} outlets">+${more} source${more > 1 ? 's' : ''}</span>` : ''}</p>`;
+  return `<p class="byline"><span class="pub">${esc(a.publisher)}</span>${a.undated ? `<span title="The publisher did not give a date">Found ${esc(fmtDate(a.date))}</span>` : time(a.date)}${more ? `<span class="cov" title="Reported by ${more + 1} outlets">+${more} source${more > 1 ? 's' : ''}</span>` : ''}</p>`;
 }
 
 export function card(a, { variant = 'std', summary = true, image = true, eager = false } = {}) {
@@ -180,7 +180,7 @@ export function card(a, { variant = 'std', summary = true, image = true, eager =
 }
 
 export function listItem(a, { n, showImage = false } = {}) {
-  return `<li class="li-story">${n ? `<span class="num">${n}</span>` : ''}<div class="li-body">${kicker(a)}<h3 class="headline sm"><a href="${articleUrl(a)}">${esc(a.title)}</a></h3>${byline(a)}</div>${showImage && a.image ? `<a class="li-thumb" href="${articleUrl(a)}" tabindex="-1" aria-hidden="true">${media(a, { size: 'sm' })}</a>` : ''}</li>`;
+  return `<li class="li-story">${n ? `<span class="num">${n}</span>` : ''}<div class="li-body">${kicker(a, { withCategory: !n })}<h3 class="headline sm"><a href="${articleUrl(a)}">${esc(a.title)}</a></h3>${byline(a)}</div>${showImage && a.image ? `<a class="li-thumb" href="${articleUrl(a)}" tabindex="-1" aria-hidden="true">${media(a, { size: 'sm' })}</a>` : ''}</li>`;
 }
 
 export function sectionHead(title, href, { as = 'h2', note = '' } = {}) {

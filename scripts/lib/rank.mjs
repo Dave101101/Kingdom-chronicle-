@@ -3,7 +3,8 @@ const HOUR = 36e5;
 const WEIGHT = { persecution: 2, 'religious-freedom': 1.5, humanitarian: 1, government: 1, leaders: 0.5, global: 1 };
 
 export function ageHours(a, now = Date.now()) {
-  return Math.max(0, (now - new Date(a.date).getTime()) / HOUR);
+  const h = Math.max(0, (now - new Date(a.date).getTime()) / HOUR);
+  return a.undated ? Math.max(h, 96) : h; // undated items never count as fresh
 }
 
 export function coverage(a) {

@@ -243,7 +243,7 @@ ${[...CATEGORIES.map((c) => ({ href: categoryUrl(c.slug), name: c.name, blurb: c
     ${a.summary ? `<p class="story-dek" itemprop="description">${esc(a.summary)}</p>` : `<p class="story-dek muted">The publisher did not provide a summary for this report. Read the full story at ${esc(a.publisher)}.</p>`}
     <dl class="story-meta">
       <div><dt>Source</dt><dd><a href="${esc(a.publisherHome)}" rel="noopener" target="_blank">${esc(a.publisher)}</a>${a.author ? ` · ${esc(a.author)}` : ''}</dd></div>
-      <div><dt>Published</dt><dd>${time(a.date, 'abs')}</dd></div>
+      <div><dt>Published</dt><dd>${a.undated ? `Date not given by publisher (found ${esc(fmtDate(a.date))})` : time(a.date, 'abs')}</dd></div>
       <div><dt>Location</dt><dd>${a.region === 'global' ? 'International' : `<a href="${countryUrl(a.country)}">${esc(a.country)}</a>${a.region ? `, <a href="/world/${a.region}/">${regionName(a.region)}</a>` : ''}`}</dd></div>
       <div><dt>Category</dt><dd>${(a.categories || [a.category]).map((c) => `<a href="${categoryUrl(c)}">${esc(categoryName(c))}</a>`).join(', ')}${(a.sections || []).length ? ` · ${(a.sections).map((s) => `<a href="${sectionUrl(s)}">${esc(sectionName(s))}</a>`).join(', ')}` : ''}</dd></div>
     </dl>

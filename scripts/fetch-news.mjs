@@ -18,9 +18,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
 const DAY = 864e5;
 const MAX_AGE_DAYS = Number(process.env.KC_MAX_AGE_DAYS || 10); // ignore items older than this when first discovered
-const KEEP_DAYS = Number(process.env.KC_KEEP_DAYS || 60); // archive window
-const MAX_ARTICLES = Number(process.env.KC_MAX_ARTICLES || 3000);
-const ENRICH_LIMIT = Number(process.env.KC_ENRICH_LIMIT || 160);
+const KEEP_DAYS = Number(process.env.KC_KEEP_DAYS || 30); // archive window (every story is published in five languages)
+const MAX_ARTICLES = Number(process.env.KC_MAX_ARTICLES || 1500);
+const ENRICH_LIMIT = Number(process.env.KC_ENRICH_LIMIT || 260);
 const SKIP_GDELT = process.env.KC_SKIP_GDELT === '1';
 
 const log = (...a) => console.log(...a);
@@ -80,7 +80,7 @@ async function collectGdelt(cfg) {
     const query = `${cfg.query} sourcelang:english (${g.countries.map((c) => `sourcecountry:${c}`).join(' OR ')})`;
     const url = `${cfg.endpoint}?query=${encodeURIComponent(query)}&mode=artlist&format=json&maxrecords=75&timespan=3d&sort=datedesc`;
     let ok = false;
-    for (let attempt = 0; attempt < 3 && !ok; attempt++) {
+    for (let attempt = 0; attempt < 4 && !ok; attempt++) {
       try {
         const { text } = await fetchText(url, { accept: 'application/json', timeout: 30000 });
         const raw = parseGdelt(text);
@@ -89,11 +89,11 @@ async function collectGdelt(cfg) {
         status.push({ region: g.region, ok: true, items: raw.length });
         ok = true;
       } catch (e) {
-        if (attempt === 2) status.push({ region: g.region, ok: false, error: String(e.message || e).slice(0, 120) });
-        await sleep(8000 * (attempt + 1));
+        if (attempt === 3) status.push({ region: g.region, ok: false, error: String(e.message || e).slice(0, 120) });
+        else await sleep(15000 * (attempt + 1)); // GDELT rate-limits shared runner IPs; back off generously
       }
     }
-    await sleep(6000); // GDELT asks for at most one request every five seconds
+    await sleep(10000); // GDELT asks for at most one request every five seconds
   }
   return { items, status };
 }
@@ -135,7 +135,8 @@ function buildArticle(it, now, enrichMeta) {
   const description = it.description || enrichMeta?.description || '';
   const title = it.title.replace(/\s+[-–|]\s+[^-–|]{2,40}$/, (m) => (it.publisher && m.includes(it.publisher) ? '' : m)).trim();
   const summary = summarize(description, title);
-  let date = parseDate(it.date) || parseDate(enrichMeta?.published) || now;
+  const known = parseDate(it.date) || parseDate(enrichMeta?.published);
+  let date = known || now;
   if (date > new Date(now.getTime() + 2 * 36e5)) date = now;
   const canonical = canonicalUrl(it.url);
   const place = detectPlace({ title, summary: cleanDescription(description).slice(0, 600), hintCountry: src.hintCountry, hintRegion: src.hintRegion, homeCountry: src.homeCountry || src.focusCountry, focusCountry: src.focusCountry });
@@ -167,6 +168,7 @@ function buildArticle(it, now, enrichMeta) {
     image,
     imageCredit: image ? it.publisher : '',
     alsoReportedBy: [],
+    ...(known ? {} : { undated: true }), // publisher gave no date: shown as "first seen", never ranked as fresh
   };
 }
 
@@ -219,7 +221,7 @@ async function main() {
   const needs = candidates.filter((c) => !c.description || !c.image || !c.date).slice(0, ENRICH_LIMIT);
   log(`Enriching ${needs.length} stories from publisher metadata…`);
   const metaByUrl = new Map();
-  await pool(needs, 8, async (c) => {
+  await pool(needs, 10, async (c) => {
     const m = await fetchMeta(c.url);
     if (m) metaByUrl.set(c.url, m);
   });
@@ -240,7 +242,17 @@ async function main() {
   log(`New stories: ${fresh.length}`, stats);
 
   // ---- merge, de-duplicate, prune ----------------------------------------
-  const stored = archive.articles.map((a) => ({ ...a, stored: true }));
+  // Re-apply the current rules to stored stories so classification improvements are retroactive.
+  const sourceById = new Map(sources.feeds.map((f) => [f.id, f]));
+  const stored = archive.articles.map((a) => {
+    const src = sourceById.get(a.sourceId) || { kind: a.kind };
+    const summary = /<|&lt;|&#/.test(a.summary) ? summarize(a.summary, a.title) : a.summary;
+    const place = detectPlace({ title: a.title, summary, homeCountry: src.homeCountry || src.focusCountry, focusCountry: src.focusCountry });
+    const keepPlace = place.region === 'global' && a.region !== 'global'; // search hints are not stored; keep earlier result
+    const { category, categories } = categorize({ title: a.title, summary, source: src });
+    const sections = sectionsFor({ title: a.title, summary, url: a.url, source: src, categories });
+    return { ...a, summary, ...(keepPlace ? {} : { country: place.country, countries: place.countries, region: place.region }), category, categories, sections, stored: true };
+  });
   let merged = cluster([...stored, ...fresh]);
   const cutoff = now.getTime() - KEEP_DAYS * DAY;
   merged = merged
