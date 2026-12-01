@@ -1,0 +1,14 @@
+{
+  "_comment": "Bible translations. Only public-domain or openly licensed texts that permit free redistribution. ids are eBible.org identifiers tried in order; the licence statement is read from eBible.org at download time and stored with the text.",
+  "translations": [
+    { "key": "web", "lang": "en", "abbr": "WEB", "name": "World English Bible", "ids": ["eng-web"], "default": true },
+    { "key": "kjv", "lang": "en", "abbr": "KJV", "name": "King James Version", "ids": ["eng-kjv2006", "eng-kjv", "engkjvcpb"] },
+    { "key": "lsg", "lang": "fr", "abbr": "LSG", "name": "Louis Segond (1910)", "ids": ["fraLSG", "fralsg"], "default": true },
+    { "key": "crampon", "lang": "fr", "abbr": "CRA", "name": "Bible Crampon (1923)", "ids": ["fracrampon", "fra1923", "fraCRA"] },
+    { "key": "lut", "lang": "de", "abbr": "LUT", "name": "Lutherbibel (1912)", "ids": ["deu1912", "deuL1912", "deulut1912"], "default": true },
+    { "key": "elb", "lang": "de", "abbr": "ELB", "name": "Elberfelder Bibel (1905)", "ids": ["deuelo", "deuelb", "deu1905"] },
+    { "key": "rv1909", "lang": "es", "abbr": "RV1909", "name": "Reina-Valera (1909)", "ids": ["spaRV1909", "sparv1909", "spa1909"], "default": true },
+    { "key": "blivre", "lang": "pt", "abbr": "BLIVRE", "name": "Bíblia Livre", "ids": ["porbrbsl"], "default": true },
+    { "key": "tb1917", "lang": "pt", "abbr": "TB", "name": "Tradução Brasileira (1917)", "ids": ["porTB1917", "portb", "por1917"] }
+  ]
+}
