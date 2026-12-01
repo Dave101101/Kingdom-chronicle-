@@ -1,5 +1,11 @@
 {
-  "meta": { "code": "en", "name": "English", "flag": "🇬🇧", "intl": "en-GB", "dir": "ltr" },
+  "meta": {
+    "code": "en",
+    "name": "English",
+    "flag": "🇬🇧",
+    "intl": "en-GB",
+    "dir": "ltr"
+  },
   "site": {
     "tagline": "Reporting the Stories That Matter to Christianity.",
     "description": "Kingdom Chronicle is a free global Christian news publication: church news, persecution and religious freedom, missions, leaders and developments from every continent and denomination, plus the Bible, biblical prophecy and biblical history in five languages.",
@@ -7,87 +13,267 @@
     "rights": "Headlines and short summaries link to the original publishers, who own their reporting. © {year} Kingdom Chronicle."
   },
   "nav": {
-    "home": "Home", "world": "World", "news": "News", "persecution": "Persecution", "religious_freedom": "Religious Freedom", "church": "Church",
-    "leaders": "Leaders", "missions": "Missions", "humanitarian": "Humanitarian", "government": "Government", "global_church": "Global Church",
-    "opinion": "Opinion", "history": "History", "special_reports": "Special Reports", "all_sections": "All sections", "bible": "Bible",
-    "prophecy": "Prophecy", "events": "Biblical Events", "search": "Search", "menu_open": "Open menu", "menu_close": "Close menu",
-    "sections_label": "Sections", "regions_label": "World regions", "language": "Language", "skip": "Skip to content",
-    "theme_dark": "Switch to dark theme", "theme_light": "Switch to light theme", "search_label": "Search the news", "home_label": "Kingdom Chronicle home",
-    "learn": "Learn", "about": "About & standards", "sources": "Our sources", "rss": "RSS feed", "correction": "Report a correction",
-    "trending": "Trending", "latest": "Latest", "coverage": "Coverage", "sections": "Sections"
+    "home": "Home",
+    "world": "World",
+    "news": "News",
+    "persecution": "Persecution",
+    "religious_freedom": "Religious Freedom",
+    "church": "Church",
+    "leaders": "Leaders",
+    "missions": "Missions",
+    "humanitarian": "Humanitarian",
+    "government": "Government",
+    "global_church": "Global Church",
+    "opinion": "Opinion",
+    "history": "History",
+    "special_reports": "Special Reports",
+    "all_sections": "All sections",
+    "bible": "Bible",
+    "prophecy": "Prophecy",
+    "events": "Biblical Events",
+    "search": "Search",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu",
+    "sections_label": "Sections",
+    "regions_label": "World regions",
+    "language": "Language",
+    "skip": "Skip to content",
+    "theme_dark": "Switch to dark theme",
+    "theme_light": "Switch to light theme",
+    "search_label": "Search the news",
+    "home_label": "Kingdom Chronicle home",
+    "learn": "Learn",
+    "about": "About & standards",
+    "sources": "Our sources",
+    "rss": "RSS feed",
+    "correction": "Report a correction",
+    "trending": "Trending",
+    "latest": "Latest",
+    "coverage": "Coverage",
+    "sections": "Sections",
+    "menu": "Menu",
+    "explore": "Explore Kingdom Chronicle",
+    "close": "Close",
+    "quick": "Quick links"
   },
   "region": {
-    "africa": "Africa", "europe": "Europe", "north-america": "North America", "south-america": "South America", "asia": "Asia", "oceania": "Oceania",
-    "global": "International", "world": "World", "holy_land": "Holy Land"
+    "africa": "Africa",
+    "europe": "Europe",
+    "north-america": "North America",
+    "south-america": "South America",
+    "asia": "Asia",
+    "oceania": "Oceania",
+    "global": "International",
+    "world": "World",
+    "holy_land": "Holy Land"
   },
   "cat": {
-    "church-news": ["Church News", "Congregations, denominations and parish life around the world."],
-    "persecution": ["Christian Persecution", "Violence, detention and pressure facing Christians because of their faith."],
-    "religious-freedom": ["Religious Freedom", "Laws, rulings and rights shaping freedom of belief and worship."],
-    "leaders": ["Christian Leaders", "Popes, patriarchs, bishops, pastors and ministry leaders."],
-    "missions": ["Evangelism & Missions", "Missionaries, evangelism, Bible translation and church planting."],
-    "events": ["Christian Events", "Synods, assemblies, conferences, pilgrimages and gatherings."],
-    "education": ["Christian Education", "Schools, universities, seminaries and theological education."],
-    "humanitarian": ["Humanitarian", "Christian relief, development and care for the vulnerable."],
-    "government": ["Christianity & Government", "Policy, legislation, courts and politics affecting Christians."],
-    "global": ["Global Developments", "Trends, research and movements shaping world Christianity."]
+    "church-news": [
+      "Church News",
+      "Congregations, denominations and parish life around the world."
+    ],
+    "persecution": [
+      "Christian Persecution",
+      "Violence, detention and pressure facing Christians because of their faith."
+    ],
+    "religious-freedom": [
+      "Religious Freedom",
+      "Laws, rulings and rights shaping freedom of belief and worship."
+    ],
+    "leaders": [
+      "Christian Leaders",
+      "Popes, patriarchs, bishops, pastors and ministry leaders."
+    ],
+    "missions": [
+      "Evangelism & Missions",
+      "Missionaries, evangelism, Bible translation and church planting."
+    ],
+    "events": [
+      "Christian Events",
+      "Synods, assemblies, conferences, pilgrimages and gatherings."
+    ],
+    "education": [
+      "Christian Education",
+      "Schools, universities, seminaries and theological education."
+    ],
+    "humanitarian": [
+      "Humanitarian",
+      "Christian relief, development and care for the vulnerable."
+    ],
+    "government": [
+      "Christianity & Government",
+      "Policy, legislation, courts and politics affecting Christians."
+    ],
+    "global": [
+      "Global Developments",
+      "Trends, research and movements shaping world Christianity."
+    ]
   },
   "sec": {
-    "opinion": ["Opinion & Editorials", "Commentary, columns and analysis published by Christian and religion outlets. Views are those of the original authors."],
-    "history": ["Christian History", "Anniversaries, archaeology, heritage and the long story of the Church."],
-    "global-church": ["Global Church Updates", "Official news from churches, denominations and world Christian bodies."],
-    "special-reports": ["Special Reports", "In-depth investigations, explainers and the most widely reported developments."]
+    "opinion": [
+      "Opinion & Editorials",
+      "Commentary, columns and analysis published by Christian and religion outlets. Views are those of the original authors."
+    ],
+    "history": [
+      "Christian History",
+      "Anniversaries, archaeology, heritage and the long story of the Church."
+    ],
+    "global-church": [
+      "Global Church Updates",
+      "Official news from churches, denominations and world Christian bodies."
+    ],
+    "special-reports": [
+      "Special Reports",
+      "In-depth investigations, explainers and the most widely reported developments."
+    ]
   },
   "ui": {
-    "updated": "Updated {time}", "breaking": "Breaking", "latest": "Latest", "breaking_news": "Breaking news", "latest_headlines": "Latest headlines",
-    "pause": "Pause headlines", "play": "Play headlines", "world_place": "World", "international": "International",
-    "sources_more": { "one": "+{n} source", "other": "+{n} sources" }, "reported_by": "Reported by {n} outlets",
-    "found": "Found {date}", "no_date": "The publisher did not give a date",
-    "most_important": "Most important", "trending": "Trending", "latest_stories": "Latest stories", "around_world": "Around the world",
-    "special_reports": "Special reports", "opinion_editorials": "Opinion & editorials", "opinion_note": "Commentary from Christian and religion publications. Views are the authors’ own.",
-    "global_church_updates": "Global church updates", "christian_history": "Christian history", "persecution": "Christian persecution", "religious_freedom": "Religious freedom",
-    "no_recent": "No recent reports.", "trending_empty": "Trending is calculated from how many outlets are reporting a story.",
+    "updated": "Updated {time}",
+    "breaking": "Breaking",
+    "latest": "Latest",
+    "breaking_news": "Breaking news",
+    "latest_headlines": "Latest headlines",
+    "pause": "Pause headlines",
+    "play": "Play headlines",
+    "world_place": "World",
+    "international": "International",
+    "sources_more": {
+      "one": "+{n} source",
+      "other": "+{n} sources"
+    },
+    "reported_by": "Reported by {n} outlets",
+    "found": "Found {date}",
+    "no_date": "The publisher did not give a date",
+    "most_important": "Most important",
+    "trending": "Trending",
+    "latest_stories": "Latest stories",
+    "around_world": "Around the world",
+    "special_reports": "Special reports",
+    "opinion_editorials": "Opinion & editorials",
+    "opinion_note": "Commentary from Christian and religion publications. Views are the authors’ own.",
+    "global_church_updates": "Global church updates",
+    "christian_history": "Christian history",
+    "persecution": "Christian persecution",
+    "religious_freedom": "Religious freedom",
+    "no_recent": "No recent reports.",
+    "trending_empty": "Trending is calculated from how many outlets are reporting a story.",
     "empty_section": "No reports in this section yet. Kingdom Chronicle checks its sources every two hours and new stories will appear here automatically.",
-    "see_latest": "See the latest news", "search_archive": "Search the full archive", "search_all": "Search all {n} stories",
+    "see_latest": "See the latest news",
+    "search_archive": "Search the full archive",
+    "search_all": "Search all {n} stories",
     "gathering_title": "The newsroom is gathering the first reports",
     "gathering_blurb": "Kingdom Chronicle discovers Christian news from more than forty publishers and global news searches every two hours. The first stories will appear here as soon as the next collection run completes.",
-    "on_this_day": "On this day", "on_date": "On {date}", "wiki_note": "From Wikipedia’s “On this day”, CC BY-SA 4.0. Text shown in English.",
-    "history_pending": "Historical notes for today will appear after the next update.", "history_in_news": "History in the news", "no_history": "No recent history stories.",
-    "live_desk": "Live desk", "latest_blurb": "The newest reports from {n}+ Christian publishers and global news searches. Updated {time}.",
-    "most_reported": "Most reported", "trending_blurb": "Stories ranked by how many independent outlets are covering them in the last 72 hours, weighted towards the newest developments.",
-    "world_title": "World news", "world_blurb": "Christian news from every continent. Choose a region or a country, or browse international stories below.",
+    "on_this_day": "On this day",
+    "on_date": "On {date}",
+    "wiki_note": "From Wikipedia’s “On this day”, CC BY-SA 4.0. Text shown in English.",
+    "history_pending": "Historical notes for today will appear after the next update.",
+    "history_in_news": "History in the news",
+    "no_history": "No recent history stories.",
+    "live_desk": "Live desk",
+    "latest_blurb": "The newest reports from {n}+ Christian publishers and global news searches. Updated {time}.",
+    "most_reported": "Most reported",
+    "trending_blurb": "Stories ranked by how many independent outlets are covering them in the last 72 hours, weighted towards the newest developments.",
+    "world_title": "World news",
+    "world_blurb": "Christian news from every continent. Choose a region or a country, or browse international stories below.",
     "international_note": "Stories that concern Christians in many countries or do not name a single place.",
-    "region_count": { "one": "{n} report from {c} countries in the archive.", "other": "{n} reports from {c} countries in the archive." },
-    "country_count": { "one": "{n} report concerning Christians in {country}.", "other": "{n} reports concerning Christians in {country}." },
-    "region_desc": "Christian news from {region}: churches, persecution, religious freedom, missions and leaders.", "country_desc": "The latest Christian news from {country}.",
-    "region_chip_desc": "Christian news from {region}.", "stories_n": { "one": "{n} story", "other": "{n} stories" },
-    "section": "Section", "all_sections": "All sections", "all_sections_desc": "Every section of Kingdom Chronicle.",
-    "not_found": "Page not found", "not_found_blurb": "This page has moved or no longer exists. Stories leave the archive after thirty days.", "front_page": "Go to the front page", "search_news": "Search the news"
+    "region_count": {
+      "one": "{n} report from {c} countries in the archive.",
+      "other": "{n} reports from {c} countries in the archive."
+    },
+    "country_count": {
+      "one": "{n} report concerning Christians in {country}.",
+      "other": "{n} reports concerning Christians in {country}."
+    },
+    "region_desc": "Christian news from {region}: churches, persecution, religious freedom, missions and leaders.",
+    "country_desc": "The latest Christian news from {country}.",
+    "region_chip_desc": "Christian news from {region}.",
+    "stories_n": {
+      "one": "{n} story",
+      "other": "{n} stories"
+    },
+    "section": "Section",
+    "all_sections": "All sections",
+    "all_sections_desc": "Every section of Kingdom Chronicle.",
+    "not_found": "Page not found",
+    "not_found_blurb": "This page has moved or no longer exists. Stories leave the archive after thirty days.",
+    "front_page": "Go to the front page",
+    "search_news": "Search the news"
   },
   "article": {
-    "source": "Source", "published": "Published", "location": "Location", "category": "Category",
-    "date_not_given": "Date not given by publisher (found {date})", "image_credit": "Image: {pub}",
-    "read_full": "Read the full story at {pub}", "no_summary": "The publisher did not provide a summary for this report. Read the full story at {pub}.",
+    "source": "Source",
+    "published": "Published",
+    "location": "Location",
+    "category": "Category",
+    "date_not_given": "Date not given by publisher (found {date})",
+    "image_credit": "Image: {pub}",
+    "read_full": "Read the full story at {pub}",
+    "no_summary": "The publisher did not provide a summary for this report. Read the full story at {pub}.",
     "summary_note": "Kingdom Chronicle shows the headline and a short summary from the publisher’s own description. The full report, and the rights to it, belong to {pub}.",
-    "also_reported": "Also reported by", "related": "Related stories", "more_from_region": "More from {region}", "more_world": "More from around the world", "more_country": "More from {country}",
-    "mt_badge": "Machine translation", "mt_note": "The headline and summary were machine-translated from {lang} with open-source software (Opus-MT). They may contain errors. The original publication is in {lang}.",
-    "original": "Original ({lang})", "original_lang": "Original language: {lang}", "reported_by_label": "reported by {pub}"
+    "also_reported": "Also reported by",
+    "related": "Related stories",
+    "more_from_region": "More from {region}",
+    "more_world": "More from around the world",
+    "more_country": "More from {country}",
+    "mt_badge": "Machine translation",
+    "mt_note": "The headline and summary were machine-translated from {lang} with open-source software (Opus-MT). They may contain errors. The original publication is in {lang}.",
+    "original": "Original ({lang})",
+    "original_lang": "Original language: {lang}",
+    "reported_by_label": "reported by {pub}"
   },
-  "lang_names": { "en": "English", "fr": "French", "de": "German", "es": "Spanish", "pt": "Portuguese" },
+  "lang_names": {
+    "en": "English",
+    "fr": "French",
+    "de": "German",
+    "es": "Spanish",
+    "pt": "Portuguese"
+  },
   "search": {
-    "title": "Search the news", "eyebrow": "Archive", "blurb": "Search every story in the Kingdom Chronicle archive. Filter by country, region, category and date.",
-    "terms": "Search terms", "placeholder": "Search headlines, places, publishers…", "region": "Region", "all_regions": "All regions", "country": "Country", "all_countries": "All countries",
-    "category": "Category", "all_categories": "All categories", "date": "Date", "any_time": "Any time", "past_day": "Past 24 hours", "past_week": "Past week", "past_month": "Past month",
-    "custom": "Custom range…", "from": "From", "to": "To", "sort": "Sort", "best": "Best match", "newest": "Newest first", "covered": "Most reported",
-    "loading": "Loading archive…", "more": "Show more results", "noscript": "Search needs JavaScript. You can still browse by region or section.",
-    "match": { "one": "{n} story matches your search.", "other": "{n} stories match your search." }, "all": { "one": "{n} story in the archive, newest first.", "other": "{n} stories in the archive, newest first." },
-    "none": "No stories match. Try fewer words or wider filters.", "error": "The search archive could not be loaded. Please try again.", "just_now": "just now"
+    "title": "Search the news",
+    "eyebrow": "Archive",
+    "blurb": "Search every story in the Kingdom Chronicle archive. Filter by country, region, category and date.",
+    "terms": "Search terms",
+    "placeholder": "Search headlines, places, publishers…",
+    "region": "Region",
+    "all_regions": "All regions",
+    "country": "Country",
+    "all_countries": "All countries",
+    "category": "Category",
+    "all_categories": "All categories",
+    "date": "Date",
+    "any_time": "Any time",
+    "past_day": "Past 24 hours",
+    "past_week": "Past week",
+    "past_month": "Past month",
+    "custom": "Custom range…",
+    "from": "From",
+    "to": "To",
+    "sort": "Sort",
+    "best": "Best match",
+    "newest": "Newest first",
+    "covered": "Most reported",
+    "loading": "Loading archive…",
+    "more": "Show more results",
+    "noscript": "Search needs JavaScript. You can still browse by region or section.",
+    "match": {
+      "one": "{n} story matches your search.",
+      "other": "{n} stories match your search."
+    },
+    "all": {
+      "one": "{n} story in the archive, newest first.",
+      "other": "{n} stories in the archive, newest first."
+    },
+    "none": "No stories match. Try fewer words or wider filters.",
+    "error": "The search archive could not be loaded. Please try again.",
+    "just_now": "just now"
   },
   "about": {
-    "title": "About Kingdom Chronicle", "eyebrow": "About", "desc": "How Kingdom Chronicle finds, verifies and presents Christian news.",
+    "title": "About Kingdom Chronicle",
+    "eyebrow": "About",
+    "desc": "How Kingdom Chronicle finds, verifies and presents Christian news.",
     "lede": "Kingdom Chronicle is a free, global Christian news publication. It brings together reporting about Christianity and Christian communities in every country, continent and tradition — Catholic, Orthodox, Protestant, Pentecostal, Anglican, independent and more — so that anyone, anywhere can follow the stories that matter to the worldwide Church.",
     "free": "There is no registration, no login, no subscription and no paywall. Every page is free to read.",
-    "how_h": "How the news is gathered", "how_intro": "Every two hours an automated newsroom process, running on GitHub Actions, checks:",
+    "how_h": "How the news is gathered",
+    "how_intro": "Every two hours an automated newsroom process, running on GitHub Actions, checks:",
     "how_feeds": "<strong>{n} public RSS feeds</strong> from Christian newsrooms, official church and denominational news services, and religious-freedom monitors;",
     "how_bing": "<strong>Bing News</strong> searches covering every region, from Nigeria and Kenya to India, Brazil and the Pacific;",
     "how_gdelt": "the <strong>GDELT Project</strong>, an open index of English-language news from around the world.",
@@ -115,33 +301,83 @@
     "open": "Kingdom Chronicle runs entirely on free infrastructure: its code and content live on <a href=\"{repo}\">GitHub</a>, it updates through GitHub Actions and it is served by Vercel. It has no advertising, no accounts and no cookies. See the <a href=\"{sources}\">full list of sources</a>."
   },
   "sources": {
-    "title": "Our sources", "eyebrow": "Transparency", "desc": "The publishers and searches Kingdom Chronicle uses to discover Christian news.",
-    "blurb": "Kingdom Chronicle discovers news from the publishers below, plus news searches that reach outlets worldwide.", "checked": "Last checked {time}.",
-    "christian": "Christian newsrooms", "official": "Churches & Christian organisations", "advocacy": "Persecution & religious-freedom monitors",
-    "other": "Other publishers found through news search", "none": "None yet.", "unavailable": "feed temporarily unavailable",
+    "title": "Our sources",
+    "eyebrow": "Transparency",
+    "desc": "The publishers and searches Kingdom Chronicle uses to discover Christian news.",
+    "blurb": "Kingdom Chronicle discovers news from the publishers below, plus news searches that reach outlets worldwide.",
+    "checked": "Last checked {time}.",
+    "christian": "Christian newsrooms",
+    "official": "Churches & Christian organisations",
+    "advocacy": "Persecution & religious-freedom monitors",
+    "other": "Other publishers found through news search",
+    "none": "None yet.",
+    "unavailable": "feed temporarily unavailable",
     "note": "Searches run through Bing News and the GDELT Project. Historical notes come from Wikipedia under CC BY-SA 4.0. Bible texts come from eBible.org.",
     "bibles": "Bible translations"
   },
   "bible": {
-    "title": "The Holy Bible", "eyebrow": "Scripture", "desc": "Read the Old and New Testaments online in English, French, German, Spanish and Portuguese, using public-domain translations.",
+    "title": "The Holy Bible",
+    "eyebrow": "Scripture",
+    "desc": "Read the Old and New Testaments online in English, French, German, Spanish and Portuguese, using public-domain translations.",
     "blurb": "Read the complete Old and New Testaments in public-domain translations. Choose a book, a chapter or search for any passage.",
-    "translation": "Translation", "book": "Book", "chapter": "Chapter", "ot": "Old Testament", "nt": "New Testament", "dc": "Deuterocanonical books",
-    "canon": "Canon", "canon_p": "Protestant (66 books)", "canon_c": "Catholic (73 books)", "canon_o": "Orthodox (76+ books)",
+    "translation": "Translation",
+    "book": "Book",
+    "chapter": "Chapter",
+    "ot": "Old Testament",
+    "nt": "New Testament",
+    "dc": "Deuterocanonical books",
+    "canon": "Canon",
+    "canon_p": "Protestant (66 books)",
+    "canon_c": "Catholic (73 books)",
+    "canon_o": "Orthodox (76+ books)",
     "canon_note_c": "Catholic Bibles include seven deuterocanonical books (Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees) and longer forms of Esther and Daniel.",
     "canon_note_o": "Orthodox Bibles include the Catholic deuterocanonical books together with 1 Esdras, 3 Maccabees, the Prayer of Manasseh and Psalm 151; 4 Maccabees appears as an appendix in Greek Bibles and 2 Esdras in Slavonic Bibles. Protestant Bibles contain 66 books; some historic editions print the extra books separately as the Apocrypha.",
     "canon_missing": "This translation does not include the deuterocanonical books. They are available in the {list}.",
-    "prev": "Previous chapter", "next": "Next chapter", "go": "Go", "search": "Search the Bible", "search_ph": "A word, phrase or reference (e.g. John 3:16)",
+    "prev": "Previous chapter",
+    "next": "Next chapter",
+    "go": "Go",
+    "search": "Search the Bible",
+    "search_ph": "A word, phrase or reference (e.g. John 3:16)",
     "search_hint": "Type a reference such as “Psalm 23”, “Jn 3:16” or “Romans 8:28-39”, or words to search the whole Bible.",
-    "searching": "Searching…", "loading": "Loading…", "results": { "one": "{n} verse found", "other": "{n} verses found" }, "results_more": "Showing the first {n}.",
-    "no_results": "No verses found.", "verse_of_day": "Verse of the day", "random": "Random verse", "copy": "Copy", "copied": "Copied", "share": "Share",
-    "reading_mode": "Reading mode", "exit_reading": "Exit reading mode", "font_smaller": "Smaller text", "font_larger": "Larger text",
-    "theme": "Reading theme", "theme_paper": "Paper", "theme_sepia": "Sepia", "theme_night": "Night", "read_chapter": "Read the chapter",
-    "licence": "Text: {name}. {licence}. Source: eBible.org.", "error": "This passage could not be loaded.", "select_verse": "Select a verse to copy or share it.",
-    "chapters": "Chapters", "open_bible": "Open the Bible", "books_n": { "one": "{n} book", "other": "{n} books" }, "noscript": "The Bible reader needs JavaScript.",
-    "testaments": "Testaments", "public_domain": "Public domain"
+    "searching": "Searching…",
+    "loading": "Loading…",
+    "results": {
+      "one": "{n} verse found",
+      "other": "{n} verses found"
+    },
+    "results_more": "Showing the first {n}.",
+    "no_results": "No verses found.",
+    "verse_of_day": "Verse of the day",
+    "random": "Random verse",
+    "copy": "Copy",
+    "copied": "Copied",
+    "share": "Share",
+    "reading_mode": "Reading mode",
+    "exit_reading": "Exit reading mode",
+    "font_smaller": "Smaller text",
+    "font_larger": "Larger text",
+    "theme": "Reading theme",
+    "theme_paper": "Paper",
+    "theme_sepia": "Sepia",
+    "theme_night": "Night",
+    "read_chapter": "Read the chapter",
+    "licence": "Text: {name}. {licence}. Source: eBible.org.",
+    "error": "This passage could not be loaded.",
+    "select_verse": "Select a verse to copy or share it.",
+    "chapters": "Chapters",
+    "open_bible": "Open the Bible",
+    "books_n": {
+      "one": "{n} book",
+      "other": "{n} books"
+    },
+    "noscript": "The Bible reader needs JavaScript.",
+    "testaments": "Testaments",
+    "public_domain": "Public domain"
   },
   "prophecy": {
-    "title": "Biblical Prophecy & End Times", "eyebrow": "Study", "desc": "An educational guide to biblical prophecy and Christian teaching about the end times, presenting the major interpretations of each tradition fairly.",
+    "title": "Biblical Prophecy & End Times",
+    "eyebrow": "Study",
+    "desc": "An educational guide to biblical prophecy and Christian teaching about the end times, presenting the major interpretations of each tradition fairly.",
     "blurb": "A guide to what the Bible says about the last things — the return of Christ, judgment and the new creation — and how Christian traditions have understood it.",
     "intro": [
       "Eschatology, the study of “last things”, is one of the most debated areas of Christian theology. All historic Christian traditions confess that Jesus Christ will return, that the dead will be raised and that God will judge the world and renew creation. They differ, often sharply, on how passages such as Daniel, Matthew 24 and Revelation should be read, and on the order of future events.",
@@ -149,34 +385,75 @@
     ],
     "views_h": "The main interpretive approaches",
     "views": [
-      ["Futurist", "Most of Revelation (chapters 4–22) and parts of Daniel describe events still to come before Christ’s return. Common among evangelical, Pentecostal and dispensational Christians."],
-      ["Preterist", "Much of the prophecy was fulfilled in the first century, especially in the destruction of Jerusalem in AD 70 (partial preterism), while Christ’s bodily return and the resurrection remain future."],
-      ["Historicist", "Revelation describes the course of Church history from the apostles to the end. Influential among the Reformers and in some Protestant and Adventist traditions."],
-      ["Idealist (symbolic)", "Revelation portrays the timeless struggle between God and evil in symbolic form, encouraging faithfulness in every age. Often combined with other approaches."]
+      [
+        "Futurist",
+        "Most of Revelation (chapters 4–22) and parts of Daniel describe events still to come before Christ’s return. Common among evangelical, Pentecostal and dispensational Christians."
+      ],
+      [
+        "Preterist",
+        "Much of the prophecy was fulfilled in the first century, especially in the destruction of Jerusalem in AD 70 (partial preterism), while Christ’s bodily return and the resurrection remain future."
+      ],
+      [
+        "Historicist",
+        "Revelation describes the course of Church history from the apostles to the end. Influential among the Reformers and in some Protestant and Adventist traditions."
+      ],
+      [
+        "Idealist (symbolic)",
+        "Revelation portrays the timeless struggle between God and evil in symbolic form, encouraging faithfulness in every age. Often combined with other approaches."
+      ]
     ],
     "mill_h": "Views of the Millennium (Revelation 20)",
     "mill": [
-      ["Amillennialism", "The “thousand years” symbolise the present age between Christ’s first and second comings. Held by Catholic, Orthodox, Lutheran, much Reformed and Anglican theology."],
-      ["Premillennialism", "Christ returns before a literal reign on earth. Historic premillennialism (some early Church Fathers, many evangelicals) and dispensational premillennialism (popular since the 19th century) differ on Israel and the Rapture."],
-      ["Postmillennialism", "The gospel will gradually transform the world, leading to a long era of peace, after which Christ returns. Influential among Puritans and 18th–19th-century revivalists."]
+      [
+        "Amillennialism",
+        "The “thousand years” symbolise the present age between Christ’s first and second comings. Held by Catholic, Orthodox, Lutheran, much Reformed and Anglican theology."
+      ],
+      [
+        "Premillennialism",
+        "Christ returns before a literal reign on earth. Historic premillennialism (some early Church Fathers, many evangelicals) and dispensational premillennialism (popular since the 19th century) differ on Israel and the Rapture."
+      ],
+      [
+        "Postmillennialism",
+        "The gospel will gradually transform the world, leading to a long era of peace, after which Christ returns. Influential among Puritans and 18th–19th-century revivalists."
+      ]
     ],
-    "topics_h": "Topics", "explanation": "Explanation", "context": "Historical and biblical context", "passages": "Key passages", "events": "Related biblical events",
-    "interpretations": "How Christian traditions interpret it", "references": "Chapters and verses", "related": "Related topics",
+    "topics_h": "Topics",
+    "explanation": "Explanation",
+    "context": "Historical and biblical context",
+    "passages": "Key passages",
+    "events": "Related biblical events",
+    "interpretations": "How Christian traditions interpret it",
+    "references": "Chapters and verses",
+    "related": "Related topics",
     "disclaimer": "This is an educational overview. Christians hold these views in good faith and with deep conviction; none is presented here as the only correct one.",
-    "back": "All prophecy topics", "read_in_bible": "Read in the Bible"
+    "back": "All prophecy topics",
+    "read_in_bible": "Read in the Bible"
   },
   "events": {
-    "title": "Biblical Events & Teachings", "eyebrow": "Study", "desc": "Key events and teachings of the Bible, from Creation to the early Church, with passages, background and historical context.",
+    "title": "Biblical Events & Teachings",
+    "eyebrow": "Study",
+    "desc": "Key events and teachings of the Bible, from Creation to the early Church, with passages, background and historical context.",
     "blurb": "The great story of the Bible, from Creation to the early Church — with the key passages, the people involved and what history can and cannot tell us.",
     "intro": "Each article summarises what the biblical text says, explains its background and significance, and separates the biblical narrative from what has been independently established by historians and archaeologists. Where scholars disagree, the main positions are noted.",
-    "ot": "Old Testament", "nt": "New Testament",
-    "background": "Background", "explanation": "The story", "passages": "Key passages", "people": "Key people", "significance": "Significance",
-    "history": "The Bible and the historical record", "related": "Related events", "back": "All biblical events",
+    "ot": "Old Testament",
+    "nt": "New Testament",
+    "background": "Background",
+    "explanation": "The story",
+    "passages": "Key passages",
+    "people": "Key people",
+    "significance": "Significance",
+    "history": "The Bible and the historical record",
+    "related": "Related events",
+    "back": "All biblical events",
     "note": "“Biblical narrative” describes what the text says. “Historical record” describes what can be shown from sources outside the Bible, such as archaeology and ancient documents. The absence of outside evidence is not proof that an event did not happen, and faith traditions read these texts in different ways."
   },
   "home_learn": {
-    "title": "Study the Scriptures", "bible": "Read the Bible", "bible_d": "The Old and New Testaments in five languages.",
-    "prophecy": "Prophecy & End Times", "prophecy_d": "What the Bible teaches and how traditions interpret it.",
-    "events": "Biblical Events", "events_d": "From Creation to the early Church."
+    "title": "Study the Scriptures",
+    "bible": "Read the Bible",
+    "bible_d": "The Old and New Testaments in five languages.",
+    "prophecy": "Prophecy & End Times",
+    "prophecy_d": "What the Bible teaches and how traditions interpret it.",
+    "events": "Biblical Events",
+    "events_d": "From Creation to the early Church."
   }
 }

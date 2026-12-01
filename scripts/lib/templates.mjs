@@ -102,6 +102,25 @@ ${footer()}
 </details>`;
   }
 
+  function megaMenu(path) {
+    const col = (title, links, cls = '') => `<div class="mega-col ${cls}"><h2>${esc(title)}</h2><ul>${links.map(([href, label, extra = '']) => `<li><a href="${href}">${extra}${esc(label)}</a></li>`).join('')}</ul></div>`;
+    return `<div class="mega" id="mega" hidden>
+  <div class="mega-backdrop" data-close-mega></div>
+  <div class="mega-panel" role="dialog" aria-modal="false" aria-label="${esc(L.t('nav.explore'))}">
+    <div class="wrap mega-inner">
+      <form class="mega-search" action="${u('/search/')}" method="get" role="search">${ICON.search}<input type="search" name="q" placeholder="${esc(L.t('search.placeholder'))}" aria-label="${esc(L.t('nav.search_label'))}"></form>
+      <div class="mega-grid">
+        ${col(L.t('nav.learn'), [[u('/bible/'), L.t('bible.title'), '<span class="mega-ico" aria-hidden="true">✦</span>'], [u('/prophecy/'), L.t('prophecy.title'), '<span class="mega-ico" aria-hidden="true">✧</span>'], [u('/bible-events/'), L.t('events.title'), '<span class="mega-ico" aria-hidden="true">✶</span>'], [u('/section/history/'), L.sec('history')]], 'mega-learn')}
+        ${col(L.t('nav.news'), [[u('/'), L.t('nav.home')], [u('/latest/'), L.t('nav.latest')], [u('/trending/'), L.t('nav.trending')], ...CATEGORIES.map((c) => [categoryUrl(c.slug), L.cat(c.slug)])])}
+        ${col(L.t('nav.sections'), [...SECTIONS.map((s) => [sectionUrl(s.slug), L.sec(s.slug)]), [u('/sections/'), L.t('nav.all_sections')], [u('/about/'), L.t('nav.about')], [u('/sources/'), L.t('nav.sources')]])}
+        ${col(L.t('nav.world'), [[u('/world/'), L.t('ui.world_title')], ...Object.keys(REGIONS).map((k) => [u(`/world/${k}/`), L.region(k)])])}
+        ${col(L.t('nav.language'), LOCALES.map((m) => [(m.code === 'en' ? '' : `/${m.code}`) + path, m.name, `<span class="flag" aria-hidden="true">${m.flag}</span>`]), 'mega-langs')}
+      </div>
+    </div>
+  </div>
+</div>`;
+  }
+
   function header(path) {
     const cur = (href) => {
       const p = u(href);
@@ -123,7 +142,7 @@ ${footer()}
   </div>
   <nav class="primary-nav" aria-label="${esc(L.t('nav.sections_label'))}">
     <div class="wrap nav-inner">
-      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="${esc(L.t('nav.menu_open'))}" data-label-open="${esc(L.t('nav.menu_open'))}" data-label-close="${esc(L.t('nav.menu_close'))}">${ICON.menu}</button>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mega" data-label-open="${esc(L.t('nav.menu_open'))}" data-label-close="${esc(L.t('nav.menu_close'))}" aria-label="${esc(L.t('nav.menu_open'))}"><span class="burger" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-lbl">${esc(L.t('nav.menu'))}</span></button>
       <div class="nav-list" id="nav-list">
         ${link('/', 'nav.home')}
         ${link('/world/', 'nav.world')}
@@ -141,6 +160,15 @@ ${footer()}
       </div>
       ${langMenu(path)}
     </div>
+    <div class="wrap quick-nav" aria-label="${esc(L.t('nav.quick'))}">
+      <a href="${u('/bible/')}"${cur('/bible/')}><span aria-hidden="true">✦</span>${esc(L.t('nav.bible'))}</a>
+      <a href="${u('/prophecy/')}"${cur('/prophecy/')}>${esc(L.t('nav.prophecy'))}</a>
+      <a href="${u('/bible-events/')}"${cur('/bible-events/')}>${esc(L.t('nav.events'))}</a>
+      <a href="${u('/latest/')}"${cur('/latest/')}>${esc(L.t('nav.latest'))}</a>
+      <a href="${u('/category/persecution/')}"${cur('/category/persecution/')}>${esc(L.t('nav.persecution'))}</a>
+      <a href="${u('/world/')}"${cur('/world/')}>${esc(L.t('nav.world'))}</a>
+    </div>
+    ${megaMenu(path)}
     <div class="wrap region-nav" aria-label="${esc(L.t('nav.regions_label'))}">
       ${Object.keys(REGIONS).map((k) => `<a href="${u(`/world/${k}/`)}"${cur(`/world/${k}/`)}>${esc(L.region(k))}</a>`).join('')}
     </div>

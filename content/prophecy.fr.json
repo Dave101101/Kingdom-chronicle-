@@ -1,0 +1,539 @@
+{
+  "topics": [
+    {
+      "slug": "signs-of-the-end-times",
+      "title": "Les signes de la fin des temps",
+      "summary": "Ce que Jésus et les apôtres ont annoncé avant la fin des temps, et pourquoi les chrétiens lisent ces signes de façons si différentes.",
+      "explanation": [
+        "Quand les disciples demandèrent à Jésus : « Quel sera le signe de ton avènement et de la fin du monde ? » (Matthieu 24:3), il évoqua des guerres et des bruits de guerres, des famines, des tremblements de terre, de faux messies, la persécution des croyants, le refroidissement de l’amour et la proclamation de l’Évangile à toutes les nations. Il ajouta que « ce ne sera pas encore la fin » et que ces choses sont « le commencement des douleurs » (Matthieu 24:6–8).",
+        "Les apôtres parlent des « derniers jours » comme d’une période déjà commencée avec la résurrection du Christ et le don de l’Esprit à la Pentecôte (Actes 2:16–17 ; Hébreux 1:2). Paul met en garde contre une impiété croissante (2 Timothée 3:1–5) et annonce l’« apostasie » et l’« homme impie » avant le Jour du Seigneur (2 Thessaloniciens 2:3).",
+        "Les mêmes textes insistent sur l’ignorance du moment : « Pour ce qui est du jour et de l’heure, personne ne le sait » (Matthieu 24:36), et le Jour viendra « comme un voleur dans la nuit » (1 Thessaloniciens 5:2). L’accent porte sur la vigilance, la fidélité et la persévérance plutôt que sur le calcul."
+      ],
+      "context": [
+        "Jésus prononça ces paroles dans le discours du mont des Oliviers, quelques jours avant sa crucifixion, après avoir annoncé la destruction du Temple de Jérusalem (Matthieu 24:1–2). Les Romains détruisirent le Temple en 70 apr. J.-C., une quarantaine d’années plus tard.",
+        "Les écrits apocalyptiques juifs de l’époque décrivaient souvent la fin de l’âge présent comme précédée de détresse. Beaucoup de chrétiens ont cru, au fil de l’histoire, que les signes désignaient leur propre génération ; les textes eux-mêmes mettent en garde contre la fixation de dates."
+      ],
+      "passages": [
+        { "ref": "MAT.24.3-14", "note": "Le discours du mont des Oliviers : le commencement des douleurs" },
+        { "ref": "MAT.24.36-44", "note": "Personne ne connaît le jour ni l’heure" },
+        { "ref": "LUK.21.25-28", "note": "Des signes dans le soleil, la lune et les étoiles" },
+        { "ref": "2TI.3.1-5", "note": "Des temps difficiles dans les derniers jours" },
+        { "ref": "2TH.2.1-4", "note": "L’apostasie et l’homme impie" },
+        { "ref": "ACT.2.16-21", "note": "Pierre : les derniers jours ont commencé" }
+      ],
+      "events": ["L’annonce et la destruction du Second Temple (70 apr. J.-C.)", "La Pentecôte, début des « derniers jours »", "La persécution de l’Église primitive"],
+      "interpretations": [
+        ["Catholiques et orthodoxes", "Les « derniers jours » couvrent tout le temps qui sépare la première et la seconde venue du Christ. Les signes reviennent tout au long de l’histoire ; l’Église appelle à la vigilance et à la conversion sans prédire de dates (Catéchisme de l’Église catholique 668–677)."],
+        ["Lecture prétériste", "Beaucoup des signes de Matthieu 24:1–35 se sont accomplis dans la génération des apôtres, jusqu’à la chute de Jérusalem en 70, tandis que les versets 36 et suivants concernent le retour final du Christ."],
+        ["Futuristes et dispensationalistes", "Les signes s’intensifieront et convergeront dans une période finale avant le retour du Christ ; beaucoup de futuristes voient dans le rétablissement de l’État d’Israël un fait significatif, avec des divergences sur les détails et le calendrier."],
+        ["Historicistes", "Les signes se déploient progressivement au long de l’histoire de l’Église et concernent chaque génération."]
+      ],
+      "related": ["second-coming", "great-tribulation", "antichrist"]
+    },
+    {
+      "slug": "second-coming",
+      "title": "Le retour de Jésus-Christ",
+      "summary": "L’espérance chrétienne commune : Jésus reviendra dans la gloire pour ressusciter les morts, juger le monde et établir pleinement le Royaume de Dieu.",
+      "explanation": [
+        "Le retour du Christ est affirmé par tous les credos chrétiens historiques. Le Symbole de Nicée confesse : « Il reviendra dans la gloire pour juger les vivants et les morts, et son règne n’aura pas de fin. » À l’Ascension, les anges dirent aux disciples : « Ce Jésus… reviendra de la même manière que vous l’avez vu allant au ciel » (Actes 1:11).",
+        "Le Nouveau Testament décrit ce retour comme personnel, visible et glorieux : le Fils de l’homme « venant sur les nuées du ciel avec puissance et une grande gloire » (Matthieu 24:30), accompagné de la résurrection des morts (1 Thessaloniciens 4:16), de la transformation des croyants (1 Corinthiens 15:51–52), du jugement (Matthieu 25:31–46) et du renouvellement de la création (Romains 8:19–21).",
+        "Les termes grecs employés sont parousia (présence, venue), epiphaneia (manifestation) et apokalypsis (révélation). La prière des premiers chrétiens, « Maranatha » — « Viens, Seigneur ! » (1 Corinthiens 16:22 ; Apocalypse 22:20) — exprime l’ardeur de leur attente."
+      ],
+      "context": [
+        "Cette image s’inspire de Daniel 7:13–14, où « un fils d’homme » vient sur les nuées du ciel et reçoit une domination éternelle. Jésus s’appliqua cette vision lors de son procès (Marc 14:62).",
+        "Les premiers chrétiens attendaient ce retour avec impatience ; comme il tardait, 2 Pierre 3:8–9 expliqua que « devant le Seigneur, un jour est comme mille ans » et que la patience de Dieu laisse le temps de la repentance."
+      ],
+      "passages": [
+        { "ref": "ACT.1.9-11", "note": "« Il reviendra de la même manière »" },
+        { "ref": "MAT.24.29-31", "note": "Le Fils de l’homme venant sur les nuées" },
+        { "ref": "1TH.4.13-18", "note": "Les morts en Christ ressusciteront" },
+        { "ref": "DAN.7.13-14", "note": "Un fils d’homme" },
+        { "ref": "REV.19.11-16", "note": "Le cavalier au cheval blanc" },
+        { "ref": "2PE.3.8-13", "note": "Pourquoi le Seigneur n’est pas encore venu" }
+      ],
+      "events": ["L’Ascension de Jésus", "Le procès de Jésus devant le Sanhédrin", "La promesse de la résurrection"],
+      "interpretations": [
+        ["Confession chrétienne commune", "Toutes les traditions historiques — catholique, orthodoxe, protestante — affirment un retour futur, personnel et visible du Christ dans la gloire, suivi de la résurrection et du jugement."],
+        ["Amillénaristes et postmillénaristes", "Le retour du Christ est un événement unique à la fin de l’histoire, qui apporte en même temps la résurrection générale, le jugement dernier et la création nouvelle."],
+        ["Prémillénaristes", "Le Christ revient avant un règne de mille ans sur la terre (Apocalypse 20). Les prémillénaristes dispensationalistes distinguent généralement un enlèvement préalable du retour visible ; les prémillénaristes historiques voient un seul retour."],
+        ["Prétérisme intégral (minoritaire)", "Certains estiment que le retour a eu lieu en 70. Cette position est rejetée par toutes les grandes Églises, car elle nie une résurrection corporelle et un retour futurs."]
+      ],
+      "related": ["rapture", "millennium", "final-judgment"]
+    },
+    {
+      "slug": "rapture",
+      "title": "L’enlèvement de l’Église",
+      "summary": "L’enseignement de Paul selon lequel les croyants vivants seront « enlevés » à la rencontre du Seigneur — et les façons très différentes d’en comprendre le moment.",
+      "explanation": [
+        "Le mot anglais « rapture » vient du latin rapiemur, employé par la Vulgate pour traduire 1 Thessaloniciens 4:17 : les croyants vivants « seront tous ensemble enlevés avec eux sur des nuées, à la rencontre du Seigneur dans les airs ». Paul écrivait pour consoler des chrétiens en deuil, en leur assurant que les morts en Christ ressusciteraient d’abord.",
+        "Paul décrit le même moment en 1 Corinthiens 15:51–52 : « Nous ne mourrons pas tous, mais tous nous serons changés, en un instant, en un clin d’œil, à la dernière trompette. » Jésus parla de l’un qui est pris et de l’autre laissé (Matthieu 24:40–41).",
+        "Les chrétiens s’accordent à dire que les croyants seront rassemblés auprès du Christ à sa venue. Ils divergent sur la question de savoir si ce rassemblement est un événement distinct, avant une période de tribulation, ou s’il fait partie de l’unique retour visible du Christ."
+      ],
+      "context": [
+        "Le mot grec traduit par « rencontre » (apantêsis) désignait les habitants qui sortaient de la ville pour accueillir un dignitaire et l’escorter jusqu’à elle. Beaucoup de spécialistes y voient donc les croyants allant accueillir le Christ qui vient sur la terre.",
+        "L’idée d’un enlèvement distinct et secret avant la tribulation a été systématisée dans les années 1830 par John Nelson Darby et popularisée par la Bible annotée de Scofield (1909), puis par des livres et films à grand succès. Les auteurs chrétiens antérieurs parlaient généralement d’un seul retour du Christ."
+      ],
+      "passages": [
+        { "ref": "1TH.4.13-18", "note": "Enlevés à la rencontre du Seigneur dans les airs" },
+        { "ref": "1CO.15.50-54", "note": "Changés en un clin d’œil" },
+        { "ref": "MAT.24.36-42", "note": "L’un sera pris, l’autre laissé" },
+        { "ref": "JOH.14.1-3", "note": "« Je reviendrai et je vous prendrai avec moi »" },
+        { "ref": "REV.3.10", "note": "Gardés de l’heure de l’épreuve" },
+        { "ref": "2TH.2.1-3", "note": "Notre réunion avec lui" }
+      ],
+      "events": ["L’Ascension (Actes 1)", "La résurrection de Jésus comme « prémices »", "Hénoc et Élie enlevés (Genèse 5:24 ; 2 Rois 2:11)"],
+      "interpretations": [
+        ["Prétribulationnisme", "Les croyants seront retirés avant une tribulation de sept ans ; le Christ reviendra ensuite visiblement avec eux. Position courante dans les Églises évangéliques dispensationalistes et de nombreuses Églises pentecôtistes."],
+        ["Mi-tribulation et « pré-colère »", "L’Église est rassemblée au cours de la tribulation, avant que la colère finale de Dieu ne se déverse."],
+        ["Posttribulationnisme", "L’Église traverse la tribulation et est rassemblée lors de l’unique retour visible du Christ. Position de nombreux spécialistes évangéliques et prémillénaristes historiques."],
+        ["Théologie catholique, orthodoxe et la plupart des théologies réformées, luthériennes et anglicanes", "L’« enlèvement » décrit la rencontre des fidèles avec le Christ lors de son unique retour ; il n’y a pas d’événement d’enlèvement distinct."]
+      ],
+      "related": ["second-coming", "great-tribulation", "signs-of-the-end-times"]
+    },
+    {
+      "slug": "great-tribulation",
+      "title": "La grande tribulation",
+      "summary": "Une détresse sans précédent annoncée par Jésus et les prophètes — comprise comme passée, future ou comme l’expérience de l’Église à toutes les époques.",
+      "explanation": [
+        "Jésus annonça « une grande détresse, telle qu’il n’y en a point eu depuis le commencement du monde jusqu’à présent » (Matthieu 24:21), liée à « l’abomination de la désolation » dont parle Daniel (Matthieu 24:15). Daniel 12:1 évoque « une époque de détresse telle qu’il n’y en a point eu depuis que les nations existent ».",
+        "L’Apocalypse décrit une multitude « qui vient de la grande tribulation » et qui a lavé ses robes dans le sang de l’Agneau (Apocalypse 7:14). Elle mentionne aussi des périodes de 42 mois, de 1 260 jours et d’« un temps, des temps et la moitié d’un temps » (Apocalypse 11:2–3 ; 12:6, 14 ; 13:5), en écho à Daniel 7:25 et 12:7.",
+        "Les textes présentent la tribulation comme une souffrance réelle du peuple de Dieu, mais limitée dans le temps et placée sous la souveraineté de Dieu : « Si ces jours n’étaient abrégés, personne ne serait sauvé ; mais, à cause des élus, ces jours seront abrégés » (Matthieu 24:22)."
+      ],
+      "context": [
+        "L’« abomination de la désolation » de Daniel était largement associée à la profanation du Temple de Jérusalem par le roi séleucide Antiochos IV Épiphane en 167 av. J.-C. (1 Maccabées 1:54). Jésus parla d’un nouvel accomplissement, et le parallèle de Luc évoque Jérusalem investie par des armées (Luc 21:20).",
+        "L’enseignement dispensationaliste relie la tribulation à la « soixante-dixième semaine » de Daniel (Daniel 9:24–27), comprise comme une période future de sept ans. D’autres interprètes voient les soixante-dix semaines accomplies au premier siècle."
+      ],
+      "passages": [
+        { "ref": "MAT.24.15-22", "note": "Une grande détresse, abrégée à cause des élus" },
+        { "ref": "DAN.12.1", "note": "Une époque de détresse" },
+        { "ref": "DAN.9.24-27", "note": "Les soixante-dix semaines" },
+        { "ref": "LUK.21.20-24", "note": "Jérusalem investie par des armées" },
+        { "ref": "REV.7.9-14", "note": "Ceux qui viennent de la grande tribulation" },
+        { "ref": "JOH.16.33", "note": "« Vous aurez des tribulations dans le monde »" }
+      ],
+      "events": ["La profanation du Temple par Antiochos IV (167 av. J.-C.)", "Le siège et la destruction de Jérusalem par les Romains (70 apr. J.-C.)", "La persécution des chrétiens sous les empereurs romains"],
+      "interpretations": [
+        ["Futuristes et dispensationalistes", "Une période future de jugement de sept ans, avec l’ascension de l’Antéchrist ; souvent liée à un enlèvement prétribulationniste."],
+        ["Prétéristes", "La grande tribulation de Matthieu 24 s’est accomplie lors de la guerre judéo-romaine et de la destruction de Jérusalem en 70."],
+        ["Amillénaristes et idéalistes", "La tribulation caractérise tout le temps de l’Église (Jean 16:33 ; Actes 14:22) et pourrait s’intensifier avant le retour du Christ."],
+        ["Catholiques et orthodoxes", "Avant l’avènement du Christ, l’Église doit passer par une épreuve finale qui ébranlera la foi de nombreux croyants (Catéchisme 675) ; aucun calendrier n’est défini."]
+      ],
+      "related": ["antichrist", "daniel", "rapture"]
+    },
+    {
+      "slug": "antichrist",
+      "title": "L’Antéchrist",
+      "summary": "La figure opposée au Christ dans l’Écriture : un esprit déjà à l’œuvre, un « homme impie » à venir et la bête de l’Apocalypse.",
+      "explanation": [
+        "Le mot « antéchrist » n’apparaît que dans les lettres de Jean. Jean écrit qu’« il y a maintenant plusieurs antéchrists » et définit l’antéchrist comme celui qui nie que Jésus est le Christ ou qu’il est venu dans la chair (1 Jean 2:18–22 ; 4:3 ; 2 Jean 7). Pour Jean, « l’esprit de l’antéchrist » était déjà présent à son époque.",
+        "Paul décrit un « homme impie » à venir, « qui s’élève au-dessus de tout ce qu’on appelle Dieu » et s’assied dans le temple de Dieu, avant d’être anéanti par le Seigneur à son avènement (2 Thessaloniciens 2:3–8). Apocalypse 13 présente une bête montant de la mer, qui reçoit son autorité du dragon et fait la guerre aux saints.",
+        "Les chrétiens ont traditionnellement rapproché ces passages de la « petite corne » de Daniel (Daniel 7:8, 24–25) pour parler d’un adversaire final de Dieu, tandis que les textes eux-mêmes mettent l’accent sur le discernement et la fidélité."
+      ],
+      "context": [
+        "Les lecteurs du premier siècle connaissaient des souverains exigeant d’être adorés, comme l’empereur Caligula, qui ordonna en 40 apr. J.-C. de placer sa statue dans le Temple de Jérusalem, ou Néron, qui persécuta les chrétiens à Rome.",
+        "Au cours de l’histoire, des chrétiens ont identifié l’Antéchrist à divers personnages — empereurs, papes, réformateurs, dictateurs. Les grandes traditions mettent aujourd’hui fermement en garde contre ces identifications, dont beaucoup se sont révélées fausses."
+      ],
+      "passages": [
+        { "ref": "1JO.2.18-22", "note": "Plusieurs antéchrists sont venus" },
+        { "ref": "1JO.4.1-3", "note": "L’esprit de l’antéchrist" },
+        { "ref": "2TH.2.3-12", "note": "L’homme impie" },
+        { "ref": "DAN.7.7-8", "note": "La petite corne" },
+        { "ref": "REV.13.1-8", "note": "La bête montant de la mer" },
+        { "ref": "MAT.24.23-26", "note": "Faux christs et faux prophètes" }
+      ],
+      "events": ["Antiochos IV Épiphane et la révolte des Maccabées", "Le culte impérial et les persécutions sous Néron et Domitien", "Les faux messies avant la chute de Jérusalem"],
+      "interpretations": [
+        ["Futuristes", "Un individu unique surgira dans les derniers temps comme dirigeant mondial opposé à Dieu, souvent associé à un empire restauré et à une tribulation de sept ans."],
+        ["Prétéristes", "La bête et l’homme impie désignaient surtout des figures du premier siècle, souvent Néron, dont le nom écrit en lettres hébraïques peut donner le nombre 666."],
+        ["Historicistes (époque de la Réforme)", "Beaucoup de réformateurs, dont Luther et Calvin, identifièrent la papauté à l’Antéchrist — une position largement abandonnée par la recherche protestante ultérieure et rejetée par les catholiques."],
+        ["Catholiques, orthodoxes et idéalistes", "L’Antéchrist représente un esprit récurrent de tromperie et d’orgueil contre Dieu, qui pourrait culminer dans une figure ou un système final ; le Catéchisme parle d’« une imposture religieuse apportant aux hommes une solution apparente à leurs problèmes au prix de l’apostasie » (675)."]
+      ],
+      "related": ["mark-of-the-beast", "great-tribulation", "daniel"]
+    },
+    {
+      "slug": "mark-of-the-beast",
+      "title": "La marque de la bête",
+      "summary": "La marque d’Apocalypse 13 sans laquelle nul ne pouvait acheter ni vendre — et pourquoi la plupart des interprètes y voient une question d’allégeance plutôt que de technologie.",
+      "explanation": [
+        "Apocalypse 13:16–18 décrit une seconde bête qui fait recevoir à « tous, petits et grands, riches et pauvres, libres et esclaves » une marque sur la main droite ou sur le front, « et que personne ne pût acheter ni vendre, sans avoir la marque, le nom de la bête ou le nombre de son nom ». Ce nombre est 666 (certains manuscrits anciens portent 616).",
+        "Cette marque s’oppose délibérément au sceau de Dieu posé sur le front de ses serviteurs (Apocalypse 7:3 ; 14:1). L’Apocalypse avertit que ceux qui adorent la bête et reçoivent sa marque s’exposent au jugement de Dieu (Apocalypse 14:9–11), tandis que ceux qui l’ont refusée règnent avec le Christ (Apocalypse 20:4).",
+        "L’image s’inspire de Deutéronome 6:8, où les commandements de Dieu devaient être liés à la main et au front — symboles de ce qui gouverne les actes et les pensées. La marque représente donc l’allégeance ultime : à Dieu ou à la bête."
+      ],
+      "context": [
+        "Dans le monde romain, esclaves et soldats pouvaient être marqués, les pièces de monnaie portaient l’image et le titre de l’empereur, et les corporations de métiers honoraient des dieux protecteurs et l’empereur. Les chrétiens qui refusaient le culte impérial pouvaient subir l’exclusion économique et la persécution.",
+        "En hébreu et en grec, les lettres servaient aussi de chiffres (gématrie). « Néron César » écrit en lettres hébraïques donne 666, et une variante orthographique donne 616 — ce qui correspond à la variante des manuscrits. Beaucoup de spécialistes y voient un indice important ; d’autres lisent 666 symboliquement comme ce qui n’atteint jamais le nombre parfait sept."
+      ],
+      "passages": [
+        { "ref": "REV.13.11-18", "note": "La marque et le nombre 666" },
+        { "ref": "REV.7.2-4", "note": "Le sceau de Dieu sur ses serviteurs" },
+        { "ref": "REV.14.1", "note": "Le nom de l’Agneau sur leurs fronts" },
+        { "ref": "REV.14.9-12", "note": "Avertissement à ceux qui prennent la marque" },
+        { "ref": "REV.20.4", "note": "Ceux qui n’avaient pas reçu la marque" },
+        { "ref": "DEU.6.6-8", "note": "Les paroles de Dieu sur la main et le front" }
+      ],
+      "events": ["Le culte impérial dans la province romaine d’Asie", "Les compagnons de Daniel refusant d’adorer la statue d’or (Daniel 3)"],
+      "interpretations": [
+        ["Futuristes", "Une marque ou un système d’identification littéral sera imposé dans une économie mondiale finale sous l’Antéchrist. De nombreux auteurs populaires ont spéculé sur des technologies ; les spécialistes futuristes sérieux mettent en garde contre l’identification de toute technologie actuelle à la marque."],
+        ["Prétéristes", "La marque désignait la participation au culte impérial romain et la pression économique subie par les chrétiens du premier siècle ; 666 renvoie à Néron."],
+        ["Idéalistes, catholiques, orthodoxes et de nombreux spécialistes protestants", "La marque symbolise le fait de donner sa loyauté ultime — en pensée (le front) et en acte (la main) — à toute puissance qui s’oppose à Dieu. C’est un appel au culte fidèle à toutes les époques."]
+      ],
+      "related": ["antichrist", "book-of-revelation", "great-tribulation"]
+    },
+    {
+      "slug": "four-horsemen",
+      "title": "Les quatre cavaliers de l’Apocalypse",
+      "summary": "Les cavaliers libérés par les quatre premiers sceaux d’Apocalypse 6 — la conquête, la guerre, la famine et la mort.",
+      "explanation": [
+        "Lorsque l’Agneau ouvre les quatre premiers des sept sceaux, quatre êtres vivants appellent quatre cavaliers (Apocalypse 6:1–8) : un cheval blanc, dont le cavalier tient un arc et part « en vainqueur et pour vaincre » ; un cheval roux, dont le cavalier enlève la paix de la terre ; un cheval noir, dont le cavalier tient une balance, tandis qu’une voix annonce des prix de famine pour le blé et l’orge ; et un cheval de couleur pâle, dont le cavalier se nomme la Mort, suivi du séjour des morts.",
+        "Ils reçoivent pouvoir sur le quart de la terre « pour faire périr les hommes par l’épée, par la famine, par la mortalité, et par les bêtes sauvages » (6:8) — une liste qui fait écho aux jugements d’Ézéchiel 14:21. Les cavaliers n’agissent que lorsque l’Agneau ouvre les sceaux : l’Apocalypse présente même ces désastres comme limités et soumis à la souveraineté de Dieu."
+      ],
+      "context": [
+        "L’image des chevaux de couleur vient de Zacharie 1:8–11 et 6:1–8, où des chevaux parcourent la terre de la part de Dieu. Jésus énuméra des fléaux semblables — guerres, famines et épidémies — comme « le commencement des douleurs » (Matthieu 24:6–8 ; Luc 21:10–11).",
+        "Les lecteurs du premier siècle connaissaient les armées conquérantes, dont les archers montés parthes à la frontière orientale de Rome, la guerre civile après la mort de Néron et les pénuries de blé qui faisaient flamber les prix."
+      ],
+      "passages": [
+        { "ref": "REV.6.1-8", "note": "Les quatre cavaliers" },
+        { "ref": "ZEC.6.1-8", "note": "Les quatre chars et les chevaux de couleur" },
+        { "ref": "ZEC.1.8-11", "note": "Des chevaux qui parcourent la terre" },
+        { "ref": "EZE.14.21", "note": "L’épée, la famine, les bêtes féroces et la peste" },
+        { "ref": "MAT.24.6-8", "note": "Le commencement des douleurs" }
+      ],
+      "events": ["Les visions nocturnes de Zacharie après le retour d’exil", "La guerre judéo-romaine et la famine dans Jérusalem assiégée"],
+      "interpretations": [
+        ["Futuristes", "Les cavaliers décrivent les jugements du début d’une tribulation future ; le cavalier blanc est souvent vu comme l’Antéchrist imitant le Christ."],
+        ["Prétéristes", "Les cavaliers dépeignent la conquête, la guerre, la famine et la mort qui frappèrent le monde romain et la Judée au premier siècle."],
+        ["Historicistes", "Les sceaux représentent des époques successives de l’histoire romaine ou de l’Église."],
+        ["Idéalistes et nombreux commentateurs catholiques et orthodoxes", "Les cavaliers représentent les calamités récurrentes de l’histoire humaine. Certains auteurs anciens, comme Irénée, voyaient dans le cavalier blanc le Christ ou l’Évangile qui avance victorieusement."]
+      ],
+      "related": ["seven-seals", "book-of-revelation", "signs-of-the-end-times"]
+    },
+    {
+      "slug": "seven-seals",
+      "title": "Les sept sceaux",
+      "summary": "Le livre que seul l’Agneau est digne d’ouvrir, et les visions libérées à l’ouverture de chaque sceau.",
+      "explanation": [
+        "En Apocalypse 5, Jean voit un livre dans la main droite de Dieu, écrit en dedans et en dehors et scellé de sept sceaux. Nul, dans le ciel ou sur la terre, n’est digne de l’ouvrir — jusqu’à ce que l’Agneau immolé, le Lion de la tribu de Juda, le prenne. L’adoration céleste qui suit célèbre sa mort, par laquelle il a racheté des hommes « de toute tribu, de toute langue, de tout peuple et de toute nation » (5:9).",
+        "Les quatre premiers sceaux libèrent les quatre cavaliers (6:1–8). Le cinquième révèle les âmes des martyrs sous l’autel, qui crient « Jusques à quand ? » (6:9–11). Le sixième provoque un bouleversement cosmique, et les hommes se cachent devant « la colère de l’Agneau » (6:12–17). Entre le sixième et le septième sceau vient un interlude : 144 000 serviteurs sont marqués du sceau et une grande foule de toutes les nations apparaît (chapitre 7). Le septième sceau apporte un silence dans le ciel d’environ une demi-heure, puis les sept trompettes (8:1–6)."
+      ],
+      "context": [
+        "Dans le monde romain, les documents juridiques comme les testaments étaient scellés de sept sceaux par des témoins et ne pouvaient être ouverts que par une personne habilitée. Le livre rappelle Ézéchiel 2:9–10, un rouleau écrit des deux côtés de lamentations et de gémissements, et Daniel 12:4, où les paroles sont scellées jusqu’au temps de la fin.",
+        "Les séries de sept de l’Apocalypse — sceaux, trompettes et coupes — structurent une grande partie du livre. Leur rapport est débattu : elles peuvent se succéder, ou décrire la même période sous des angles différents et avec une intensité croissante."
+      ],
+      "passages": [
+        { "ref": "REV.5.1-10", "note": "L’Agneau est digne d’ouvrir le livre" },
+        { "ref": "REV.6.9-17", "note": "Le cinquième et le sixième sceau" },
+        { "ref": "REV.7.1-4", "note": "Les serviteurs de Dieu marqués du sceau" },
+        { "ref": "REV.7.9-10", "note": "Une grande foule de toutes les nations" },
+        { "ref": "REV.8.1-5", "note": "Le septième sceau : silence dans le ciel" },
+        { "ref": "EZE.2.9-10", "note": "Un rouleau écrit des deux côtés" }
+      ],
+      "events": ["La vision inaugurale d’Ézéchiel", "La vision scellée de Daniel (Daniel 12)"],
+      "interpretations": [
+        ["Futuristes", "Les sceaux sont la première vague de jugements de la tribulation future, suivie dans l’ordre des trompettes et des coupes."],
+        ["Récapitulation (fréquente dans les lectures amillénaristes et idéalistes)", "Sceaux, trompettes et coupes décrivent la même période — de l’ascension du Christ à son retour — et s’achèvent chaque fois sur le jugement final."],
+        ["Historicistes", "Les sceaux correspondent à des étapes de l’histoire, souvent le déclin de l’Empire romain."],
+        ["Accent partagé par toutes les traditions", "Le message central du chapitre 5 est que l’histoire est entre les mains du Christ crucifié et ressuscité, et que l’adoration lui revient."]
+      ],
+      "related": ["four-horsemen", "seven-trumpets", "book-of-revelation"]
+    },
+    {
+      "slug": "seven-trumpets",
+      "title": "Les sept trompettes",
+      "summary": "Sept anges sonnent des trompettes d’avertissement en Apocalypse 8–11, en écho aux plaies d’Égypte, pour appeler le monde à la repentance.",
+      "explanation": [
+        "Après le septième sceau, sept anges reçoivent sept trompettes (Apocalypse 8:2). Les quatre premières apportent des jugements partiels — un tiers de la terre, de la mer, des eaux douces et des astres est frappé (8:7–12). La cinquième libère de l’abîme des créatures semblables à des sauterelles (9:1–11), et la sixième libère une immense armée de l’Euphrate (9:13–19).",
+        "Ces jugements sont volontairement partiels — « un tiers » — et servent d’avertissements. Pourtant l’Apocalypse constate que « les autres hommes… ne se repentirent pas » (9:20–21). Entre la sixième et la septième trompette viennent le petit livre et les deux témoins (chapitres 10–11). La septième trompette annonce : « Le royaume du monde est remis à notre Seigneur et à son Christ ; et il régnera aux siècles des siècles » (11:15)."
+      ],
+      "context": [
+        "En Israël, les trompettes appelaient au culte, annonçaient les fêtes, donnaient l’alarme et accompagnaient la bataille — notamment à Jéricho (Josué 6). Les prophètes employaient la trompette comme signal du Jour du Seigneur (Joël 2:1 ; Sophonie 1:16).",
+        "Plusieurs jugements des trompettes rappellent les plaies d’Égypte : la grêle et le feu, l’eau changée en sang, les ténèbres et les sauterelles (Exode 7–10). Ce parallèle présente Dieu agissant de nouveau pour libérer son peuple et affronter les puissances oppressives."
+      ],
+      "passages": [
+        { "ref": "REV.8.6-13", "note": "Les quatre premières trompettes" },
+        { "ref": "REV.9.1-6", "note": "La cinquième trompette" },
+        { "ref": "REV.9.20-21", "note": "Ils ne se repentirent pas" },
+        { "ref": "REV.11.15-19", "note": "La septième trompette : le royaume de notre Seigneur" },
+        { "ref": "JOE.2.1-11", "note": "Sonnez de la trompette en Sion" },
+        { "ref": "EXO.10.12-15", "note": "La plaie des sauterelles en Égypte" }
+      ],
+      "events": ["Les plaies d’Égypte et l’Exode", "La chute de Jéricho", "Le fléau des sauterelles dans Joël"],
+      "interpretations": [
+        ["Futuristes", "Des jugements littéraux ou semi-littéraux au milieu d’une tribulation future, après les sceaux."],
+        ["Historicistes", "Les trompettes ont souvent été reliées aux invasions barbares de Rome et à l’essor de l’islam (cinquième et sixième trompettes)."],
+        ["Prétéristes", "Les trompettes dépeignent des jugements sur Jérusalem et le monde romain au premier siècle."],
+        ["Idéalistes, catholiques et orthodoxes", "Les trompettes sont des avertissements répétés au fil de l’histoire, appelant l’humanité à la repentance et aboutissant à la victoire finale de Dieu."]
+      ],
+      "related": ["seven-seals", "seven-bowls", "book-of-revelation"]
+    },
+    {
+      "slug": "seven-bowls",
+      "title": "Les sept coupes de la colère de Dieu",
+      "summary": "La dernière série de jugements d’Apocalypse 15–16, qui s’achève par la déclaration « C’en est fait ».",
+      "explanation": [
+        "Apocalypse 15 présente « sept fléaux, les derniers, car par eux s’accomplit la colère de Dieu » (15:1). Avant qu’ils ne soient versés, les saints victorieux chantent « le cantique de Moïse, le serviteur de Dieu, et le cantique de l’Agneau » : « Tes voies sont justes et véritables, roi des nations » (15:3).",
+        "À la différence des jugements partiels des trompettes, les coupes atteignent l’ensemble : ulcères sur ceux qui portent la marque de la bête, mer et fleuves changés en sang, chaleur brûlante, ténèbres sur le royaume de la bête, assèchement de l’Euphrate pour préparer le rassemblement à Harmaguédon, et grand tremblement de terre lorsque la septième coupe est versée et qu’une voix forte déclare : « C’en est fait ! » (16:17).",
+        "Même ici, le texte note que les hommes « ne se repentirent pas » (16:9, 11). Un ange et l’autel affirment que les jugements de Dieu sont « véritables et justes » (16:5–7)."
+      ],
+      "context": [
+        "Les coupes (phialai) sont les vases peu profonds du culte du Temple ; plus haut dans l’Apocalypse, des coupes d’or contiennent « les prières des saints » (5:8). Cette image relie les prières des persécutés à la justice de Dieu qui y répond.",
+        "Comme les trompettes, les coupes font écho aux plaies de l’Exode — ulcères, sang, ténèbres — et présentent ces jugements comme la libération du peuple de Dieu hors d’une nouvelle Égypte et d’un nouveau Pharaon."
+      ],
+      "passages": [
+        { "ref": "REV.15.1-4", "note": "Le cantique de Moïse et de l’Agneau" },
+        { "ref": "REV.16.1-7", "note": "Les trois premières coupes" },
+        { "ref": "REV.16.12-16", "note": "La sixième coupe et Harmaguédon" },
+        { "ref": "REV.16.17-21", "note": "La septième coupe : « C’en est fait »" },
+        { "ref": "EXO.9.8-11", "note": "La plaie des ulcères" },
+        { "ref": "EXO.15.1-2", "note": "Le premier cantique de Moïse" }
+      ],
+      "events": ["L’Exode et la traversée de la mer Rouge", "La chute historique de Babylone (539 av. J.-C.)"],
+      "interpretations": [
+        ["Futuristes", "Les coupes sont les jugements finals et intensifiés de la fin de la tribulation, juste avant le retour du Christ."],
+        ["Récapitulation", "Les coupes reprennent la même période que les sceaux et les trompettes avec une intensité accrue et s’achèvent sur le jugement final."],
+        ["Prétéristes", "Les coupes dépeignent le jugement de Dieu sur les persécuteurs du premier siècle, parfois précisément sur Jérusalem ou sur Rome."],
+        ["Accent théologique commun", "Le jugement de Dieu n’est pas présenté comme une colère arbitraire, mais comme la réponse juste à un mal persistant et la justification des opprimés."]
+      ],
+      "related": ["seven-trumpets", "armageddon", "final-judgment"]
+    },
+    {
+      "slug": "armageddon",
+      "title": "La bataille d’Harmaguédon",
+      "summary": "Le rassemblement des rois de la terre à « Har-Maguédon » et la victoire décisive du Christ sur les puissances opposées à Dieu.",
+      "explanation": [
+        "Le nom d’Harmaguédon n’apparaît qu’une fois dans la Bible : des esprits mauvais rassemblent « les rois de toute la terre… pour le combat du grand jour du Dieu tout-puissant… dans le lieu appelé en hébreu Harmaguédon » (Apocalypse 16:14–16). La bataille elle-même est décrite en Apocalypse 19:11–21 : le Christ, appelé Fidèle et Véritable et Parole de Dieu, sort du ciel, et la bête et le faux prophète sont capturés.",
+        "Fait remarquable, l’Apocalypse ne décrit aucun long combat. La victoire est remportée par l’épée qui sort « de sa bouche » (19:15, 21) — sa parole. Beaucoup d’interprètes y voient la cohérence de l’affirmation de l’Apocalypse selon laquelle la victoire décisive a déjà été acquise par la mort de l’Agneau (5:5–6 ; 12:11)."
+      ],
+      "context": [
+        "« Har-Maguédon » est généralement compris comme « montagne de Meguiddo ». Meguiddo, qui domine la vallée de Jizreël au nord d’Israël, fut le théâtre de nombreuses batailles célèbres, dont la victoire de Débora et Barak (Juges 5:19) et la mort du roi Josias (2 Rois 23:29). Le lieu était devenu un symbole du conflit décisif.",
+        "Les prophètes de l’Ancien Testament annonçaient le rassemblement des nations contre le peuple de Dieu et leur défaite par Dieu (Joël 3:2, 12–16 ; Zacharie 14:1–4 ; Ézéchiel 38–39)."
+      ],
+      "passages": [
+        { "ref": "REV.16.12-16", "note": "Les rois rassemblés à Harmaguédon" },
+        { "ref": "REV.19.11-21", "note": "Le cavalier appelé Fidèle et Véritable" },
+        { "ref": "ZEC.14.1-4", "note": "Les nations rassemblées contre Jérusalem" },
+        { "ref": "JOE.3.9-16", "note": "La vallée du jugement" },
+        { "ref": "JDG.5.19-21", "note": "Les rois combattirent à Meguiddo" },
+        { "ref": "2KI.23.29", "note": "Josias tué à Meguiddo" }
+      ],
+      "events": ["La victoire de Débora et Barak", "La mort du roi Josias à Meguiddo (609 av. J.-C.)", "La vision de Gog et Magog dans Ézéchiel"],
+      "interpretations": [
+        ["Futuristes", "Une bataille finale littérale dans la vallée de Jizreël ou à proximité, lorsque les armées des nations se rassembleront contre Israël et que le Christ reviendra pour les vaincre."],
+        ["Idéalistes, catholiques et orthodoxes", "Harmaguédon symbolise l’affrontement final entre Dieu et toutes les puissances qui s’opposent à lui ; le lieu est symbolique et la victoire appartient entièrement au Christ."],
+        ["Prétéristes", "L’imagerie décrit le jugement de Dieu sur les puissances persécutrices du premier siècle."],
+        ["Prudence commune", "Dans toutes les traditions, les spécialistes mettent en garde contre l’association d’Harmaguédon à des conflits modernes précis ou son usage pour prédire des guerres."]
+      ],
+      "related": ["seven-bowls", "second-coming", "millennium"]
+    },
+    {
+      "slug": "millennium",
+      "title": "Le millénium",
+      "summary": "Les « mille ans » d’Apocalypse 20 et les trois grandes manières dont les chrétiens ont compris le règne du Christ.",
+      "explanation": [
+        "Apocalypse 20:1–6 décrit un ange qui lie Satan pour mille ans afin qu’il ne séduise plus les nations. Les fidèles — notamment les martyrs qui avaient refusé la marque de la bête — « revinrent à la vie, et ils régnèrent avec Christ pendant mille ans ». C’est « la première résurrection ». Ensuite Satan est relâché, rassemble les nations (« Gog et Magog ») et est finalement vaincu et jeté dans l’étang de feu (20:7–10).",
+        "Le mot « millénium » (latin pour « mille ans ») ne figure pas dans le texte. Aucun autre passage de la Bible ne parle explicitement d’un règne de mille ans, ce qui explique en partie des lectures si différentes de ce chapitre."
+      ],
+      "context": [
+        "Certains auteurs chrétiens anciens, comme Justin Martyr et Irénée au IIe siècle, attendaient un royaume terrestre littéral. Augustin (début du Ve siècle) enseigna que les mille ans symbolisent le temps présent de l’Église, et cette position devint dominante dans le christianisme occidental.",
+        "Les prophéties de paix de l’Ancien Testament — le loup habitant avec l’agneau, les épées changées en socs (Ésaïe 2:4 ; 11:6–9 ; 65:17–25) — sont lues comme décrivant le millénium, le règne spirituel actuel du Christ ou la création nouvelle."
+      ],
+      "passages": [
+        { "ref": "REV.20.1-6", "note": "Satan lié ; les saints règnent mille ans" },
+        { "ref": "REV.20.7-10", "note": "La libération et la défaite finale de Satan" },
+        { "ref": "ISA.11.6-9", "note": "Le loup habitera avec l’agneau" },
+        { "ref": "ISA.2.2-4", "note": "Des épées changées en socs" },
+        { "ref": "MAT.12.28-29", "note": "Lier l’homme fort" },
+        { "ref": "1CO.15.24-26", "note": "Il faut que le Christ règne jusqu’à ce que tous ses ennemis soient vaincus" }
+      ],
+      "events": ["La victoire de Jésus sur les esprits mauvais pendant son ministère", "La résurrection de Jésus"],
+      "interpretations": [
+        ["Amillénarisme", "Les mille ans symbolisent le temps présent de l’Église ; Satan a été « lié » par la victoire du Christ (Matthieu 12:29), et les croyants règnent déjà avec lui. Enseigné par Augustin et tenu par les catholiques, les orthodoxes, les luthériens et de nombreux réformés et anglicans."],
+        ["Prémillénarisme historique", "Après son retour, le Christ régnera sur la terre pendant une longue période avant le jugement final. Position de certains Pères de l’Église et de nombreux spécialistes évangéliques."],
+        ["Prémillénarisme dispensationaliste", "Un règne littéral de mille ans depuis Jérusalem, accomplissant les promesses faites à Israël, précédé d’un enlèvement et d’une tribulation de sept ans."],
+        ["Postmillénarisme", "La diffusion de l’Évangile inaugurera un long âge d’or d’influence chrétienne, après lequel le Christ reviendra. Position influente du XVIIe au XIXe siècle."]
+      ],
+      "related": ["second-coming", "final-judgment", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "final-judgment",
+      "title": "Le jugement dernier",
+      "summary": "Le jugement universel devant le trône de Dieu, quand les morts ressusciteront et que chaque vie sera pesée avec justice et miséricorde.",
+      "explanation": [
+        "La foi chrétienne confesse que le Christ « viendra juger les vivants et les morts ». Apocalypse 20:11–15 décrit un grand trône blanc devant lequel se tiennent les morts, grands et petits ; des livres sont ouverts, dont le livre de vie, et chacun est jugé « selon ses œuvres ». La mort et le séjour des morts sont eux-mêmes jetés dans l’étang de feu.",
+        "Dans la parabole des brebis et des boucs, le Fils de l’homme sépare les nations et juge selon la manière dont chacun a traité « l’un de ces plus petits de mes frères » — l’affamé, l’étranger, le malade et le prisonnier (Matthieu 25:31–46). Paul écrit qu’« il nous faut tous comparaître devant le tribunal de Christ » (2 Corinthiens 5:10).",
+        "Le Nouveau Testament tient ensemble deux vérités : le salut vient de la grâce de Dieu par la foi (Éphésiens 2:8–9), et le jugement tient compte des œuvres qui révèlent la vie d’une personne (Romains 2:6–8 ; Jacques 2:14–17). Pour les fidèles, le jugement est aussi une justification : Dieu « essuiera toute larme de leurs yeux » (Apocalypse 21:4)."
+      ],
+      "context": [
+        "L’Ancien Testament annonce un jour où Dieu jugera les nations et ressuscitera les morts, « les uns pour la vie éternelle, et les autres pour l’opprobre, pour la honte éternelle » (Daniel 12:2). Daniel 7:9–10 montre l’Ancien des jours sur son trône et « les livres ouverts ».",
+        "Jésus décrivit le jugement par des images fortes, dont les « ténèbres du dehors » et la « géhenne ». Les chrétiens débattent depuis longtemps de la manière de comprendre le châtiment final et l’étendue du salut."
+      ],
+      "passages": [
+        { "ref": "REV.20.11-15", "note": "Le grand trône blanc" },
+        { "ref": "MAT.25.31-46", "note": "Les brebis et les boucs" },
+        { "ref": "DAN.12.2-3", "note": "La résurrection pour la vie ou pour la honte" },
+        { "ref": "2CO.5.10", "note": "Le tribunal de Christ" },
+        { "ref": "ROM.2.5-11", "note": "Dieu rendra à chacun selon ses œuvres" },
+        { "ref": "JOH.5.24-29", "note": "Ceux qui l’auront entendue vivront" }
+      ],
+      "events": ["La vision de Daniel de l’Ancien des jours", "L’enseignement de Jésus sur le mont des Oliviers"],
+      "interpretations": [
+        ["Catholiques", "Chacun connaît un jugement particulier à la mort et le Jugement dernier général au retour du Christ ; l’Église enseigne le ciel, le purgatoire comme purification de ceux qui meurent dans la grâce de Dieu, et la possibilité de l’enfer comme exclusion de soi-même loin de Dieu (Catéchisme 1020–1060)."],
+        ["Orthodoxes", "Le Jugement dernier est souvent décrit comme la rencontre de tous avec l’amour de Dieu, vécu comme lumière par ceux qui s’y ouvrent et comme feu par ceux qui le rejettent ; l’orthodoxie ne définit pas de purgatoire."],
+        ["Protestants", "La justification par la grâce au moyen de la foi donne l’assurance devant le jugement de Dieu ; les œuvres des croyants sont évaluées en vue d’une récompense (1 Corinthiens 3:12–15). La plupart tiennent au châtiment éternel conscient ; certains à l’immortalité conditionnelle (annihilationnisme)."],
+        ["Une espérance minoritaire", "Certains théologiens de diverses traditions expriment l’espérance d’une réconciliation universelle ; ce n’est pas l’enseignement officiel des grandes Églises."]
+      ],
+      "related": ["second-coming", "millennium", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "new-heaven-new-earth",
+      "title": "Le nouveau ciel et la nouvelle terre",
+      "summary": "La vision finale de la Bible : Dieu demeurant avec son peuple dans une création renouvelée, où il n’y a plus ni mort, ni deuil, ni douleur.",
+      "explanation": [
+        "Apocalypse 21–22 clôt la Bible sur « un nouveau ciel et une nouvelle terre ; car le premier ciel et la première terre avaient disparu » (21:1). La ville sainte, la nouvelle Jérusalem, descend du ciel, et une voix déclare : « Voici le tabernacle de Dieu avec les hommes… Il essuiera toute larme de leurs yeux, et la mort ne sera plus, et il n’y aura plus ni deuil, ni cri, ni douleur » (21:3–4).",
+        "La ville n’a pas de temple, « car le Seigneur, Dieu tout-puissant, est son temple, ainsi que l’Agneau » (21:22). Le fleuve d’eau de la vie coule du trône, et l’arbre de vie — absent depuis l’Éden — se tient sur ses rives, ses feuilles servant « à la guérison des nations » (22:1–2). L’histoire qui a commencé dans un jardin s’achève dans une ville-jardin.",
+        "L’espérance n’est pas seulement celle d’âmes qui s’échappent vers le ciel, mais celle d’une vie ressuscitée dans une création libérée de la corruption (Romains 8:19–23)."
+      ],
+      "context": [
+        "La vision accomplit la prophétie d’Ésaïe : « Je vais créer de nouveaux cieux et une nouvelle terre » (Ésaïe 65:17 ; 66:22). Elle rappelle aussi le fleuve d’Ézéchiel qui sort du Temple et apporte la vie partout où il passe (Ézéchiel 47:1–12).",
+        "Les chrétiens débattent de la question de savoir si la création actuelle sera détruite et remplacée ou purifiée et renouvelée ; 2 Pierre 3:10–13 parle d’éléments embrasés qui se dissoudront, tandis que Romains 8 parle d’une création libérée."
+      ],
+      "passages": [
+        { "ref": "REV.21.1-5", "note": "« Je fais toutes choses nouvelles »" },
+        { "ref": "REV.21.22-27", "note": "La ville n’a besoin ni de temple ni de soleil" },
+        { "ref": "REV.22.1-5", "note": "Le fleuve et l’arbre de vie" },
+        { "ref": "ISA.65.17-25", "note": "De nouveaux cieux et une nouvelle terre" },
+        { "ref": "ROM.8.18-23", "note": "La création libérée de la corruption" },
+        { "ref": "2PE.3.10-13", "note": "De nouveaux cieux et une nouvelle terre où la justice habitera" }
+      ],
+      "events": ["La Création et le jardin d’Éden", "La Résurrection de Jésus, commencement de la création nouvelle"],
+      "interpretations": [
+        ["Renouvellement", "Beaucoup de théologiens catholiques, orthodoxes et protestants insistent sur la transformation et la glorification de cette création — continuité autant que nouveauté, comme pour le corps ressuscité du Christ."],
+        ["Remplacement", "Certains lisent 2 Pierre 3 comme l’annonce de la destruction de l’univers actuel et de la création d’un univers entièrement nouveau."],
+        ["Accent orthodoxe", "Le but du salut est la théosis — la participation à la vie de Dieu — dans un cosmos transfiguré par la gloire divine."],
+        ["Espérance partagée", "Toutes les traditions confessent « la résurrection des morts et la vie du monde à venir » (Symbole de Nicée)."]
+      ],
+      "related": ["final-judgment", "millennium", "book-of-revelation"]
+    },
+    {
+      "slug": "book-of-revelation",
+      "title": "Le livre de l’Apocalypse",
+      "summary": "Présentation du dernier livre de la Bible : son auteur, son contexte, sa forme littéraire, sa structure et les quatre grandes manières de le lire.",
+      "explanation": [
+        "L’Apocalypse (grec apokalypsis, « dévoilement ») se présente comme « la révélation de Jésus-Christ » donnée à son serviteur Jean, qui se trouvait dans l’île de Patmos « à cause de la parole de Dieu et du témoignage de Jésus » (1:1, 9). C’est à la fois une apocalypse, une prophétie (1:3) et une lettre adressée à sept Églises de la province romaine d’Asie (1:4 ; chapitres 2–3).",
+        "Ses grands mouvements sont : la vision du Christ ressuscité et les lettres aux sept Églises (1–3) ; la salle du trône et l’Agneau (4–5) ; les sceaux, les trompettes et les coupes avec leurs interludes (6–16) ; la chute de Babylone (17–18) ; la victoire du Christ, les mille ans et le jugement final (19–20) ; la création nouvelle (21–22).",
+        "L’Apocalypse puise abondamment dans l’Ancien Testament — surtout Daniel, Ézéchiel, Ésaïe, Zacharie et l’Exode — et regorge de nombres (sept, douze, mille) et d’images symboliques. Sa figure centrale est l’Agneau immolé, qui remporte la victoire par sa mort."
+      ],
+      "context": [
+        "La plupart des spécialistes datent le livre du règne de l’empereur Domitien (vers 95 apr. J.-C.), comme le rapportait Irénée ; d’autres le situent dans les années 60, sous Néron. Les chrétiens d’Asie subissaient des pressions pour participer au culte impérial et aux cultes locaux.",
+        "La tradition identifie l’auteur à l’apôtre Jean ; certains spécialistes anciens et modernes l’attribuent à un autre Jean, « Jean l’Ancien ». L’Apocalypse fut acceptée lentement dans certaines régions d’Orient et n’est toujours pas lue dans le cycle liturgique orthodoxe, bien qu’elle fasse partie du canon."
+      ],
+      "passages": [
+        { "ref": "REV.1.1-3", "note": "La révélation de Jésus-Christ" },
+        { "ref": "REV.1.9-18", "note": "Jean à Patmos et la vision du Christ" },
+        { "ref": "REV.2.1-7", "note": "La lettre à Éphèse" },
+        { "ref": "REV.4.1-11", "note": "La salle du trône céleste" },
+        { "ref": "REV.5.6-10", "note": "L’Agneau immolé" },
+        { "ref": "REV.22.16-21", "note": "« Viens, Seigneur Jésus »" }
+      ],
+      "events": ["L’exil de Jean à Patmos", "Les persécutions sous Néron et Domitien"],
+      "interpretations": [
+        ["Futuriste", "Les chapitres 4–22 décrivent principalement des événements de la fin des temps encore à venir. Répandue chez les évangéliques depuis le XIXe siècle."],
+        ["Prétériste", "L’Apocalypse concerne surtout des réalités du premier siècle — la chute de Jérusalem ou la lutte avec Rome. Courante chez de nombreux biblistes modernes, souvent associée à une espérance future."],
+        ["Historiciste", "L’Apocalypse parcourt l’histoire de l’Église du premier siècle jusqu’à la fin. Dominante chez les protestants de la Réforme au XIXe siècle."],
+        ["Idéaliste", "L’Apocalypse représente des vérités spirituelles intemporelles sur le combat entre Dieu et le mal. Souvent associée aux autres lectures ; largement utilisée dans l’enseignement catholique et orthodoxe."]
+      ],
+      "related": ["seven-seals", "daniel", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "daniel",
+      "title": "Les prophéties du livre de Daniel",
+      "summary": "La grande statue, les quatre bêtes, le fils d’homme et les soixante-dix semaines — les visions de Daniel et leurs interprétations.",
+      "explanation": [
+        "Daniel associe des récits de Juifs fidèles à la cour babylonienne et perse (chapitres 1–6) à des visions apocalyptiques (chapitres 7–12). Au chapitre 2, le roi Nabuchodonosor rêve d’une statue d’or, d’argent, d’airain et de fer mêlé d’argile, renversée par une pierre « détachée sans le secours d’aucune main » qui devient une montagne remplissant toute la terre — un royaume « qui ne sera jamais détruit » (2:44).",
+        "Au chapitre 7, Daniel voit quatre bêtes monter de la mer, puis l’Ancien des jours sur son trône et « un fils d’homme » recevant une domination éternelle (7:13–14). Le chapitre 8 décrit un bélier et un bouc, identifiés à la Médie-Perse et à la Grèce (8:20–21). Le chapitre 9 contient la prophétie des « soixante-dix semaines » (littéralement « soixante-dix septaines ») pour Jérusalem, et les chapitres 10–12 décrivent les conflits entre le « roi du nord » et le « roi du midi », jusqu’à la résurrection des morts (12:2).",
+        "Le titre que Jésus se donnait le plus souvent, « le Fils de l’homme », vient de Daniel 7, et il évoqua « l’abomination de la désolation » dont parle Daniel (Matthieu 24:15)."
+      ],
+      "context": [
+        "Le livre se situe au VIe siècle av. J.-C., pendant l’exil à Babylone. Beaucoup de spécialistes modernes datent sa forme finale vers 165 av. J.-C., pendant la persécution d’Antiochos IV Épiphane, car le chapitre 11 correspond en détail à l’histoire de cette période ; la tradition juive et chrétienne tient que les prophéties furent données à Daniel au VIe siècle.",
+        "Dans la Bible hébraïque, Daniel figure parmi les Écrits et non parmi les Prophètes. Les versions grecques comportent des ajouts — la prière d’Azaria, Suzanne, Bel et le Dragon — que les Bibles catholiques et orthodoxes incluent."
+      ],
+      "passages": [
+        { "ref": "DAN.2.31-45", "note": "La statue et la pierre" },
+        { "ref": "DAN.7.1-14", "note": "Les quatre bêtes et le fils d’homme" },
+        { "ref": "DAN.8.19-25", "note": "Le bélier et le bouc expliqués" },
+        { "ref": "DAN.9.24-27", "note": "Les soixante-dix semaines" },
+        { "ref": "DAN.11.31-35", "note": "L’abomination et les fidèles" },
+        { "ref": "DAN.12.1-4", "note": "La résurrection et le temps de la fin" }
+      ],
+      "events": ["L’exil à Babylone", "La chute de Babylone devant la Perse (539 av. J.-C.)", "Alexandre le Grand et le partage de son empire", "La révolte des Maccabées (167–164 av. J.-C.)"],
+      "interpretations": [
+        ["Lecture chrétienne traditionnelle des quatre royaumes", "Babylone, la Médie-Perse, la Grèce et Rome, le Royaume de Dieu venant par le Christ à l’époque romaine."],
+        ["Recherche historico-critique", "Babylone, la Médie, la Perse et la Grèce, avec un sommet dans la crise sous Antiochos IV et l’attente de la délivrance de Dieu."],
+        ["Dispensationalisme", "Les soixante-dix semaines vont jusqu’au Messie, avec une parenthèse avant une soixante-dixième semaine future — la tribulation de sept ans."],
+        ["Accomplissement messianique", "Beaucoup d’interprètes chrétiens voient les soixante-dix semaines accomplies dans le ministère et la mort du Christ et la destruction de Jérusalem."]
+      ],
+      "related": ["antichrist", "great-tribulation", "old-testament-prophecy"]
+    },
+    {
+      "slug": "old-testament-prophecy",
+      "title": "Les prophéties de l’Ancien Testament",
+      "summary": "Qui étaient les prophètes, ce qu’ils annonçaient, et comment une prophétie peut parler à son époque tout en la dépassant.",
+      "explanation": [
+        "Les prophètes hébreux étaient avant tout des messagers de Dieu pour leur propre génération. Leurs paroles commencent souvent par « Ainsi parle l’Éternel ». Ils rappelaient Israël et Juda à la fidélité à l’alliance, dénonçaient l’idolâtrie et l’injustice — « que la droiture soit comme un torrent intarissable » (Amos 5:24) — et annonçaient le jugement par des puissances étrangères comme l’Assyrie et Babylone.",
+        "Les prophètes parlaient aussi d’une espérance au-delà du jugement : le retour d’exil, une nouvelle alliance écrite dans les cœurs (Jérémie 31:31–34), un esprit nouveau (Ézéchiel 36:26–27), l’effusion de l’Esprit de Dieu sur toute chair (Joël 2:28–29), un roi à venir de la lignée de David et le renouvellement de la création (Ésaïe 65:17).",
+        "Les chrétiens lisent beaucoup de ces promesses comme accomplies, ou commençant à s’accomplir, en Jésus-Christ et dans l’Église, tandis que d’autres attendent encore leur plein achèvement. La tradition juive les lit dans le cadre de l’histoire continue d’Israël et de l’ère messianique encore à venir."
+      ],
+      "context": [
+        "Les livres prophétiques se répartissent entre les « grands » prophètes (Ésaïe, Jérémie, Ézéchiel, plus les Lamentations et Daniel dans les Bibles chrétiennes) et les douze « petits » prophètes (livres plus courts, d’Osée à Malachie). Leurs ministères s’étendent environ du VIIIe au Ve siècle av. J.-C.",
+        "La Bible donne un critère pour reconnaître un prophète : une parole qui ne s’accomplit pas ne vient pas de l’Éternel (Deutéronome 18:21–22). Beaucoup de prophéties étaient conditionnelles et appelaient à la repentance — comme dans Jonas, où Ninive se repentit et fut épargnée."
+      ],
+      "passages": [
+        { "ref": "DEU.18.15-22", "note": "Un prophète comme Moïse ; le critère du prophète" },
+        { "ref": "AMO.5.21-24", "note": "Que la droiture coule comme un torrent" },
+        { "ref": "JER.31.31-34", "note": "La nouvelle alliance" },
+        { "ref": "EZE.37.1-14", "note": "La vallée des ossements desséchés" },
+        { "ref": "JOE.2.28-32", "note": "Je répandrai mon Esprit" },
+        { "ref": "JON.3.4-10", "note": "Ninive se repent et est épargnée" }
+      ],
+      "events": ["La chute de Samarie devant l’Assyrie (722 av. J.-C.)", "La chute de Jérusalem et l’exil à Babylone (586 av. J.-C.)", "Le retour d’exil sous la domination perse"],
+      "interpretations": [
+        ["Accomplissement historique", "Beaucoup de prophéties se sont accomplies dans l’histoire d’Israël — l’exil et le retour — et doivent d’abord être lues dans ce contexte."],
+        ["Lecture christologique", "Les Pères de l’Église comme les Réformateurs lisaient les prophètes comme annonçant le Christ (Luc 24:27), voyant souvent un accomplissement à plusieurs niveaux ou « double »."],
+        ["Interprétation juive", "Les prophètes s’adressent à la vie d’Israël dans l’alliance et à une ère messianique encore attendue ; leurs promesses ne sont pas lues comme accomplies en Jésus."],
+        ["Dispensationalisme", "Les promesses faites à Israël concernant la terre et le royaume attendent un accomplissement littéral futur, distinct de l’Église."]
+      ],
+      "related": ["messianic-prophecies", "daniel", "new-heaven-new-earth"]
+    },
+    {
+      "slug": "messianic-prophecies",
+      "title": "Les prophéties concernant le Messie",
+      "summary": "Les passages de l’Ancien Testament que les chrétiens ont lus comme annonçant Jésus — de la postérité de la femme au serviteur souffrant.",
+      "explanation": [
+        "« Messie » (hébreu mashiach) et « Christ » (grec christos) signifient tous deux « oint ». En Israël, rois et prêtres recevaient l’onction ; les prophètes en vinrent à parler d’un futur roi oint de la lignée de David, qui établirait la justice et la paix (2 Samuel 7:12–16 ; Ésaïe 9:6–7 ; 11:1–5).",
+        "Le Nouveau Testament présente Jésus comme l’accomplissement de ces espérances. Après sa résurrection, Jésus expliqua « dans toutes les Écritures ce qui le concernait » (Luc 24:27). Matthieu note à plusieurs reprises que des événements arrivèrent « afin que s’accomplît ce que le Seigneur avait annoncé par le prophète ».",
+        "Parmi les passages souvent cités : un chef venant de Bethléem (Michée 5:1), la vierge ou jeune femme qui enfantera Emmanuel (Ésaïe 7:14), le roi venant sur un âne (Zacharie 9:9), le serviteur souffrant « blessé pour nos péchés » (Ésaïe 53:5), et le juste souffrant du Psaume 22, dont Jésus cria les premiers mots sur la croix."
+      ],
+      "context": [
+        "Certains passages sont des prédictions explicites ; d’autres sont des modèles ou « types » — comme l’agneau pascal ou le serpent d’airain (Jean 3:14) — que les chrétiens voient accomplis dans le Christ. Le Nouveau Testament cite souvent la Septante grecque ; ainsi, en Ésaïe 7:14, l’hébreu porte almah (« jeune femme ») et le grec parthenos (« vierge »).",
+        "Les interprètes juifs lisent généralement des textes comme Ésaïe 53 comme désignant Israël ou un reste juste, et estiment que l’ère messianique de paix universelle n’est pas encore venue. Ces différences ont été au cœur du dialogue judéo-chrétien."
+      ],
+      "passages": [
+        { "ref": "GEN.3.15", "note": "La postérité de la femme" },
+        { "ref": "2SA.7.12-16", "note": "Un trône éternel pour la descendance de David" },
+        { "ref": "ISA.9.6-7", "note": "« Un enfant nous est né »" },
+        { "ref": "ISA.53.3-6", "note": "Le serviteur souffrant" },
+        { "ref": "MIC.5.2", "note": "Un chef venant de Bethléem" },
+        { "ref": "ZEC.9.9", "note": "Ton roi vient monté sur un âne" },
+        { "ref": "PSA.22.1", "note": "« Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ? »" },
+        { "ref": "LUK.24.25-27", "note": "Jésus explique les Écritures" }
+      ],
+      "events": ["La naissance de Jésus", "L’entrée triomphale à Jérusalem", "La Crucifixion", "La Résurrection"],
+      "interpretations": [
+        ["Chrétiens (toutes traditions)", "Jésus de Nazareth est le Messie promis, le Fils de David, dont la mort et la résurrection accomplissent les Écritures ; son retour achèvera ce qui reste à accomplir."],
+        ["Lecture typologique", "Les interprètes catholiques, orthodoxes et de nombreux protestants voient l’accomplissement non seulement dans des prédictions directes, mais aussi dans des figures de personnes, d’événements et d’institutions."],
+        ["Recherche historico-critique", "Beaucoup de passages s’adressaient d’abord à leur propre contexte historique ; les auteurs du Nouveau Testament les ont relus à la lumière de Jésus."],
+        ["Lecture juive", "Le Messie est un futur roi humain qui rebâtira le Temple, rassemblera les exilés et apportera la paix universelle ; Jésus n’est pas considéré comme ayant accompli ces attentes."]
+      ],
+      "related": ["old-testament-prophecy", "second-coming", "daniel"]
+    }
+  ]
+}
