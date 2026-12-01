@@ -79,10 +79,10 @@ export const COUNTRIES = [
   ['United Kingdom', 'europe', ['UK', 'U.K.', 'Britain', 'British', 'England', 'Scotland', 'Scottish', 'Wales', 'Welsh', 'Northern Ireland', 'London', 'Church of England', 'Church of Scotland', 'Canterbury', 'Archbishop of York', 'Manchester', 'Liverpool', 'Glasgow', 'Edinburgh', 'Belfast', 'Cardiff']],
   ['Ireland', 'europe', ['Irish', 'Dublin', 'Cork', 'Republic of Ireland']],
   ['France', 'europe', ['French', 'Paris', 'Lyon', 'Marseille', 'Notre-Dame', 'Notre Dame de Paris', 'Lourdes']],
-  ['Germany', 'europe', ['German', 'Berlin', 'Munich', 'Cologne', 'Hamburg', 'Frankfurt', 'Synodal Way']],
+  ['Germany', 'europe', ['German', 'Berlin', 'Munich', 'Cologne', 'Hamburg', 'Frankfurt', 'Synodal Way', 'Bavaria', 'Bavarian']],
   ['Italy', 'europe', ['Italian', 'Rome', 'Milan', 'Naples', 'Venice', 'Florence', 'Turin', 'Assisi', 'Sicily']],
   ['Vatican City', 'europe', ['Vatican', 'Holy See', "St. Peter's Square", "St Peter's Basilica", "St. Peter's Basilica", 'Sistine Chapel', 'Roman Curia']],
-  ['Spain', 'europe', ['Spanish', 'Madrid', 'Barcelona', 'Seville', 'Valencia', 'Santiago de Compostela']],
+  ['Spain', 'europe', ['Spanish', 'Madrid', 'Barcelona', 'Seville', 'Valencia', 'Santiago de Compostela', 'Catalonia', 'Catalan', 'Andalusia', 'Basque Country']],
   ['Portugal', 'europe', ['Portuguese', 'Lisbon', 'Our Lady of Fatima', 'Our Lady of Fátima', 'Porto']],
   ['Netherlands', 'europe', ['Dutch', 'Amsterdam', 'The Hague', 'Rotterdam']],
   ['Belgium', 'europe', ['Belgian', 'Brussels', 'Antwerp']],
@@ -293,11 +293,16 @@ function scan(text, weight, scores, regionScores) {
  * @returns {{country: string, region: string, countries: string[]}}
  *   country is 'International' (region 'global') when nothing can be determined.
  */
-export function detectPlace({ title = '', summary = '', hintCountry, hintRegion, homeCountry } = {}) {
+export function detectPlace({ title = '', summary = '', hintCountry, hintRegion, homeCountry, focusCountry } = {}) {
   const scores = new Map();
   const regionScores = new Map();
   scan(title, 3, scores, regionScores);
   scan(summary, 1, scores, regionScores);
+  const bump = (c, n) => { if (regionOfCountry(c)) scores.set(c, (scores.get(c) || 0) + n); };
+  // A papal headline with no other place named is Vatican news.
+  if (/\b(Pope|Pontiff|Holy Father)\b/.test(title)) bump('Vatican City', 1.5);
+  // Single-country monitors (e.g. a desk covering Iran) report on that country unless the headline says otherwise.
+  if (focusCountry && scores.size) bump(focusCountry, 2);
 
   const ranked = [...scores.entries()].sort((a, b) => b[1] - a[1]);
   if (ranked.length) {

@@ -8,6 +8,7 @@
   "scripts": {
     "fetch": "node scripts/fetch-news.mjs",
     "build": "node scripts/build.mjs",
+    "check-feeds": "node scripts/check-feeds.mjs",
     "test": "node --test test/*.test.mjs",
     "dev": "npm run build && node scripts/serve.mjs"
   },
