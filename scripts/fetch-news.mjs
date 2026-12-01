@@ -138,7 +138,7 @@ function buildArticle(it, now, enrichMeta) {
   let date = parseDate(it.date) || parseDate(enrichMeta?.published) || now;
   if (date > new Date(now.getTime() + 2 * 36e5)) date = now;
   const canonical = canonicalUrl(it.url);
-  const place = detectPlace({ title, summary: cleanDescription(description).slice(0, 600), hintCountry: src.hintCountry, hintRegion: src.hintRegion, homeCountry: src.homeCountry });
+  const place = detectPlace({ title, summary: cleanDescription(description).slice(0, 600), hintCountry: src.hintCountry, hintRegion: src.hintRegion, homeCountry: src.homeCountry || src.focusCountry, focusCountry: src.focusCountry });
   const { category, categories } = categorize({ title, summary: cleanDescription(description), source: src });
   const sections = sectionsFor({ title, summary, url: it.url, source: src, categories });
   const image = it.image || enrichMeta?.image || '';

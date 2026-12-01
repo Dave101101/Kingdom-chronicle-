@@ -22,6 +22,8 @@ export function decodeEntities(str = '') {
 
 export function stripHtml(html = '') {
   let s = String(html);
+  // Some feeds HTML-escape their markup (&lt;p&gt;…); unescape it first so the tags can be removed.
+  if (/&lt;\/?[a-z][^&]{0,200}&gt;/i.test(s)) s = decodeEntities(s);
   s = s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
   s = s.replace(/<(script|style|figure|figcaption|iframe|noscript)[\s\S]*?<\/\1>/gi, ' ');
   s = s.replace(/<br\s*\/?>|<\/p>|<\/div>|<\/li>|<\/h\d>/gi, '\n');

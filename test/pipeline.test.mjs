@@ -86,3 +86,11 @@ test('publisher metadata extraction', () => {
   assert.equal(m.image, 'https://ex.org/img.jpg');
   assert.equal(m.siteName, 'Ex');
 });
+
+test('location heuristics for papal news and single-country monitors', () => {
+  assert.equal(detectPlace({ title: 'Pope establishes prison ministry network', summary: 'coordinated by the Archbishop of Buenos Aires' }).country, 'Vatican City');
+  assert.equal(detectPlace({ title: 'Pope to Italian Navy: build peace' }).country, 'Italy');
+  assert.equal(detectPlace({ title: 'Convert’s appeal rejected', summary: 'arrested after the war with Israel', focusCountry: 'Iran' }).country, 'Iran');
+  assert.equal(detectPlace({ title: 'Priest in Catalonia accused' }).country, 'Spain');
+  assert.equal(summarize('&lt;p&gt;Escaped &lt;b&gt;markup&lt;/b&gt; is removed.&lt;/p&gt;', 'x'), 'Escaped markup is removed.');
+});

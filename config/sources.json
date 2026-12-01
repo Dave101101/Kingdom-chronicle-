@@ -41,8 +41,8 @@
     { "id": "icc", "name": "International Christian Concern", "url": "https://www.persecution.org/feed/", "homepage": "https://www.persecution.org", "kind": "advocacy", "tier": 2 },
     { "id": "morningstar", "name": "Morning Star News", "url": "https://morningstarnews.org/feed/", "homepage": "https://morningstarnews.org", "kind": "advocacy", "tier": 1 },
     { "id": "acn", "name": "Aid to the Church in Need", "url": "https://acninternational.org/feed/", "homepage": "https://acninternational.org", "kind": "advocacy", "tier": 2 },
-    { "id": "article18", "name": "Article 18", "url": "https://articleeighteen.com/feed/", "homepage": "https://articleeighteen.com", "kind": "advocacy", "tier": 2, "homeCountry": "Iran" },
-    { "id": "chinaaid", "name": "ChinaAid", "url": "https://chinaaid.org/feed/", "homepage": "https://chinaaid.org", "kind": "advocacy", "tier": 2, "homeCountry": "China" },
+    { "id": "article18", "name": "Article 18", "url": "https://articleeighteen.com/feed/", "homepage": "https://articleeighteen.com", "kind": "advocacy", "tier": 2, "focusCountry": "Iran" },
+    { "id": "chinaaid", "name": "ChinaAid", "url": "https://chinaaid.org/feed/", "homepage": "https://chinaaid.org", "kind": "advocacy", "tier": 2, "focusCountry": "China" },
     { "id": "forum18", "name": "Forum 18", "url": "https://www.forum18.org/feed.php", "homepage": "https://www.forum18.org", "kind": "advocacy", "tier": 1 },
     { "id": "csw", "name": "Christian Solidarity Worldwide", "url": "https://www.csw.org.uk/rss.xml", "homepage": "https://www.csw.org.uk", "kind": "advocacy", "tier": 2 }
   ],
