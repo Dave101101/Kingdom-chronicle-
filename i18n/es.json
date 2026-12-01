@@ -1,0 +1,182 @@
+{
+  "meta": { "code": "es", "name": "Español", "flag": "🇪🇸", "intl": "es-ES", "dir": "ltr" },
+  "site": {
+    "tagline": "Las noticias que importan al cristianismo.",
+    "description": "Kingdom Chronicle es una publicación gratuita y mundial de noticias cristianas: actualidad de las iglesias, persecución y libertad religiosa, misiones, líderes y novedades de todos los continentes y confesiones, además de la Biblia, la profecía y la historia bíblicas en cinco idiomas.",
+    "free_note": "Una fuente gratuita, independiente y neutral entre confesiones de noticias cristianas y formación bíblica de todo el mundo. Sin registro, sin muro de pago, sin suscripciones.",
+    "rights": "Los titulares y breves resúmenes enlazan a los editores originales, propietarios de sus informaciones. © {year} Kingdom Chronicle."
+  },
+  "nav": {
+    "home": "Inicio", "world": "Mundo", "news": "Noticias", "persecution": "Persecución", "religious_freedom": "Libertad religiosa", "church": "Iglesia",
+    "leaders": "Líderes", "missions": "Misiones", "humanitarian": "Humanitario", "government": "Política", "global_church": "Iglesia mundial",
+    "opinion": "Opinión", "history": "Historia", "special_reports": "Reportajes", "all_sections": "Todas las secciones", "bible": "Biblia",
+    "prophecy": "Profecía", "events": "Eventos bíblicos", "search": "Buscar", "menu_open": "Abrir menú", "menu_close": "Cerrar menú",
+    "sections_label": "Secciones", "regions_label": "Regiones del mundo", "language": "Idioma", "skip": "Ir al contenido",
+    "theme_dark": "Cambiar al tema oscuro", "theme_light": "Cambiar al tema claro", "search_label": "Buscar noticias", "home_label": "Inicio de Kingdom Chronicle",
+    "learn": "Aprender", "about": "Acerca de y principios", "sources": "Nuestras fuentes", "rss": "Canal RSS", "correction": "Informar de una corrección",
+    "trending": "Tendencias", "latest": "Lo último", "coverage": "Temas", "sections": "Secciones"
+  },
+  "region": {
+    "africa": "África", "europe": "Europa", "north-america": "América del Norte", "south-america": "América del Sur", "asia": "Asia", "oceania": "Oceanía",
+    "global": "Internacional", "world": "Mundo", "holy_land": "Tierra Santa"
+  },
+  "cat": {
+    "church-news": ["Noticias de la Iglesia", "Comunidades, confesiones y vida parroquial en todo el mundo."],
+    "persecution": ["Persecución de cristianos", "Violencia, detenciones y presiones que sufren los cristianos por su fe."],
+    "religious-freedom": ["Libertad religiosa", "Leyes, sentencias y derechos que configuran la libertad de creencia y de culto."],
+    "leaders": ["Líderes cristianos", "Papas, patriarcas, obispos, pastores y responsables de ministerios."],
+    "missions": ["Evangelización y misiones", "Misioneros, evangelización, traducción de la Biblia y plantación de iglesias."],
+    "events": ["Eventos cristianos", "Sínodos, asambleas, congresos, peregrinaciones y encuentros."],
+    "education": ["Educación cristiana", "Escuelas, universidades, seminarios y formación teológica."],
+    "humanitarian": ["Ayuda humanitaria", "Socorro, desarrollo y atención cristiana a los más vulnerables."],
+    "government": ["Cristianismo y gobierno", "Políticas, leyes, tribunales y política que afectan a los cristianos."],
+    "global": ["Tendencias globales", "Tendencias, estudios y movimientos que configuran el cristianismo mundial."]
+  },
+  "sec": {
+    "opinion": ["Opinión y editoriales", "Comentarios, columnas y análisis publicados por medios cristianos y religiosos. Las opiniones son de sus autores."],
+    "history": ["Historia cristiana", "Aniversarios, arqueología, patrimonio y la larga historia de la Iglesia."],
+    "global-church": ["La Iglesia en el mundo", "Noticias oficiales de iglesias, confesiones y organismos cristianos mundiales."],
+    "special-reports": ["Reportajes especiales", "Investigaciones, análisis en profundidad y las noticias más difundidas."]
+  },
+  "ui": {
+    "updated": "Actualizado {time}", "breaking": "Última hora", "latest": "Lo último", "breaking_news": "Última hora", "latest_headlines": "Últimos titulares",
+    "pause": "Pausar titulares", "play": "Reanudar titulares", "world_place": "Mundo", "international": "Internacional",
+    "sources_more": { "one": "+{n} fuente", "other": "+{n} fuentes" }, "reported_by": "Publicado por {n} medios",
+    "found": "Encontrado el {date}", "no_date": "El editor no indicó la fecha",
+    "most_important": "Lo más importante", "trending": "Tendencias", "latest_stories": "Últimas noticias", "around_world": "Alrededor del mundo",
+    "special_reports": "Reportajes especiales", "opinion_editorials": "Opinión y editoriales", "opinion_note": "Comentarios de publicaciones cristianas y religiosas. Las opiniones son de sus autores.",
+    "global_church_updates": "La Iglesia en el mundo", "christian_history": "Historia cristiana", "persecution": "Persecución de cristianos", "religious_freedom": "Libertad religiosa",
+    "no_recent": "No hay noticias recientes.", "trending_empty": "Las tendencias se calculan según cuántos medios informan sobre una noticia.",
+    "empty_section": "Todavía no hay noticias en esta sección. Kingdom Chronicle revisa sus fuentes cada dos horas y las nuevas noticias aparecerán aquí automáticamente.",
+    "see_latest": "Ver las últimas noticias", "search_archive": "Buscar en todo el archivo", "search_all": "Buscar entre las {n} noticias",
+    "gathering_title": "La redacción está reuniendo las primeras noticias",
+    "gathering_blurb": "Kingdom Chronicle recopila cada dos horas noticias cristianas de más de cuarenta editores y búsquedas de noticias de todo el mundo. Las primeras noticias aparecerán aquí tras la próxima recopilación.",
+    "on_this_day": "Un día como hoy", "on_date": "El {date}", "wiki_note": "De «On this day» de Wikipedia en inglés, CC BY-SA 4.0. Texto en inglés.",
+    "history_pending": "Las notas históricas de hoy aparecerán tras la próxima actualización.", "history_in_news": "La historia en las noticias", "no_history": "No hay noticias de historia recientes.",
+    "live_desk": "En directo", "latest_blurb": "Las noticias más recientes de más de {n} editores cristianos y búsquedas mundiales. Actualizado {time}.",
+    "most_reported": "Más difundidas", "trending_blurb": "Noticias ordenadas según cuántos medios independientes las cubren en las últimas 72 horas, dando más peso a lo más reciente.",
+    "world_title": "Noticias del mundo", "world_blurb": "Noticias cristianas de todos los continentes. Elija una región o un país, o explore las noticias internacionales a continuación.",
+    "international_note": "Noticias que afectan a cristianos de muchos países o que no mencionan un lugar concreto.",
+    "region_count": { "one": "{n} noticia de {c} países en el archivo.", "other": "{n} noticias de {c} países en el archivo." },
+    "country_count": { "one": "{n} noticia sobre cristianos – {country}.", "other": "{n} noticias sobre cristianos – {country}." },
+    "region_desc": "Noticias cristianas – {region}: iglesias, persecución, libertad religiosa, misiones y líderes.", "country_desc": "Las últimas noticias cristianas – {country}.",
+    "region_chip_desc": "Noticias cristianas – {region}.", "stories_n": { "one": "{n} noticia", "other": "{n} noticias" },
+    "section": "Sección", "all_sections": "Todas las secciones", "all_sections_desc": "Todas las secciones de Kingdom Chronicle.",
+    "not_found": "Página no encontrada", "not_found_blurb": "Esta página se ha movido o ya no existe. Las noticias salen del archivo a los treinta días.", "front_page": "Ir a la portada", "search_news": "Buscar noticias"
+  },
+  "article": {
+    "source": "Fuente", "published": "Publicado", "location": "Lugar", "category": "Sección",
+    "date_not_given": "Fecha no indicada por el editor (encontrado el {date})", "image_credit": "Imagen: {pub}",
+    "read_full": "Leer la noticia completa en {pub}", "no_summary": "El editor no proporcionó un resumen de esta noticia. Lea la noticia completa en {pub}.",
+    "summary_note": "Kingdom Chronicle muestra el titular y un breve resumen tomado de la descripción del propio editor. La noticia completa, y sus derechos, pertenecen a {pub}.",
+    "also_reported": "También publicado por", "related": "Noticias relacionadas", "more_from_region": "Más de {region}", "more_world": "Más de todo el mundo", "more_country": "Más de {country}",
+    "mt_badge": "Traducción automática", "mt_note": "El titular y el resumen se tradujeron automáticamente del {lang} con software libre (Opus-MT) y pueden contener errores. La publicación original está en {lang}.",
+    "original": "Original ({lang})", "original_lang": "Idioma original: {lang}", "reported_by_label": "publicado por {pub}"
+  },
+  "lang_names": { "en": "inglés", "fr": "francés", "de": "alemán", "es": "español", "pt": "portugués" },
+  "search": {
+    "title": "Buscar noticias", "eyebrow": "Archivo", "blurb": "Busque en todas las noticias del archivo de Kingdom Chronicle. Filtre por país, región, sección y fecha.",
+    "terms": "Términos de búsqueda", "placeholder": "Buscar titulares, lugares, editores…", "region": "Región", "all_regions": "Todas las regiones", "country": "País", "all_countries": "Todos los países",
+    "category": "Sección", "all_categories": "Todas las secciones", "date": "Fecha", "any_time": "Cualquier fecha", "past_day": "Últimas 24 horas", "past_week": "Última semana", "past_month": "Último mes",
+    "custom": "Intervalo personalizado…", "from": "Desde", "to": "Hasta", "sort": "Orden", "best": "Más relevantes", "newest": "Más recientes", "covered": "Más difundidas",
+    "loading": "Cargando el archivo…", "more": "Mostrar más resultados", "noscript": "La búsqueda necesita JavaScript. Puede seguir navegando por región o sección.",
+    "match": { "one": "{n} noticia coincide con su búsqueda.", "other": "{n} noticias coinciden con su búsqueda." }, "all": { "one": "{n} noticia en el archivo, las más recientes primero.", "other": "{n} noticias en el archivo, las más recientes primero." },
+    "none": "No hay coincidencias. Pruebe con menos palabras o filtros más amplios.", "error": "No se pudo cargar el archivo. Inténtelo de nuevo.", "just_now": "ahora mismo"
+  },
+  "about": {
+    "title": "Acerca de Kingdom Chronicle", "eyebrow": "Acerca de", "desc": "Cómo Kingdom Chronicle encuentra, verifica y presenta las noticias cristianas.",
+    "lede": "Kingdom Chronicle es una publicación gratuita y mundial de noticias cristianas. Reúne la información sobre el cristianismo y las comunidades cristianas de todos los países, continentes y tradiciones —católica, ortodoxa, protestante, pentecostal, anglicana, independiente y otras— para que cualquier persona, en cualquier lugar, pueda seguir lo que importa a la Iglesia universal.",
+    "free": "Sin registro, sin inicio de sesión, sin suscripción y sin muro de pago. Todas las páginas son gratuitas.",
+    "how_h": "Cómo se recopilan las noticias", "how_intro": "Cada dos horas, un proceso automatizado que se ejecuta en GitHub Actions consulta:",
+    "how_feeds": "<strong>{n} canales RSS públicos</strong> de redacciones cristianas, servicios de noticias oficiales de iglesias y confesiones, y observatorios de la libertad religiosa;",
+    "how_bing": "búsquedas de <strong>Bing News</strong> que cubren todas las regiones, desde Nigeria y Kenia hasta la India, Brasil y el Pacífico;",
+    "how_gdelt": "el <strong>Proyecto GDELT</strong>, un índice abierto de noticias en inglés de todo el mundo.",
+    "how_after": "Después, cada noticia se comprueba en cuanto a su relación con el cristianismo, se clasifica en una sección, se asigna al país correspondiente, se compara con otras informaciones para que un mismo hecho aparezca una sola vez con todos los medios que lo cubrieron, y se publica en este sitio. El archivo contiene actualmente {n} noticias, conservadas durante treinta días.",
+    "std_h": "Principios editoriales",
+    "std": [
+      "<strong>No inventamos noticias.</strong> Cada noticia enlaza a la información de un editor original identificado. Kingdom Chronicle no redacta, reescribe ni adorna las noticias.",
+      "<strong>Los resúmenes son extractos.</strong> Cada resumen es el comienzo de la descripción del propio editor. Cuando no la hay, lo indicamos en lugar de redactar una.",
+      "<strong>Siempre con atribución.</strong> El editor original, la fecha de publicación y un enlace a la noticia completa aparecen en cada página. Cuando varios medios informan del mismo hecho, se mencionan todos.",
+      "<strong>Informaciones, no veredictos.</strong> Que un titular aparezca aquí significa que un editor lo ha publicado; no es una confirmación independiente de Kingdom Chronicle. Consulte la información original y, en noticias en desarrollo, varias fuentes.",
+      "<strong>Neutral entre tradiciones.</strong> Las fuentes incluyen medios católicos, ortodoxos, protestantes, evangélicos, anglicanos, pentecostales y ecuménicos, además de medios generalistas. Los artículos de opinión están señalados y reflejan la opinión de sus autores.",
+      "<strong>La clasificación automática puede equivocarse.</strong> Las secciones y los lugares se asignan mediante reglas transparentes. Si detecta un error, <a href=\"{correction}\">informe de una corrección</a>."
+    ],
+    "lang_h": "Idiomas y traducción",
+    "lang": [
+      "La interfaz está disponible en inglés, francés, alemán, español y portugués. Los textos de la interfaz y de las secciones formativas se tradujeron con ayuda de IA y se revisaron para garantizar su coherencia; no fueron elaborados por traductores profesionales. Las correcciones son bienvenidas.",
+      "Las noticias se publican en su idioma original (inglés). Cuando un titular o un resumen aparece en otro idioma, se ha traducido automáticamente con software libre y se indica claramente; el original siempre está disponible.",
+      "Los textos bíblicos nunca se traducen automáticamente. Cada idioma utiliza traducciones publicadas de dominio público."
+    ],
+    "copy_h": "Derechos de autor",
+    "copy": "Kingdom Chronicle publica solo titulares, breves extractos y enlaces, nunca artículos completos. Las imágenes son las que los editores ponen a disposición en sus canales o metadatos para compartir, y se les atribuyen. Los editores que prefieran otro tratamiento pueden <a href=\"{contact}\">contactarnos a través de GitHub</a> y se atenderá su solicitud con prontitud.",
+    "rank_h": "Clasificaciones",
+    "rank": "<strong>Lo más importante</strong> y <strong>Tendencias</strong> se calculan solo con datos reales: cuántos medios independientes informan de una noticia, lo reciente que es y el peso editorial de su tema (por ejemplo, la violencia contra cristianos). Kingdom Chronicle no rastrea a sus lectores, por lo que no tiene listas de «lo más leído».",
+    "open_h": "Abierto y gratuito",
+    "open": "Kingdom Chronicle funciona íntegramente con infraestructura gratuita: su código y contenido están en <a href=\"{repo}\">GitHub</a>, se actualiza mediante GitHub Actions y se sirve desde Vercel. Sin publicidad, sin cuentas y sin cookies. Consulte la <a href=\"{sources}\">lista completa de fuentes</a>."
+  },
+  "sources": {
+    "title": "Nuestras fuentes", "eyebrow": "Transparencia", "desc": "Los editores y búsquedas que Kingdom Chronicle utiliza para encontrar noticias cristianas.",
+    "blurb": "Kingdom Chronicle encuentra noticias en los editores que se indican a continuación y mediante búsquedas que llegan a medios de todo el mundo.", "checked": "Última comprobación {time}.",
+    "christian": "Redacciones cristianas", "official": "Iglesias y organizaciones cristianas", "advocacy": "Observatorios de la persecución y la libertad religiosa",
+    "other": "Otros editores encontrados mediante búsquedas", "none": "Ninguno por ahora.", "unavailable": "canal temporalmente no disponible",
+    "note": "Las búsquedas se realizan mediante Bing News y el Proyecto GDELT. Las notas históricas proceden de Wikipedia (CC BY-SA 4.0). Los textos bíblicos proceden de eBible.org.",
+    "bibles": "Traducciones de la Biblia"
+  },
+  "bible": {
+    "title": "La Santa Biblia", "eyebrow": "Escrituras", "desc": "Lea el Antiguo y el Nuevo Testamento en línea en español, inglés, francés, alemán y portugués, en traducciones de dominio público.",
+    "blurb": "Lea el Antiguo y el Nuevo Testamento completos en traducciones de dominio público. Elija un libro, un capítulo o busque cualquier pasaje.",
+    "translation": "Traducción", "book": "Libro", "chapter": "Capítulo", "ot": "Antiguo Testamento", "nt": "Nuevo Testamento", "dc": "Libros deuterocanónicos",
+    "canon": "Canon", "canon_p": "Protestante (66 libros)", "canon_c": "Católico (73 libros)", "canon_o": "Ortodoxo (76+ libros)",
+    "canon_note_c": "Las Biblias católicas incluyen siete libros deuterocanónicos (Tobías, Judit, Sabiduría, Eclesiástico, Baruc, 1 y 2 Macabeos) y formas más largas de Ester y Daniel.",
+    "canon_note_o": "Las Biblias ortodoxas incluyen los libros deuterocanónicos católicos, además de 3 Esdras (1 Esdras), 3 Macabeos, la Oración de Manasés y el Salmo 151; 4 Macabeos figura como apéndice en las Biblias griegas y 4 Esdras en las eslavas. Las Biblias protestantes tienen 66 libros; algunas ediciones históricas imprimen los libros adicionales aparte, como «apócrifos».",
+    "canon_missing": "Esta traducción no incluye los libros deuterocanónicos. Están disponibles en: {list}.",
+    "prev": "Capítulo anterior", "next": "Capítulo siguiente", "go": "Ir", "search": "Buscar en la Biblia", "search_ph": "Una palabra, frase o cita (p. ej. Juan 3:16)",
+    "search_hint": "Escriba una cita como «Salmo 23», «Jn 3:16» o «Romanos 8:28-39», o palabras para buscar en toda la Biblia.",
+    "searching": "Buscando…", "loading": "Cargando…", "results": { "one": "{n} versículo encontrado", "other": "{n} versículos encontrados" }, "results_more": "Se muestran los primeros {n}.",
+    "no_results": "No se encontraron versículos.", "verse_of_day": "Versículo del día", "random": "Versículo al azar", "copy": "Copiar", "copied": "Copiado", "share": "Compartir",
+    "reading_mode": "Modo lectura", "exit_reading": "Salir del modo lectura", "font_smaller": "Texto más pequeño", "font_larger": "Texto más grande",
+    "theme": "Tema de lectura", "theme_paper": "Papel", "theme_sepia": "Sepia", "theme_night": "Noche", "read_chapter": "Leer el capítulo",
+    "licence": "Texto: {name}. {licence}. Fuente: eBible.org.", "error": "No se pudo cargar este pasaje.", "select_verse": "Seleccione un versículo para copiarlo o compartirlo.",
+    "chapters": "Capítulos", "open_bible": "Abrir la Biblia", "books_n": { "one": "{n} libro", "other": "{n} libros" }, "noscript": "El lector de la Biblia necesita JavaScript.",
+    "testaments": "Testamentos", "public_domain": "Dominio público"
+  },
+  "prophecy": {
+    "title": "Profecía bíblica y últimos tiempos", "eyebrow": "Estudio", "desc": "Una guía educativa sobre la profecía bíblica y la enseñanza cristiana acerca de los últimos tiempos, que presenta con equidad las principales interpretaciones de cada tradición.",
+    "blurb": "Una guía sobre lo que la Biblia dice de las realidades últimas —el regreso de Cristo, el juicio y la nueva creación— y cómo lo han entendido las tradiciones cristianas.",
+    "intro": [
+      "La escatología, el estudio de las «realidades últimas», es uno de los campos más debatidos de la teología cristiana. Todas las tradiciones cristianas históricas confiesan que Jesucristo volverá, que los muertos resucitarán y que Dios juzgará al mundo y renovará la creación. Difieren, a veces mucho, en cómo leer textos como Daniel, Mateo 24 y Apocalipsis, y en el orden de los acontecimientos futuros.",
+      "Esta sección explica los temas principales, los pasajes clave y las principales interpretaciones, sin favorecer ninguna. No hace predicciones ni afirma que algún acontecimiento actual cumpla una profecía. Jesús mismo enseñó que «del día y la hora nadie sabe» (Mateo 24:36)."
+    ],
+    "views_h": "Los principales enfoques de interpretación",
+    "views": [
+      ["Futurista", "La mayor parte de Apocalipsis (capítulos 4–22) y partes de Daniel describen acontecimientos aún futuros antes del regreso de Cristo. Común entre evangélicos, pentecostales y dispensacionalistas."],
+      ["Preterista", "Gran parte de la profecía se cumplió en el siglo I, sobre todo en la destrucción de Jerusalén en el año 70 (preterismo parcial), mientras que el regreso corporal de Cristo y la resurrección siguen siendo futuros."],
+      ["Historicista", "Apocalipsis describe el curso de la historia de la Iglesia desde los apóstoles hasta el fin. Influyente entre los reformadores y en algunas tradiciones protestantes y adventistas."],
+      ["Idealista (simbólico)", "Apocalipsis representa simbólicamente la lucha atemporal entre Dios y el mal, animando a la fidelidad en toda época. A menudo se combina con otros enfoques."]
+    ],
+    "mill_h": "Visiones del milenio (Apocalipsis 20)",
+    "mill": [
+      ["Amilenarismo", "Los «mil años» simbolizan la era presente entre la primera y la segunda venida de Cristo. Sostenido por la teología católica, ortodoxa, luterana y buena parte de la reformada y anglicana."],
+      ["Premilenarismo", "Cristo vuelve antes de un reinado literal en la tierra. El premilenarismo histórico (algunos Padres de la Iglesia, muchos evangélicos) y el premilenarismo dispensacionalista (popular desde el siglo XIX) difieren sobre Israel y el arrebatamiento."],
+      ["Posmilenarismo", "El Evangelio transformará gradualmente el mundo y dará paso a una larga era de paz, tras la cual Cristo volverá. Influyente entre los puritanos y los avivamientos de los siglos XVIII y XIX."]
+    ],
+    "topics_h": "Temas", "explanation": "Explicación", "context": "Contexto histórico y bíblico", "passages": "Pasajes clave", "events": "Acontecimientos bíblicos relacionados",
+    "interpretations": "Cómo lo interpretan las tradiciones cristianas", "references": "Capítulos y versículos", "related": "Temas relacionados",
+    "disclaimer": "Esta es una presentación educativa. Los cristianos sostienen estas posturas de buena fe y con profunda convicción; ninguna se presenta aquí como la única correcta.",
+    "back": "Todos los temas de profecía", "read_in_bible": "Leer en la Biblia"
+  },
+  "events": {
+    "title": "Acontecimientos y enseñanzas bíblicas", "eyebrow": "Estudio", "desc": "Los acontecimientos y enseñanzas clave de la Biblia, desde la Creación hasta la Iglesia primitiva, con pasajes, contexto e historia.",
+    "blurb": "La gran historia de la Biblia, desde la Creación hasta la Iglesia primitiva, con los pasajes clave, los personajes y lo que la historia puede y no puede decirnos.",
+    "intro": "Cada artículo resume lo que dice el texto bíblico, explica su contexto y su importancia, y distingue el relato bíblico de lo que historiadores y arqueólogos han establecido de forma independiente. Cuando los especialistas discrepan, se señalan las posturas principales.",
+    "ot": "Antiguo Testamento", "nt": "Nuevo Testamento",
+    "background": "Contexto", "explanation": "El relato", "passages": "Pasajes clave", "people": "Personajes principales", "significance": "Importancia",
+    "history": "La Biblia y el registro histórico", "related": "Acontecimientos relacionados", "back": "Todos los acontecimientos bíblicos",
+    "note": "«Relato bíblico» describe lo que dice el texto. «Registro histórico» describe lo que puede demostrarse con fuentes ajenas a la Biblia, como la arqueología y los documentos antiguos. La falta de pruebas externas no demuestra que un hecho no ocurriera, y las tradiciones de fe leen estos textos de maneras diferentes."
+  },
+  "home_learn": {
+    "title": "Estudiar las Escrituras", "bible": "Leer la Biblia", "bible_d": "El Antiguo y el Nuevo Testamento en cinco idiomas.",
+    "prophecy": "Profecía y últimos tiempos", "prophecy_d": "Lo que enseña la Biblia y cómo lo interpretan las tradiciones.",
+    "events": "Acontecimientos bíblicos", "events_d": "De la Creación a la Iglesia primitiva."
+  }
+}
