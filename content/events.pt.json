@@ -1,0 +1,397 @@
+{
+  "topics": [
+    {
+      "slug": "creation", "testament": "ot", "era": "Génesis 1–2",
+      "title": "A Criação",
+      "summary": "O início da Bíblia: Deus cria os céus e a terra, declara-os bons e faz a humanidade à sua imagem.",
+      "background": ["O Génesis abre a Torá, os primeiros cinco livros da Bíblia, tradicionalmente atribuídos a Moisés. Foi escrito num mundo em que os povos vizinhos contavam narrativas da criação com deuses rivais, como o Enuma Elish babilónico."],
+      "explanation": [
+        "Génesis 1 descreve Deus a criar pela sua palavra em seis dias — a luz, o céu e o mar, a terra e as plantas, o sol, a lua e as estrelas, as criaturas do mar e do ar, e os animais terrestres — e a declarar «bom» cada passo. No sexto dia, Deus cria o ser humano, homem e mulher, «à sua imagem» (1:27), e no sétimo dia descansa e abençoa o sábado.",
+        "Génesis 2 apresenta uma segunda narrativa, mais íntima, centrada na humanidade: Deus forma o homem do pó da terra, sopra-lhe a vida, planta um jardim no Éden e forma a mulher como companheira que lhe corresponde. Os cristãos leem as duas narrativas como complementares."
+      ],
+      "passages": [
+        { "ref": "GEN.1.1-5", "note": "No princípio" },
+        { "ref": "GEN.1.26-31", "note": "O ser humano à imagem de Deus" },
+        { "ref": "GEN.2.1-3", "note": "O sétimo dia" },
+        { "ref": "PSA.104.24-30", "note": "A criação louva a Deus" },
+        { "ref": "JOH.1.1-5", "note": "Todas as coisas foram feitas pelo Verbo" }
+      ],
+      "people": [["Deus", "O Criador, que chama o mundo à existência pela sua palavra"], ["Adão e Eva", "Os primeiros seres humanos, feitos à imagem de Deus"]],
+      "significance": ["As narrativas da criação estabelecem convicções fundamentais partilhadas por judeus e cristãos: há um só Deus, o mundo material é bom, todo o ser humano traz a imagem de Deus e tem dignidade, e à humanidade é confiado o cuidado da criação. O Novo Testamento apresenta Cristo como aquele por meio de quem todas as coisas foram feitas (João 1:3; Colossenses 1:16)."],
+      "history": [
+        "Génesis 1 não é um registo histórico que possa ser confirmado por outras fontes; é uma narrativa teológica. Os cristãos interpretam-na de várias formas: como dias literais (criacionismo da Terra jovem), como longas eras (perspetivas da Terra antiga), como um quadro literário ou como compatível com a ciência da evolução (evolução teísta). A Igreja Católica, as Igrejas ortodoxas e muitas Igrejas protestantes aceitam que os dados científicos sobre a idade do universo podem conciliar-se com a fé em Deus como Criador.",
+        "A comparação com textos do antigo Médio Oriente mostra imagens comuns e diferenças marcantes: no Génesis, o sol, a lua e o mar são criaturas, não deuses."
+      ],
+      "related": ["adam-and-eve", "noah-and-the-flood"]
+    },
+    {
+      "slug": "adam-and-eve", "testament": "ot", "era": "Génesis 2–3",
+      "title": "Adão e Eva",
+      "summary": "O primeiro homem e a primeira mulher no jardim do Éden, a sua desobediência e as suas consequências — e a primeira promessa de esperança.",
+      "background": ["A narrativa segue-se à da criação. «Adão» significa «humano» ou «terroso» (de adamah, terra), e «Eva» (Chavah) está ligada a «vida», porque ela é «a mãe de todos os viventes» (Génesis 3:20)."],
+      "explanation": [
+        "Deus coloca Adão no Éden para o cultivar e guardar, com um único mandamento: não comer da árvore do conhecimento do bem e do mal. A serpente convence Eva de que Deus lhe nega algo bom; ela come e dá a Adão, que também come. Os seus olhos abrem-se, sentem vergonha e escondem-se de Deus.",
+        "Deus confronta-os e anuncia as consequências: dor no parto, fadiga no trabalho, conflito nas relações e, por fim, a morte — «tu és pó e ao pó tornarás» (3:19). Mas Deus também os veste e fala da descendência da mulher que esmagará a cabeça da serpente (3:15). São expulsos do jardim, para longe da árvore da vida."
+      ],
+      "passages": [
+        { "ref": "GEN.2.15-25", "note": "O jardim e a criação da mulher" },
+        { "ref": "GEN.3.1-7", "note": "A tentação" },
+        { "ref": "GEN.3.14-19", "note": "O juízo e a primeira promessa" },
+        { "ref": "ROM.5.12-19", "note": "Adão e Cristo" },
+        { "ref": "1CO.15.21-22", "note": "Em Adão todos morrem, em Cristo todos serão vivificados" }
+      ],
+      "people": [["Adão", "O primeiro homem"], ["Eva", "A primeira mulher, «mãe de todos os viventes»"], ["A serpente", "O tentador, mais tarde identificado pelos cristãos com Satanás (Apocalipse 12:9)"]],
+      "significance": ["A narrativa explica a rutura da vida humana — o afastamento de Deus, dos outros e da criação. O cristianismo ocidental desenvolveu a doutrina do pecado original a partir da leitura de Paulo em Romanos 5; a tradição ortodoxa fala antes de uma mortalidade herdada e da corrupção da natureza humana, e não de uma culpa herdada. Os cristãos veem em Cristo o «último Adão», que restaura o que se perdeu."],
+      "history": ["A narrativa não pode ser verificada historicamente. As interpretações vão desde ler Adão e Eva como pais literais de toda a humanidade, a vê-los como representantes históricos dos primeiros humanos, até entender a narrativa como uma descrição simbólica da condição humana. A investigação genética indica que a população humana nunca se reduziu a um único casal; os teólogos responderam de várias formas."],
+      "related": ["creation", "noah-and-the-flood"]
+    },
+    {
+      "slug": "noah-and-the-flood", "testament": "ot", "era": "Génesis 6–9",
+      "title": "Noé e o Dilúvio",
+      "summary": "Deus julga um mundo violento com um dilúvio, salva a família de Noé e os animais na arca, e faz uma aliança de nunca mais destruir a terra pelas águas.",
+      "background": ["Em Génesis 6 a terra está «cheia de violência» e Deus arrepende-se de ter feito o ser humano. Noé é descrito como «homem justo e íntegro entre os seus contemporâneos», que «andava com Deus» (6:9)."],
+      "explanation": [
+        "Deus ordena a Noé que construa uma arca e nela faça entrar a sua família e casais de animais. A chuva dura quarenta dias e as águas cobrem a terra. Por fim, a arca pousa sobre os montes de Ararat; Noé solta um corvo e depois uma pomba, que volta com uma folha de oliveira.",
+        "Ao sair da arca, Noé constrói um altar. Deus faz uma aliança com Noé, os seus descendentes e todos os seres vivos: nunca mais um dilúvio destruirá a terra. O arco-íris é o sinal desta aliança (9:12–17)."
+      ],
+      "passages": [
+        { "ref": "GEN.6.5-14", "note": "O pesar de Deus e a ordem de construir a arca" },
+        { "ref": "GEN.7.11-24", "note": "O Dilúvio" },
+        { "ref": "GEN.8.6-12", "note": "O corvo e a pomba" },
+        { "ref": "GEN.9.8-17", "note": "A aliança e o arco-íris" },
+        { "ref": "1PE.3.18-22", "note": "O Dilúvio e o batismo" }
+      ],
+      "people": [["Noé", "Um homem justo que obedeceu a Deus"], ["Sem, Cam e Jafé", "Os filhos de Noé, antepassados das nações (Génesis 10)"]],
+      "significance": ["A narrativa revela tanto o juízo de Deus sobre o mal como o seu compromisso de preservar a vida. A aliança com Noé é universal: inclui toda a humanidade e a criação. O Novo Testamento usa o Dilúvio como imagem do batismo e da vigilância face ao regresso de Cristo (Mateus 24:37–39)."],
+      "history": ["Há narrativas de dilúvio em todo o antigo Médio Oriente, sobretudo na Epopeia de Gilgamesh e no poema de Atrahasis, da Mesopotâmia, que partilham pormenores como um barco e aves enviadas. A geologia não confirma um único dilúvio universal na história humana; há provas de grandes cheias regionais na Mesopotâmia. Alguns cristãos leem a narrativa como um acontecimento global literal, outros como uma catástrofe regional e outros como uma narrativa teológica que usa imagens herdadas."],
+      "related": ["creation", "abraham-covenant"]
+    },
+    {
+      "slug": "abraham-covenant", "testament": "ot", "era": "Génesis 12–22",
+      "title": "Abraão e a aliança de Deus",
+      "summary": "Deus chama Abrão a deixar a sua terra e promete-lhe uma terra, descendência e bênção para todas as nações por meio dele.",
+      "background": ["Abrão vinha de Ur dos Caldeus, na Mesopotâmia, e estabeleceu-se em Harã. As narrativas dos patriarcas situam-se tradicionalmente no início do II milénio a.C."],
+      "explanation": [
+        "Deus diz a Abrão: «Sai da tua terra… para a terra que eu te mostrarei. Farei de ti uma grande nação… e em ti serão benditas todas as famílias da terra» (12:1–3). Abrão obedece. Embora ele e Sarai sejam idosos e sem filhos, crê na promessa de Deus de uma descendência tão numerosa como as estrelas, «e isso lhe foi imputado como justiça» (15:6).",
+        "Deus faz uma aliança com ele, muda-lhe o nome para Abraão («pai de muitos») e dá-lhe a circuncisão como sinal (capítulo 17). Isaque nasce na velhice do casal. No capítulo 22, Deus põe Abraão à prova pedindo-lhe que ofereça Isaque; no último momento, Deus detém-no e providencia um carneiro em seu lugar."
+      ],
+      "passages": [
+        { "ref": "GEN.12.1-4", "note": "O chamamento de Abrão" },
+        { "ref": "GEN.15.1-6", "note": "Abrão creu no Senhor" },
+        { "ref": "GEN.17.1-8", "note": "A aliança e o novo nome" },
+        { "ref": "GEN.22.1-14", "note": "A amarração de Isaque" },
+        { "ref": "GAL.3.6-9", "note": "Abraão, pai de todos os que creem" },
+        { "ref": "HEB.11.8-12", "note": "A fé de Abraão" }
+      ],
+      "people": [["Abraão", "Patriarca e «pai da fé»"], ["Sara", "A sua mulher, mãe de Isaque"], ["Agar e Ismael", "A serva de Sara e o primeiro filho de Abraão"], ["Isaque", "O filho da promessa"], ["Ló", "O sobrinho de Abraão"]],
+      "significance": ["Abraão é honrado por judeus, cristãos e muçulmanos. Na Bíblia, a aliança com Abraão inicia o plano de Deus de abençoar todas as nações. Paulo apresenta Abraão como modelo de fé e pai de todos os que creem, judeus e gentios (Romanos 4). Os cristãos leem a amarração de Isaque como prefiguração do sacrifício de Cristo."],
+      "history": ["Não há provas arqueológicas diretas de Abraão como indivíduo. Alguns costumes e nomes das narrativas correspondem ao II milénio a.C., enquanto outros pormenores (como camelos domesticados e filisteus) refletem épocas posteriores, o que sugere que as tradições foram escritas ao longo do tempo. Os estudiosos divergem quanto à memória histórica que estas narrativas preservam."],
+      "related": ["joseph-in-egypt", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "joseph-in-egypt", "testament": "ot", "era": "Génesis 37–50",
+      "title": "José no Egito",
+      "summary": "Vendido como escravo pelos irmãos, José chega ao poder no Egito, salva muitos da fome e perdoa à sua família.",
+      "background": ["José é o filho preferido de Jacob (Israel) e de Raquel. A túnica colorida que o pai lhe oferece e os sonhos em que os irmãos se inclinam diante dele despertam-lhes a inveja."],
+      "explanation": [
+        "Os irmãos vendem José a mercadores que seguem para o Egito e fazem Jacob crer que ele foi morto. No Egito, José serve Potifar, é falsamente acusado e preso, e aí interpreta sonhos. Quando o faraó sonha com sete vacas gordas e sete magras, José explica que sete anos de abundância serão seguidos de sete anos de fome. O faraó nomeia-o governador.",
+        "Durante a fome, os irmãos de José vão comprar cereal. Depois de os pôr à prova, José dá-se a conhecer e perdoa-lhes: «Vós intentastes o mal contra mim, porém Deus o tornou em bem, para… conservar a vida a muita gente» (50:20). A família de Jacob instala-se no Egito."
+      ],
+      "passages": [
+        { "ref": "GEN.37.3-11", "note": "A túnica e os sonhos de José" },
+        { "ref": "GEN.37.23-28", "note": "Vendido pelos irmãos" },
+        { "ref": "GEN.41.25-41", "note": "Os sonhos do faraó e a ascensão de José" },
+        { "ref": "GEN.45.1-8", "note": "José dá-se a conhecer" },
+        { "ref": "GEN.50.15-21", "note": "«Deus o tornou em bem»" }
+      ],
+      "people": [["José", "Filho de Jacob, governador do Egito"], ["Jacob (Israel)", "O seu pai"], ["Judá e Rúben", "Irmãos que intercedem por José e Benjamim"], ["O faraó", "Rei do Egito"]],
+      "significance": ["A narrativa é uma profunda meditação sobre a providência, o perdão e a reconciliação. Explica como Israel chegou ao Egito e prepara o Êxodo. Os autores cristãos viram desde cedo em José — rejeitado pelos irmãos e tornado seu salvador — uma figura que anuncia Cristo."],
+      "history": ["A história de José tem um autêntico colorido egípcio — títulos, costumes e nomes —, embora vários pormenores correspondam a períodos posteriores da história egípcia. Grupos semitas instalaram-se de facto no delta oriental do Nilo, sobretudo no período dos hicsos (cerca de 1650–1550 a.C.). Nenhum documento egípcio menciona José."],
+      "related": ["abraham-covenant", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "moses-and-the-exodus", "testament": "ot", "era": "Êxodo 1–15",
+      "title": "Moisés e o Êxodo",
+      "summary": "Deus ouve o clamor dos israelitas escravizados, chama Moisés na sarça ardente e tira o seu povo do Egito através do mar.",
+      "background": ["Depois do tempo de José, um novo faraó escraviza os israelitas e ordena que os seus filhos recém-nascidos sejam mortos. Moisés é escondido num cesto no Nilo, encontrado e criado pela filha do faraó."],
+      "explanation": [
+        "Já adulto, Moisés foge do Egito depois de matar um egípcio que espancava um hebreu. Em Midiã, Deus fala-lhe de uma sarça que arde sem se consumir, revela-lhe o seu nome — «Eu sou o que sou» (3:14) — e envia-o a dizer ao faraó: «Deixa ir o meu povo».",
+        "O faraó recusa e dez pragas atingem o Egito. Antes da última, a morte dos primogénitos, os israelitas marcam as portas com o sangue de um cordeiro e comem a refeição da Páscoa. O faraó deixa-os partir, mas depois persegue-os; Deus abre o mar, Israel atravessa-o a pé enxuto e o exército egípcio afoga-se. Moisés e Miriã entoam um cântico de vitória."
+      ],
+      "passages": [
+        { "ref": "EXO.1.8-14", "note": "A opressão no Egito" },
+        { "ref": "EXO.3.1-14", "note": "A sarça ardente" },
+        { "ref": "EXO.12.21-28", "note": "A Páscoa" },
+        { "ref": "EXO.14.21-31", "note": "A travessia do mar" },
+        { "ref": "EXO.15.1-3", "note": "O cântico de Moisés" },
+        { "ref": "1CO.5.7", "note": "Cristo, a nossa Páscoa" }
+      ],
+      "people": [["Moisés", "Profeta e líder de Israel"], ["Aarão", "O seu irmão e porta-voz, mais tarde sumo sacerdote"], ["Miriã", "A irmã deles, profetisa"], ["O faraó", "O rei do Egito que resiste a Deus"]],
+      "significance": ["O Êxodo é o ato de salvação fundador do Antigo Testamento, recordado todos os anos na Páscoa. Revela Deus como libertador dos oprimidos. Para os cristãos, a morte de Jesus na Páscoa é o novo êxodo e Cristo é o cordeiro pascal; o Êxodo inspirou também movimentos de libertação, incluindo entre africanos escravizados nas Américas."],
+      "history": ["Nenhum documento egípcio menciona a escravização dos israelitas ou o Êxodo, e a arqueologia não encontrou vestígios de uma grande população no Sinai. Muitos estudiosos pensam que um grupo mais pequeno fugiu do Egito e que a sua memória se tornou a história nacional de Israel; outros defendem um acontecimento histórico mais amplo, geralmente datado do século XV ou XIII a.C. A estela de Merneptá (cerca de 1208 a.C.) é a referência mais antiga a um povo chamado Israel em Canaã."],
+      "related": ["ten-commandments", "promised-land", "last-supper"]
+    },
+    {
+      "slug": "ten-commandments", "testament": "ot", "era": "Êxodo 19–20",
+      "title": "Os Dez Mandamentos",
+      "summary": "No monte Sinai, Deus dá a Israel os Dez Mandamentos e faz aliança com o povo que libertou.",
+      "background": ["Três meses depois de saírem do Egito, os israelitas acampam junto ao monte Sinai (também chamado Horeb). Deus declara: «Vós sereis para mim um reino de sacerdotes e uma nação santa» (19:6)."],
+      "explanation": [
+        "Entre trovões, relâmpagos e uma nuvem espessa, Deus pronuncia as «dez palavras» (Êxodo 20; repetidas em Deuteronómio 5). Não começam com uma exigência, mas com a graça: «Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão.» Proíbem outros deuses e ídolos, o uso abusivo do nome de Deus, e mandam guardar o sábado; depois mandam honrar os pais e proíbem o homicídio, o adultério, o roubo, o falso testemunho e a cobiça.",
+        "Moisés recebe os mandamentos em duas tábuas de pedra. Enquanto está no monte, o povo faz um bezerro de ouro; Moisés quebra as tábuas, intercede pelo povo, e a aliança é renovada com novas tábuas (Êxodo 32–34)."
+      ],
+      "passages": [
+        { "ref": "EXO.19.3-6", "note": "Um reino de sacerdotes" },
+        { "ref": "EXO.20.1-17", "note": "Os Dez Mandamentos" },
+        { "ref": "DEU.5.6-21", "note": "Os mandamentos repetidos" },
+        { "ref": "EXO.32.1-8", "note": "O bezerro de ouro" },
+        { "ref": "MAT.22.36-40", "note": "Os maiores mandamentos" }
+      ],
+      "people": [["Moisés", "Mediador da aliança"], ["Aarão", "Sumo sacerdote que fez o bezerro de ouro"], ["Os israelitas", "O povo da aliança"]],
+      "significance": ["Os mandamentos moldaram a ética judaica e cristã e, através delas, o direito e o pensamento moral do Ocidente. Jesus resumiu a lei no amor a Deus e ao próximo. As tradições numeram os mandamentos de forma diferente: os judeus e a maioria dos protestantes (exceto os luteranos) contam a proibição dos ídolos como segundo mandamento, enquanto católicos e luteranos a juntam ao primeiro e dividem em dois a proibição da cobiça."],
+      "history": ["A localização do monte Sinai é incerta; o local tradicional, Jebel Musa no sul do Sinai, é venerado pelo menos desde o século IV d.C., quando ali foi fundado o mosteiro de Santa Catarina. A forma de aliança dos textos do Sinai assemelha-se aos tratados do antigo Médio Oriente. Os estudiosos debatem quando as leis atingiram a sua forma escrita."],
+      "related": ["moses-and-the-exodus", "promised-land"]
+    },
+    {
+      "slug": "promised-land", "testament": "ot", "era": "Números – Josué – Juízes",
+      "title": "Os israelitas e a Terra Prometida",
+      "summary": "Quarenta anos no deserto, a travessia do Jordão com Josué e a instalação em Canaã.",
+      "background": ["Porque a geração que saiu do Egito não confiou em Deus após o relatório dos espiões, vagueia quarenta anos pelo deserto (Números 14). Moisés morre no monte Nebo, depois de ver a terra ao longe (Deuteronómio 34)."],
+      "explanation": [
+        "Josué conduz o povo através do Jordão, que deixa de correr quando os sacerdotes que levam a arca entram nele (Josué 3). Jericó cai depois de os israelitas lhe darem a volta durante sete dias (Josué 6). O livro de Josué descreve campanhas e a partilha da terra pelas doze tribos, e termina com o apelo de Josué: «Escolhei hoje a quem haveis de servir» (24:15).",
+        "O livro dos Juízes apresenta um quadro mais complexo de instalação gradual e de ciclos repetidos: o povo afasta-se de Deus, é oprimido, clama, e Deus suscita juízes como Débora, Gideão e Sansão para o libertar."
+      ],
+      "passages": [
+        { "ref": "NUM.14.6-9", "note": "A fé de Josué e Calebe" },
+        { "ref": "DEU.34.1-8", "note": "A morte de Moisés" },
+        { "ref": "JOS.1.1-9", "note": "«Sê forte e corajoso»" },
+        { "ref": "JOS.6.15-20", "note": "A queda de Jericó" },
+        { "ref": "JOS.24.14-15", "note": "Escolhei a quem haveis de servir" },
+        { "ref": "JDG.2.16-19", "note": "O ciclo dos juízes" }
+      ],
+      "people": [["Josué", "O sucessor de Moisés"], ["Calebe", "Um espião fiel"], ["Raabe", "Mulher de Jericó que escondeu os espiões"], ["Débora", "Profetisa e juíza"], ["Gideão e Sansão", "Juízes de Israel"]],
+      "significance": ["A terra representa a fidelidade de Deus à promessa feita a Abraão e o chamamento a viver como povo santo. As narrativas da conquista levantam sérias questões éticas, há muito discutidas por intérpretes judeus e cristãos. A carta aos Hebreus usa a terra e o descanso do sábado como imagens do descanso que Deus oferece ao seu povo (Hebreus 4)."],
+      "history": ["A arqueologia sugere que Israel surgiu gradualmente nas terras altas do centro de Canaã no final do século XIII e no século XII a.C., com o aparecimento de centenas de novas aldeias. As escavações em Jericó mostraram que a cidade estava em grande parte desabitada no final da Idade do Bronze, o que gerou debate sobre datação ou interpretação; alguns estudiosos leem as narrativas da conquista como resumos idealizados. Muitos pormenores de Juízes correspondem ao início da Idade do Ferro."],
+      "related": ["ten-commandments", "the-prophets"]
+    },
+    {
+      "slug": "the-prophets", "testament": "ot", "era": "1 Samuel – Malaquias",
+      "title": "A vida dos profetas",
+      "summary": "Samuel, Elias, Isaías, Jeremias, Ezequiel e outros: os mensageiros de Deus que chamaram reis e povo de volta à aliança.",
+      "background": ["Os profetas aparecem ao longo da história de Israel durante a monarquia, que começou com Saul e atingiu o auge com David e Salomão. Depois de Salomão, o reino dividiu-se em Israel (norte) e Judá (sul). A Assíria destruiu Israel em 722 a.C., e a Babilónia destruiu Jerusalém em 586 a.C."],
+      "explanation": [
+        "Samuel ungiu os primeiros reis de Israel. Natã confrontou o rei David pelo seu adultério com Betsabé. Elias desafiou os profetas de Baal no monte Carmelo e ouviu Deus num «murmúrio de uma brisa suave» (1 Reis 19:12); o seu sucessor Eliseu realizou muitos milagres.",
+        "Os profetas escritores deixaram livros com o seu nome. Amós e Oseias advertiram o reino do norte; Isaías aconselhou os reis de Judá e falou de um rei vindouro e de um servo sofredor; Jeremias viveu a queda de Jerusalém e prometeu uma nova aliança; Ezequiel teve visões entre os exilados na Babilónia; Daniel serviu em cortes estrangeiras; Ageu e Zacarias encorajaram a reconstrução do Templo após o exílio; Malaquias é o último livro do Antigo Testamento cristão."
+      ],
+      "passages": [
+        { "ref": "1SA.3.1-10", "note": "O chamamento de Samuel" },
+        { "ref": "2SA.12.1-7", "note": "Natã confronta David" },
+        { "ref": "1KI.18.36-39", "note": "Elias no monte Carmelo" },
+        { "ref": "1KI.19.11-13", "note": "O murmúrio de uma brisa suave" },
+        { "ref": "ISA.6.1-8", "note": "A visão de Isaías" },
+        { "ref": "JER.1.4-10", "note": "O chamamento de Jeremias" }
+      ],
+      "people": [["Samuel", "Profeta e último juiz"], ["Elias e Eliseu", "Profetas do reino do norte"], ["Isaías", "Profeta em Jerusalém (século VIII a.C.)"], ["Jeremias", "Profeta da queda de Jerusalém"], ["Ezequiel", "Profeta entre os exilados"]],
+      "significance": ["Os profetas insistiram que o culto sem justiça é vazio, que Deus pede contas aos governantes e que o juízo nunca é a última palavra de Deus. A sua esperança de restauração e de um rei messiânico moldou a expectativa judaica e o Novo Testamento, onde João Batista surge como o último dos profetas antes de Cristo."],
+      "history": ["Os profetas situam-se em acontecimentos bem documentados fora da Bíblia. As inscrições assírias mencionam reis de Israel e de Judá, como Jeú, Acabe e Ezequias; os anais de Senaqueribe descrevem o cerco de Jerusalém (701 a.C.); as Crónicas babilónicas registam a tomada de Jerusalém por Nabucodonosor em 597 a.C.; e o Cilindro de Ciro reflete a política persa que permitiu o regresso dos exilados. Os estudiosos debatem como alguns livros proféticos foram compilados ao longo do tempo."],
+      "related": ["promised-land", "birth-of-jesus"]
+    },
+    {
+      "slug": "birth-of-jesus", "testament": "nt", "era": "Mateus 1–2 · Lucas 1–2",
+      "title": "O nascimento de Jesus",
+      "summary": "O anúncio do anjo a Maria, o nascimento em Belém, os pastores e os magos — o acontecimento que os cristãos celebram no Natal.",
+      "background": ["A Judeia era governada por Herodes, o Grande, sob autoridade romana, e Augusto era imperador. Muitos judeus esperavam um messias da linhagem de David."],
+      "explanation": [
+        "Lucas conta como o anjo Gabriel anunciou a Maria, uma jovem de Nazaré prometida em casamento a José, que ela conceberia pelo Espírito Santo e daria à luz um filho, Jesus, que seria chamado Filho de Deus. Por causa de um recenseamento, José e Maria viajaram até Belém, onde Jesus nasceu e foi deitado numa manjedoura. Anjos anunciaram o nascimento a pastores: «Hoje, na cidade de David, nasceu-vos um Salvador» (2:11).",
+        "Mateus narra o sonho de José, a vinda dos magos do Oriente que seguiram uma estrela e ofereceram ouro, incenso e mirra, a tentativa de Herodes de matar o menino, a fuga para o Egito e a posterior instalação da família em Nazaré."
+      ],
+      "passages": [
+        { "ref": "LUK.1.26-38", "note": "A Anunciação" },
+        { "ref": "LUK.2.1-7", "note": "O nascimento em Belém" },
+        { "ref": "LUK.2.8-14", "note": "Os pastores e os anjos" },
+        { "ref": "MAT.1.18-25", "note": "O sonho de José" },
+        { "ref": "MAT.2.1-12", "note": "Os magos" },
+        { "ref": "JOH.1.14", "note": "O Verbo se fez carne" }
+      ],
+      "people": [["Jesus", "O Filho de Deus, nascido de Maria"], ["Maria", "A sua mãe"], ["José", "O marido de Maria, da linhagem de David"], ["Os magos", "Sábios vindos do Oriente"], ["Herodes, o Grande", "Rei da Judeia"]],
+      "significance": ["Os cristãos confessam a Encarnação: em Jesus, Deus tornou-se plenamente humano sem deixar de ser plenamente Deus. A conceção virginal é afirmada no Credo dos Apóstolos e no Credo niceno. O Natal é celebrado a 25 de dezembro na maioria das Igrejas ocidentais e a 7 de janeiro pelas Igrejas ortodoxas que seguem o calendário juliano."],
+      "history": ["Os historiadores concordam que Jesus de Nazaré foi uma figura judaica real do início do século I. O seu nascimento é geralmente datado de cerca de 6–4 a.C., antes da morte de Herodes. O recenseamento romano sob Quirino mencionado por Lucas é datado por Flávio Josefo do ano 6 d.C., uma dificuldade há muito debatida. A conceção virginal, a estrela e os anjos são matéria de fé e não de demonstração histórica."],
+      "related": ["miracles-of-jesus", "crucifixion"]
+    },
+    {
+      "slug": "miracles-of-jesus", "testament": "nt", "era": "Os Evangelhos",
+      "title": "Os milagres de Jesus",
+      "summary": "Curas, exorcismos e sinais sobre a natureza, que os Evangelhos apresentam como sinais da irrupção do Reino de Deus.",
+      "background": ["O ministério público de Jesus, sobretudo na Galileia e depois em Jerusalém, durou cerca de um a três anos. Os Evangelhos descrevem mais de trinta milagres concretos e resumem muitos outros."],
+      "explanation": [
+        "Os Evangelhos relatam curas de cegos, paralíticos, leprosos e doentes; a expulsão de demónios; a ressurreição de mortos — a filha de Jairo, o filho da viúva de Naim e Lázaro —; e sinais sobre a natureza, como acalmar a tempestade, caminhar sobre as águas, alimentar cinco mil pessoas e transformar água em vinho em Caná.",
+        "João chama aos milagres «sinais» que revelam quem é Jesus. Nos outros Evangelhos, os milagres mostram que «chegou até vós o reino de Deus» (Mateus 12:28). Muitas vezes respondem à fé e devolvem as pessoas à sua comunidade. Jesus recusou fazer milagres apenas para impressionar (Mateus 12:38–39)."
+      ],
+      "passages": [
+        { "ref": "JOH.2.1-11", "note": "A água transformada em vinho em Caná" },
+        { "ref": "MAR.4.35-41", "note": "Jesus acalma a tempestade" },
+        { "ref": "MAR.5.21-43", "note": "A filha de Jairo e a mulher que tocou no seu manto" },
+        { "ref": "MAT.14.13-21", "note": "A alimentação dos cinco mil" },
+        { "ref": "JOH.11.38-44", "note": "A ressurreição de Lázaro" },
+        { "ref": "LUK.7.18-23", "note": "A resposta de Jesus a João Batista" }
+      ],
+      "people": [["Jesus", "Curador e mestre"], ["Os Doze", "Os seus discípulos"], ["Jairo", "Chefe da sinagoga"], ["Lázaro, Marta e Maria", "Amigos de Jesus em Betânia"], ["Bartimeu", "Cego curado perto de Jericó"]],
+      "significance": ["Para os cristãos, os milagres revelam a identidade e a compaixão de Jesus e antecipam a renovação da criação. Muitas tradições cristãs atuais, sobretudo as Igrejas pentecostais e carismáticas, enfatizam a oração pela cura; outras sublinham o cuidado dos doentes através da medicina e do serviço como parte da mesma vocação."],
+      "history": ["A maioria dos historiadores, incluindo os céticos, aceita que Jesus era conhecido em vida como curador e exorcista — uma reputação reconhecida até pelos seus adversários (Marcos 3:22) e mencionada pelo historiador judeu Flávio Josefo, que o descreve como autor de «obras surpreendentes». O método histórico não consegue decidir se os milagres foram acontecimentos sobrenaturais; crentes e céticos interpretam as provas de forma diferente."],
+      "related": ["parables-of-jesus", "resurrection"]
+    },
+    {
+      "slug": "parables-of-jesus", "testament": "nt", "era": "Os Evangelhos",
+      "title": "As parábolas de Jesus",
+      "summary": "As histórias que Jesus contou — o filho pródigo, o bom samaritano, o semeador — para revelar o Reino de Deus.",
+      "background": ["As parábolas eram uma forma de ensino conhecida na tradição judaica. Jesus tirava as suas imagens da vida quotidiana na Galileia: a agricultura, a pesca, a casa, os casamentos, as dívidas e os salários. Mateus, Marcos e Lucas registam cerca de quarenta parábolas."],
+      "explanation": [
+        "As parábolas descrevem o Reino de Deus como um grão de mostarda que se torna uma grande planta, como o fermento que leveda a massa, como um tesouro escondido num campo e como uma pérola de grande valor. A parábola do semeador explica como as pessoas recebem de modo diferente a palavra de Deus.",
+        "Outras revelam a misericórdia de Deus e contrariam as expectativas: o bom samaritano, em que um estrangeiro desprezado mostra o verdadeiro amor ao próximo; a ovelha perdida, a moeda perdida e o filho pródigo, em que um pai corre a abraçar o filho que regressa; os trabalhadores da vinha, que recebem o mesmo salário; e o juízo das nações, em que Cristo se identifica com o faminto, o estrangeiro e o preso."
+      ],
+      "passages": [
+        { "ref": "MAT.13.1-9", "note": "O semeador" },
+        { "ref": "MAT.13.31-33", "note": "O grão de mostarda e o fermento" },
+        { "ref": "LUK.10.25-37", "note": "O bom samaritano" },
+        { "ref": "LUK.15.11-24", "note": "O filho pródigo" },
+        { "ref": "MAT.20.1-16", "note": "Os trabalhadores da vinha" },
+        { "ref": "MAR.4.10-12", "note": "Por que razão Jesus ensinava em parábolas" }
+      ],
+      "people": [["Jesus", "O mestre"], ["Os discípulos e as multidões", "Os seus ouvintes"], ["Fariseus e escribas", "Muitas vezes visados pelas parábolas"]],
+      "significance": ["As parábolas estão entre as histórias mais influentes alguma vez contadas; expressões como «bom samaritano» e «filho pródigo» entraram em muitas línguas. Convidam a ver o mundo com o olhar de Deus e a responder. Os intérpretes leram-nas alegoricamente (como muitos Padres da Igreja), como histórias com uma ideia central, ou como narrativas subversivas que questionam pressupostos sociais e religiosos."],
+      "history": ["Os historiadores consideram amplamente as parábolas como alguns dos elementos mais seguramente autênticos do ensino de Jesus, pelo seu estilo característico e pelo seu ambiente palestiniano. Algumas parábolas surgem em formas diferentes nos vários Evangelhos; o Evangelho não canónico de Tomé também contém versões de várias delas."],
+      "related": ["miracles-of-jesus", "last-supper"]
+    },
+    {
+      "slug": "last-supper", "testament": "nt", "era": "Mateus 26 · Marcos 14 · Lucas 22 · João 13–17 · 1 Coríntios 11",
+      "title": "A Última Ceia",
+      "summary": "A última refeição de Jesus com os discípulos, em que deu o pão e o vinho como o seu corpo e o seu sangue — a origem da Eucaristia.",
+      "background": ["Jesus subiu a Jerusalém para a festa da Páscoa, que comemorava o Êxodo. Entrou na cidade aclamado, expulsou os vendedores dos átrios do Templo e ali ensinou, enquanto as autoridades religiosas procuravam prendê-lo."],
+      "explanation": [
+        "Na noite em que foi entregue, Jesus partilhou uma refeição com os Doze. Tomou o pão, deu graças, partiu-o e disse: «Isto é o meu corpo, que é dado por vós; fazei isto em memória de mim.» Depois tomou o cálice: «Este cálice é a nova aliança no meu sangue, que é derramado por vós» (Lucas 22:19–20). Anunciou que um deles o trairia e que Pedro o negaria.",
+        "O Evangelho de João descreve Jesus a lavar os pés aos discípulos como exemplo de serviço humilde e a dar o «novo mandamento»: «Amai-vos uns aos outros, como eu vos amei» (13:34). Depois da refeição foram ao jardim do Getsémani, onde Jesus orou angustiado e foi preso."
+      ],
+      "passages": [
+        { "ref": "LUK.22.14-20", "note": "O pão e o cálice" },
+        { "ref": "MAR.14.17-26", "note": "O anúncio da traição e a refeição" },
+        { "ref": "JOH.13.1-15", "note": "O lava-pés" },
+        { "ref": "JOH.13.34-35", "note": "O novo mandamento" },
+        { "ref": "1CO.11.23-26", "note": "O relato de Paulo sobre a Ceia do Senhor" },
+        { "ref": "MAT.26.36-46", "note": "Getsémani" }
+      ],
+      "people": [["Jesus", "Quem preside à refeição"], ["Pedro", "Que o haveria de negar"], ["Judas Iscariotes", "Que o traiu"], ["João («o discípulo que Jesus amava»)", "Reclinado junto de Jesus"]],
+      "significance": ["A Última Ceia é a origem da Eucaristia, da Santa Comunhão ou Ceia do Senhor, celebrada por quase todos os cristãos. As tradições entendem-na de formas diferentes: católicos e ortodoxos creem que o pão e o vinho se tornam o corpo e o sangue de Cristo; os luteranos falam da presença real de Cristo «em, com e sob» os elementos; os reformados, de uma presença espiritual real; muitas Igrejas evangélicas sublinham o memorial. A Quinta-feira Santa comemora esta refeição."],
+      "history": ["O relato de Paulo em 1 Coríntios, escrito por volta de 53–55 d.C., é o testemunho escrito mais antigo e diz que ele «recebeu» esta tradição — o que indica que remonta aos primeiros anos. Os Evangelhos sinópticos apresentam a refeição como ceia pascal, enquanto João situa a crucificação no dia da preparação da Páscoa; os estudiosos continuam a discutir esta diferença."],
+      "related": ["crucifixion", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "crucifixion", "testament": "nt", "era": "Os Evangelhos",
+      "title": "A Crucificação",
+      "summary": "A prisão de Jesus, os seus julgamentos, a sua morte numa cruz romana fora de Jerusalém e o seu sepultamento — o acontecimento central da fé cristã.",
+      "background": ["A Judeia era governada pelo prefeito romano Pôncio Pilatos (26–36 d.C.). A crucificação era um castigo romano para rebeldes e escravos, concebido para ser público e humilhante."],
+      "explanation": [
+        "Depois de preso, Jesus foi interrogado pelo sumo sacerdote Caifás e pelo conselho, e acusado de blasfémia. Foi entregue a Pilatos, que, pressionado pela multidão, o condenou à crucificação. Os soldados troçaram dele com uma coroa de espinhos. Simão de Cirene foi obrigado a levar a sua cruz até ao Gólgota, «o lugar da caveira».",
+        "Os Evangelhos registam palavras de Jesus na cruz, como «Pai, perdoa-lhes, porque não sabem o que fazem» (Lucas 23:34), «Deus meu, Deus meu, por que me desamparaste?» (Marcos 15:34) e «Está consumado» (João 19:30). As trevas cobriram a terra e o véu do Templo rasgou-se. José de Arimateia depositou o seu corpo num sepulcro escavado na rocha."
+      ],
+      "passages": [
+        { "ref": "MAR.15.1-15", "note": "Jesus diante de Pilatos" },
+        { "ref": "LUK.23.33-46", "note": "A crucificação" },
+        { "ref": "JOH.19.25-30", "note": "«Está consumado»" },
+        { "ref": "MAT.27.57-61", "note": "O sepultamento" },
+        { "ref": "ISA.53.4-6", "note": "O servo sofredor" },
+        { "ref": "1CO.15.3-4", "note": "Cristo morreu pelos nossos pecados" }
+      ],
+      "people": [["Jesus", "Crucificado como «Rei dos Judeus»"], ["Pôncio Pilatos", "Prefeito romano"], ["Caifás", "Sumo sacerdote"], ["Maria, sua mãe, e Maria Madalena", "Presentes junto à cruz"], ["José de Arimateia", "Que o sepultou"]],
+      "significance": ["Os cristãos creem que a morte de Jesus não foi uma derrota, mas o meio da reconciliação entre Deus e a humanidade. As tradições exprimem-no com acentos diversos: Cristo como sacrifício e resgate, vencedor do pecado e da morte, substituto que carregou os nossos pecados e revelação suprema do amor de Deus. A cruz tornou-se o símbolo universal do cristianismo, e a Sexta-feira Santa comemora a crucificação."],
+      "history": ["A crucificação de Jesus sob Pôncio Pilatos é um dos factos mais bem documentados a seu respeito. É mencionada pelo historiador romano Tácito (Anais 15.44), por Flávio Josefo e pelos escritos cristãos mais antigos. Uma inscrição encontrada em Cesareia em 1961 confirma Pilatos como prefeito da Judeia, e o ossário de um crucificado chamado Yehohanan, descoberto em Jerusalém em 1968, ilustra esta prática. A morte é geralmente datada do ano 30 ou 33."],
+      "related": ["last-supper", "resurrection"]
+    },
+    {
+      "slug": "resurrection", "testament": "nt", "era": "Os Evangelhos · 1 Coríntios 15",
+      "title": "A Ressurreição",
+      "summary": "Ao terceiro dia o túmulo foi encontrado vazio e Jesus ressuscitado apareceu aos seus seguidores — o fundamento da fé cristã.",
+      "background": ["Muitos judeus do tempo de Jesus, sobretudo os fariseus, acreditavam numa ressurreição geral dos mortos no fim dos tempos (Daniel 12:2). Ninguém esperava que um único indivíduo ressuscitasse antes disso."],
+      "explanation": [
+        "De madrugada, no primeiro dia da semana, mulheres que tinham seguido Jesus — entre elas Maria Madalena — foram ao túmulo com perfumes e encontraram a pedra removida e o túmulo vazio. Anjos disseram-lhes: «Não está aqui, ressuscitou» (Lucas 24:6).",
+        "Jesus ressuscitado apareceu a Maria Madalena no jardim, a dois discípulos no caminho de Emaús, aos Onze numa sala fechada, a Tomé, que duvidava, e junto ao mar da Galileia. Paulo enumera aparições a Pedro, aos Doze, a mais de quinhentas pessoas de uma vez, a Tiago e, por último, a si próprio (1 Coríntios 15:5–8). O corpo ressuscitado era reconhecível e, no entanto, transformado."
+      ],
+      "passages": [
+        { "ref": "MAT.28.1-10", "note": "O túmulo vazio" },
+        { "ref": "LUK.24.13-35", "note": "O caminho de Emaús" },
+        { "ref": "JOH.20.11-18", "note": "Maria Madalena encontra Jesus ressuscitado" },
+        { "ref": "JOH.20.24-29", "note": "Tomé" },
+        { "ref": "1CO.15.3-8", "note": "A lista mais antiga de testemunhas" },
+        { "ref": "1CO.15.12-20", "note": "Se Cristo não ressuscitou…" }
+      ],
+      "people": [["Maria Madalena", "Primeira testemunha de Jesus ressuscitado"], ["Pedro", "Líder dos apóstolos"], ["Tomé", "Que duvidou e depois creu"], ["Cléofas", "Discípulo no caminho de Emaús"], ["Paulo", "Que viu Cristo ressuscitado no caminho de Damasco"]],
+      "significance": ["Paulo escreveu: «Se Cristo não ressuscitou, é vã a vossa fé» (1 Coríntios 15:17). A ressurreição vindica Jesus, vence a morte e é as «primícias» da ressurreição de todos. A Páscoa é a festa cristã mais antiga e mais importante; o domingo, «dia do Senhor», tornou-se em sua honra o dia do culto cristão."],
+      "history": ["Os historiadores concordam amplamente que os seguidores de Jesus acreditaram sinceramente tê-lo visto vivo depois da sua morte, que esta convicção surgiu muito cedo (o credo de 1 Coríntios 15 é geralmente datado de poucos anos após a crucificação) e que transformou discípulos assustados em testemunhas ousadas, algumas das quais morreram pela fé. Saber se Jesus ressuscitou realmente dos mortos é uma questão que ultrapassa o que o método histórico, por si só, pode decidir; os cristãos afirmam-no pela fé, apoiada nestes testemunhos."],
+      "related": ["crucifixion", "ascension"]
+    },
+    {
+      "slug": "ascension", "testament": "nt", "era": "Lucas 24 · Atos 1",
+      "title": "A Ascensão",
+      "summary": "Quarenta dias depois da Páscoa, Jesus é elevado ao céu, promete o Espírito Santo e envia os seus seguidores até aos confins da terra.",
+      "background": ["Segundo os Atos, Jesus ressuscitado apareceu aos apóstolos durante quarenta dias, «falando das coisas respeitantes ao reino de Deus» (Atos 1:3)."],
+      "explanation": [
+        "No monte das Oliveiras, perto de Betânia, Jesus disse aos apóstolos que esperassem em Jerusalém o dom do Espírito Santo: «Recebereis poder, ao descer sobre vós o Espírito Santo, e sereis minhas testemunhas em Jerusalém, em toda a Judeia e Samaria, e até aos confins da terra» (Atos 1:8). Depois foi elevado, e uma nuvem ocultou-o dos seus olhos.",
+        "Dois homens vestidos de branco disseram-lhes que Jesus voltaria da mesma maneira (Atos 1:11). O Evangelho de Lucas termina com os discípulos a adorá-lo e a regressar a Jerusalém «com grande alegria» (24:52)."
+      ],
+      "passages": [
+        { "ref": "ACT.1.6-11", "note": "A Ascensão" },
+        { "ref": "LUK.24.50-53", "note": "Jesus abençoa os discípulos" },
+        { "ref": "MAT.28.18-20", "note": "A Grande Comissão" },
+        { "ref": "EPH.1.19-23", "note": "Sentado à direita de Deus" },
+        { "ref": "HEB.4.14-16", "note": "O nosso grande sumo sacerdote" }
+      ],
+      "people": [["Jesus", "O Senhor ressuscitado"], ["Os onze apóstolos", "Testemunhas da Ascensão"], ["Maria, a mãe de Jesus", "Com os apóstolos em oração depois (Atos 1:14)"]],
+      "significance": ["Os credos confessam que Cristo «subiu aos céus e está sentado à direita do Pai». A Ascensão marca a sua entronização como Senhor, o início da sua intercessão como sumo sacerdote pelo seu povo e o envio da Igreja ao mundo. É celebrada quarenta dias depois da Páscoa."],
+      "history": ["A Ascensão só é atestada em fontes cristãs (Lucas, Atos e o final longo de Marcos, com alusões nas cartas). É matéria de fé e não de verificação histórica. Os teólogos sublinham que «céu» designa aqui a presença e a autoridade de Deus, e não um lugar no firmamento."],
+      "related": ["resurrection", "pentecost"]
+    },
+    {
+      "slug": "pentecost", "testament": "nt", "era": "Atos 2",
+      "title": "O Pentecostes",
+      "summary": "O Espírito Santo desce sobre os discípulos em Jerusalém, Pedro prega e cerca de três mil pessoas são batizadas — o nascimento da Igreja.",
+      "background": ["O Pentecostes («quinquagésimo») era a festa judaica das Semanas (Shavuot), cinquenta dias depois da Páscoa, uma festa das colheitas que atraía a Jerusalém peregrinos de toda a diáspora judaica."],
+      "explanation": [
+        "Os discípulos estavam reunidos quando «de repente veio do céu um ruído, como de um vento impetuoso» e «línguas como de fogo» pousaram sobre cada um deles. Ficaram cheios do Espírito Santo e começaram a falar noutras línguas, de modo que peregrinos de muitas nações os ouviam proclamar as maravilhas de Deus na sua própria língua.",
+        "Pedro explicou que isto cumpria a profecia de Joel — «derramarei o meu Espírito sobre toda a carne» — e proclamou Jesus crucificado e ressuscitado como Senhor e Cristo. Cerca de três mil pessoas foram batizadas, e a nova comunidade «perseverava no ensino dos apóstolos, na comunhão, no partir do pão e nas orações», partilhando os seus bens (Atos 2:42–47)."
+      ],
+      "passages": [
+        { "ref": "ACT.2.1-13", "note": "A vinda do Espírito" },
+        { "ref": "ACT.2.14-21", "note": "Pedro cita Joel" },
+        { "ref": "ACT.2.36-41", "note": "Arrependei-vos e sede batizados" },
+        { "ref": "ACT.2.42-47", "note": "A vida dos primeiros crentes" },
+        { "ref": "JOE.2.28-29", "note": "A profecia de Joel" },
+        { "ref": "JOH.14.15-17", "note": "Jesus promete o Consolador" }
+      ],
+      "people": [["Pedro", "Que pregou o primeiro sermão"], ["Os apóstolos e os discípulos", "Cerca de 120 crentes (Atos 1:15)"], ["Peregrinos de muitas nações", "Partos, medos, egípcios, romanos, árabes e outros"]],
+      "significance": ["O Pentecostes é considerado o nascimento da Igreja. O dom das línguas é muitas vezes visto como o inverso da confusão de Babel (Génesis 11): o Evangelho é para todas as nações e línguas. Os movimentos pentecostais e carismáticos, que contam centenas de milhões de fiéis em todo o mundo, tiram deste acontecimento o seu nome e a sua ênfase nos dons do Espírito."],
+      "history": ["O acontecimento só é descrito nos Atos, escritos pelo autor do Evangelho de Lucas, provavelmente no final do século I. A existência de um movimento de seguidores de Jesus em Jerusalém pouco depois da sua morte está bem documentada, incluindo pelas cartas de Paulo, que mencionam as suas visitas a Pedro e a Tiago em Jerusalém (Gálatas 1–2)."],
+      "related": ["ascension", "apostles-early-church"]
+    },
+    {
+      "slug": "apostles-early-church", "testament": "nt", "era": "Atos · Epístolas",
+      "title": "Os apóstolos e a Igreja primitiva",
+      "summary": "De Jerusalém a Roma: a missão dos apóstolos, a conversão de Paulo, o acolhimento dos gentios e a expansão do cristianismo no mundo romano.",
+      "background": ["O Império Romano, com as suas estradas, a língua grega comum e comunidades judaicas em muitas cidades, ofereceu o quadro em que a mensagem cristã se espalhou."],
+      "explanation": [
+        "Os Atos descrevem o crescimento da Igreja de Jerusalém, o martírio de Estêvão, a missão de Filipe na Samaria e a conversão de Saulo de Tarso, um perseguidor que encontrou Cristo ressuscitado no caminho de Damasco e se tornou o apóstolo Paulo. O encontro de Pedro com o centurião romano Cornélio abriu a comunidade aos gentios.",
+        "O Concílio de Jerusalém (Atos 15) decidiu que os crentes gentios não precisavam de ser circuncidados. As viagens missionárias de Paulo fundaram Igrejas na Ásia Menor e na Grécia, às quais escreveu cartas que formam grande parte do Novo Testamento. Os Atos terminam com Paulo a pregar em Roma em prisão domiciliária. Segundo uma tradição antiga, Pedro e Paulo foram martirizados em Roma sob Nero, e outros apóstolos levaram o Evangelho até ao Egito, à Etiópia, à Pérsia e à Índia."
+      ],
+      "passages": [
+        { "ref": "ACT.6.8-15", "note": "Estêvão" },
+        { "ref": "ACT.9.1-9", "note": "A conversão de Saulo" },
+        { "ref": "ACT.10.34-48", "note": "Pedro e Cornélio" },
+        { "ref": "ACT.15.6-11", "note": "O Concílio de Jerusalém" },
+        { "ref": "ACT.28.28-31", "note": "Paulo em Roma" },
+        { "ref": "GAL.3.26-28", "note": "Todos sois um em Cristo Jesus" }
+      ],
+      "people": [["Pedro", "Líder dos Doze"], ["Paulo", "Apóstolo dos gentios"], ["Tiago", "Irmão do Senhor, líder da Igreja de Jerusalém"], ["Estêvão", "O primeiro mártir cristão"], ["Priscila e Áquila, Barnabé, Timóteo, Lídia, Febe", "Colaboradores na missão"]],
+      "significance": ["A Igreja primitiva estabeleceu marcas que continuam centrais: o anúncio de Cristo crucificado e ressuscitado, o batismo, a Eucaristia, o cuidado dos pobres e uma comunidade que ultrapassa divisões étnicas e sociais. Todas as grandes tradições cristãs fazem remontar as suas raízes à Igreja apostólica — católicos e ortodoxos pela sucessão apostólica dos bispos, protestantes pelo ensino apostólico preservado na Escritura."],
+      "history": ["As sete cartas indiscutidas de Paulo (escritas por volta de 50–60 d.C.) são os documentos cristãos mais antigos e confirmam muitos pormenores dos Atos. Escritores romanos — Tácito, Suetónio e Plínio, o Jovem (cerca de 112 d.C.) — mencionam os cristãos e a sua perseguição. A arqueologia iluminou muitas cidades das viagens de Paulo, incluindo uma inscrição de Delfos que ajuda a datar a sua estadia em Corinto por volta do ano 51 d.C."],
+      "related": ["pentecost", "resurrection"]
+    }
+  ]
+}
