@@ -20,17 +20,33 @@
     });
   });
 
-  // Mobile menu
-  var toggle = document.querySelector('.nav-toggle');
-  var list = document.getElementById('nav-list');
-  if (toggle && list) {
-    toggle.addEventListener('click', function () {
-      var open = list.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? toggle.dataset.labelClose : toggle.dataset.labelOpen);
-    });
+  // Menu hub (all screen sizes)
+  var menuBtn = document.querySelector('.menu-btn');
+  var mega = document.getElementById('mega');
+  if (menuBtn && mega) {
+    var setMenu = function (open) {
+      if (open) {
+        mega.hidden = false;
+        requestAnimationFrame(function () { requestAnimationFrame(function () { mega.classList.add('open'); }); });
+        var first = mega.querySelector('input, a');
+        setTimeout(function () { if (first && window.innerWidth > 640) first.focus({ preventScroll: true }); }, 250);
+      } else {
+        mega.classList.remove('open');
+        setTimeout(function () { if (!mega.classList.contains('open')) mega.hidden = true; }, 380);
+      }
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? menuBtn.dataset.labelClose : menuBtn.dataset.labelOpen);
+      menuBtn.classList.toggle('is-open', open);
+      document.body.classList.toggle('mega-open', open);
+    };
+    menuBtn.addEventListener('click', function () { setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'); });
+    mega.addEventListener('click', function (e) { if (e.target.closest('[data-close-mega]')) setMenu(false); });
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && list.classList.contains('open')) { list.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); toggle.focus(); }
+      if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') { setMenu(false); menuBtn.focus(); }
+    });
+    mega.querySelectorAll('.mega-langs a').forEach(function (a) {
+      var m = /^\/(fr|de|es|pt)(\/|$)/.exec(a.getAttribute('href'));
+      a.setAttribute('data-set-lang', m ? m[1] : 'en');
     });
   }
 
