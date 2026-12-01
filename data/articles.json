@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T16:44:22.273Z",
- "count": 542,
+ "updated": "2026-12-01T16:58:59.457Z",
+ "count": 544,
  "articles": [
   {
    "id": "6f18897b94",
@@ -121,6 +121,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "d94f50f9ef",
+   "slug": "pastor-drenda-keesee-wont-resign-as-county-commissioner-after-sons-d94f50f9ef",
+   "title": "Pastor Drenda Keesee won't resign as county commissioner after son's conviction, despite GOP no-confidence vote",
+   "summary": "Ohio’s Knox County Republican Party has unanimously voted no confidence in Commissioner Drenda Keesee, a Faith Life Church co-founder whose son was convicted last month of 27 child sex crimes.",
+   "url": "https://www.christianpost.com/news/pastor-drenda-keesee-wont-resign-despite-gop-no-confidence-vote.html",
+   "canonical": "https://christianpost.com/news/pastor-drenda-keesee-wont-resign-despite-gop-no-confidence-vote.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leonardo Blair",
+   "date": "2026-12-01T16:05:52.000Z",
+   "firstSeen": "2026-12-01T16:58:59.457Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272900_w_550_309.jpg?v=20261201110535",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
    "id": "1de90dfe5d",
    "slug": "vietnam-holy-see-13th-meeting-of-the-joint-working-group-held-in-1de90dfe5d",
    "title": "VIETNAM-HOLY SEE - 13th meeting of the Joint Working Group held in Hanoi: “Friendship, trust, openness, mutual understanding and respect”",
@@ -140,10 +169,9 @@
     "Vietnam"
    ],
    "region": "asia",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders",
-    "government"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -934,6 +962,12 @@
      "url": "https://www.ncronline.org/vatican/pope-leos-december-prayer-intention-single-parent-families-find-support-church",
      "canonical": "https://ncronline.org/vatican/pope-leos-december-prayer-intention-single-parent-families-find-support-church",
      "date": "2026-12-01T16:12:14.000Z"
+    },
+    {
+     "publisher": "Aleteia",
+     "url": "https://aleteia.org/2026/12/01/popes-december-intention-single-parent-families/",
+     "canonical": "https://aleteia.org/2026/12/01/popes-december-intention-single-parent-families",
+     "date": "2026-12-01T08:17:00.000Z"
     }
    ]
   },
@@ -3200,6 +3234,33 @@
    "sections": [],
    "image": "https://livingchurch.org/wp-content/uploads/2025/01/Calvin-Robinson-Salute.gif",
    "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8d08f9cbbf",
+   "slug": "timothy-plans-adviser-takes-a-stand-for-christian-religious-freedom-8d08f9cbbf",
+   "title": "Timothy Plan’s Adviser Takes a Stand for Christian Religious Freedom",
+   "summary": "GivingTuesday contribution to Children’s Hunger Fund will help provide 40,000 meals, demonstrating biblical stewardship and Christian compassion amid religious persecution ...",
+   "url": "https://www.manilatimes.net/2026/12/02/tmt-newswire/globenewswire/timothy-plans-adviser-takes-a-stand-for-christian-religious-freedom/2481462",
+   "canonical": "https://manilatimes.net/2026/12/02/tmt-newswire/globenewswire/timothy-plans-adviser-takes-a-stand-for-christian-religious-freedom/2481462",
+   "publisher": "The Manila Times",
+   "publisherHome": "https://manilatimes.net",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-01T02:00:00.000Z",
+   "firstSeen": "2026-12-01T16:58:59.457Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1332328.png",
+   "imageCredit": "The Manila Times",
    "alsoReportedBy": []
   },
   {
