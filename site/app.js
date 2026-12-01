@@ -20,6 +20,11 @@
     });
   });
 
+  // Progressive web app: offline reading and installation
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () { /* unsupported */ }); });
+  }
+
   // Menu hub (all screen sizes)
   var menuBtn = document.querySelector('.menu-btn');
   var mega = document.getElementById('mega');
