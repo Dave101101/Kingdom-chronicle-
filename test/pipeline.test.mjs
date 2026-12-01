@@ -1,0 +1,88 @@
+// Unit tests for the news pipeline. Fixtures below are synthetic test inputs, never published.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { summarize, canonicalUrl, slugify, stripHtml } from '../scripts/lib/text.mjs';
+import { detectPlace } from '../scripts/lib/geo.mjs';
+import { relevance, categorize, sectionsFor } from '../scripts/lib/classify.mjs';
+import { parseFeed, decodeBingLink, parseGdelt } from '../scripts/lib/feeds.mjs';
+import { cluster, sameStory } from '../scripts/lib/dedupe.mjs';
+import { extractMeta } from '../scripts/lib/enrich.mjs';
+
+test('summaries are extracted from the publisher description, never invented', () => {
+  const d = '<p>LAGOS, Nigeria (Test) — First sentence here. Second sentence follows.</p><p>The post Example appeared first on Example News.</p>';
+  assert.equal(summarize(d, 'Headline'), 'First sentence here. Second sentence follows.');
+  assert.equal(summarize('', 'Headline'), '');
+  assert.equal(summarize('Same as headline', 'Same as headline'), '');
+  assert.equal(stripHtml('Faith &amp; works &#8217;s'), 'Faith & works ’s');
+});
+
+test('canonical URLs drop tracking parameters', () => {
+  assert.equal(canonicalUrl('http://www.example.com/a/b/?utm_source=x&id=3#top'), 'https://example.com/a/b?id=3');
+  assert.equal(slugify('Pope Leo’s visit to Türkiye & Lebanon'), 'pope-leos-visit-to-turkiye-lebanon');
+});
+
+test('place detection', () => {
+  const p = (title, extra = {}) => detectPlace({ title, ...extra });
+  assert.equal(p('Gunmen kill worshippers in Plateau State').country, 'Nigeria');
+  assert.equal(p('Church leaders in Papua New Guinea call for calm').country, 'Papua New Guinea');
+  assert.equal(p('Bishops in South Sudan appeal for peace').country, 'South Sudan');
+  assert.equal(p('Churches across Latin America mark Advent').region, 'south-america');
+  assert.equal(p('Georgia pastor charged').country, 'United States');
+  assert.equal(p('Georgian Orthodox Church elects patriarch').country, 'Georgia');
+  assert.equal(p('Christian Pulisic scores twice').country, 'International');
+  assert.equal(p('A global day of prayer', { homeCountry: 'Australia' }).country, 'Australia');
+  assert.equal(p('Pope meets patriarch at the Vatican').region, 'europe');
+});
+
+test('relevance filter', () => {
+  assert.equal(relevance({ title: 'Christian Pulisic scores in derby', summary: 'Football match report', kind: 'general' }).keep, false);
+  assert.equal(relevance({ title: 'Church in Kenya opens new school for orphans', summary: 'The Anglican diocese said…', kind: 'general' }).keep, true);
+  assert.equal(relevance({ title: 'Daily Readings for Monday', summary: '', kind: 'christian' }).keep, false);
+  assert.equal(relevance({ title: 'Stock markets fall sharply', summary: 'Shares fell', kind: 'general' }).keep, false);
+});
+
+test('categorisation', () => {
+  assert.equal(categorize({ title: 'Militants abduct pastor and burn church in Nigeria' }).category, 'persecution');
+  assert.equal(categorize({ title: 'Court upholds religious freedom of Christian baker' }).category, 'religious-freedom');
+  assert.equal(categorize({ title: 'Bible translation reaches unreached language group' }).category, 'missions');
+  assert.equal(categorize({ title: 'Seminary launches theological education programme for students' }).category, 'education');
+  assert.equal(categorize({ title: 'Christian charity sends relief to flood victims' }).category, 'humanitarian');
+  assert.equal(categorize({ title: 'Parish celebrates its patron' }).category, 'church-news');
+  assert.ok(sectionsFor({ title: 'Opinion: Why the church must listen', url: 'https://x.org/news' }).includes('opinion'));
+  assert.ok(sectionsFor({ title: 'Archaeologists find ancient church dating to fourth century', url: 'https://x.org/a' }).includes('history'));
+});
+
+test('RSS, Atom and search parsing', () => {
+  const rss = `<?xml version="1.0"?><rss xmlns:media="http://search.yahoo.com/mrss/"><channel><title>T</title>
+    <item><title>A &amp; B</title><link>https://ex.org/a</link><description><![CDATA[<p>Hello <b>world</b>.</p>]]></description>
+    <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate><media:content url="https://ex.org/i.jpg" medium="image"/></item></channel></rss>`;
+  const { items } = parseFeed(rss);
+  assert.equal(items[0].title, 'A & B');
+  assert.equal(items[0].url, 'https://ex.org/a');
+  assert.equal(items[0].image, 'https://ex.org/i.jpg');
+  const atom = `<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>E</title><link rel="alternate" href="https://ex.org/e"/><updated>2026-11-30T10:00:00Z</updated><summary>S</summary></entry></feed>`;
+  assert.equal(parseFeed(atom).items[0].url, 'https://ex.org/e');
+  assert.equal(decodeBingLink('http://www.bing.com/news/apiclick.aspx?ref=FexRss&url=https%3a%2f%2fex.org%2fstory&c=1'), 'https://ex.org/story');
+  const g = parseGdelt({ articles: [{ url: 'https://ex.org/g', title: 'G', seendate: '20261130T101500Z', domain: 'ex.org' }] });
+  assert.equal(g[0].date, '2026-11-30T10:15:00Z');
+});
+
+test('duplicates are merged with every publisher kept', () => {
+  const base = { date: '2026-11-30T10:00:00Z', firstSeen: '2026-11-30T10:00:00Z', summary: '', image: '' };
+  const a = { ...base, id: 'a', title: 'Gunmen kill 12 Christians in attack on village in Plateau State', publisher: 'One', url: 'https://one.org/x', canonical: 'https://one.org/x', tier: 1 };
+  const b = { ...base, id: 'b', title: 'Gunmen kill 12 Christians in village attack, Plateau State', publisher: 'Two', url: 'https://two.org/y', canonical: 'https://two.org/y', tier: 3 };
+  const c = { ...base, id: 'c', title: 'Pope names new archbishop of Lagos', publisher: 'Three', url: 'https://three.org/z', canonical: 'https://three.org/z', tier: 2 };
+  assert.ok(sameStory(a, b));
+  const out = cluster([a, b, c]);
+  assert.equal(out.length, 2);
+  const merged = out.find((x) => x.id === 'a');
+  assert.deepEqual(merged.alsoReportedBy.map((o) => o.publisher), ['Two']);
+});
+
+test('publisher metadata extraction', () => {
+  const html = '<head><meta property="og:description" content="Desc &amp; more"><meta content="/img.jpg" property="og:image"><meta property="og:site_name" content="Ex"></head>';
+  const m = extractMeta(html, 'https://ex.org/a');
+  assert.equal(m.description, 'Desc & more');
+  assert.equal(m.image, 'https://ex.org/img.jpg');
+  assert.equal(m.siteName, 'Ex');
+});
