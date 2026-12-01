@@ -1,0 +1,397 @@
+{
+  "topics": [
+    {
+      "slug": "creation", "testament": "ot", "era": "Genesis 1–2",
+      "title": "Creation",
+      "summary": "The opening of the Bible: God creates the heavens and the earth, declares them good and makes humanity in his image.",
+      "background": ["Genesis opens the Torah, the first five books of the Bible traditionally attributed to Moses. It was written in a world where neighbouring peoples told creation stories involving rival gods, such as the Babylonian Enuma Elish."],
+      "explanation": [
+        "Genesis 1 describes God creating by his word over six days — light, sky and sea, land and plants, sun, moon and stars, creatures of sea and air, and land animals — and declaring each stage “good.” On the sixth day God creates humankind, male and female, “in his own image” (1:27), and on the seventh day he rests, blessing the Sabbath.",
+        "Genesis 2 gives a second, more intimate account focused on humanity: God forms the man from the dust of the ground, breathes life into him, plants a garden in Eden, and forms the woman as a partner suited to him. Christians read the two accounts as complementary."
+      ],
+      "passages": [
+        { "ref": "GEN.1.1-5", "note": "In the beginning" },
+        { "ref": "GEN.1.26-31", "note": "Humankind in God’s image" },
+        { "ref": "GEN.2.1-3", "note": "The seventh day" },
+        { "ref": "PSA.104.24-30", "note": "Creation praises God" },
+        { "ref": "JOH.1.1-5", "note": "Through the Word all things were made" }
+      ],
+      "people": [["God", "The Creator, who speaks the world into being"], ["Adam and Eve", "The first humans, made in God’s image"]],
+      "significance": ["The creation accounts establish core convictions shared by Jews and Christians: there is one God, the material world is good, every human being bears God’s image and has dignity, and humanity is entrusted with caring for creation. The New Testament presents Christ as the one through whom all things were made (John 1:3; Colossians 1:16)."],
+      "history": [
+        "Genesis 1 is not a historical record that can be checked against other sources; it is theological narrative. Christians interpret it in different ways: as describing literal days (young-earth creationism), long ages (old-earth views), a literary framework, or as compatible with evolutionary science (theistic evolution). The Catholic Church, the Orthodox Churches and many Protestant bodies accept that scientific accounts of the universe’s age can be reconciled with faith in God as Creator.",
+        "Comparisons with ancient Near Eastern texts show both shared imagery and striking differences: in Genesis, sun, moon and sea are creatures, not gods."
+      ],
+      "related": ["adam-and-eve", "noah-and-the-flood"]
+    },
+    {
+      "slug": "adam-and-eve", "testament": "ot", "era": "Genesis 2–3",
+      "title": "Adam and Eve",
+      "summary": "The first man and woman in the Garden of Eden, their disobedience and its consequences — and the first promise of hope.",
+      "background": ["The account follows the creation narrative. “Adam” means “human” or “earthling” (from adamah, ground), and “Eve” (Chavah) is linked to “living,” for she is “the mother of all the living” (Genesis 3:20)."],
+      "explanation": [
+        "God places Adam in Eden to work and keep it, with one command: not to eat from the tree of the knowledge of good and evil. The serpent persuades Eve that God is withholding something good; she eats and gives to Adam, who eats too. Their eyes are opened, they feel shame and hide from God.",
+        "God confronts them and pronounces consequences: pain in childbirth, struggle in work, conflict in relationships and, finally, death — “for dust you are and to dust you will return” (3:19). Yet God also clothes them and speaks of the woman’s offspring who will crush the serpent’s head (3:15). They are sent out of the garden, away from the tree of life."
+      ],
+      "passages": [
+        { "ref": "GEN.2.15-25", "note": "The garden and the creation of woman" },
+        { "ref": "GEN.3.1-7", "note": "The temptation" },
+        { "ref": "GEN.3.14-19", "note": "Judgment and the first promise" },
+        { "ref": "ROM.5.12-19", "note": "Adam and Christ" },
+        { "ref": "1CO.15.21-22", "note": "In Adam all die, in Christ all made alive" }
+      ],
+      "people": [["Adam", "The first man"], ["Eve", "The first woman, “mother of all the living”"], ["The serpent", "The tempter, later identified by Christians with Satan (Revelation 12:9)"]],
+      "significance": ["The story explains the brokenness of human life — alienation from God, from one another and from creation. Western Christianity developed the doctrine of original sin from Paul’s reading in Romans 5; the Orthodox tradition speaks rather of inherited mortality and the corruption of human nature, not inherited guilt. Christians see Christ as the “last Adam” who restores what was lost."],
+      "history": ["The account cannot be verified historically. Interpretations range from reading Adam and Eve as literal first parents of all humanity, to seeing them as historical representatives of early humans, to reading the narrative as a symbolic account of humanity’s condition. Genetic research indicates that the human population never dropped to a single couple; theologians have responded in various ways."],
+      "related": ["creation", "noah-and-the-flood"]
+    },
+    {
+      "slug": "noah-and-the-flood", "testament": "ot", "era": "Genesis 6–9",
+      "title": "Noah and the Flood",
+      "summary": "God judges a violent world with a flood, saves Noah’s family and the animals in the ark, and makes a covenant never again to destroy the earth by water.",
+      "background": ["By Genesis 6 the earth is “full of violence” and God grieves that he made humankind. Noah is described as “a righteous man, blameless among the people of his time” who “walked faithfully with God” (6:9)."],
+      "explanation": [
+        "God instructs Noah to build an ark and bring his family and pairs of animals aboard. The rains last forty days, and the waters cover the earth. Eventually the ark rests on the mountains of Ararat; Noah sends out a raven and a dove, which returns with an olive leaf.",
+        "After leaving the ark Noah builds an altar. God makes a covenant with Noah, his descendants and every living creature: never again will a flood destroy the earth. The rainbow is the sign of this covenant (9:12–17)."
+      ],
+      "passages": [
+        { "ref": "GEN.6.5-14", "note": "God’s grief and the command to build the ark" },
+        { "ref": "GEN.7.11-24", "note": "The flood" },
+        { "ref": "GEN.8.6-12", "note": "The raven and the dove" },
+        { "ref": "GEN.9.8-17", "note": "The covenant and the rainbow" },
+        { "ref": "1PE.3.18-22", "note": "The flood and baptism" }
+      ],
+      "people": [["Noah", "A righteous man who obeyed God"], ["Shem, Ham and Japheth", "Noah’s sons, ancestors of the nations (Genesis 10)"]],
+      "significance": ["The story reveals both God’s judgment on evil and his commitment to preserve life. The covenant with Noah is universal, including all humanity and creation. The New Testament uses the flood as a picture of baptism and of readiness for Christ’s return (Matthew 24:37–39)."],
+      "history": ["Flood stories are found across the ancient Near East, notably in the Mesopotamian Epic of Gilgamesh and the Atrahasis epic, which share details such as a boat and birds sent out. Geology does not support a single worldwide flood in human history; evidence exists of major regional floods in Mesopotamia. Some Christians read the account as a literal global event, others as describing a regional catastrophe, and others as a theological narrative using inherited imagery."],
+      "related": ["creation", "abraham-covenant"]
+    },
+    {
+      "slug": "abraham-covenant", "testament": "ot", "era": "Genesis 12–22",
+      "title": "Abraham and God’s Covenant",
+      "summary": "God calls Abram to leave his homeland and promises land, descendants and blessing for all nations through him.",
+      "background": ["Abram came from Ur of the Chaldeans in Mesopotamia and settled in Harran. The patriarchal narratives are traditionally set in the early second millennium BC."],
+      "explanation": [
+        "God tells Abram: “Go from your country… to the land I will show you. I will make you into a great nation… and all peoples on earth will be blessed through you” (12:1–3). Abram obeys. Though he and Sarai are old and childless, he believes God’s promise of descendants as numerous as the stars, “and he credited it to him as righteousness” (15:6).",
+        "God makes a covenant with him, changes his name to Abraham (“father of many”) and gives circumcision as its sign (chapter 17). Isaac is born in their old age. In Genesis 22 God tests Abraham by asking him to offer Isaac; at the last moment God stops him and provides a ram instead."
+      ],
+      "passages": [
+        { "ref": "GEN.12.1-4", "note": "The call of Abram" },
+        { "ref": "GEN.15.1-6", "note": "Abram believed the Lord" },
+        { "ref": "GEN.17.1-8", "note": "The covenant and the new name" },
+        { "ref": "GEN.22.1-14", "note": "The binding of Isaac" },
+        { "ref": "GAL.3.6-9", "note": "Abraham, father of all who believe" },
+        { "ref": "HEB.11.8-12", "note": "Abraham’s faith" }
+      ],
+      "people": [["Abraham", "Patriarch and “father of faith”"], ["Sarah", "His wife, mother of Isaac"], ["Hagar and Ishmael", "Sarah’s servant and Abraham’s first son"], ["Isaac", "The son of the promise"], ["Lot", "Abraham’s nephew"]],
+      "significance": ["Abraham is honoured by Jews, Christians and Muslims. In the Bible the covenant with Abraham begins God’s plan to bless all nations. Paul presents Abraham as the model of faith and as father of all who believe, Jew and Gentile (Romans 4). The binding of Isaac is read by Christians as foreshadowing the sacrifice of Christ."],
+      "history": ["There is no direct archaeological evidence for Abraham as an individual. Some customs and names in the narratives fit the second millennium BC, while other details (such as domesticated camels and Philistines) reflect later periods, suggesting the traditions were written down over time. Scholars differ on how much historical memory the accounts preserve."],
+      "related": ["joseph-in-egypt", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "joseph-in-egypt", "testament": "ot", "era": "Genesis 37–50",
+      "title": "Joseph in Egypt",
+      "summary": "Sold into slavery by his brothers, Joseph rises to power in Egypt, saves many from famine and forgives his family.",
+      "background": ["Joseph is the favoured son of Jacob (Israel) and Rachel. His father’s gift of an ornate robe and Joseph’s dreams of his brothers bowing to him provoke their jealousy."],
+      "explanation": [
+        "The brothers sell Joseph to traders bound for Egypt and tell Jacob he was killed. In Egypt Joseph serves Potiphar, is falsely accused and imprisoned, and there interprets dreams. When Pharaoh dreams of seven fat and seven thin cows, Joseph explains that seven years of plenty will be followed by seven of famine. Pharaoh makes him governor.",
+        "During the famine Joseph’s brothers come to buy grain. After testing them, Joseph reveals himself and forgives them: “You intended to harm me, but God intended it for good to accomplish… the saving of many lives” (50:20). Jacob’s family settles in Egypt."
+      ],
+      "passages": [
+        { "ref": "GEN.37.3-11", "note": "Joseph’s robe and dreams" },
+        { "ref": "GEN.37.23-28", "note": "Sold by his brothers" },
+        { "ref": "GEN.41.25-41", "note": "Pharaoh’s dreams and Joseph’s rise" },
+        { "ref": "GEN.45.1-8", "note": "Joseph reveals himself" },
+        { "ref": "GEN.50.15-21", "note": "“God intended it for good”" }
+      ],
+      "people": [["Joseph", "Son of Jacob, governor of Egypt"], ["Jacob (Israel)", "His father"], ["Judah and Reuben", "Brothers who intervene for Joseph and Benjamin"], ["Pharaoh", "King of Egypt"]],
+      "significance": ["The story is a profound meditation on providence, forgiveness and reconciliation. It explains how Israel came to be in Egypt, setting the stage for the Exodus. Christian writers have long seen Joseph — rejected by his brothers yet becoming their saviour — as a figure pointing to Christ."],
+      "history": ["The Joseph story contains authentic Egyptian colouring — titles, customs and names — though several details fit later periods of Egyptian history. Semitic people did settle in the eastern Nile Delta, notably in the Hyksos period (c. 1650–1550 BC). No Egyptian record names Joseph."],
+      "related": ["abraham-covenant", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "moses-and-the-exodus", "testament": "ot", "era": "Exodus 1–15",
+      "title": "Moses and the Exodus",
+      "summary": "God hears the cry of the enslaved Israelites, calls Moses at the burning bush and leads his people out of Egypt through the sea.",
+      "background": ["After Joseph’s time, a new Pharaoh enslaves the Israelites and orders their baby boys killed. Moses is hidden in a basket on the Nile, found and raised by Pharaoh’s daughter."],
+      "explanation": [
+        "As an adult, Moses flees Egypt after killing an Egyptian who was beating a Hebrew. In Midian, God speaks to him from a bush that burns without being consumed, reveals his name — “I AM WHO I AM” (3:14) — and sends him to tell Pharaoh, “Let my people go.”",
+        "Pharaoh refuses, and ten plagues strike Egypt. Before the last, the death of the firstborn, the Israelites mark their doors with the blood of a lamb and eat the Passover meal. Pharaoh releases them but then pursues them; God parts the sea, Israel crosses on dry ground, and the Egyptian army is drowned. Moses and Miriam lead a song of victory."
+      ],
+      "passages": [
+        { "ref": "EXO.1.8-14", "note": "Oppression in Egypt" },
+        { "ref": "EXO.3.1-14", "note": "The burning bush" },
+        { "ref": "EXO.12.21-28", "note": "The Passover" },
+        { "ref": "EXO.14.21-31", "note": "Crossing the sea" },
+        { "ref": "EXO.15.1-3", "note": "The song of Moses" },
+        { "ref": "1CO.5.7", "note": "Christ our Passover lamb" }
+      ],
+      "people": [["Moses", "Prophet and leader of Israel"], ["Aaron", "His brother and spokesman, later high priest"], ["Miriam", "Their sister, a prophet"], ["Pharaoh", "The king of Egypt who resists God"]],
+      "significance": ["The Exodus is the foundational act of salvation in the Old Testament, remembered every year at Passover. It reveals God as the liberator of the oppressed. For Christians, Jesus’ death at Passover is the new exodus, and Christ is the Passover lamb; the Exodus has also inspired movements for freedom, including enslaved Africans in the Americas."],
+      "history": ["No Egyptian records mention the Israelites’ enslavement or the Exodus, and archaeology has not found traces of a large population in Sinai. Many scholars think a smaller group escaped from Egypt and that its memory became Israel’s national story; others defend a larger historical event, usually dated to the 15th or 13th century BC. The Merneptah Stele (c. 1208 BC) is the earliest reference to a people called Israel in Canaan."],
+      "related": ["ten-commandments", "promised-land", "last-supper"]
+    },
+    {
+      "slug": "ten-commandments", "testament": "ot", "era": "Exodus 19–20",
+      "title": "The Ten Commandments",
+      "summary": "At Mount Sinai God gives Israel the Ten Commandments and enters into covenant with the people he has freed.",
+      "background": ["Three months after leaving Egypt, the Israelites camp at Mount Sinai (also called Horeb). God declares: “You will be for me a kingdom of priests and a holy nation” (19:6)."],
+      "explanation": [
+        "Amid thunder, lightning and a thick cloud, God speaks the “ten words” (Exodus 20; repeated in Deuteronomy 5). They begin not with a demand but with grace: “I am the Lord your God, who brought you out of Egypt, out of the land of slavery.” They forbid other gods and idols, misuse of God’s name, and command the Sabbath; then honouring parents, and forbid murder, adultery, theft, false testimony and coveting.",
+        "Moses receives the commandments on two stone tablets. While he is on the mountain, the people make a golden calf; Moses breaks the tablets, intercedes for the people, and the covenant is renewed with new tablets (Exodus 32–34)."
+      ],
+      "passages": [
+        { "ref": "EXO.19.3-6", "note": "A kingdom of priests" },
+        { "ref": "EXO.20.1-17", "note": "The Ten Commandments" },
+        { "ref": "DEU.5.6-21", "note": "The commandments repeated" },
+        { "ref": "EXO.32.1-8", "note": "The golden calf" },
+        { "ref": "MAT.22.36-40", "note": "The greatest commandments" }
+      ],
+      "people": [["Moses", "Mediator of the covenant"], ["Aaron", "High priest who made the golden calf"], ["The Israelites", "The covenant people"]],
+      "significance": ["The commandments have shaped Jewish and Christian ethics and, through them, Western law and moral thought. Jesus summarised the law as love for God and neighbour. Traditions number the commandments differently: Jews and most Protestants (other than Lutherans) separate the ban on idols as the second commandment, while Catholics and Lutherans combine it with the first and divide the command against coveting into two."],
+      "history": ["The location of Mount Sinai is uncertain; the traditional site, Jebel Musa in southern Sinai, has been venerated since at least the fourth century AD, when St Catherine’s Monastery was founded there. The covenant form of the Sinai texts resembles ancient Near Eastern treaties. Scholars debate when the laws reached their written form."],
+      "related": ["moses-and-the-exodus", "promised-land"]
+    },
+    {
+      "slug": "promised-land", "testament": "ot", "era": "Numbers – Joshua – Judges",
+      "title": "The Israelites and the Promised Land",
+      "summary": "Forty years in the wilderness, the crossing of the Jordan under Joshua and the settlement of Canaan.",
+      "background": ["Because the generation that left Egypt refused to trust God after the spies’ report, they wander in the wilderness for forty years (Numbers 14). Moses dies on Mount Nebo, having seen the land from afar (Deuteronomy 34)."],
+      "explanation": [
+        "Joshua leads the people across the Jordan, which stops flowing as the priests carrying the ark step into it (Joshua 3). Jericho falls after the Israelites march around it for seven days (Joshua 6). The book of Joshua describes campaigns and the division of the land among the twelve tribes, ending with Joshua’s call: “Choose for yourselves this day whom you will serve” (24:15).",
+        "The book of Judges presents a more complex picture of gradual settlement and repeated cycles: the people turn from God, are oppressed, cry out, and God raises judges such as Deborah, Gideon and Samson to deliver them."
+      ],
+      "passages": [
+        { "ref": "NUM.14.6-9", "note": "Joshua and Caleb’s faith" },
+        { "ref": "DEU.34.1-8", "note": "The death of Moses" },
+        { "ref": "JOS.1.1-9", "note": "“Be strong and courageous”" },
+        { "ref": "JOS.6.15-20", "note": "The fall of Jericho" },
+        { "ref": "JOS.24.14-15", "note": "Choose whom you will serve" },
+        { "ref": "JDG.2.16-19", "note": "The cycle of the judges" }
+      ],
+      "people": [["Joshua", "Moses’ successor"], ["Caleb", "Faithful spy"], ["Rahab", "Woman of Jericho who sheltered the spies"], ["Deborah", "Prophet and judge"], ["Gideon and Samson", "Judges of Israel"]],
+      "significance": ["The land represents God’s faithfulness to his promise to Abraham and the call to live as a holy people. The conquest narratives raise serious ethical questions that Jewish and Christian interpreters have long discussed. Hebrews uses the land and the Sabbath rest as images of the rest God offers his people (Hebrews 4)."],
+      "history": ["Archaeology suggests that Israel emerged gradually in the central highlands of Canaan during the late 13th and 12th centuries BC, with hundreds of new villages appearing. Excavations at Jericho found the city largely unoccupied in the late Bronze Age, which has led to debate about dating or interpretation; some scholars read the conquest accounts as idealised summaries. Many details of Judges fit the early Iron Age setting."],
+      "related": ["ten-commandments", "the-prophets"]
+    },
+    {
+      "slug": "the-prophets", "testament": "ot", "era": "1 Samuel – Malachi",
+      "title": "The Lives of the Prophets",
+      "summary": "Samuel, Elijah, Isaiah, Jeremiah, Ezekiel and others: God’s messengers who called kings and people back to the covenant.",
+      "background": ["Prophets appear throughout Israel’s history under the monarchy, which began with Saul and reached its height under David and Solomon. After Solomon the kingdom split into Israel (north) and Judah (south). Assyria destroyed Israel in 722 BC, and Babylon destroyed Jerusalem in 586 BC."],
+      "explanation": [
+        "Samuel anointed Israel’s first kings. Nathan confronted King David over his adultery with Bathsheba. Elijah challenged the prophets of Baal on Mount Carmel and heard God in “a gentle whisper” (1 Kings 19:12); his successor Elisha performed many miracles.",
+        "The writing prophets left books bearing their names. Amos and Hosea warned the northern kingdom; Isaiah counselled the kings of Judah and spoke of a coming king and a suffering servant; Jeremiah lived through the fall of Jerusalem and promised a new covenant; Ezekiel saw visions among the exiles in Babylon; Daniel served at foreign courts; Haggai and Zechariah encouraged the rebuilding of the Temple after the exile; Malachi is the last book of the Christian Old Testament."
+      ],
+      "passages": [
+        { "ref": "1SA.3.1-10", "note": "The call of Samuel" },
+        { "ref": "2SA.12.1-7", "note": "Nathan confronts David" },
+        { "ref": "1KI.18.36-39", "note": "Elijah on Mount Carmel" },
+        { "ref": "1KI.19.11-13", "note": "The gentle whisper" },
+        { "ref": "ISA.6.1-8", "note": "Isaiah’s vision" },
+        { "ref": "JER.1.4-10", "note": "The call of Jeremiah" }
+      ],
+      "people": [["Samuel", "Prophet and last judge"], ["Elijah and Elisha", "Prophets of the northern kingdom"], ["Isaiah", "Prophet in Jerusalem (8th century BC)"], ["Jeremiah", "Prophet of the fall of Jerusalem"], ["Ezekiel", "Prophet among the exiles"]],
+      "significance": ["The prophets insisted that worship without justice is empty, that God holds rulers accountable, and that judgment is never God’s last word. Their hope of restoration and a messianic king shaped Jewish expectation and the New Testament, where John the Baptist is presented as the last of the prophets before Christ."],
+      "history": ["The prophets are set against events well attested outside the Bible. Assyrian records mention Israelite and Judean kings, including Jehu, Ahab and Hezekiah; Sennacherib’s annals describe the siege of Jerusalem (701 BC); the Babylonian Chronicles record Nebuchadnezzar’s capture of Jerusalem in 597 BC; and the Cyrus Cylinder reflects the Persian policy that allowed exiles to return. Scholars debate how some prophetic books were compiled over time."],
+      "related": ["promised-land", "birth-of-jesus"]
+    },
+    {
+      "slug": "birth-of-jesus", "testament": "nt", "era": "Matthew 1–2 · Luke 1–2",
+      "title": "The Birth of Jesus",
+      "summary": "The angel’s announcement to Mary, the birth in Bethlehem, the shepherds and the Magi — the event Christians celebrate at Christmas.",
+      "background": ["Judea was ruled by Herod the Great under Roman authority, and Augustus was emperor. Many Jews hoped for a messiah from David’s line."],
+      "explanation": [
+        "Luke tells how the angel Gabriel announced to Mary, a young woman of Nazareth engaged to Joseph, that she would conceive by the Holy Spirit and bear a son, Jesus, who would be called the Son of God. Because of a census, Joseph and Mary travelled to Bethlehem, where Jesus was born and laid in a manger. Angels announced the birth to shepherds: “Today in the town of David a Saviour has been born to you” (2:11).",
+        "Matthew tells of Joseph’s dream, of the Magi from the east who followed a star and brought gifts of gold, frankincense and myrrh, of Herod’s attempt to kill the child, the flight to Egypt, and the family’s later settlement in Nazareth."
+      ],
+      "passages": [
+        { "ref": "LUK.1.26-38", "note": "The Annunciation" },
+        { "ref": "LUK.2.1-7", "note": "The birth in Bethlehem" },
+        { "ref": "LUK.2.8-14", "note": "The shepherds and the angels" },
+        { "ref": "MAT.1.18-25", "note": "Joseph’s dream" },
+        { "ref": "MAT.2.1-12", "note": "The Magi" },
+        { "ref": "JOH.1.14", "note": "The Word became flesh" }
+      ],
+      "people": [["Jesus", "The Son of God, born of Mary"], ["Mary", "His mother"], ["Joseph", "Mary’s husband, of the line of David"], ["The Magi", "Wise men from the east"], ["Herod the Great", "King of Judea"]],
+      "significance": ["Christians confess the Incarnation: in Jesus, God became fully human while remaining fully God. The virginal conception is affirmed in the Apostles’ and Nicene Creeds. Christmas is celebrated on 25 December in most Western churches and on 7 January by Orthodox churches that follow the Julian calendar."],
+      "history": ["Historians agree that Jesus of Nazareth was a real Jewish figure of the early first century. His birth is usually dated around 6–4 BC, before Herod’s death. The Roman census under Quirinius that Luke mentions is dated by Josephus to AD 6, a long-debated difficulty. The virginal conception, the star and the angels are matters of faith rather than historical demonstration."],
+      "related": ["miracles-of-jesus", "crucifixion"]
+    },
+    {
+      "slug": "miracles-of-jesus", "testament": "nt", "era": "The Gospels",
+      "title": "The Miracles of Jesus",
+      "summary": "Healings, exorcisms and signs over nature, which the Gospels present as signs of God’s kingdom breaking in.",
+      "background": ["Jesus’ public ministry, mostly in Galilee and later in Jerusalem, lasted roughly one to three years. The Gospels describe more than thirty specific miracles and summarise many more."],
+      "explanation": [
+        "The Gospels record healings of the blind, the lame, lepers and the sick; the casting out of demons; the raising of the dead — Jairus’s daughter, the widow’s son at Nain and Lazarus; and signs over nature, such as calming the storm, walking on water, feeding the five thousand and turning water into wine at Cana.",
+        "John calls the miracles “signs” that reveal who Jesus is. In the other Gospels, miracles demonstrate that “the kingdom of God has come upon you” (Matthew 12:28). They often respond to faith and restore people to their communities. Jesus refused to perform miracles simply to impress (Matthew 12:38–39)."
+      ],
+      "passages": [
+        { "ref": "JOH.2.1-11", "note": "Water into wine at Cana" },
+        { "ref": "MAR.4.35-41", "note": "Calming the storm" },
+        { "ref": "MAR.5.21-43", "note": "Jairus’s daughter and the woman who touched his cloak" },
+        { "ref": "MAT.14.13-21", "note": "Feeding the five thousand" },
+        { "ref": "JOH.11.38-44", "note": "The raising of Lazarus" },
+        { "ref": "LUK.7.18-23", "note": "Jesus’ answer to John the Baptist" }
+      ],
+      "people": [["Jesus", "Healer and teacher"], ["The Twelve", "His disciples"], ["Jairus", "Synagogue leader"], ["Lazarus, Martha and Mary", "Friends of Jesus in Bethany"], ["Bartimaeus", "Blind man healed near Jericho"]],
+      "significance": ["For Christians the miracles reveal Jesus’ identity and compassion and foreshadow the renewal of creation. Many Christian traditions today, especially Pentecostal and charismatic churches, emphasise prayer for healing; others emphasise care for the sick through medicine and service as part of the same calling."],
+      "history": ["Most historians, including sceptical ones, accept that Jesus was known in his lifetime as a healer and exorcist — a reputation acknowledged even by his opponents (Mark 3:22) and mentioned by the Jewish historian Josephus, who calls him a doer of “startling deeds.” Whether the miracles were supernatural events cannot be settled by historical method; believers and sceptics interpret the evidence differently."],
+      "related": ["parables-of-jesus", "resurrection"]
+    },
+    {
+      "slug": "parables-of-jesus", "testament": "nt", "era": "The Gospels",
+      "title": "The Parables of Jesus",
+      "summary": "The stories Jesus told — the prodigal son, the good Samaritan, the sower — to reveal the kingdom of God.",
+      "background": ["Parables were a familiar teaching form in Jewish tradition. Jesus drew images from everyday life in Galilee: farming, fishing, households, weddings, debts and wages. About forty parables are recorded in Matthew, Mark and Luke."],
+      "explanation": [
+        "The parables describe the kingdom of God as a mustard seed that grows into a great plant, yeast working through dough, a treasure hidden in a field and a pearl of great price. The parable of the sower explains how people receive God’s word differently.",
+        "Others reveal God’s mercy and reverse expectations: the good Samaritan, in which a despised outsider shows true love of neighbour; the lost sheep, the lost coin and the prodigal son, in which a father runs to welcome his returning son; the workers in the vineyard, who are paid alike; and the sheep and the goats, where Christ identifies with the hungry, the stranger and the prisoner."
+      ],
+      "passages": [
+        { "ref": "MAT.13.1-9", "note": "The sower" },
+        { "ref": "MAT.13.31-33", "note": "The mustard seed and the yeast" },
+        { "ref": "LUK.10.25-37", "note": "The good Samaritan" },
+        { "ref": "LUK.15.11-24", "note": "The prodigal son" },
+        { "ref": "MAT.20.1-16", "note": "The workers in the vineyard" },
+        { "ref": "MAR.4.10-12", "note": "Why Jesus taught in parables" }
+      ],
+      "people": [["Jesus", "The teacher"], ["The disciples and the crowds", "His listeners"], ["Pharisees and teachers of the law", "Often addressed by the parables"]],
+      "significance": ["The parables are among the most influential stories ever told; phrases such as “good Samaritan” and “prodigal son” have entered many languages. They invite hearers to see the world from God’s perspective and to respond. Interpreters have read them allegorically (as in many Church Fathers), as making one main point, or as subversive stories challenging social and religious assumptions."],
+      "history": ["Historians widely regard the parables as among the most securely authentic elements of Jesus’ teaching, because of their distinctive style and Palestinian setting. Some parables appear in different forms in different Gospels; the non-canonical Gospel of Thomas also contains versions of several."],
+      "related": ["miracles-of-jesus", "last-supper"]
+    },
+    {
+      "slug": "last-supper", "testament": "nt", "era": "Matthew 26 · Mark 14 · Luke 22 · John 13–17 · 1 Corinthians 11",
+      "title": "The Last Supper",
+      "summary": "Jesus’ final meal with his disciples, at which he gave bread and wine as his body and blood — the origin of the Eucharist.",
+      "background": ["Jesus came to Jerusalem for the Passover festival, which commemorated the Exodus. He entered the city to acclaim, cleared the Temple courts and taught there, while the religious authorities sought to arrest him."],
+      "explanation": [
+        "On the night he was betrayed, Jesus shared a meal with the Twelve. He took bread, gave thanks, broke it and said, “This is my body given for you; do this in remembrance of me.” Then he took the cup: “This cup is the new covenant in my blood, which is poured out for you” (Luke 22:19–20). He predicted that one of them would betray him and that Peter would deny him.",
+        "John’s Gospel describes Jesus washing his disciples’ feet as an example of humble service and giving the “new command”: “Love one another. As I have loved you, so you must love one another” (13:34). After the meal they went to the Garden of Gethsemane, where Jesus prayed in anguish and was arrested."
+      ],
+      "passages": [
+        { "ref": "LUK.22.14-20", "note": "Bread and cup" },
+        { "ref": "MAR.14.17-26", "note": "The betrayal foretold and the meal" },
+        { "ref": "JOH.13.1-15", "note": "The washing of feet" },
+        { "ref": "JOH.13.34-35", "note": "The new command" },
+        { "ref": "1CO.11.23-26", "note": "Paul’s account of the Lord’s Supper" },
+        { "ref": "MAT.26.36-46", "note": "Gethsemane" }
+      ],
+      "people": [["Jesus", "Host of the meal"], ["Peter", "Who would deny him"], ["Judas Iscariot", "Who betrayed him"], ["John (“the disciple whom Jesus loved”)", "Reclining next to Jesus"]],
+      "significance": ["The Last Supper is the origin of the Eucharist, Holy Communion or Lord’s Supper, celebrated by nearly all Christians. Traditions understand it differently: Catholics and Orthodox believe the bread and wine become Christ’s body and blood; Lutherans speak of Christ’s real presence “in, with and under” the elements; Reformed Christians speak of a real spiritual presence; many evangelical churches emphasise remembrance. Holy Thursday commemorates the meal."],
+      "history": ["Paul’s account in 1 Corinthians, written around AD 53–55, is the earliest written record and says he “received” the tradition — indicating it was handed down from the earliest years. The Synoptic Gospels present the meal as a Passover meal, while John places the crucifixion on the day of preparation for Passover; scholars continue to discuss this difference."],
+      "related": ["crucifixion", "moses-and-the-exodus"]
+    },
+    {
+      "slug": "crucifixion", "testament": "nt", "era": "The Gospels",
+      "title": "The Crucifixion",
+      "summary": "Jesus’ arrest, trials, death on a Roman cross outside Jerusalem and burial — the event at the centre of Christian faith.",
+      "background": ["Judea was governed by the Roman prefect Pontius Pilate (AD 26–36). Crucifixion was a Roman punishment for rebels and slaves, designed to be public and humiliating."],
+      "explanation": [
+        "After his arrest, Jesus was questioned by the high priest Caiaphas and the council and accused of blasphemy. He was handed to Pilate, who, under pressure from the crowd, sentenced him to be crucified. Soldiers mocked him with a crown of thorns. Simon of Cyrene was forced to carry his cross to Golgotha, “the place of the skull.”",
+        "The Gospels record words Jesus spoke from the cross, including “Father, forgive them, for they do not know what they are doing” (Luke 23:34), “My God, my God, why have you forsaken me?” (Mark 15:34) and “It is finished” (John 19:30). Darkness covered the land, and the Temple curtain was torn. Joseph of Arimathea buried his body in a rock-cut tomb."
+      ],
+      "passages": [
+        { "ref": "MAR.15.1-15", "note": "Jesus before Pilate" },
+        { "ref": "LUK.23.33-46", "note": "The crucifixion" },
+        { "ref": "JOH.19.25-30", "note": "“It is finished”" },
+        { "ref": "MAT.27.57-61", "note": "The burial" },
+        { "ref": "ISA.53.4-6", "note": "The suffering servant" },
+        { "ref": "1CO.15.3-4", "note": "Christ died for our sins" }
+      ],
+      "people": [["Jesus", "Crucified as “King of the Jews”"], ["Pontius Pilate", "Roman prefect"], ["Caiaphas", "High priest"], ["Mary, his mother, and Mary Magdalene", "Present at the cross"], ["Joseph of Arimathea", "Who buried him"]],
+      "significance": ["Christians believe that Jesus’ death was not a defeat but the means of reconciliation between God and humanity. Traditions describe this with different emphases: Christ as sacrifice and ransom, victor over sin and death, substitute who bore our sins, and supreme revelation of God’s love. The cross became the universal symbol of Christianity, and Good Friday commemorates the crucifixion."],
+      "history": ["The crucifixion of Jesus under Pontius Pilate is one of the best-attested facts about him. It is mentioned by the Roman historian Tacitus (Annals 15.44), by Josephus and in the earliest Christian writings. An inscription found at Caesarea in 1961 confirms Pilate as prefect of Judea, and the ossuary of a crucified man named Yehohanan, found in Jerusalem in 1968, illustrates the practice. The death is usually dated to AD 30 or 33."],
+      "related": ["last-supper", "resurrection"]
+    },
+    {
+      "slug": "resurrection", "testament": "nt", "era": "The Gospels · 1 Corinthians 15",
+      "title": "The Resurrection",
+      "summary": "On the third day the tomb was found empty and the risen Jesus appeared to his followers — the foundation of Christian faith.",
+      "background": ["Many Jews of Jesus’ time, especially the Pharisees, believed in a general resurrection of the dead at the end of the age (Daniel 12:2). No one expected a single individual to be raised before then."],
+      "explanation": [
+        "Early on the first day of the week, women who had followed Jesus — including Mary Magdalene — went to the tomb with spices and found the stone rolled away and the tomb empty. Angels told them: “He is not here; he has risen!” (Luke 24:6).",
+        "The risen Jesus appeared to Mary Magdalene in the garden, to two disciples on the road to Emmaus, to the eleven in a locked room, to Thomas who doubted, and by the Sea of Galilee. Paul lists appearances to Peter, the Twelve, more than five hundred people at once, James and finally himself (1 Corinthians 15:5–8). The risen body was recognisable yet transformed."
+      ],
+      "passages": [
+        { "ref": "MAT.28.1-10", "note": "The empty tomb" },
+        { "ref": "LUK.24.13-35", "note": "The road to Emmaus" },
+        { "ref": "JOH.20.11-18", "note": "Mary Magdalene meets the risen Jesus" },
+        { "ref": "JOH.20.24-29", "note": "Thomas" },
+        { "ref": "1CO.15.3-8", "note": "The earliest list of witnesses" },
+        { "ref": "1CO.15.12-20", "note": "If Christ has not been raised…" }
+      ],
+      "people": [["Mary Magdalene", "First witness of the risen Jesus"], ["Peter", "Leader of the apostles"], ["Thomas", "Who doubted, then believed"], ["Cleopas", "Disciple on the road to Emmaus"], ["Paul", "Who saw the risen Christ on the road to Damascus"]],
+      "significance": ["Paul wrote: “If Christ has not been raised, your faith is futile” (1 Corinthians 15:17). The resurrection vindicates Jesus, defeats death and is the “firstfruits” of the resurrection of all. Easter is the oldest and greatest Christian feast; Sunday, the “Lord’s day,” became the day of Christian worship in its honour."],
+      "history": ["Historians widely agree that Jesus’ followers sincerely believed they had seen him alive after his death, that this belief arose very early (the creed in 1 Corinthians 15 is usually dated within a few years of the crucifixion), and that it transformed frightened disciples into bold witnesses, some of whom died for their faith. Whether Jesus was actually raised from the dead is a question that lies beyond what historical method alone can decide; Christians affirm it by faith, supported by these testimonies."],
+      "related": ["crucifixion", "ascension"]
+    },
+    {
+      "slug": "ascension", "testament": "nt", "era": "Luke 24 · Acts 1",
+      "title": "The Ascension",
+      "summary": "Forty days after Easter, Jesus is taken up into heaven, promising the Holy Spirit and sending his followers to the ends of the earth.",
+      "background": ["According to Acts, the risen Jesus appeared to the apostles over forty days, “speaking about the kingdom of God” (Acts 1:3)."],
+      "explanation": [
+        "On the Mount of Olives near Bethany, Jesus told the apostles to wait in Jerusalem for the gift of the Holy Spirit: “You will receive power when the Holy Spirit comes on you; and you will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth” (Acts 1:8). Then he was taken up, and a cloud hid him from their sight.",
+        "Two men in white told them that Jesus would return in the same way (Acts 1:11). Luke’s Gospel ends with the disciples worshipping and returning to Jerusalem “with great joy” (24:52)."
+      ],
+      "passages": [
+        { "ref": "ACT.1.6-11", "note": "The Ascension" },
+        { "ref": "LUK.24.50-53", "note": "Blessing his disciples" },
+        { "ref": "MAT.28.18-20", "note": "The Great Commission" },
+        { "ref": "EPH.1.19-23", "note": "Seated at God’s right hand" },
+        { "ref": "HEB.4.14-16", "note": "Our great high priest" }
+      ],
+      "people": [["Jesus", "The risen Lord"], ["The eleven apostles", "Witnesses of the Ascension"], ["Mary, the mother of Jesus", "With the apostles in prayer afterwards (Acts 1:14)"]],
+      "significance": ["The Creeds confess that Christ “ascended into heaven and is seated at the right hand of the Father.” The Ascension marks his enthronement as Lord, the beginning of his intercession for his people as high priest, and the sending of the Church into the world. It is celebrated forty days after Easter."],
+      "history": ["The Ascension is attested only in Christian sources (Luke, Acts and the longer ending of Mark, with allusions in the letters). It is a matter of faith rather than historical verification. Theologians emphasise that “heaven” here means God’s presence and authority rather than a location in the sky."],
+      "related": ["resurrection", "pentecost"]
+    },
+    {
+      "slug": "pentecost", "testament": "nt", "era": "Acts 2",
+      "title": "Pentecost",
+      "summary": "The Holy Spirit comes upon the disciples in Jerusalem, Peter preaches, and about three thousand are baptised — the birth of the Church.",
+      "background": ["Pentecost (“fiftieth”) was the Jewish Feast of Weeks (Shavuot), fifty days after Passover, a harvest festival that drew pilgrims from across the Jewish diaspora to Jerusalem."],
+      "explanation": [
+        "The disciples were gathered together when “a sound like the blowing of a violent wind came from heaven” and “what seemed to be tongues of fire” rested on each of them. They were filled with the Holy Spirit and began to speak in other languages, so that pilgrims from many nations heard them declaring the wonders of God in their own tongues.",
+        "Peter explained that this fulfilled Joel’s prophecy — “I will pour out my Spirit on all people” — and proclaimed Jesus crucified and risen as Lord and Messiah. About three thousand were baptised, and the new community “devoted themselves to the apostles’ teaching and to fellowship, to the breaking of bread and to prayer,” sharing their possessions (Acts 2:42–47)."
+      ],
+      "passages": [
+        { "ref": "ACT.2.1-13", "note": "The coming of the Spirit" },
+        { "ref": "ACT.2.14-21", "note": "Peter quotes Joel" },
+        { "ref": "ACT.2.36-41", "note": "Repent and be baptised" },
+        { "ref": "ACT.2.42-47", "note": "The life of the first believers" },
+        { "ref": "JOE.2.28-29", "note": "The prophecy of Joel" },
+        { "ref": "JOH.14.15-17", "note": "Jesus promises the Advocate" }
+      ],
+      "people": [["Peter", "Who preached the first sermon"], ["The apostles and disciples", "About 120 believers (Acts 1:15)"], ["Pilgrims from many nations", "Parthians, Medes, Egyptians, Romans, Arabs and others"]],
+      "significance": ["Pentecost is regarded as the birthday of the Church. The gift of languages is often seen as reversing the confusion of Babel (Genesis 11): the gospel is for every nation and language. Pentecostal and charismatic movements, which number hundreds of millions worldwide, take their name and emphasis on the Spirit’s gifts from this event."],
+      "history": ["The event is described only in Acts, written by the author of Luke’s Gospel, probably in the late first century. The existence of a Jesus movement in Jerusalem soon after his death is well attested, including by Paul’s letters, which mention his visits to Peter and James in Jerusalem (Galatians 1–2)."],
+      "related": ["ascension", "apostles-early-church"]
+    },
+    {
+      "slug": "apostles-early-church", "testament": "nt", "era": "Acts · Epistles",
+      "title": "The Apostles and the Early Church",
+      "summary": "From Jerusalem to Rome: the apostles’ mission, the conversion of Paul, the welcome of Gentiles and the spread of Christianity across the Roman world.",
+      "background": ["The Roman Empire, with its roads, common Greek language and Jewish communities in many cities, provided the setting in which the early Christian message spread."],
+      "explanation": [
+        "Acts describes the growth of the Jerusalem church, the martyrdom of Stephen, Philip’s mission in Samaria and the conversion of Saul of Tarsus, a persecutor who met the risen Christ on the road to Damascus and became the apostle Paul. Peter’s encounter with the Roman centurion Cornelius opened the community to Gentiles.",
+        "The Council of Jerusalem (Acts 15) decided that Gentile believers need not be circumcised. Paul’s missionary journeys founded churches in Asia Minor and Greece, to which he wrote letters that form much of the New Testament. Acts ends with Paul preaching in Rome under house arrest. According to early tradition, Peter and Paul were martyred in Rome under Nero, and other apostles carried the gospel as far as Egypt, Ethiopia, Persia and India."
+      ],
+      "passages": [
+        { "ref": "ACT.6.8-15", "note": "Stephen" },
+        { "ref": "ACT.9.1-9", "note": "The conversion of Saul" },
+        { "ref": "ACT.10.34-48", "note": "Peter and Cornelius" },
+        { "ref": "ACT.15.6-11", "note": "The Council of Jerusalem" },
+        { "ref": "ACT.28.28-31", "note": "Paul in Rome" },
+        { "ref": "GAL.3.26-28", "note": "All one in Christ Jesus" }
+      ],
+      "people": [["Peter", "Leader of the Twelve"], ["Paul", "Apostle to the Gentiles"], ["James", "Brother of the Lord, leader of the Jerusalem church"], ["Stephen", "The first Christian martyr"], ["Priscilla and Aquila, Barnabas, Timothy, Lydia, Phoebe", "Co-workers in the mission"]],
+      "significance": ["The early Church established patterns that remain central: proclaiming Christ crucified and risen, baptism, the Eucharist, care for the poor and a community spanning ethnic and social divisions. All major Christian traditions trace their roots to the apostolic Church — Catholics and Orthodox through apostolic succession of bishops, Protestants through the apostolic teaching preserved in Scripture."],
+      "history": ["Paul’s seven undisputed letters (written c. AD 50–60) are the earliest Christian documents and confirm many details in Acts. Roman writers — Tacitus, Suetonius and Pliny the Younger (c. AD 112) — mention Christians and their persecution. Archaeology has illuminated many cities of Paul’s journeys, including an inscription from Delphi that helps date his stay in Corinth to around AD 51."],
+      "related": ["pentecost", "resurrection"]
+    }
+  ]
+}
