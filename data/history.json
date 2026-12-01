@@ -1,0 +1,65 @@
+{
+ "12-01": {
+  "fetched": "2026-12-01T15:42:32.681Z",
+  "events": [
+   {
+    "year": 800,
+    "text": "A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III.",
+    "url": "https://en.wikipedia.org/wiki/Apostolic_Palace",
+    "page": "Apostolic Palace"
+   },
+   {
+    "year": 1958,
+    "text": "The Our Lady of the Angels School fire in Chicago kills 92 children and three nuns.",
+    "url": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Angels_School_fire",
+    "page": "Our Lady of the Angels School fire"
+   }
+  ]
+ },
+ "12-02": {
+  "fetched": "2026-12-01T15:42:32.681Z",
+  "events": [
+   {
+    "year": 1244,
+    "text": "Pope Innocent IV arrives at Lyon for the First Council of Lyon.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_IV",
+    "page": "Pope Innocent IV"
+   },
+   {
+    "year": 1697,
+    "text": "St Paul's Cathedral, rebuilt to the design of Sir Christopher Wren following the Great Fire of London, is consecrated.",
+    "url": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
+    "page": "St Paul's Cathedral"
+   },
+   {
+    "year": 1804,
+    "text": "At Notre Dame Cathedral in Paris, Napoleon Bonaparte crowns himself Emperor of the French.",
+    "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+    "page": "Notre-Dame de Paris"
+   },
+   {
+    "year": 1980,
+    "text": "Salvadoran Civil War: Four American missionaries are raped and murdered by a death squad.",
+    "url": "https://en.wikipedia.org/wiki/1980_murders_of_U.S._missionaries_in_El_Salvador",
+    "page": "1980 murders of U.S. missionaries in El Salvador"
+   }
+  ]
+ },
+ "12-03": {
+  "fetched": "2026-12-01T15:42:32.681Z",
+  "events": [
+   {
+    "year": 915,
+    "text": "Pope John X crowns Berengar I of Italy as Holy Roman Emperor (probable date).",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_X",
+    "page": "Pope John X"
+   },
+   {
+    "year": 1859,
+    "text": "Nigeria's first newspaper, missionary Henry Townsend's Iwe Irohin, was published.",
+    "url": "https://en.wikipedia.org/wiki/Henry_Townsend_(missionary)",
+    "page": "Henry Townsend (missionary)"
+   }
+  ]
+ }
+}
