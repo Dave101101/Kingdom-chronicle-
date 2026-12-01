@@ -2,7 +2,9 @@
 
 **Reporting the Stories That Matter to Christianity.**
 
-Kingdom Chronicle is a free, global, denominationally neutral Christian news publication. It automatically discovers Christian news from around the world, classifies it by category and country, removes duplicates and publishes it as a fast static website. There are no accounts, subscriptions, paywalls or paid services.
+Kingdom Chronicle is a free, global, denominationally neutral Christian news publication. It automatically discovers Christian news from around the world, classifies it by category and country, removes duplicates and publishes it as a fast static website. It also includes a complete Bible reader, a Biblical Prophecy & End Times study section and a Biblical Events & Teachings section, all in **five languages** (English, French, German, Spanish and Portuguese). There are no accounts, subscriptions, paywalls or paid services.
+
+Live site: **https://kingdom-chronicle.vercel.app** (installable as an app, works offline)
 
 ## How it works
 
@@ -37,6 +39,38 @@ Vercel (on every commit)
 | `/article/{slug}/` | Summary, publisher, date, location, category, image, link to the original, "also reported by" and related stories |
 | `/feed.xml`, `/sitemap.xml` | RSS and sitemap |
 
+## Languages (i18n)
+
+- Interface dictionaries: `i18n/{en,fr,de,es,pt}.json` (tests enforce identical keys and placeholders). English is served at `/`, other languages under `/fr/`, `/de/`, `/es/`, `/pt/`.
+- A flag language menu sits in the main navigation; the choice is remembered (`localStorage`). First-time visitors are offered their browser language.
+- Country names are localized with the standard `Intl.DisplayNames` API.
+- **News** keeps its original language. Headlines and summaries are machine-translated with open-source Opus-MT models (`tools/translate/`, run in GitHub Actions) and are always labelled as machine translation, with the original one click away.
+- **Bible texts** are never machine-translated. Each language uses published public-domain translations.
+
+## The Holy Bible
+
+`/bible/`: a client-side reader over static JSON (`bible/<translation>/<BOOK>.json`).
+
+| Language | Translations |
+| --- | --- |
+| English | World English Bible (with deuterocanon), King James Version |
+| French | Louis Segond 1910 |
+| German | Lutherbibel 1912, Elberfelder (Darby) |
+| Spanish | Reina-Valera 1909 |
+| Portuguese | Bíblia Portuguesa Mundial (with deuterocanon) |
+
+The texts are downloaded from eBible.org by `scripts/fetch-bibles.mjs` (**Actions → Update Bible texts**). The script only accepts texts whose eBible licence page states public domain or an open licence. Features include Protestant, Catholic and Orthodox canons; book and chapter navigation; previous/next; reference search in any of the five languages (“Jn 3:16”, “Johannes 3,16”); full-text search; verse of the day; random verse; copy and share; reading mode; font size; and paper/sepia/night themes.
+
+## Study sections
+
+- `content/prophecy.<lang>.json`: 18 topics on biblical prophecy and the end times, presenting futurist, preterist, historicist and idealist readings and Catholic, Orthodox and Protestant views without favouring one. No predictions and no date-setting.
+- `content/events.<lang>.json`: 18 biblical events and teachings from Creation to the early Church, separating the biblical narrative from independently established historical evidence.
+- Every Scripture reference is a language-neutral code (`REV.6.1-8`). The tests check each one against the Bible data. Pages quote the passage from that language's public-domain Bible at build time.
+
+## Progressive web app
+
+`manifest.webmanifest` (per language, with shortcuts) and `sw.js` provide installation and offline reading: pages, Bible chapters you have already opened, and an offline fallback page.
+
 ## Run locally
 
 Requires Node.js 20 or newer.
@@ -58,6 +92,8 @@ npm run dev     # build and preview at http://localhost:4173
 
 - `.github/workflows/update-news.yml` runs every two hours and can also be started from the **Actions** tab (**Run workflow**). It collects news, runs the tests and a trial build, then commits `data/` only if something changed.
 - `.github/workflows/ci.yml` tests and builds every code change.
+- `.github/workflows/check-feeds.yml` checks that every feed (or candidate URLs you paste in) responds and parses.
+- `.github/workflows/update-bibles.yml` refreshes the public-domain Bible texts (rarely needed).
 - If the update job cannot push, go to **Settings → Actions → General → Workflow permissions** and allow **Read and write permissions**.
 - GitHub pauses scheduled workflows in repositories with no activity for 60 days. The bot's own commits count as activity. If the schedule is ever paused, re-enable it from the Actions tab.
 
@@ -88,6 +124,11 @@ Add a test in `test/pipeline.test.mjs` when you adjust a rule.
 ```
 config/sources.json         news sources
 scripts/fetch-news.mjs      discovery pipeline (GitHub Actions)
+scripts/fetch-bibles.mjs    public-domain Bible downloader (GitHub Actions)
+tools/translate/            Opus-MT machine translation of news (GitHub Actions)
+i18n/                       interface dictionaries and Bible book names (5 languages)
+content/                    prophecy and biblical events (5 languages)
+bible/                      Bible texts (static JSON)
 scripts/build.mjs           static site generator (Vercel)
 scripts/lib/                parsing, text, geography, classification, ranking, templates
 site/                       CSS, JavaScript, favicon (copied to /assets)
