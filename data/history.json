@@ -46,7 +46,7 @@
   ]
  },
  "12-03": {
-  "fetched": "2026-12-01T15:42:32.681Z",
+  "fetched": "2026-12-03T16:37:44.892Z",
   "events": [
    {
     "year": 915,
@@ -106,6 +106,35 @@
     "text": "Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
     "url": "https://en.wikipedia.org/wiki/Cosmo_Gordon_Lang",
     "page": "Cosmo Gordon Lang"
+   }
+  ]
+ },
+ "12-05": {
+  "fetched": "2026-12-03T16:37:44.892Z",
+  "events": [
+   {
+    "year": 633,
+    "text": "Fourth Council of Toledo opens, presided over by Isidore of Seville.",
+    "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_Toledo",
+    "page": "Fourth Council of Toledo"
+   },
+   {
+    "year": 1484,
+    "text": "Pope Innocent VIII issues the Summis desiderantes affectibus, a papal bull that deputizes Heinrich Kramer and Jacob Sprenger as inquisitors to root out alleged witchcraft in Germany.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_VIII",
+    "page": "Pope Innocent VIII"
+   },
+   {
+    "year": 1935,
+    "text": "Mary McLeod Bethune founds the National Council of Negro Women in New York City.",
+    "url": "https://en.wikipedia.org/wiki/Mary_McLeod_Bethune",
+    "page": "Mary McLeod Bethune"
+   },
+   {
+    "year": 2005,
+    "text": "The 6.8 Mw Lake Tanganyika earthquake shakes the eastern provinces of the Democratic Republic of the Congo with a maximum Mercalli intensity of X (Extreme), killing six people.",
+    "url": "https://en.wikipedia.org/wiki/2005_Lake_Tanganyika_earthquake",
+    "page": "2005 Lake Tanganyika earthquake"
    }
   ]
  }
