@@ -63,7 +63,7 @@
   ]
  },
  "12-04": {
-  "fetched": "2026-12-02T13:55:45.489Z",
+  "fetched": "2026-12-04T09:43:03.339Z",
   "events": [
    {
     "year": 963,
@@ -135,6 +135,23 @@
     "text": "The 6.8 Mw Lake Tanganyika earthquake shakes the eastern provinces of the Democratic Republic of the Congo with a maximum Mercalli intensity of X (Extreme), killing six people.",
     "url": "https://en.wikipedia.org/wiki/2005_Lake_Tanganyika_earthquake",
     "page": "2005 Lake Tanganyika earthquake"
+   }
+  ]
+ },
+ "12-06": {
+  "fetched": "2026-12-04T09:43:03.339Z",
+  "events": [
+   {
+    "year": 1060,
+    "text": "Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_II",
+    "page": "Pope Nicholas II"
+   },
+   {
+    "year": 1803,
+    "text": "Five French warships attempting to escape the Royal Naval blockade of Saint-Domingue are all seized by British warships, signifying the end of the Haitian Revolution.",
+    "url": "https://en.wikipedia.org/wiki/Blockade_of_Saint-Domingue",
+    "page": "Blockade of Saint-Domingue"
    }
   ]
  }
