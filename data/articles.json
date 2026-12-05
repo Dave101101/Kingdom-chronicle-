@@ -1,7 +1,820 @@
 {
- "updated": "2026-12-05T02:27:21.841Z",
- "count": 1044,
+ "updated": "2026-12-05T13:21:11.786Z",
+ "count": 1074,
  "articles": [
+  {
+   "id": "fbd2cd3cad",
+   "slug": "metropolitan-cleopas-congratulates-swedens-reelected-prime-minister-fbd2cd3cad",
+   "title": "Metropolitan Cleopas congratulates Sweden’s reelected Prime Minister",
+   "summary": "Metropolitan Cleopas of Sweden and All Scandinavia extended his warm congratulations to Swedish Prime Minister Ulf Kristersson following his reelection and the formation of the new Swedish government.",
+   "url": "https://orthodoxtimes.com/metropolitan-cleopas-congratulates-swedens-reelected-prime-minister/",
+   "canonical": "https://orthodoxtimes.com/metropolitan-cleopas-congratulates-swedens-reelected-prime-minister",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-05T13:07:16.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Sweden",
+   "countries": [
+    "Sweden"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/metropolitan-cleopas-congratulates-swedens-reelected-prime-minister.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "592d685ad6",
+   "slug": "hanukkah-remembers-a-desecrated-sanctuary-burning-churches-is-no-way-592d685ad6",
+   "title": "Hanukkah remembers a desecrated sanctuary. Burning churches is no way to mark it.",
+   "summary": "(RNS) — Whoever torched churches in Taybeh and Aboud signed the work with a Star of David. As a rabbi and a Zionist, I refuse to let them use that symbol in my name.",
+   "url": "https://religionnews.com/2026/12/05/hanukkah-remembers-a-desecrated-sanctuary-burning-churches-is-no-way-to-mark-it/",
+   "canonical": "https://religionnews.com/2026/12/05/hanukkah-remembers-a-desecrated-sanctuary-burning-churches-is-no-way-to-mark-it",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Roxanne Stone",
+   "date": "2026-12-05T12:32:42.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Taybeh-West-Bank2.jpg/",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "deb1b549f5",
+   "slug": "we-refuse-to-be-anyones-puppet-west-bank-priest-rejects-israeli-deb1b549f5",
+   "title": "'We refuse to be anyone's puppet': West Bank priest rejects Israeli repair funds",
+   "summary": "St. George Melkite Greek Catholic Church in the Palestinian village of Taybeh has reportedly rejected the Israeli government's offer of 1 million shekels, or roughly $300,000, to repair damage from Israeli settler attacks on Christian sites in the occupied West Bank earlier this week.",
+   "url": "https://www.christiantoday.com/news/we-refuse-to-be-anyone-s-puppet-west-bank-priest-rejects-israeli-repair-funds",
+   "canonical": "https://christiantoday.com/news/we-refuse-to-be-anyone-s-puppet-west-bank-priest-rejects-israeli-repair-funds",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-05T12:23:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145966.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1dbd3eb5a6",
+   "slug": "two-new-monks-tonsured-at-pantanassa-monastery-in-australia-1dbd3eb5a6",
+   "title": "Two new monks tonsured at Pantanassa Monastery in Australia",
+   "summary": "In an atmosphere of prayer, emotion, and spiritual joy, two novices of the Holy Monastery of Panagia Pantanassa in Mangrove, New South Wales, received their monastic tonsure on Friday evening, December 4, during the Holy Vigil for the feast of Saint Savvas the Sanctified.",
+   "url": "https://orthodoxtimes.com/two-new-monks-tonsured-at-pantanassa-monastery-in-australia/",
+   "canonical": "https://orthodoxtimes.com/two-new-monks-tonsured-at-pantanassa-monastery-in-australia",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-05T12:13:54.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/dyo-nees-monachikes-koures-stin-moni-panagias-pantanassis-sto-mangrove-tis-neas-notiou-oualias-6-1024x683.jpeg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9e38bdf043",
+   "slug": "william-paul-young-on-why-he-returned-to-the-shack-after-nearly-20-9e38bdf043",
+   "title": "William Paul Young on why he returned to 'The Shack' after nearly 20 years",
+   "summary": "William Paul Young tells Christian Today how friendships with men on death row inspired him to write a sequel to The Shack and explore what forgiveness means when a grieving father comes face to face with his daughter's killer.",
+   "url": "https://www.christiantoday.com/news/william-paul-young-on-why-he-returned-to-the-shack-after-nearly-20-years",
+   "canonical": "https://christiantoday.com/news/william-paul-young-on-why-he-returned-to-the-shack-after-nearly-20-years",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-05T11:41:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145963.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b47098b7ac",
+   "slug": "how-did-so-many-young-men-become-martyrs-b47098b7ac",
+   "title": "How did so many young men become martyrs?",
+   "summary": "Eleven martyrs of the 20th-century religious persecution in Spain were beatified at Madrid’s cathedral on Saturday, November 28, 2026. Nine of them were young seminarians preparing for the priesthood.",
+   "url": "https://aleteia.org/2026/12/05/how-did-so-many-young-men-become-martyrs/",
+   "canonical": "https://aleteia.org/2026/12/05/how-did-so-many-young-men-become-martyrs",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Patricia Navas González",
+   "date": "2026-12-05T11:30:39.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Spain",
+   "countries": [
+    "Spain"
+   ],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "education"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F05%2Fhow-did-so-many-young-men-become-martyrs",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "337c108c4b",
+   "slug": "among-the-poor-you-stop-thinking-about-yourself-337c108c4b",
+   "title": "“Among the poor, you stop thinking about yourself”",
+   "summary": "“The poor have given me perseverance and joy. It’s still a mystery to me how some families survive. For the mothers who work in the quarry, I’m ready to go to the ends of the earth in search of justice.",
+   "url": "https://aleteia.org/2026/12/05/among-the-poor-you-stop-thinking-about-yourself/",
+   "canonical": "https://aleteia.org/2026/12/05/among-the-poor-you-stop-thinking-about-yourself",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Lojze Grčman",
+   "date": "2026-12-05T11:24:11.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Slovenia",
+   "countries": [
+    "Slovenia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F05%2Famong-the-poor-you-stop-thinking-about-yourself",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e3d9412b0b",
+   "slug": "do-you-put-out-shoes-stockings-boots-or-nothing-for-st-nick-e3d9412b0b",
+   "title": "Do you put out shoes, stockings, boots, or nothing for St. Nick?",
+   "summary": "Many children around the world have been taught to put out either shoes, stockings, or boots on the eve of St. Nicholas’s feast day in hopes that he would leave a few little presents for them.",
+   "url": "https://aleteia.org/2026/12/05/do-you-put-out-shoes-stockings-boots-or-nothing-for-st-nick/",
+   "canonical": "https://aleteia.org/2026/12/05/do-you-put-out-shoes-stockings-boots-or-nothing-for-st-nick",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Philip Kosloski",
+   "date": "2026-12-05T11:14:17.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F05%2Fdo-you-put-out-shoes-stockings-boots-or-nothing-for-st-nick",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c4eabcf1c3",
+   "slug": "vatican-abuse-report-high-risk-environments-systemic-failures-c4eabcf1c3",
+   "title": "Vatican abuse report: High-risk environments, systemic failures",
+   "summary": "“Monasteries are high-risk environments for abuse of power.” This is one of the findings of the experts of the Pontifical Commission for the Protection of Minors in their third annual report, released on Thursday, December 3, 2026.",
+   "url": "https://aleteia.org/2026/12/05/vatican-abuse-report-high-risk-environments-systemic-failures/",
+   "canonical": "https://aleteia.org/2026/12/05/vatican-abuse-report-high-risk-environments-systemic-failures",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "I.Media",
+   "date": "2026-12-05T11:12:59.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F05%2Fvatican-abuse-report-high-risk-environments-systemic-failures",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "562b45f442",
+   "slug": "celebrate-fulton-sheens-1st-feast-since-beatification-562b45f442",
+   "title": "Celebrate Fulton Sheen’s 1st feast since beatification",
+   "summary": "December 9 will mark 47 years since Archbishop Fulton Sheen died, and this year’s feast day will be an epic celebration as the first since his beatification in October.",
+   "url": "https://aleteia.org/2026/12/05/celebrate-fulton-sheens-1st-feast-since-beatification/",
+   "canonical": "https://aleteia.org/2026/12/05/celebrate-fulton-sheens-1st-feast-since-beatification",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Theresa Civantos Barber",
+   "date": "2026-12-05T11:05:52.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F05%2Fcelebrate-fulton-sheens-1st-feast-since-beatification",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "78446c84b0",
+   "slug": "we-are-idealists-teen-founds-grassroots-pro-life-ministry-centered-on-78446c84b0",
+   "title": "‘We are idealists:’ Teen founds grassroots pro-life ministry centered on Christ",
+   "summary": "Eighteen-year-old Walter Antal founded Hope’s Witnesses to unite young people around the pro-life cause, merging faith, evangelization, and pro-life activism.",
+   "url": "https://www.ewtnnews.com/world/us/we-are-idealists-teen-founds-pro-life-ministry-centered-on-christ",
+   "canonical": "https://ewtnnews.com/world/us/we-are-idealists-teen-founds-pro-life-ministry-centered-on-christ",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Kate Quiñones",
+   "date": "2026-12-05T11:00:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/CNA_IMAGE_SIZE-2_q3qh9u.jpg",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6a543c66c0",
+   "slug": "the-sweetest-advent-app-for-people-who-love-cute-things-6a543c66c0",
+   "title": "The sweetest Advent app for people who love cute things",
+   "summary": "If you’ve got someone in your life who loves cute things, Christmas, and puzzles, you’ve got to tell them about Little Bethlehem.",
+   "url": "https://aleteia.org/2026/12/05/the-sweetest-advent-app-for-people-who-love-cute-things/",
+   "canonical": "https://aleteia.org/2026/12/05/the-sweetest-advent-app-for-people-who-love-cute-things",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Theresa Civantos Barber",
+   "date": "2026-12-05T10:33:35.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F05%2Fthe-sweetest-advent-app-for-people-who-love-cute-things",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f749011050",
+   "slug": "concert-with-the-poor-pope-leo-thanks-artists-for-gift-of-time-f749011050",
+   "title": "Concert with the Poor: Pope Leo thanks artists for gift of time",
+   "summary": "Meeting with promoters and artists involved with the Seventh Edition of the ‘Concert with the Poor,’ Pope Leo says the event “is a concrete way of celebrating Christmas, reaching out to those whom God Himself came first to seek.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/concert-with-the-poor-pope-leo-thanks-artists-for-gift-of-time.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/concert-with-the-poor-pope-leo-thanks-artists-for-gift-of-time.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-05T10:21:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-promotori-e-artisti-del-concerto-con-i-poveri-/1796469418873.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4325248ced",
+   "slug": "what-johnny-depps-ebenezer-movie-teaches-us-about-sin-love-and-4325248ced",
+   "title": "What Johnny Depp’s Ebenezer movie teaches us about sin, love and repentance",
+   "summary": "There is much Scrooge's change of heart can teach us this Christmas about repentance and how God's love for us changes the way we treat others.",
+   "url": "https://www.christiantoday.com/news/what-johnny-depps-ebenezer-movie-teaches-us-about-sin-love-and-repentance",
+   "canonical": "https://christiantoday.com/news/what-johnny-depps-ebenezer-movie-teaches-us-about-sin-love-and-repentance",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-05T10:08:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145962.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f4b9c8552e",
+   "slug": "was-jesus-really-silent-on-homosexual-sex-f4b9c8552e",
+   "title": "Was Jesus really silent on homosexual sex?",
+   "summary": "Progressives like to claim that Jesus was silent about homosexual sex, but is that true?",
+   "url": "https://www.christiantoday.com/news/was-jesus-really-silent-on-homosexual-sex",
+   "canonical": "https://christiantoday.com/news/was-jesus-really-silent-on-homosexual-sex",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-05T09:32:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145961.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "73dcfb6511",
+   "slug": "greek-deputy-fm-harry-theoharis-met-with-ecumenical-patriarch-73dcfb6511",
+   "title": "Greek Deputy FM Harry Theoharis met with Ecumenical Patriarch Bartholomew",
+   "summary": "Ecumenical Patriarch Bartholomew received Greek Deputy Foreign Minister Harry Theoharis during his visit to Constantinople on the occasion of the second Greece-Türkiye Hackathon. During the meeting, the Ecumenical Patriarch and the Deputy Foreign Minister had the opportunity to exchange views on a range of issues.",
+   "url": "https://orthodoxtimes.com/greek-deputy-fm-harry-theoharis-met-with-ecumenical-patriarch-bartholomew/",
+   "canonical": "https://orthodoxtimes.com/greek-deputy-fm-harry-theoharis-met-with-ecumenical-patriarch-bartholomew",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-05T09:30:19.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Greece",
+   "countries": [
+    "Greece",
+    "Turkey"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front-13.jpeg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1cd66b89b5",
+   "slug": "today-december-5-we-celebrate-st-gerald-bishop-of-mayo-1cd66b89b5",
+   "title": "Today, December 5, We Celebrate St Gerald, Bishop of Mayo",
+   "summary": "St. Gerald was an English monk, and the bishop of Mayo. The date of his birth is unknown, however we do know that after the Synod of Whitby in 664, he followed St.",
+   "url": "https://www.aciafrica.org/news/4825/today-december-5-we-celebrate-st-gerald-bishop-of-mayo",
+   "canonical": "https://aciafrica.org/news/4825/today-december-5-we-celebrate-st-gerald-bishop-of-mayo",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-05T09:15:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Ireland",
+   "countries": [
+    "Ireland"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/gerald_1638460408.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f83ac3aea7",
+   "slug": "lords-day-reflection-prepare-a-way-for-the-lord-f83ac3aea7",
+   "title": "Lord's Day Reflection: Prepare a way for the Lord!",
+   "summary": "As the Church celebrates the Second Sunday of Advent, Fr. Luke Gregory, OFM, reflects on the theme: \"Prepare a way for the Lord!”",
+   "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html",
+   "canonical": "https://vaticannews.va/en/church/news/2026-12/gospel-reflection-second-sunday-advent.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-05T09:00:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/09/30/Sunday-Gospel-Reflection1AEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8312159609",
+   "slug": "ncrs-favorite-advent-resources-8312159609",
+   "title": "NCR's favorite Advent resources",
+   "summary": "NCR readers and staff recommend the 20 best books for Advent and Christmas, plus a curated playlist for the season.",
+   "url": "https://www.ncronline.org/spirituality/ncrs-favorite-advent-resources",
+   "canonical": "https://ncronline.org/spirituality/ncrs-favorite-advent-resources",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Shannon Evans O'Brien",
+   "date": "2026-12-05T09:00:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "015ef359c2",
+   "slug": "what-happens-when-contemplative-nuns-befriend-a-community-of-women-on-015ef359c2",
+   "title": "What happens when contemplative nuns befriend a community of women on death row?",
+   "summary": "In his latest book, Redemption: Faith, Justice, and Sisterhood on Death Row, Lawrence Wright challenges us to examine our beliefs about capital punishment, justice and redemption.",
+   "url": "https://www.ncronline.org/culture/book-reviews/what-happens-when-contemplative-nuns-befriend-community-women-death-row",
+   "canonical": "https://ncronline.org/culture/book-reviews/what-happens-when-contemplative-nuns-befriend-community-women-death-row",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Anita Snow",
+   "date": "2026-12-05T09:00:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "90c923a21b",
+   "slug": "venerable-savvas-the-sanctified-90c923a21b",
+   "title": "Venerable Savvas the Sanctified",
+   "summary": "Saint Savvas the Sanctified was born in the fifth century in Cappadocia of pious Christian parents, John and Sophia, and his father was a military commander. Journeying to Alexandria on military matters, John and Sophia left their five-year-old son Savva in the care of an uncle.",
+   "url": "https://orthodoxtimes.com/venerable-savvas-the-sanctified-4/",
+   "canonical": "https://orthodoxtimes.com/venerable-savvas-the-sanctified-4",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-05T08:41:54.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2025/12/savvas.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f5cd78182f",
+   "slug": "advent-and-the-angelus-f5cd78182f",
+   "title": "Advent and the Angelus",
+   "summary": "‘The Annunciation reveals something profoundly beautiful about the way God seeks a relationship with us.’",
+   "url": "https://www.pillarcatholic.com/p/advent-and-the-angelus",
+   "canonical": "https://pillarcatholic.com/p/advent-and-the-angelus",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Archbishop John Wilson",
+   "date": "2026-12-05T07:33:27.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!SMrW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a10b3a6-a099-4db0-8e93-e1345ed02841_2048x1703.png",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1eb623bf84",
+   "slug": "the-week-ahead-calls-for-answers-over-west-bank-attacks-guadalupe-1eb623bf84",
+   "title": "The Week Ahead: Calls for answers over West Bank attacks, Guadalupe celebrations and the Vatican’s Christmas tree",
+   "summary": "Church leaders await answers following attacks on Christian sites in the West Bank, while Cardinal Raymond Leo Burke prepares to celebrate the feast of Our Lady of Guadalupe and the Vatican gets ready to illuminate its Christmas tree",
+   "url": "https://thecatholicherald.com/article/the-week-ahead-calls-for-answers-over-west-bank-attacks-guadalupe-celebrations-and-the-vatican-s-christmas-tree",
+   "canonical": "https://thecatholicherald.com/article/the-week-ahead-calls-for-answers-over-west-bank-attacks-guadalupe-celebrations-and-the-vatican-s-christmas-tree",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-05T07:00:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine",
+    "Mexico",
+    "Vatican City"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/guadalupe.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "de0007d4db",
+   "slug": "week-in-review-archbishop-moth-discharged-west-bank-churches-attacked-de0007d4db",
+   "title": "Week in Review: Archbishop Moth discharged, West Bank churches attacked and German diocese backs major changes",
+   "summary": "Archbishop Richard Moth returns from hospital, Church leaders condemn attacks on Christian communities in the Holy Land and a German diocese backs plans to merge 1,000 parishes into 73",
+   "url": "https://thecatholicherald.com/article/week-in-review-archbishop-moth-discharged-west-bank-churches-attacked-and-german-diocese-backs-major-changes",
+   "canonical": "https://thecatholicherald.com/article/week-in-review-archbishop-moth-discharged-west-bank-churches-attacked-and-german-diocese-backs-major-changes",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "The Catholic Herald",
+   "date": "2026-12-05T07:00:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Germany",
+   "countries": [
+    "Germany",
+    "Palestine"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/taybeh-arson-1.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "faf7796ace",
+   "slug": "indonesias-papua-unrest-kills-64-displaces-more-than-11-100-faf7796ace",
+   "title": "Indonesia’s Papua unrest kills 64, displaces more than 11,100",
+   "summary": "A Catholic archbishop mourns the victims as human rights advocates urge restraint, civilian protection and respect for human rights",
+   "url": "https://www.licas.news/2026/12/05/indonesias-papua-unrest-kills-64-displaces-more-than-11100/",
+   "canonical": "https://licas.news/2026/12/05/indonesias-papua-unrest-kills-64-displaces-more-than-11100",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mathias Hariyadi",
+   "date": "2026-12-05T04:55:10.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Indonesia",
+   "countries": [
+    "Indonesia"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20261203__D9CV86L__v1__HighRes__IndonesiaPoliticsUnrest-768x504.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "11629a50fa",
+   "slug": "young-indian-catholic-composer-makes-his-mark-in-symphonic-music-11629a50fa",
+   "title": "Young Indian Catholic composer makes his mark in symphonic music",
+   "summary": "Abner Immanuel Carlos’ musical journey highlights the creative potential of young Asian Catholics and opportunities for international recognition",
+   "url": "https://www.licas.news/2026/12/05/young-indian-catholic-composer-makes-his-mark-in-symphonic-music/",
+   "canonical": "https://licas.news/2026/12/05/young-indian-catholic-composer-makes-his-mark-in-symphonic-music",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Fr. Ritchie Vincent, India",
+   "date": "2026-12-05T03:33:17.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/India-musician-768x512.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d5a098eb51",
+   "slug": "philippine-church-challenges-new-coal-project-questions-commitment-to-d5a098eb51",
+   "title": "Philippine Church challenges new coal project, questions commitment to global energy transition",
+   "summary": "Catholic leaders question continued coal expansion amid global energy transition commitments as affected communities raise health and livelihood concerns",
+   "url": "https://www.licas.news/2026/12/05/philippine-church-challenges-new-coal-project-questions-commitment-to-global-energy-transition/",
+   "canonical": "https://licas.news/2026/12/05/philippine-church-challenges-new-coal-project-questions-commitment-to-global-energy-transition",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mark Saludes",
+   "date": "2026-12-05T03:24:48.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/935782065_122130645771399567_5705291345135355079_n-768x403.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7d4b9613ca",
+   "slug": "quiet-advent-and-rugelach-7d4b9613ca",
+   "title": "Quiet Advent and Rugelach",
+   "summary": "Quiet down, and see what you begin to hear.",
+   "url": "https://www.pillarcatholic.com/p/quiet-advent-and-rugelach",
+   "canonical": "https://pillarcatholic.com/p/quiet-advent-and-rugelach",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Simcha Fisher",
+   "date": "2026-12-05T03:07:46.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!7MKN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb684d976-58b4-4b5e-85e5-4d45a8b17d29_1536x2048.jpeg",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
   {
    "id": "75eaba1b22",
    "slug": "c-of-e-archbishops-call-for-study-of-merging-dioceses-75eaba1b22",
@@ -240,6 +1053,35 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261204T1635-SCOTUS-FORT-HOOD-EXECUTION-1831877-1024x682.jpg",
    "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3075d4e18c",
+   "slug": "christian-family-rendered-homeless-by-hindu-nationalists-in-india-3075d4e18c",
+   "title": "Christian Family Rendered Homeless by Hindu Nationalists in India",
+   "summary": "Hindu nationalists demolished the home of a Christian family of eight in the Sukma district of Chhattisgarh, India. International Christian Concern revealed that the attack, which occurred on the ...",
+   "url": "https://www.westernjournal.com/christian-family-rendered-homeless-hindu-nationalists-india/",
+   "canonical": "https://westernjournal.com/christian-family-rendered-homeless-hindu-nationalists-india",
+   "publisher": "The Western Journal",
+   "publisherHome": "https://westernjournal.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-04T21:46:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -553,9 +1395,8 @@
     "United States"
    ],
    "region": "north-america",
-   "category": "humanitarian",
+   "category": "global",
    "categories": [
-    "humanitarian",
     "global"
    ],
    "sections": [
@@ -1225,6 +2066,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/04/advent-preacher-to-pope-leo-xiv-god-goes-before-us-even-when-we-do-not-recognize-him/",
      "canonical": "https://catholicworldreport.com/2026/12/04/advent-preacher-to-pope-leo-xiv-god-goes-before-us-even-when-we-do-not-recognize-him",
      "date": "2026-12-04T17:23:51.000Z"
+    },
+    {
+     "publisher": "National Catholic Register",
+     "url": "https://www.ncregister.com/cna/advent-preacher-to-pope-leo-xiv-god-goes-before-us-even-when-we-do-not-recognize-him",
+     "canonical": "https://ncregister.com/cna/advent-preacher-to-pope-leo-xiv-god-goes-before-us-even-when-we-do-not-recognize-him",
+     "date": "2026-12-05T04:55:00.000Z"
     }
    ]
   },
@@ -3149,6 +3996,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "f2fc197355",
+   "slug": "can-lego-and-minecraft-bring-young-people-to-christ-f2fc197355",
+   "title": "Can Lego and Minecraft bring young people to Christ?",
+   "summary": "The Church of England is investing in youth ministry.",
+   "url": "https://www.christiantoday.com/news/can-lego-and-minecraft-bring-young-people-to-christ",
+   "canonical": "https://christiantoday.com/news/can-lego-and-minecraft-bring-young-people-to-christ",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-04T11:01:00.000Z",
+   "firstSeen": "2026-12-05T13:21:11.786Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145956.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
    "id": "c2fbeb1828",
    "slug": "ethiopian-christians-grapple-with-persistent-attacks-and-displacement-c2fbeb1828",
    "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
@@ -4472,8 +5348,8 @@
     "church-news"
    ],
    "sections": [],
-   "image": "",
-   "imageCredit": "",
+   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/20150727T0900-SERRA-MISSIONS-567265.jpg?h=8b9c984c&itok=1Jh4FTvY",
+   "imageCredit": "National Catholic Reporter",
    "alsoReportedBy": []
   },
   {
@@ -4501,7 +5377,14 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272980_w_550_310.jpg?v=20261203170534",
    "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Christian Today",
+     "url": "https://www.christiantoday.com/news/were-humans-created-in-god-s-image-elon-musk-says-there-s-a-good-chance",
+     "canonical": "https://christiantoday.com/news/were-humans-created-in-god-s-image-elon-musk-says-there-s-a-good-chance",
+     "date": "2026-12-05T12:19:00.000Z"
+    }
+   ]
   },
   {
    "id": "5f344d3632",
@@ -15194,6 +16077,12 @@
      "url": "https://baptistnews.com/article/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death/",
      "canonical": "https://baptistnews.com/article/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death",
      "date": "2026-11-30T17:30:25.000Z"
+    },
+    {
+     "publisher": "Religion Unplugged",
+     "url": "https://religionunplugged.com/news/2026/11/30/us-churches-closing-at-record-rates-congregations-are-choosing-a-good-death",
+     "canonical": "https://religionunplugged.com/news/2026/11/30/us-churches-closing-at-record-rates-congregations-are-choosing-a-good-death",
+     "date": "2026-12-05T05:01:00.000Z"
     }
    ]
   },
