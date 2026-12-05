@@ -110,7 +110,7 @@
   ]
  },
  "12-05": {
-  "fetched": "2026-12-03T16:37:44.892Z",
+  "fetched": "2026-12-05T02:29:11.406Z",
   "events": [
    {
     "year": 633,
@@ -152,6 +152,35 @@
     "text": "Five French warships attempting to escape the Royal Naval blockade of Saint-Domingue are all seized by British warships, signifying the end of the Haitian Revolution.",
     "url": "https://en.wikipedia.org/wiki/Blockade_of_Saint-Domingue",
     "page": "Blockade of Saint-Domingue"
+   }
+  ]
+ },
+ "12-07": {
+  "fetched": "2026-12-05T02:29:11.406Z",
+  "events": [
+   {
+    "year": 1724,
+    "text": "Tumult of Thorn: Religious unrest is followed by the execution of nine Protestant citizens and the mayor of Thorn (Toruń) by Polish authorities.",
+    "url": "https://en.wikipedia.org/wiki/Tumult_of_Thorn_(Toru%C5%84)",
+    "page": "Tumult of Thorn (Toruń)"
+   },
+   {
+    "year": 1941,
+    "text": "World War II: Attack on Pearl Harbor: The Imperial Japanese Navy carries out a surprise attack on the United States Pacific Fleet and its defending Army and Marine air forces at Pearl Harbor, Hawaii. (For Japan's near-simultaneous attacks on Eastern Hemisphere targets, see December 8.)",
+    "url": "https://en.wikipedia.org/wiki/Eastern_Hemisphere",
+    "page": "Eastern Hemisphere"
+   },
+   {
+    "year": 1965,
+    "text": "Pope Paul VI and Patriarch Athenagoras I simultaneously revoke mutual excommunications that had been in place since 1054.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paul_VI",
+    "page": "Pope Paul VI"
+   },
+   {
+    "year": 1995,
+    "text": "An Air Saint Martin (now Air Caraïbes) Beechcraft 1900 crashes near the Haitian commune of Belle Anse, killing 20.",
+    "url": "https://en.wikipedia.org/wiki/1995_Air_Saint-Martin_Beechcraft_1900_crash",
+    "page": "1995 Air Saint-Martin Beechcraft 1900 crash"
    }
   ]
  }
