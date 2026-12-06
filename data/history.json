@@ -139,7 +139,7 @@
   ]
  },
  "12-06": {
-  "fetched": "2026-12-04T09:43:03.339Z",
+  "fetched": "2026-12-06T03:17:27.320Z",
   "events": [
    {
     "year": 1060,
@@ -181,6 +181,41 @@
     "text": "An Air Saint Martin (now Air Caraïbes) Beechcraft 1900 crashes near the Haitian commune of Belle Anse, killing 20.",
     "url": "https://en.wikipedia.org/wiki/1995_Air_Saint-Martin_Beechcraft_1900_crash",
     "page": "1995 Air Saint-Martin Beechcraft 1900 crash"
+   }
+  ]
+ },
+ "12-08": {
+  "fetched": "2026-12-06T03:17:27.320Z",
+  "events": [
+   {
+    "year": 1854,
+    "text": "In his Apostolic constitution Ineffabilis Deus, Pope Pius IX proclaims the dogmatic definition of Immaculate Conception, which holds that the Blessed Virgin Mary was conceived free of Original Sin.",
+    "url": "https://en.wikipedia.org/wiki/Apostolic_constitution",
+    "page": "Apostolic constitution"
+   },
+   {
+    "year": 1863,
+    "text": "Between two and three thousand churchgoers die in the Church of the Company Fire, possibly the largest single building fire by number of victims in modern history.",
+    "url": "https://en.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_Fire",
+    "page": "Iglesia de la Compañía Fire"
+   },
+   {
+    "year": 1864,
+    "text": "Pope Pius IX promulgates the encyclical Quanta cura and its appendix, the Syllabus of Errors, outlining the authority of the Catholic Church and condemning various liberal ideas.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
+    "page": "Pope Pius IX"
+   },
+   {
+    "year": 1943,
+    "text": "World War II: The German 117th Jäger Division destroys the monastery of Mega Spilaio in Greece and executes 22 monks and visitors as part of reprisals that culminated a few days later with the Massacre of Kalavryta.",
+    "url": "https://en.wikipedia.org/wiki/Mega_Spilaio",
+    "page": "Mega Spilaio"
+   },
+   {
+    "year": 1955,
+    "text": "The Flag of Europe is adopted by Council of Europe.",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Europe",
+    "page": "Flag of Europe"
    }
   ]
  }
