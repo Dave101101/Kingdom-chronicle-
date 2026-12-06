@@ -1,7 +1,738 @@
 {
- "updated": "2026-12-06T13:30:14.096Z",
- "count": 1127,
+ "updated": "2026-12-06T21:53:51.524Z",
+ "count": 1162,
  "articles": [
+  {
+   "id": "f01f3f8f85",
+   "slug": "political-conflict-mars-venezuelan-pilgrimage-f01f3f8f85",
+   "title": "Political conflict mars Venezuelan pilgrimage",
+   "summary": "The pilgrimage to Coromoto was affected by reports of attacks by pro-Chavista groups. Bishop Owaldo Araque called for a spiritual and political renewal.",
+   "url": "https://www.ewtnnews.com/world/americas/political-conflict-mars-venezuelan-pilgrimage",
+   "canonical": "https://ewtnnews.com/world/americas/political-conflict-mars-venezuelan-pilgrimage",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Andrés Henríquez",
+   "date": "2026-12-06T20:34:27.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Venezuela",
+   "countries": [
+    "Venezuela"
+   ],
+   "region": "south-america",
+   "category": "government",
+   "categories": [
+    "government",
+    "events"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/21bf655a-93b4-45ea-b90e-6c18e647af16",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2b39199c91",
+   "slug": "pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-2b39199c91",
+   "title": "Pope Leo XIV: Rome is a place of extraordinary beauty but has its own deserts",
+   "summary": "The pontiff visited a parish on the eastern outskirts of the city.",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-deserts",
+   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-deserts",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Angela Ambrogetti",
+   "date": "2026-12-06T18:42:40.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/625b732d-c2df-4b25-b12c-133b4b372234",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "afe272583d",
+   "slug": "pope-to-children-all-of-us-must-learn-to-work-for-peace-afe272583d",
+   "title": "Pope to children: All of us must learn to work for peace",
+   "summary": "As part of his Church visits across the Diocese of Rome during Advent, Pope Leo XIV goes to the Parish of Sant’Eligio in the east of the city and meets with the children, the elderly, and more, and celebrates Mass with the community.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-rome-parish-advent-young-people-council-peace-elderly.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-rome-parish-advent-young-people-council-peace-elderly.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T17:24:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-visita-pastorale-alla-parrocchia-di-sant-eligio-a-ovi/1796577120130.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "84e8a5a41c",
+   "slug": "this-week-in-christian-history-the-guardian-apologizes-to-pat-84e8a5a41c",
+   "title": "This week in Christian history: The Guardian apologizes to Pat Robertson; St. Ambrose consecrated",
+   "summary": "Events that occurred this week in Christian history include the death of John Lightfoot, the consecration of St. Ambrose and The Guardian apologizing to Operation Blessing.",
+   "url": "https://www.christianpost.com/news/this-week-in-christian-history-pat-robertson-gets-apology.html",
+   "canonical": "https://christianpost.com/news/this-week-in-christian-history-pat-robertson-gets-apology.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Gryboski",
+   "date": "2026-12-06T17:05:10.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272986_w_550_367.jpg?v=20261206120839",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "65f44ad8d7",
+   "slug": "duca-accused-priest-in-direct-disobedience-65f44ad8d7",
+   "title": "Duca: Accused priest in ‘direct disobedience’",
+   "summary": "Dec. 5 announcement did not address an ongoing “Vos estis” investigation.",
+   "url": "https://www.pillarcatholic.com/p/duca-accused-priest-in-direct-disobedience",
+   "canonical": "https://pillarcatholic.com/p/duca-accused-priest-in-direct-disobedience",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "The Pillar",
+   "date": "2026-12-06T17:00:59.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!paV-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf4111ca-ebd8-4e73-88b8-29770a5be4fd_1642x990.png",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b0ff17b3f6",
+   "slug": "pope-leo-at-rome-parish-walking-together-to-make-the-deserts-of-the-b0ff17b3f6",
+   "title": "Pope Leo at Rome Parish: Walking together to make the deserts of the city bloom",
+   "summary": "During his third pastoral visit to a parish in the Diocese of Rome this Advent, Pope Leo XIV meets the community of Sant’Eligio, in the east of the city, and urges the community to care for the most vulnerable and transform places of desolation into places of justice, solidarity, and fraternity.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T17:00:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-visita-pastorale-alla-parrocchia-di-sant-eligio-a-ovi/1796575614619.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7748d9df26",
+   "slug": "us-army-carries-out-nidal-hasans-execution-at-fort-hood-7748d9df26",
+   "title": "US Army carries out Nidal Hasan’s execution at Fort Hood",
+   "summary": "The former Army major was sentenced to death for the 2009 Fort Hood shooting. Catholic leaders, including the Archbishop for the Military Services, had opposed the execution and urged Catholic personnel to seek exemption from participating",
+   "url": "https://thecatholicherald.com/article/us-army-carries-out-nidal-hasan-s-execution-at-fort-hood",
+   "canonical": "https://thecatholicherald.com/article/us-army-carries-out-nidal-hasan-s-execution-at-fort-hood",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christine Rousselle",
+   "date": "2026-12-06T16:31:07.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/fort%20hood%20memorial.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2feb75627b",
+   "slug": "jd-vances-embrace-of-catholic-social-teaching-should-give-us-hope-2feb75627b",
+   "title": "JD Vance’s embrace of Catholic social teaching should give us hope",
+   "summary": "The American Vice President’s appeal to the universal destination of goods brings principles of Catholic social teaching into the mainstream of political debate",
+   "url": "https://thecatholicherald.com/article/jd-vance-s-embrace-of-catholic-social-teaching-should-give-us-hope",
+   "canonical": "https://thecatholicherald.com/article/jd-vance-s-embrace-of-catholic-social-teaching-should-give-us-hope",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Patrick Neve",
+   "date": "2026-12-06T16:30:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-06T163109.790.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "db708a946e",
+   "slug": "patriarch-of-serbia-let-us-recognize-our-neighbor-rather-than-condemn-db708a946e",
+   "title": "Patriarch of Serbia: Let us recognize our neighbor rather than condemn them",
+   "summary": "On Sunday, December 6, 2026, Patriarch Porfirije of Serbia presided over the Divine Liturgy at the Church of Saint Alexander Nevsky in the Dorćol district of Belgrade, on the occasion of the saint’s feast day.",
+   "url": "https://orthodoxtimes.com/patriarch-of-serbia-let-us-recognize-our-neighbor-rather-than-condemn-them/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-serbia-let-us-recognize-our-neighbor-rather-than-condemn-them",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T16:02:22.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Serbia",
+   "countries": [
+    "Serbia"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/patriarchis-servias-na-anagnorizoume-ton-plision-mas-kai-ochi-na-ton-katadikazoume-12-1024x683.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c0209b1a08",
+   "slug": "bulgaria-burgas-celebrates-its-patron-saint-nicholas-c0209b1a08",
+   "title": "Bulgaria: Burgas celebrates its Patron Saint Nicholas",
+   "summary": "The city of Burgas, Bulgaria, celebrated the feast of its patron saint, Saint Nicholas the Wonderworker, Archbishop of Myra in Lycia, with great solemnity on Sunday, December 6, 2026.",
+   "url": "https://orthodoxtimes.com/bulgaria-burgas-celebrates-its-patron-saint-nicholas/",
+   "canonical": "https://orthodoxtimes.com/bulgaria-burgas-celebrates-its-patron-saint-nicholas",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T15:35:18.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Bulgaria",
+   "countries": [
+    "Bulgaria"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/55692815721_721347da62_k-e1796571312279.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f0a520c60e",
+   "slug": "pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-f0a520c60e",
+   "title": "Pope Leo XIV calls for end to war in Ukraine, urgent aid for flood-hit Gaza",
+   "summary": "In his Angelus reflection, the pope urged Christians to acknowledge their need for God and embrace the hope of new beginnings in Christ.",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza",
+   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "ACI Stampa",
+   "date": "2026-12-06T15:16:33.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Palestine"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/6e3ee871-b0e9-4add-95a5-2784a29050a4",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/06/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza/",
+     "canonical": "https://catholicworldreport.com/2026/12/06/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza",
+     "date": "2026-12-06T15:16:33.000Z"
+    },
+    {
+     "publisher": "CBCP News",
+     "url": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza/",
+     "canonical": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza",
+     "date": "2026-12-06T16:20:17.000Z"
+    },
+    {
+     "publisher": "National Catholic Register",
+     "url": "https://www.ncregister.com/cna/pope-leo-angelus-ukraine-gaza",
+     "canonical": "https://ncregister.com/cna/pope-leo-angelus-ukraine-gaza",
+     "date": "2026-12-06T07:38:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "3a568271b8",
+   "slug": "patriarch-of-romania-attended-childrens-cultural-event-in-honor-of-3a568271b8",
+   "title": "Patriarch of Romania attended children’s cultural event in honor of Saint Nicholas",
+   "summary": "On Friday evening, December 4, 2026, Patriarch Daniel of Romania attended a cultural and artistic event entitled “Saint Nicholas Among Children.”",
+   "url": "https://orthodoxtimes.com/patriarch-of-romania-attended-childrens-cultural-event-in-honor-of-saint-nicholas/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-romania-attended-childrens-cultural-event-in-honor-of-saint-nicholas",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T14:52:06.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Romania",
+   "countries": [
+    "Romania"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/patriarhul-daniel-sfantul-nicolae-mijlocul-copiilor-2026-4-1024x683.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "42f8a9c0fe",
+   "slug": "jennifer-hudson-gets-pope-leo-singing-r-e-s-p-e-c-t-42f8a9c0fe",
+   "title": "Jennifer Hudson gets Pope Leo singing R-E-S-P-E-C-T!",
+   "summary": "Pope Leo probably wasn’t expecting to spend his Saturday evening spelling out R-E-S-P-E-C-T, but when Jennifer Hudson tells you to join in, what else can you do? And actually, could there be a more appropriate word for a pope to sing along to?",
+   "url": "https://aleteia.org/2026/12/06/jennifer-hudson-gets-pope-leo-singing-r-e-s-p-e-c-t/",
+   "canonical": "https://aleteia.org/2026/12/06/jennifer-hudson-gets-pope-leo-singing-r-e-s-p-e-c-t",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Cerith Gardiner",
+   "date": "2026-12-06T14:22:24.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fjennifer-hudson-gets-pope-leo-singing-r-e-s-p-e-c-t",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c248872465",
+   "slug": "the-feast-day-of-the-historic-basilica-of-saint-nicholas-in-myra-c248872465",
+   "title": "The feast day of the historic Basilica of Saint Nicholas in Myra, Lycia, celebrated with great splendor",
+   "summary": "With the participation of a multitude of the faithful from the Holy Metropolis of Pisidia and the surrounding region—as well as pilgrims from Greece, Belgium, and other countries—the feast day of the historic Basilica of Saint Nicholas in Myra, Lycia (Demre), was celebrated with particular splendor on Sunday, December 6, 2026.",
+   "url": "https://orthodoxtimes.com/the-feast-day-of-the-historic-basilica-of-saint-nicholas-in-myra-lycia-celebrated-with-great-splendor/",
+   "canonical": "https://orthodoxtimes.com/the-feast-day-of-the-historic-basilica-of-saint-nicholas-in-myra-lycia-celebrated-with-great-splendor",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T14:14:21.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Belgium",
+   "countries": [
+    "Belgium"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/me-labrotita-i-panigyri-tis-istorikis-vasilikis-tou-agiou-nikolaou-sta-myra-tis-lykias-5-1024x768.jpeg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c3a0a3ba2b",
+   "slug": "knights-of-columbus-and-sisters-of-life-announce-life-fest-2027-c3a0a3ba2b",
+   "title": "Knights of Columbus and Sisters of Life announce Life Fest 2027",
+   "summary": "The Knights of Columbus and the Sisters of Life have announced the fifth annual Life Fest rally, scheduled for January 22, 2027, at DAR Constitution Hall in Washington, D.",
+   "url": "https://aleteia.org/2026/12/06/knights-of-columbus-and-sisters-of-life-announce-life-fest-2027/",
+   "canonical": "https://aleteia.org/2026/12/06/knights-of-columbus-and-sisters-of-life-announce-life-fest-2027",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Daniel Esparza",
+   "date": "2026-12-06T14:12:10.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fknights-of-columbus-and-sisters-of-life-announce-life-fest-2027",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a0f8906bc4",
+   "slug": "the-beginning-of-a-new-story-popes-thoughts-a0f8906bc4",
+   "title": "The beginning of a new story: Pope’s thoughts",
+   "summary": "Here is Pope Leo XIV’s brief reflection on this Sunday’s Gospel, given before he led the faithful in the midday Angelus. ~ Dear brothers and sisters, happy Sunday!",
+   "url": "https://aleteia.org/2026/12/06/the-beginning-of-a-new-story-popes-thoughts/",
+   "canonical": "https://aleteia.org/2026/12/06/the-beginning-of-a-new-story-popes-thoughts",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Kathleen N. Hattrup",
+   "date": "2026-12-06T14:11:36.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fthe-beginning-of-a-new-story-popes-thoughts",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0757633006",
+   "slug": "in-hot-hazy-singapore-the-catholic-church-asks-how-its-buildings-can-0757633006",
+   "title": "In hot, hazy Singapore, the Catholic Church asks how its buildings can last",
+   "summary": "\"True heritage conservation is inherently an act of sustainability,\" said architect Theodore Chan whose firm restored the 138-year-old Church of Our Lady of Lourdes in Singapore.",
+   "url": "https://www.ewtnnews.com/world/in-hot-hazy-singapore-the-catholic-church-asks-how-its-buildings-can-last",
+   "canonical": "https://ewtnnews.com/world/in-hot-hazy-singapore-the-catholic-church-asks-how-its-buildings-can-last",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Benedict Tang",
+   "date": "2026-12-06T14:02:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Singapore",
+   "countries": [
+    "Singapore"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/St_Joseph_s_Church_Photo_ONG_ONG_DSCF2149_e8nsfk.jpg",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/06/in-hot-hazy-singapore-the-catholic-church-asks-how-its-buildings-can-last/",
+     "canonical": "https://catholicworldreport.com/2026/12/06/in-hot-hazy-singapore-the-catholic-church-asks-how-its-buildings-can-last",
+     "date": "2026-12-06T14:02:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "679245a831",
+   "slug": "zurbarans-holy-family-and-the-beauty-of-ordinary-life-679245a831",
+   "title": "Zurbaran’s Holy Family and the beauty of ordinary life",
+   "summary": "We’re well into Advent now, a season whose imagery is imprinted into our collective memory. I remember making Advent chains in preschool, clumsily cutting and stapling the purple paper rings that I would get to tear off one by one as time delivered us to Christmas morning.",
+   "url": "https://aleteia.org/2026/12/06/zurbarans-holy-family-and-the-beauty-of-ordinary-life/",
+   "canonical": "https://aleteia.org/2026/12/06/zurbarans-holy-family-and-the-beauty-of-ordinary-life",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Fr. Michael Rennier",
+   "date": "2026-12-06T14:00:56.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fzurbarans-holy-family-and-the-beauty-of-ordinary-life",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "807f891fe0",
+   "slug": "the-chosen-actress-zhaleh-finds-her-own-story-reflected-in-st-veronica-807f891fe0",
+   "title": "‘The Chosen’ actress Zhaleh finds her own story reflected in St. Veronica",
+   "summary": "Actress Zhaleh reflects on how playing Veronica in “The Chosen” helped her navigate personal struggles, deepen her faith, and discover the power of St. Veronica’s compassion.",
+   "url": "https://www.ewtnnews.com/world/us/the-chosen-actress-zhaleh-finds-her-own-story-reflected-in-st-veronica",
+   "canonical": "https://ewtnnews.com/world/us/the-chosen-actress-zhaleh-finds-her-own-story-reflected-in-st-veronica",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Francesca Pollio Fenton",
+   "date": "2026-12-06T14:00:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/2726ed31-1926-4322-8cb5-86e83c12fbaf",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/06/the-chosen-actress-zhaleh-vossough-finds-her-own-story-reflected-in-st-veronica/",
+     "canonical": "https://catholicworldreport.com/2026/12/06/the-chosen-actress-zhaleh-vossough-finds-her-own-story-reflected-in-st-veronica",
+     "date": "2026-12-06T14:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "890f3476d4",
+   "slug": "meet-the-dublin-laborer-who-beat-addiction-through-faith-890f3476d4",
+   "title": "Meet the Dublin laborer who beat addiction through faith",
+   "summary": "When Venerable Matt Talbot died in Dublin, Ireland, in 1925, almost no one had heard of him.",
+   "url": "https://aleteia.org/2026/12/06/meet-the-dublin-laborer-who-beat-addiction-through-faith/",
+   "canonical": "https://aleteia.org/2026/12/06/meet-the-dublin-laborer-who-beat-addiction-through-faith",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Theresa Civantos Barber",
+   "date": "2026-12-06T13:47:40.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Ireland",
+   "countries": [
+    "Ireland"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fmeet-the-dublin-laborer-who-beat-addiction-through-faith",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ed0535bd16",
+   "slug": "pope-deplores-suffering-in-ukraine-gaza-ed0535bd16",
+   "title": "Pope deplores suffering in Ukraine, Gaza",
+   "summary": "Pope Leo noted the difficult situation of people in Ukraine and Gaza, where the conflict and the weather are making already horrendous conditions even worse.",
+   "url": "https://aleteia.org/2026/12/06/pope-deplores-suffering-in-ukraine-gaza/",
+   "canonical": "https://aleteia.org/2026/12/06/pope-deplores-suffering-in-ukraine-gaza",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Kathleen N. Hattrup",
+   "date": "2026-12-06T13:46:12.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Palestine"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fpope-deplores-suffering-in-ukraine-gaza",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "81e69454af",
+   "slug": "pope-appeals-for-peace-in-ukraine-aid-to-gaza-population-in-wake-of-81e69454af",
+   "title": "Pope appeals for peace in Ukraine, aid to Gaza population in wake of civilian casualties, flooding",
+   "summary": "Pope Leo XIV renewed his appeal for peace in Ukraine on Sunday and called for aid to victims of flooding in the Gaza Strip.",
+   "url": "https://cruxnow.com/vatican/2026/12/pope-appeals-for-peace-in-ukraine-aid-to-gaza/",
+   "canonical": "https://cruxnow.com/vatican/2026/12/pope-appeals-for-peace-in-ukraine-aid-to-gaza",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Crux Now Staff",
+   "date": "2026-12-06T13:40:57.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Palestine"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/Leo-XIV-Angelus-6-Dec-2026-VM.jpeg?fit=800%2C533&ssl=1",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "66b8e9d3ee",
+   "slug": "mark-stepped-forward-at-the-darkest-hour-and-so-can-we-66b8e9d3ee",
+   "title": "Mark stepped forward at the darkest hour — and so can we",
+   "summary": "The Gospel According to Mark has always been my favorite Gospel. It’s the original, earliest Gospel, and it’s the most fast-paced and punchy. But it is also the Gospel by an ordinary guy with a front row seat to Christ’s revolution of love.",
+   "url": "https://aleteia.org/2026/12/06/mark-stepped-forward-at-the-darkest-hour-and-so-can-we/",
+   "canonical": "https://aleteia.org/2026/12/06/mark-stepped-forward-at-the-darkest-hour-and-so-can-we",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Tom Hoopes",
+   "date": "2026-12-06T13:31:55.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fmark-stepped-forward-at-the-darkest-hour-and-so-can-we",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bc2fa2fe4f",
+   "slug": "why-st-nicholas-is-called-a-wonderworker-by-eastern-christians-bc2fa2fe4f",
+   "title": "Why St. Nicholas is called a “Wonderworker” by Eastern Christians",
+   "summary": "Western imagination has shaped our view of St. Nicholas to be see him as a jolly gift-giver who magically travels around the world and gives toys to children around Christmastime.",
+   "url": "https://aleteia.org/2026/12/06/why-st-nicholas-is-called-a-wonderworker-by-eastern-christians/",
+   "canonical": "https://aleteia.org/2026/12/06/why-st-nicholas-is-called-a-wonderworker-by-eastern-christians",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Philip Kosloski",
+   "date": "2026-12-06T13:25:41.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F06%2Fwhy-st-nicholas-is-called-a-wonderworker-by-eastern-christians",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
   {
    "id": "b8ede881f9",
    "slug": "no-excuse-for-not-knowing-report-from-vaticans-abuse-commission-a-b8ede881f9",
@@ -63,6 +794,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "9346f14b55",
+   "slug": "eco-friendly-agriculture-how-zambias-holy-spirit-sisters-are-9346f14b55",
+   "title": "Eco-Friendly agriculture: How Zambia’s Holy Spirit Sisters are transforming local farmers",
+   "summary": "The Religious Sisters of the Holy Spirit in Zambia’s Monze Diocese are empowering local farmers through Eco-Friendly and Sustainable Agriculture. They work with small-scale farming communities, particularly women, youth who have dropped out of formal education, and school-registered learners.",
+   "url": "https://www.vaticannews.va/en/africa/news/2026-12/eco-friendly-agriculture-how-zambia-s-holy-spirit-sisters-are-t.html",
+   "canonical": "https://vaticannews.va/en/africa/news/2026-12/eco-friendly-agriculture-how-zambia-s-holy-spirit-sisters-are-t.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T12:58:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Zambia",
+   "countries": [
+    "Zambia"
+   ],
+   "region": "africa",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/06/zambia-suor-juunza-christabel-mwanggani-al-servizio-dei-piccoli-agricoltori-delle-zone-rur.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
    "id": "516d3d4353",
    "slug": "pope-on-war-in-ukraine-no-reason-can-justify-violence-against-516d3d4353",
    "title": "Pope on war in Ukraine: No reason can justify violence against civilians",
@@ -82,9 +844,8 @@
     "Ukraine"
    ],
    "region": "europe",
-   "category": "humanitarian",
+   "category": "persecution",
    "categories": [
-    "humanitarian",
     "persecution",
     "leaders"
    ],
@@ -212,6 +973,66 @@
    "alsoReportedBy": []
   },
   {
+   "id": "102e372e90",
+   "slug": "fear-and-expulsion-the-price-of-being-christians-in-india-102e372e90",
+   "title": "Fear and Expulsion – the Price of being Christians in India",
+   "summary": "The report,“Fear and Expulsion: The Price of Being Christian in India,” was launched Nov. 27 at the Press Club of India in New Delhi. It is based on testimonies and accounts gathered across 20 ...",
+   "url": "https://anglicanmainstream.org/article/fear-and-expulsion-the-price-of-being-christians-in-india/",
+   "canonical": "https://anglicanmainstream.org/article/fear-and-expulsion-the-price-of-being-christians-in-india",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-06T09:56:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d50d6a6d2b",
+   "slug": "why-are-us-christians-not-outraged-by-attacks-on-palestinian-brethren-d50d6a6d2b",
+   "title": "Why are US Christians not outraged by attacks on Palestinian brethren?",
+   "summary": "Ray Hanania Israeli Prime Minister Benjamin Netanyahu has repeatedly declared that Israel is the only country in the Middle East that protects Christians. He ...",
+   "url": "https://thefrontierpost.com/why-are-us-christians-not-outraged-by-attacks-on-palestinian-brethren/",
+   "canonical": "https://thefrontierpost.com/why-are-us-christians-not-outraged-by-attacks-on-palestinian-brethren",
+   "publisher": "The Frontier Post",
+   "publisherHome": "https://thefrontierpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-06T09:55:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine",
+    "United States",
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "75730b40a0",
    "slug": "patriarchate-of-alexandria-celebrated-feast-of-saint-savvas-the-75730b40a0",
    "title": "Patriarchate of Alexandria celebrated Feast of Saint Savvas the Sanctified",
@@ -231,9 +1052,9 @@
     "Egypt"
    ],
    "region": "africa",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/me-labrotita-i-panigyri-tou-agiou-savva-tou-igiasmenou-stin-alexandreia-1-1024x683.jpg",
@@ -357,6 +1178,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "098cf1875a",
+   "slug": "jennifer-hudson-gets-pope-leo-xiv-to-sing-along-to-aretha-franklins-098cf1875a",
+   "title": "Jennifer Hudson Gets Pope Leo XIV to Sing Along to Aretha Franklin's ‘Respect’ at the Vatican",
+   "summary": "Jennifer Hudson headlined the Vatican’s annual Christmas concert and had Pope Leo XIV mouth the lyrics to Aretha Franklin’s “Respect” from his seat. Leo thanked his fellow Chicagoan for performing and ...",
+   "url": "https://www.complex.com/music/a/bernadette-giacomazzo/pope-leo-xiv-jennifer-hudson-performance",
+   "canonical": "https://complex.com/music/a/bernadette-giacomazzo/pope-leo-xiv-jennifer-hudson-performance",
+   "publisher": "Complex",
+   "publisherHome": "https://complex.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-06T08:59:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/pwqi3qpowmzgmuvry8me",
+   "imageCredit": "Complex",
+   "alsoReportedBy": []
+  },
+  {
    "id": "b7b69da478",
    "slug": "cbcp-official-urges-collective-action-against-online-threats-b7b69da478",
    "title": "CBCP official urges collective action against online threats",
@@ -407,10 +1259,9 @@
     "South Sudan"
    ],
    "region": "africa",
-   "category": "humanitarian",
+   "category": "leaders",
    "categories": [
-    "humanitarian",
-    "government"
+    "leaders"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-06t094119_1796546493.jpg/640",
@@ -477,6 +1328,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "a4a995450d",
+   "slug": "jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-a4a995450d",
+   "title": "Jennifer Hudson Serenades Pope Leo XIV, 8,000 Guests at Vatican Christmas Concert",
+   "summary": "Jennifer Hudson serenaded Pope Leo XIV and thousands of guests at the Vatican's annual Christmas concert for the poor, delivering a set built around songs popularized by Aretha Franklin alongside ...",
+   "url": "https://hoodline.com/2026/12/jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-christmas-concert/",
+   "canonical": "https://hoodline.com/2026/12/jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-christmas-concert",
+   "publisher": "Hoodline",
+   "publisherHome": "https://hoodline.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-06T07:58:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://img.hoodline.com/2026/12/jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-christmas-concert.webp",
+   "imageCredit": "Hoodline",
+   "alsoReportedBy": []
+  },
+  {
    "id": "56685f4527",
    "slug": "catholic-bishops-across-asia-oceania-strengthen-collaboration-to-56685f4527",
    "title": "Catholic bishops across Asia, Oceania strengthen collaboration to support Indigenous communities",
@@ -501,6 +1383,37 @@
    "sections": [],
    "image": "https://www.licas.news/wp-content/uploads/2026/12/20261206_FABC_IPs_BKK-mzs-91719-768x512.jpg",
    "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2acdebec2a",
+   "slug": "jennifer-hudson-wows-vatican-at-christmas-concert-and-pope-leo-gets-2acdebec2a",
+   "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with 'Respect'",
+   "summary": "Jennifer Hudson has serenaded Pope Leo XIV with the songs \"Respect\" and \"(You Make Me Feel Like) A Natural Woman\" popularized by Aretha Franklin during a Christmas concert at the Vatican.",
+   "url": "https://www.newsday.com/entertainment/celebrities/jennifer-hudson-pope-chicago-aretha-franklin-r82693",
+   "canonical": "https://newsday.com/entertainment/celebrities/jennifer-hudson-pope-chicago-aretha-franklin-r82693",
+   "publisher": "Newsday",
+   "publisherHome": "https://newsday.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-06T05:38:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cdn.newsday.com/ace/c:Y2QwNDNhM2YtNDYyNC00:MDIxNWRiMjItZjAwZC00/landscape/1280",
+   "imageCredit": "Newsday",
    "alsoReportedBy": []
   },
   {
@@ -649,6 +1562,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "3ca76dd969",
+   "slug": "woke-bashing-of-the-week-the-rights-war-on-the-church-of-england-3ca76dd969",
+   "title": "Woke-Bashing of the Week: The Right’s war on the Church of England escalates, with not one but two legal threats",
+   "summary": "The Church of England has once again found itself in the firing line, this time over its willingness to challenge the politics of Restore Britain.",
+   "url": "https://leftfootforward.org/2026/12/woke-bashing-of-the-week-the-rights-war-on-the-church-of-england-escalates-with-not-one-but-two-legal-threats/",
+   "canonical": "https://leftfootforward.org/2026/12/woke-bashing-of-the-week-the-rights-war-on-the-church-of-england-escalates-with-not-one-but-two-legal-threats",
+   "publisher": "Left Foot Forward",
+   "publisherHome": "https://leftfootforward.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-06T05:01:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "500e2e0d05",
    "slug": "3-ways-to-practice-the-incarnation-this-advent-500e2e0d05",
    "title": "3 ways to practice the incarnation this Advent",
@@ -793,6 +1735,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "b05a36640d",
+   "slug": "special-contribution-learning-from-german-churches-efforts-toward-b05a36640d",
+   "title": "[Special Contribution] Learning From German Churches' Efforts Toward Reunification",
+   "summary": "Fellow workers in the Gospel from the Korean church gathered here today, I understand this is a commemorative lecture hosted by the Christian fellowsh ...",
+   "url": "https://www.kmib.co.kr/en/article/20261206501373",
+   "canonical": "https://kmib.co.kr/en/article/20261206501373",
+   "publisher": "The Kukmin Daily",
+   "publisherHome": "https://kmib.co.kr",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-06T00:23:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/01/.cache/512/20261201502003.jpg",
+   "imageCredit": "KMIB",
+   "alsoReportedBy": []
+  },
+  {
    "id": "7455b67828",
    "slug": "complainants-say-board-of-inquiry-affidavits-never-reached-the-acna-7455b67828",
    "title": "Complainants say Board of Inquiry affidavits never reached the ACNA court that tried Archbishop Wood",
@@ -817,6 +1788,36 @@
    "sections": [],
    "image": "https://anglican.ink/wp-content/uploads/2026/12/featured-crop-6.jpg",
    "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "80aa131988",
+   "slug": "pope-leo-condemns-attacks-on-ukrainian-civilians-urges-gaza-flood-80aa131988",
+   "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief",
+   "summary": "Pope Leo on Sunday condemned recent attacks on civilians in Ukraine and renewed his call for an end to the war with Russia, while calling for an urgent humanitarian response to flooding in the Gaza ...",
+   "url": "https://www.miamiherald.com/news/nation-world/world/article318420787.html",
+   "canonical": "https://miamiherald.com/news/nation-world/world/article318420787.html",
+   "publisher": "Miami Herald",
+   "publisherHome": "https://miamiherald.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-05T23:11:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Palestine"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -2150,6 +3151,35 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/taybeh-arson-1.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "34c0686d94",
+   "slug": "shincheonji-church-of-jesus-wins-appeal-in-missionary-activity-34c0686d94",
+   "title": "Shincheonji Church of Jesus Wins Appeal in 'Missionary Activity Lawsuit' (South Korea)",
+   "summary": "On November 11, 2026, the Suwon District Court dismissed the appeal filed by two former members of the Shincheonji Church of Jesus Chuncheon Church in a 'lawsuit regarding missionary activities,' ...",
+   "url": "https://note.com/scj_osaka0314/n/nb2f1906e75b9?hl=en",
+   "canonical": "https://note.com/scj_osaka0314/n/nb2f1906e75b9?hl=en",
+   "publisher": "note（ノート）",
+   "publisherHome": "https://note.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-05T05:40:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "South Korea",
+   "countries": [
+    "South Korea"
+   ],
+   "region": "asia",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://assets.st-note.com/production/uploads/images/345245052/rectangle_large_type_2_d430f838b2bbb34a09824bc1e26db46b.jpeg?fit=bounds&quality=85&width=1280",
+   "imageCredit": "note",
    "alsoReportedBy": []
   },
   {
@@ -3712,6 +4742,12 @@
      "url": "https://www.ocregister.com/2026/12/04/pope-leo-eastern-rite-patriarchs-ousted/",
      "canonical": "https://ocregister.com/2026/12/04/pope-leo-eastern-rite-patriarchs-ousted",
      "date": "2026-12-04T07:40:00.000Z"
+    },
+    {
+     "publisher": "Associated Press News",
+     "url": "https://apnews.com/article/vatican-pope-leo-eastern-rite-patriarchs-ousted-d5ae1d1914cef40e1c497f44ed10a47a",
+     "canonical": "https://apnews.com/article/vatican-pope-leo-eastern-rite-patriarchs-ousted-d5ae1d1914cef40e1c497f44ed10a47a",
+     "date": "2026-12-04T03:59:00.000Z"
     }
    ]
   },
@@ -5875,6 +6911,35 @@
    "sections": [],
    "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145953.jpg",
    "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "eedcc4c477",
+   "slug": "master-p-earns-christian-leadership-masters-degree-at-56-eedcc4c477",
+   "title": "Master P earns Christian leadership master’s degree at 56",
+   "summary": "American rapper and businessman Master P announced on 3 December 2026 that he had earned a master's degree in Christian Leadership at the age of 56.",
+   "url": "https://newsghana.com.gh/master-p-earns-christian-leadership-masters-degree-at-56/",
+   "canonical": "https://newsghana.com.gh/master-p-earns-christian-leadership-masters-degree-at-56",
+   "publisher": "News Ghana",
+   "publisherHome": "https://newsghana.com.gh",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-04T09:25:00.000Z",
+   "firstSeen": "2026-12-06T21:53:51.524Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://newsghana.com.gh/wp-content/ng-webp/2026/12/its-never-too-late-to-graduate-rapper-master-p-earns-masters-degree-at.jpg.webp",
+   "imageCredit": "News Ghana",
    "alsoReportedBy": []
   },
   {
