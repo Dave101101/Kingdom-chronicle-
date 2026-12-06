@@ -1,7 +1,712 @@
 {
- "updated": "2026-12-06T03:15:33.726Z",
- "count": 1103,
+ "updated": "2026-12-06T13:30:14.096Z",
+ "count": 1127,
  "articles": [
+  {
+   "id": "b8ede881f9",
+   "slug": "no-excuse-for-not-knowing-report-from-vaticans-abuse-commission-a-b8ede881f9",
+   "title": "No excuse for not knowing: Report from Vatican’s abuse commission a scathing indictment of status quo",
+   "summary": "\"[A] a justice system shrouded in secrecy cannot fulfil all the purposes of a justice system,\" the report says.",
+   "url": "https://cruxnow.com/news-analysis/2026/12/no-excuse-for-not-knowing-report-from-vaticans-abuse-commission-a-scathing-indictment-of-status-quo/",
+   "canonical": "https://cruxnow.com/news-analysis/2026/12/no-excuse-for-not-knowing-report-from-vaticans-abuse-commission-a-scathing-indictment-of-status-quo",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Christopher R. Altieri",
+   "date": "2026-12-06T13:25:36.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/vatican_abuse_report_AP_26337433708711_NAT_1203.jpeg?fit=1024%2C576&ssl=1",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7a78b9ea39",
+   "slug": "archbishop-of-america-attended-pan-orthodox-christmas-concert-in-new-7a78b9ea39",
+   "title": "Archbishop of America attended Pan-Orthodox Christmas concert in New Jersey",
+   "summary": "In Orthodox Christmas hymnography, the Nativity of Jesus is frequently invoked as the “Orient from on high” (Ex Ypsous Anatoli—also rendered as the “Dayspring from on high”).",
+   "url": "https://orthodoxtimes.com/archbishop-of-america-attended-pan-orthodox-christmas-concert-in-new-jersey/",
+   "canonical": "https://orthodoxtimes.com/archbishop-of-america-attended-pan-orthodox-christmas-concert-in-new-jersey",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T13:09:06.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/936321102_2390258285103669_1032676254606623182_n.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "516d3d4353",
+   "slug": "pope-on-war-in-ukraine-no-reason-can-justify-violence-against-516d3d4353",
+   "title": "Pope on war in Ukraine: No reason can justify violence against civilians",
+   "summary": "At the end of the Angelus prayer on Sunday, December 6, Pope Leo XIV renews his appeal for an end to the conflict in Ukraine and highlights the many civilians who have been killed due to attacks in recent days.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T12:01:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "persecution",
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/06/12/1796555555230.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "65f5daae35",
+   "slug": "patriarch-of-jerusalem-reaffirmed-support-for-sinai-brotherhood-65f5daae35",
+   "title": "Patriarch of Jerusalem reaffirmed support for Sinai Brotherhood, remains silent on Phanar incident",
+   "summary": "In just two lines of a statement issued by the Patriarchate of Jerusalem, Patriarch Theophilos offered his own account of the events that unfolded at the Phanar a few days ago, when he refused to enter the Ecumenical Patriarchate despite having reached its doorstep.",
+   "url": "https://orthodoxtimes.com/patriarch-of-jerusalem-reaffirmed-support-for-sinai-brotherhood-remains-silent-on-phanar-incident/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-jerusalem-reaffirmed-support-for-sinai-brotherhood-remains-silent-on-phanar-incident",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T11:34:05.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/ti-stirixi-tou-sti-sinaitiki-adelfotita-exefrase-o-patriarchis-ierosolymon-1-1024x682.jpeg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "106b4c20ca",
+   "slug": "pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story-106b4c20ca",
+   "title": "Pope at Angelus: Jesus Christ is the beginning of a new story",
+   "summary": "Pope Leo XIV reflects on new beginnings at the Angelus for the Second Sunday of Advent.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T11:10:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-angelus-/1796555214026.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "916cf502e3",
+   "slug": "archdiocese-of-america-new-insurance-initiative-offers-savings-of-up-916cf502e3",
+   "title": "Archdiocese of America: New insurance initiative offers savings of up to 25% for many parishes",
+   "summary": "The Greek Orthodox Archdiocese of America announced the launch of its National Parish Insurance Program, a new initiative developed to bring parishes across the country together to secure stronger insurance protection at strongly competitive pricing resulting in savings for many of our parishes.",
+   "url": "https://orthodoxtimes.com/archdiocese-of-america-new-insurance-initiative-offers-savings-of-up-to-25-for-many-parishes/",
+   "canonical": "https://orthodoxtimes.com/archdiocese-of-america-new-insurance-initiative-offers-savings-of-up-to-25-for-many-parishes",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T10:49:23.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/20260702-Clergy-Laity-Plenary-Session_273-1350x1012-1-1024x768.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9c119a8377",
+   "slug": "you-better-watch-out-st-nicholas-is-coming-to-town-9c119a8377",
+   "title": "You better watch out—St. Nicholas is coming to town!",
+   "summary": "Everyone loves jolly ol’ Saint Nicholas. There is something romantic and cozy about telling Santa stories around the crackling fire. He is an icon of the Christmas season. But not everyone agrees about the real",
+   "url": "https://www.catholicworldreport.com/2026/12/06/you-better-watch-out-st-nicholas-is-coming-to-town/",
+   "canonical": "https://catholicworldreport.com/2026/12/06/you-better-watch-out-st-nicholas-is-coming-to-town",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Fr. Dn. Christopher B. Warner",
+   "date": "2026-12-06T10:00:41.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2017/01/1787saintnichol_00000001077-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "75730b40a0",
+   "slug": "patriarchate-of-alexandria-celebrated-feast-of-saint-savvas-the-75730b40a0",
+   "title": "Patriarchate of Alexandria celebrated Feast of Saint Savvas the Sanctified",
+   "summary": "On Saturday, December 5, 2026, Patriarch Theodoros II of Alexandria and All Africa presided over the Patriarchal Divine Liturgy at the historic Patriarchal Monastery of Saint Savvas the Sanctified in Alexandria, on the occasion of its patronal feast.",
+   "url": "https://orthodoxtimes.com/patriarchate-of-alexandria-celebrated-feast-of-saint-savvas-the-sanctified/",
+   "canonical": "https://orthodoxtimes.com/patriarchate-of-alexandria-celebrated-feast-of-saint-savvas-the-sanctified",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T09:34:11.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/me-labrotita-i-panigyri-tou-agiou-savva-tou-igiasmenou-stin-alexandreia-1-1024x683.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d284cbf7b2",
+   "slug": "memory-of-saint-nicholas-the-wonderworker-archbishop-of-myra-in-lycia-d284cbf7b2",
+   "title": "Memory of Saint Nicholas the Wonderworker, Archbishop of Myra in Lycia",
+   "summary": "Saint Nicholas, the Wonderworker, Archbishop of Myra in Lycia is famed as a great saint pleasing unto God.",
+   "url": "https://orthodoxtimes.com/memory-of-saint-nicholas-the-wonderworker-archbishop-of-myra-in-lycia-6/",
+   "canonical": "https://orthodoxtimes.com/memory-of-saint-nicholas-the-wonderworker-archbishop-of-myra-in-lycia-6",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-06T09:14:55.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Asia",
+   "countries": [],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2024/12/Agios_Nikolaos-1.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "af8227fb8f",
+   "slug": "the-little-known-story-of-christmas-lights-af8227fb8f",
+   "title": "The little-known story of Christmas lights",
+   "summary": "In December, town centres across the land are lit up with Christmas lights. For many, Christmas lights announce the coming of Christmas, and for Christians, light carries a deep symbolism.",
+   "url": "https://www.christiantoday.com/news/the-little-known-story-of-christmas-lights",
+   "canonical": "https://christiantoday.com/news/the-little-known-story-of-christmas-lights",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-06T09:02:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/58/145883.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6efe5d19d9",
+   "slug": "in-nazareth-jesus-hometown-christians-prepare-for-christmas-and-hope-6efe5d19d9",
+   "title": "In Nazareth, Jesus' hometown, Christians prepare for Christmas and hope for a new Israeli government",
+   "summary": "For the tiny and dwindling Christian population in Israel, this Advent season is filled with hopeful expectation, not just for Christmas but for a new Israeli government that could better support and empower Arab communities like theirs.",
+   "url": "https://www.ncronline.org/news/nazareth-jesus-hometown-christians-prepare-christmas-and-hope-new-israeli-government",
+   "canonical": "https://ncronline.org/news/nazareth-jesus-hometown-christians-prepare-christmas-and-hope-new-israeli-government",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Giovanna Dell'orto, Associated Press",
+   "date": "2026-12-06T09:00:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Israel",
+   "countries": [
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "86f193b012",
+   "slug": "archbishop-urges-care-for-church-media-workers-volunteers-86f193b012",
+   "title": "Archbishop urges care for Church media workers, volunteers",
+   "summary": "Catholic media ministries must protect the welfare of the workers and",
+   "url": "https://cbcpnews.net/cbcpnews/archbishop-urges-care-for-church-media-workers-volunteers/",
+   "canonical": "https://cbcpnews.net/cbcpnews/archbishop-urges-care-for-church-media-workers-volunteers",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-06T08:59:20.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261205-ABPALARCON-NCMS-CSMS-01-1024x683.jpg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b7b69da478",
+   "slug": "cbcp-official-urges-collective-action-against-online-threats-b7b69da478",
+   "title": "CBCP official urges collective action against online threats",
+   "summary": "Archbishop Rex Andrew Alarcon, chairman of the CBCP Episcopal Commission on Social Communications, delivers the keynote address at the ECSC National Catholic Media Convention and Catholic Social Media Summit at the Bayanihan Center in Pasig City on Dec.",
+   "url": "https://cbcpnews.net/cbcpnews/cbcp-official-urges-collective-action-against-online-threats/",
+   "canonical": "https://cbcpnews.net/cbcpnews/cbcp-official-urges-collective-action-against-online-threats",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-06T08:44:32.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261205-ABPALARCON-CSMS-MIGGYBARCARSE-01.jpg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "be7698b34c",
+   "slug": "civilians-are-not-your-enemies-south-sudan-bishop-tells-armed-be7698b34c",
+   "title": "“Civilians are not your enemies”: South Sudan Bishop Tells Armed Opposition in Advent Appeal",
+   "summary": "A Catholic Bishop in South Sudan has urged the armed opposition and all armed actors to protect civilians and keep fighting away from villages, churches, schools, and water sources.",
+   "url": "https://www.aciafrica.org/news/25797/civilians-are-not-your-enemies-south-sudan-bishop-tells-armed-opposition-in-advent-appeal",
+   "canonical": "https://aciafrica.org/news/25797/civilians-are-not-your-enemies-south-sudan-bishop-tells-armed-opposition-in-advent-appeal",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T08:39:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "South Sudan",
+   "countries": [
+    "South Sudan"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-06t094119_1796546493.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c7f0c7f6cd",
+   "slug": "augustinian-recollect-novitiate-marks-35-years-of-forming-religious-c7f0c7f6cd",
+   "title": "Augustinian Recollect novitiate marks 35 years of forming religious in Asia",
+   "summary": "The Saint Ezekiel Moreno Novitiate-Recoletos marked its 35th anniversary on Dec. 5, celebrating more than three",
+   "url": "https://cbcpnews.net/cbcpnews/augustinian-recollect-novitiate-marks-35-years-of-forming-religious-in-asia/",
+   "canonical": "https://cbcpnews.net/cbcpnews/augustinian-recollect-novitiate-marks-35-years-of-forming-religious-in-asia",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-06T08:15:39.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Asia",
+   "countries": [],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history",
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/SaintEzekielMorenoNovitiate-Recoletos-AntipoloCT.jpg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "45d0496357",
+   "slug": "light-amid-a-world-of-shadows-45d0496357",
+   "title": "‘Light amid a world of shadows’",
+   "summary": "The second week of Advent invites us to contemplate Our Lady’s maternal protection and the transformation of heart demanded by St John the Baptist",
+   "url": "https://thecatholicherald.com/article/light-amid-a-world-of-shadows",
+   "canonical": "https://thecatholicherald.com/article/light-amid-a-world-of-shadows",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Magnificat",
+   "date": "2026-12-06T08:00:21.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-03T110657.377.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "56685f4527",
+   "slug": "catholic-bishops-across-asia-oceania-strengthen-collaboration-to-56685f4527",
+   "title": "Catholic bishops across Asia, Oceania strengthen collaboration to support Indigenous communities",
+   "summary": "Catholic bishops across Asia and Oceania foster regional collaboration to support Indigenous communities confronting poverty and ecological degradation",
+   "url": "https://www.licas.news/2026/12/06/catholic-bishops-across-asia-oceania-strengthen-collaboration-to-support-indigenous-communities/",
+   "canonical": "https://licas.news/2026/12/06/catholic-bishops-across-asia-oceania-strengthen-collaboration-to-support-indigenous-communities",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "LiCAS.news",
+   "date": "2026-12-06T07:44:31.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Oceania",
+   "countries": [],
+   "region": "oceania",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/20261206_FABC_IPs_BKK-mzs-91719-768x512.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8f53804ff1",
+   "slug": "travel-in-buena-park-a-family-friendly-christmas-8f53804ff1",
+   "title": "Travel: In Buena Park, a family-friendly Christmas",
+   "summary": "Think outside the box this Christmas and plan a family-friendly trip to Buena Park, where the holiday still feels old-fashioned.",
+   "url": "https://www.christianpost.com/news/in-buena-park-a-family-friendly-christmas.html",
+   "canonical": "https://christianpost.com/news/in-buena-park-a-family-friendly-christmas.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Dennis Lennox",
+   "date": "2026-12-06T05:06:12.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273010_w_550_367_669_493.jpg?v=20261206000019",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2d4f8cdd56",
+   "slug": "only-28-of-churchgoing-christians-confident-they-can-recount-biblical-2d4f8cdd56",
+   "title": "Only 28% of churchgoing Christians confident they can recount biblical story of Christmas accurately: Lifeway",
+   "summary": "Only 28% of churchgoing Christians say they are confident they can fully recount the story of Christmas as reflected in Luke 2:8-14, and the confidence is even lower among other groups of Americans according to a new study from Lifeway Research.",
+   "url": "https://www.christianpost.com/news/only-28-of-christians-say-they-can-tell-full-christmas-story.html",
+   "canonical": "https://christianpost.com/news/only-28-of-christians-say-they-can-tell-full-christmas-story.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leonardo Blair",
+   "date": "2026-12-06T05:05:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272998_w_550_367_580_364.jpg?v=20261205235805",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3de1d7469d",
+   "slug": "what-samsons-failures-reveal-about-the-christmas-story-3de1d7469d",
+   "title": "What Samson's failures reveal about the Christmas story",
+   "summary": "An angel appeared to a woman who couldn't have children and promised a son who would deliver Israel. It sounds like the Christmas story, but it's the story of Samson, a hero who didn't turn out the way anyone hoped.",
+   "url": "https://www.christianpost.com/voices/what-samsons-failures-reveal-about-the-christmas-story.html",
+   "canonical": "https://christianpost.com/voices/what-samsons-failures-reveal-about-the-christmas-story.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Brooks Waldron",
+   "date": "2026-12-06T05:03:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Israel",
+   "countries": [
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273003_w_550_396.jpg?v=20261205235517",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f86e3a82fa",
+   "slug": "why-many-christians-still-wait-too-long-to-see-a-counselor-f86e3a82fa",
+   "title": "Why many Christians still wait too long to see a counselor",
+   "summary": "Most people who walk into my office for the first time say some version of the same sentence: \"I should have come sooner.\"",
+   "url": "https://www.christianpost.com/voices/why-many-christians-still-wait-too-long-to-see-a-counselor.html",
+   "canonical": "https://christianpost.com/voices/why-many-christians-still-wait-too-long-to-see-a-counselor.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Dave Kemerer",
+   "date": "2026-12-06T05:01:18.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272997_w_550_366.jpg?v=20261205235351",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c37be16571",
+   "slug": "the-tradition-of-the-child-bishop-a-medieval-christmas-custom-revived-c37be16571",
+   "title": "The Tradition Of The Child Bishop: A Medieval Christmas Custom Revived",
+   "summary": "Norwich Cathedral has revived the medieval tradition of the Child Bishop, selecting a young chorister each year to deliver a sermon during St. Nicholas Day Evensong. The custom gives children a public voice, continuing a centuries-old Christmas tradition once celebrated in English cathedrals.",
+   "url": "https://religionunplugged.com/news/2026/12/6/the-tradition-of-the-child-bishop-a-medieval-christmas-custom-revived",
+   "canonical": "https://religionunplugged.com/news/2026/12/6/the-tradition-of-the-child-bishop-a-medieval-christmas-custom-revived",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Angela Youngman",
+   "date": "2026-12-06T05:01:00.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796325863979-M0ISZFWO23KS5FXV201S/boybishop-m.png?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "500e2e0d05",
+   "slug": "3-ways-to-practice-the-incarnation-this-advent-500e2e0d05",
+   "title": "3 ways to practice the incarnation this Advent",
+   "summary": "A woman tried for weeks to get her Bible study to help clean up her neighborhood, and no one came. Then her neighbors waved her over to a birthday party.",
+   "url": "https://www.christianpost.com/voices/3-ways-to-practice-the-incarnation-this-advent.html",
+   "canonical": "https://christianpost.com/voices/3-ways-to-practice-the-incarnation-this-advent.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Brendan McClenahan",
+   "date": "2026-12-06T05:00:14.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272995_w_550_367_609_481.jpg?v=20261205235317",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "34b8446e7d",
+   "slug": "the-year-that-wrecked-the-catholic-church-in-germany-34b8446e7d",
+   "title": "The year that wrecked the Catholic Church in Germany",
+   "summary": "Many Catholics are familiar with the dissolution of the monasteries in the Reformation England of Henry VIII (1491-1547), an organized political initiative that disbanded centuries-long institutions across England, Wales, and Ireland.",
+   "url": "https://www.catholicworldreport.com/2026/12/05/the-year-that-wrecked-the-catholic-church-in-germany/",
+   "canonical": "https://catholicworldreport.com/2026/12/05/the-year-that-wrecked-the-catholic-church-in-germany",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Casey Chalk",
+   "date": "2026-12-06T03:56:41.000Z",
+   "firstSeen": "2026-12-06T13:30:14.096Z",
+   "country": "Germany",
+   "countries": [
+    "Germany",
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/Rebellious-peasants-surrounding-a-knight-wiki-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
   {
    "id": "619d2b8cc8",
    "slug": "asian-catholic-leaders-urge-church-to-empower-indigenous-youth-amid-619d2b8cc8",
@@ -587,6 +1292,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/05/sspx-refuses-to-recognize-pope-leo-xiv-ruling-that-its-confessions-marriages-are-invalid/",
      "canonical": "https://catholicworldreport.com/2026/12/05/sspx-refuses-to-recognize-pope-leo-xiv-ruling-that-its-confessions-marriages-are-invalid",
      "date": "2026-12-05T14:15:00.000Z"
+    },
+    {
+     "publisher": "National Catholic Register",
+     "url": "https://www.ncregister.com/cna/sspx-pope-leo",
+     "canonical": "https://ncregister.com/cna/sspx-pope-leo",
+     "date": "2026-12-05T07:25:00.000Z"
     }
    ]
   },
@@ -3461,6 +4172,12 @@
      "url": "https://www.ncronline.org/vatican/jennifer-hudson-says-christ-greatest-gift-ahead-vatican-christmas-concert-pope-leo",
      "canonical": "https://ncronline.org/vatican/jennifer-hudson-says-christ-greatest-gift-ahead-vatican-christmas-concert-pope-leo",
      "date": "2026-12-04T18:44:49.000Z"
+    },
+    {
+     "publisher": "AllHipHop",
+     "url": "https://allhiphop.com/news/jennifer-hudson-sings-her-grandmothers-hymn-at-vatican-ahead-of-popes-christmas-concert/",
+     "canonical": "https://allhiphop.com/news/jennifer-hudson-sings-her-grandmothers-hymn-at-vatican-ahead-of-popes-christmas-concert",
+     "date": "2026-12-05T20:00:00.000Z"
     }
    ]
   },
@@ -4286,6 +5003,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/04/vatican-delays-synod-ecclesial-assembly-to-early-2029/",
      "canonical": "https://catholicworldreport.com/2026/12/04/vatican-delays-synod-ecclesial-assembly-to-early-2029",
      "date": "2026-12-04T21:49:53.000Z"
+    },
+    {
+     "publisher": "CBCP News",
+     "url": "https://cbcpnews.net/cbcpnews/vatican-delays-synod-ecclesial-assembly-to-early-2029/",
+     "canonical": "https://cbcpnews.net/cbcpnews/vatican-delays-synod-ecclesial-assembly-to-early-2029",
+     "date": "2026-12-06T09:17:57.000Z"
     }
    ]
   },
