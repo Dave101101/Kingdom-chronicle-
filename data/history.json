@@ -156,7 +156,7 @@
   ]
  },
  "12-07": {
-  "fetched": "2026-12-05T02:29:11.406Z",
+  "fetched": "2026-12-07T03:32:51.027Z",
   "events": [
    {
     "year": 1724,
@@ -216,6 +216,23 @@
     "text": "The Flag of Europe is adopted by Council of Europe.",
     "url": "https://en.wikipedia.org/wiki/Flag_of_Europe",
     "page": "Flag of Europe"
+   }
+  ]
+ },
+ "12-09": {
+  "fetched": "2026-12-07T03:32:51.027Z",
+  "events": [
+   {
+    "year": 1905,
+    "text": "In France, a law separating church and state is passed.",
+    "url": "https://en.wikipedia.org/wiki/1905_French_law_on_the_Separation_of_the_Churches_and_the_State",
+    "page": "1905 French law on the Separation of the Churches and the State"
+   },
+   {
+    "year": 1973,
+    "text": "British and Irish authorities sign the Sunningdale Agreement in an attempt to establish a power-sharing Northern Ireland Executive and a cross-border Council of Ireland.",
+    "url": "https://en.wikipedia.org/wiki/Sunningdale_Agreement",
+    "page": "Sunningdale Agreement"
    }
   ]
  }
