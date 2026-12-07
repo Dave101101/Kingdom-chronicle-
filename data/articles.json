@@ -1,7 +1,2167 @@
 {
- "updated": "2026-12-07T03:30:56.106Z",
- "count": 1174,
+ "updated": "2026-12-07T15:21:57.303Z",
+ "count": 1255,
  "articles": [
+  {
+   "id": "9ce97928ed",
+   "slug": "pastoral-aid-for-struggling-people-in-lebanon-9ce97928ed",
+   "title": "Pastoral Aid for Struggling People in Lebanon",
+   "summary": "Everyday life in Lebanon has become a constant battle for survival. War, anger, fear, depression, and despair have marked people’s lives for years now. Just when things seem to be getting better, the next crisis strikes with devastating force.",
+   "url": "https://www.churchinneed.org/pastoral-aid-for-struggling-people-in-lebanon/",
+   "canonical": "https://churchinneed.org/pastoral-aid-for-struggling-people-in-lebanon",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-07T14:56:17.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Lebanon",
+   "countries": [
+    "Lebanon"
+   ],
+   "region": "asia",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-54.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5604d345a6",
+   "slug": "medical-care-for-monks-in-lebanon-5604d345a6",
+   "title": "Medical Care for Monks in Lebanon",
+   "summary": "“Lord Jesus Christ, Son of God, have mercy on me!” For centuries, the ancient “Jesus prayer,” or “prayer of the heart,” has been repeated on the lips of countless monks in the East, right up to this day.",
+   "url": "https://www.churchinneed.org/medical-care-for-monks-in-lebanon/",
+   "canonical": "https://churchinneed.org/medical-care-for-monks-in-lebanon",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-07T14:47:16.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Lebanon",
+   "countries": [
+    "Lebanon"
+   ],
+   "region": "asia",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-59.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "66c2b66da7",
+   "slug": "feast-day-of-the-holy-cathedral-of-saint-nicholas-of-luxembourg-66c2b66da7",
+   "title": "Feast Day of the Holy Cathedral of Saint Nicholas of Luxembourg",
+   "summary": "On Sunday, December 6, 2026, the Holy Cathedral of Saint Nicholas in Luxembourg solemnly celebrated its patronal feast. At the gracious invitation of Metropolitan Athenagoras of Belgium, the liturgical services were presided over by Bishop Ambrosios of Argyroupolis, Auxiliary Bishop of the Holy Metropolis of Germany.",
+   "url": "https://orthodoxtimes.com/feast-day-of-the-holy-cathedral-of-saint-nicholas-of-luxembourg/",
+   "canonical": "https://orthodoxtimes.com/feast-day-of-the-holy-cathedral-of-saint-nicholas-of-luxembourg",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T14:47:03.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Luxembourg",
+   "countries": [
+    "Luxembourg"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front-7.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "18f1426b96",
+   "slug": "vatican-removes-reference-to-kneeling-for-communion-being-divisive-18f1426b96",
+   "title": "Vatican removes reference to kneeling for Communion being ‘divisive’",
+   "summary": "The original article from late October had garnered widespread criticism, as it appeared to contradict the Vatican’s own guidance on communicating",
+   "url": "https://thecatholicherald.com/article/vatican-removes-reference-to-kneeling-for-communion-being-divisive",
+   "canonical": "https://thecatholicherald.com/article/vatican-removes-reference-to-kneeling-for-communion-being-divisive",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Haynes",
+   "date": "2026-12-07T14:46:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Pope%20benedict%20communion-1.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ebf63314e2",
+   "slug": "summer-camps-for-christian-youth-in-the-holy-land-ebf63314e2",
+   "title": "Summer Camps for Christian Youth in the Holy Land",
+   "summary": "Every year, your help enables thousands of children and young people from countries torn apart by war and violence to enjoy a few days of laughter and peace. This includes children who are orphans, refugees, or living with disabilities.",
+   "url": "https://www.churchinneed.org/summer-camps-for-christian-youth-in-the-holy-land/",
+   "canonical": "https://churchinneed.org/summer-camps-for-christian-youth-in-the-holy-land",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-07T14:40:24.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-58.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b95842ea2f",
+   "slug": "the-religious-education-programme-of-the-metropolis-of-derkoi-in-mega-b95842ea2f",
+   "title": "The religious education programme of the Metropolis of Derkoi in Mega Revma",
+   "summary": "On Saturday, December 5, 2026, the catechists and children of the Religious Education Programme of the Holy Metropolis of Derkoi visited the Community of the Holy Archangels in Mega Revma to attend and participate in its Christmas celebration.",
+   "url": "https://orthodoxtimes.com/the-religious-education-programme-of-the-metropolis-of-derkoi-in-mega-revma/",
+   "canonical": "https://orthodoxtimes.com/the-religious-education-programme-of-the-metropolis-of-derkoi-in-mega-revma",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T14:32:52.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-42.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9cb9b6ae58",
+   "slug": "summer-camps-for-children-in-ukraine-9cb9b6ae58",
+   "title": "Summer Camps for Children in Ukraine",
+   "summary": "In war-torn Ukraine, there are summer camps held for children and young people, called “Holidays with God”; and despite the war, they are held in several dioceses. The Diocese of Mukachevo is once again organizing 40 summer camps for a total of 1,600 children and teenagers.",
+   "url": "https://www.churchinneed.org/summer-camps-for-children-in-ukraine/",
+   "canonical": "https://churchinneed.org/summer-camps-for-children-in-ukraine",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-07T14:31:27.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-57.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bf710e2e34",
+   "slug": "advent-challenges-ai-bf710e2e34",
+   "title": "Advent challenges AI",
+   "summary": "Will AI bring about the parousia (arrival of Christ) or the apocalypse?",
+   "url": "https://anabaptistworld.org/advent-challenges-ai/",
+   "canonical": "https://anabaptistworld.org/advent-challenges-ai",
+   "publisher": "Anabaptist World",
+   "publisherHome": "https://anabaptistworld.org",
+   "sourceId": "anabaptistworld",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Eileen Kinch",
+   "date": "2026-12-07T14:30:23.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/webRNS-Anthropic-IPO-AI-Protest1.jpg",
+   "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "49412b1534",
+   "slug": "venezuela-marian-pilgrimage-marred-by-political-protests-49412b1534",
+   "title": "Venezuela: Marian pilgrimage marred by political protests",
+   "summary": "Chaos erupted as supporters of the current government and the opposition clashed at a pilgrimage meant to honor Our Lady of Coromoto, patroness of Venezuela. The post Venezuela: Marian pilgrimage marred by political protests first appeared on OSV News .",
+   "url": "https://www.osvnews.com/venezuela-marian-pilgrimage-marred-by-political-protests/?utm_source=rss&utm_medium=rss&utm_campaign=venezuela-marian-pilgrimage-marred-by-political-protests",
+   "canonical": "https://osvnews.com/venezuela-marian-pilgrimage-marred-by-political-protests",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Junno Arocho Esteves",
+   "date": "2026-12-07T14:26:19.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Venezuela",
+   "countries": [
+    "Venezuela"
+   ],
+   "region": "south-america",
+   "category": "government",
+   "categories": [
+    "government",
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261207T0850-VENEZUELA-PILGRIMAGE-MACHADO-1831974-1024x575.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e440bb7a77",
+   "slug": "newly-painted-windows-for-a-cathedral-in-the-central-african-republic-e440bb7a77",
+   "title": "Newly Painted Windows for a Cathedral in the Central African Republic",
+   "summary": "Last year, the Diocese of Mbaïki in the southwest of the Central African Republic celebrated the 100th anniversary of the arrival of the first missionaries. To mark the occasion, the windows of the cathedral were transformed into a “Bible” in stained glass.",
+   "url": "https://www.churchinneed.org/newly-painted-windows-for-a-cathedral-in-the-central-african-republic/",
+   "canonical": "https://churchinneed.org/newly-painted-windows-for-a-cathedral-in-the-central-african-republic",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-07T14:25:18.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Central African Republic",
+   "countries": [
+    "Central African Republic"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-56.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "edd3ffdeee",
+   "slug": "pope-leo-xiv-we-should-never-get-used-to-war-edd3ffdeee",
+   "title": "Pope Leo XIV: We should never get used to war",
+   "summary": "The pope praised international law as “a universally accepted ethical charter.”",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-we-should-never-get-used-to-war",
+   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-we-should-never-get-used-to-war",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Ishmael Adibuah",
+   "date": "2026-12-07T14:24:15.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/images/eli2359",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "375bef1056",
+   "slug": "gunmen-kill-98-in-attacks-destroying-churches-over-2-000-homes-in-375bef1056",
+   "title": "Gunmen kill 98 in attacks destroying churches, over 2,000 homes in Nigeria",
+   "summary": "Gunmen killed as many as 98 people and destroyed homes and churches in coordinated attacks on villages in Nigeria's Plateau State that began Thursday, six weeks before a presidential election.",
+   "url": "https://www.christianpost.com/news/98-killed-nigeria-attacks-destroying-churches-2000-homes.html",
+   "canonical": "https://christianpost.com/news/98-killed-nigeria-attacks-destroying-churches-2000-homes.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Anugrah Kumar",
+   "date": "2026-12-07T14:15:31.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273014_w_550_367.jpg?v=20261207095639",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "42317fd343",
+   "slug": "vatican-announces-surprise-papal-trip-to-slovenia-croatia-42317fd343",
+   "title": "Vatican announces surprise papal trip to Slovenia, Croatia",
+   "summary": "Pope Leo XIV will travel to Croatia and Slovenia in May 2027, the Vatican announced Dec. 7. This will be his first trip since his 12-day, three nation tour of South America last month.",
+   "url": "https://www.ncronline.org/vatican/vatican-announces-surprise-papal-trip-slovenia-croatia",
+   "canonical": "https://ncronline.org/vatican/vatican-announces-surprise-papal-trip-slovenia-croatia",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Justin McLellan",
+   "date": "2026-12-07T14:12:27.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Slovenia",
+   "countries": [
+    "Slovenia",
+    "Vatican City",
+    "Croatia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "853b433174",
+   "slug": "faith-and-spirituality-linked-to-better-quality-of-life-in-older-853b433174",
+   "title": "Faith and Spirituality Linked to Better Quality of Life in Older Adults, Study Finds",
+   "summary": "A global meta-analysis reveals that older adults who embrace faith and spirituality enjoy a significantly higher quality of life and greater life satisfaction.",
+   "url": "https://www.crosswalk.com/headlines/contributors/amber-ginter/faith-and-spirituality-linked-to-better-quality-of-life-in-older-adults-study-finds.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/amber-ginter/faith-and-spirituality-linked-to-better-quality-of-life-in-older-adults-study-finds.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-07T14:01:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/16314-gettyimages-1213848852-tinnakorn-jorruang.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cb667455c3",
+   "slug": "feast-of-saint-nicholas-celebrated-at-his-monastery-in-alexandria-cb667455c3",
+   "title": "Feast of Saint Nicholas celebrated at his Monastery in Alexandria",
+   "summary": "With the blessing of Pope and Patriarch Theodore II of Alexandria and All Africa, the Holy Monastery of Saint Nicholas in the Ibrahimia district of Alexandria celebrated the feast of its patron saint, Saint Nicholas the Wonderworker, Archbishop of Myra in Lycia.",
+   "url": "https://orthodoxtimes.com/feast-of-saint-nicholas-celebrated-at-his-monastery-in-alexandria/",
+   "canonical": "https://orthodoxtimes.com/feast-of-saint-nicholas-celebrated-at-his-monastery-in-alexandria",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T13:49:03.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/monis-agiou-nikolaou-stin-imvraimia-tis-alexandreias-2.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "519a7a3ab1",
+   "slug": "a-man-sent-by-god-advent-3-year-b-519a7a3ab1",
+   "title": "A Man Sent by God (Advent 3, Year B)",
+   "summary": "The Baptizer was more interested in Jesus than himself. As a church, we too will be remembered for our obedience to our Lord and his call upon us.",
+   "url": "https://livingchurch.org/scripture/sundays-readings/a-man-sent-by-god-advent-3-year-b/",
+   "canonical": "https://livingchurch.org/scripture/sundays-readings/a-man-sent-by-god-advent-3-year-b",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Chuck Alley",
+   "date": "2026-12-07T13:45:36.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/960px-Saint_John_the_Baptist_Pointing_Out_Christ_as_the_Lamb_of_God_Philadelphia_Museum_of_Art_Cat._347-e1796596855676.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5eae2c5034",
+   "slug": "annual-life-fest-now-walkable-for-march-for-life-attendees-5eae2c5034",
+   "title": "Annual Life Fest now walkable for March For Life attendees",
+   "summary": "The annual pro-life Catholic gathering, Life Fest, will be within walking distance of the national March for Life in Washington, D. C. for the first time ever.",
+   "url": "https://www.ewtnnews.com/world/us/annual-life-fest-now-walkable-for-march-for-life-attendees",
+   "canonical": "https://ewtnnews.com/world/us/annual-life-fest-now-walkable-for-march-for-life-attendees",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Kate Quiñones",
+   "date": "2026-12-07T13:00:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/02-crowd-malieveld_yhehpw",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "58494e6ab3",
+   "slug": "archbishop-of-canada-presided-at-the-feast-of-saint-nicholas-at-the-58494e6ab3",
+   "title": "Archbishop of Canada presided at the Feast of Saint Nicholas at the Archdiocesan Cathedral",
+   "summary": "With great ecclesiastical splendour and the participation of hundreds of devout faithful, the sacred feast of our Father among the Saints, Nicholas, Archbishop of Myra in Lycia and Wonderworker, was celebrated on December 5 and 6, 2026, at the festively adorned Archdiocesan Cathedral of Saint Nicholas in Scarborough, Ontario.",
+   "url": "https://orthodoxtimes.com/archbishop-of-canada-presided-at-the-feast-of-saint-nicholas-at-the-archdiocesan-cathedral/",
+   "canonical": "https://orthodoxtimes.com/archbishop-of-canada-presided-at-the-feast-of-saint-nicholas-at-the-archdiocesan-cathedral",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T12:59:11.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Canada",
+   "countries": [
+    "Canada"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/2-38.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "048acaa845",
+   "slug": "5-places-to-visit-in-footsteps-of-blessed-fulton-sheen-048acaa845",
+   "title": "5 Places to visit in footsteps of Blessed Fulton Sheen",
+   "summary": "Blessed Fulton J. Sheen (1895–1979) was one of the most influential American Catholics of the 20th century. Recently beatified, he was a gifted preacher, theologian, and pioneering television personality.",
+   "url": "https://aleteia.org/2026/12/07/5-places-to-visit-in-footsteps-of-blessed-fulton-sheen/",
+   "canonical": "https://aleteia.org/2026/12/07/5-places-to-visit-in-footsteps-of-blessed-fulton-sheen",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Bret Thoman, OFS",
+   "date": "2026-12-07T12:53:46.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2F5-places-to-visit-in-footsteps-of-blessed-fulton-sheen",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4d88c93743",
+   "slug": "no-one-should-feel-alone-in-a-parish-says-pope-4d88c93743",
+   "title": "No one should feel alone in a parish, says Pope",
+   "summary": "Continuing with his Advent visits, Leo XIV went Sunday evening to the Rome parish of Sant’Eligio.",
+   "url": "https://aleteia.org/2026/12/07/no-one-should-feel-alone-in-a-parish-says-pope/",
+   "canonical": "https://aleteia.org/2026/12/07/no-one-should-feel-alone-in-a-parish-says-pope",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "I.Media",
+   "date": "2026-12-07T12:42:13.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2Fno-one-should-feel-alone-in-a-parish-says-pope",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "065bbc5296",
+   "slug": "discernment-and-service-go-hand-in-hand-065bbc5296",
+   "title": "Discernment and service go hand in hand",
+   "summary": "Paulist priest Fr. Chris Derige Malano has a heart for service and – as many Paulists do – the spirit of discernment. Fr.",
+   "url": "https://aleteia.org/2026/12/07/discernment-and-service-go-hand-in-hand/",
+   "canonical": "https://aleteia.org/2026/12/07/discernment-and-service-go-hand-in-hand",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Caitlin Bootsma",
+   "date": "2026-12-07T12:30:41.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2Fdiscernment-and-service-go-hand-in-hand",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4aafc0bf41",
+   "slug": "what-beauty-is-according-to-augustine-4aafc0bf41",
+   "title": "What beauty is, according to Augustine",
+   "summary": "Augustine of Hippo wrote his most famous sentence about beauty in a confessional key, addressed directly to God: “Late have I loved thee, beauty so ancient and so new!",
+   "url": "https://aleteia.org/2026/12/07/what-beauty-is-according-to-augustine/",
+   "canonical": "https://aleteia.org/2026/12/07/what-beauty-is-according-to-augustine",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Daniel Esparza",
+   "date": "2026-12-07T12:22:10.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2Fwhat-beauty-is-according-to-augustine",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "339188e1b4",
+   "slug": "camino-de-santiago-sets-new-record-with-570-000-pilgrims-in-2026-339188e1b4",
+   "title": "Camino de Santiago sets new record with 570,000 pilgrims in 2026",
+   "summary": "More than half a million people completed the Camino de Santiago in 2026, the highest figure ever recorded for the pilgrimage route to the tomb of the Apostle James in Santiago de Compostela, Spain.",
+   "url": "https://aleteia.org/2026/12/07/camino-de-santiago-sets-new-record-with-570000-pilgrims-in-2026/",
+   "canonical": "https://aleteia.org/2026/12/07/camino-de-santiago-sets-new-record-with-570000-pilgrims-in-2026",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Daniel Esparza",
+   "date": "2026-12-07T12:20:53.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Chile",
+   "countries": [
+    "Chile",
+    "Spain"
+   ],
+   "region": "south-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2Fcamino-de-santiago-sets-new-record-with-570000-pilgrims-in-2026",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "eda43d45c5",
+   "slug": "why-the-augustinians-owe-much-to-st-ambrose-eda43d45c5",
+   "title": "Why the Augustinians owe much to St. Ambrose",
+   "summary": "The Augustinian Order was founded in the 13th century and was inspired by a rule of life that St. Augustine wrote in the 5th century, which later became known as “St.",
+   "url": "https://aleteia.org/2026/12/07/why-the-augustinians-owe-much-to-st-ambrose/",
+   "canonical": "https://aleteia.org/2026/12/07/why-the-augustinians-owe-much-to-st-ambrose",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Philip Kosloski",
+   "date": "2026-12-07T12:18:28.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2Fwhy-the-augustinians-owe-much-to-st-ambrose",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1ca775085e",
+   "slug": "more-than-35-000-people-take-part-in-will-graham-evangelistic-1ca775085e",
+   "title": "More than 35,000 people take part in Will Graham evangelistic campaign in Brazil",
+   "summary": "As evening fell on the first night of Will Graham's evangelistic campaign in Salvador, Bahia, Brazil, people began lining up outside the Salvador Convention Center, according to the Billy Graham Evangelistic Association (BGEA).",
+   "url": "https://www.christiandaily.com/news/35-000-take-part-in-will-graham-evangelistic-campaign-in-brazil",
+   "canonical": "https://christiandaily.com/news/35-000-take-part-in-will-graham-evangelistic-campaign-in-brazil",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T12:17:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Brazil",
+   "countries": [
+    "Brazil"
+   ],
+   "region": "south-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4500.png",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6f0e01e948",
+   "slug": "2027-papal-trip-announced-6f0e01e948",
+   "title": "2027 papal trip announced",
+   "summary": "On December 7, 2026, the Holy See Press Office announced that Pope Leo XIV will visit Slovenia and Croatia from May 15 to 17, 2027.",
+   "url": "https://aleteia.org/2026/12/07/2027-papal-trip-announced/",
+   "canonical": "https://aleteia.org/2026/12/07/2027-papal-trip-announced",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Kathleen N. Hattrup",
+   "date": "2026-12-07T12:14:16.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Slovenia",
+   "countries": [
+    "Slovenia",
+    "Croatia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2F2027-papal-trip-announced",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "755df85265",
+   "slug": "catholic-leaders-call-for-repeal-of-scotlands-abortion-buffer-zone-law-755df85265",
+   "title": "Catholic leaders call for repeal of Scotland's abortion buffer zone law",
+   "summary": "The Catholic Archdiocese of St Andrews and Edinburgh has called on the Scottish Government to consider repealing or substantially amending its abortion buffer zone law.",
+   "url": "https://www.christiantoday.com/news/catholic-leaders-call-for-repeal-of-scotland-s-abortion-buffer-zone-law",
+   "canonical": "https://christiantoday.com/news/catholic-leaders-call-for-repeal-of-scotland-s-abortion-buffer-zone-law",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T12:14:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government",
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145969.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4578c0afaa",
+   "slug": "new-bishops-appointed-by-leo-xiv-bring-fresh-impetus-to-the-life-of-4578c0afaa",
+   "title": "New Bishops appointed by Leo XIV bring fresh impetus to the life of local Catholic communities in China",
+   "summary": "by Marta Zhao Rome – On the feast of St Francis Xavier, Co-Patron of the Catholic missions, Bishop Paul Liu Honggang of Datong, in China's Shanxi Province, presided over the ordination Mass of two new deacons of the diocese.",
+   "url": "https://www.fides.org/en/news/78522-New_Bishops_appointed_by_Leo_XIV_bring_fresh_impetus_to_the_life_of_local_Catholic_communities_in_China",
+   "canonical": "https://fides.org/en/news/78522-New_Bishops_appointed_by_Leo_XIV_bring_fresh_impetus_to_the_life_of_local_Catholic_communities_in_China",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T12:07:39.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "missions"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23105.jpg",
+   "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "93550bed63",
+   "slug": "pope-we-must-disarm-hearts-words-hands-so-peace-may-spread-93550bed63",
+   "title": "Pope: We must disarm hearts, words, hands so peace may spread",
+   "summary": "Pope Leo XIV meets with the Leaders for Peace Association, and calls for efforts to build bridges and disarm “hearts, words, and hands” in the face of polarization and technological upheaval.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-leaders-for-peace-association.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-leaders-for-peace-association.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T11:56:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-delegazione-di--leaders-pour-la-paix-/1796638616165.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "37f3a1cda8",
+   "slug": "adoration-key-to-priestly-formation-leo-tells-british-and-irish-37f3a1cda8",
+   "title": "Adoration key to priestly formation, Leo tells British and Irish seminarians",
+   "summary": "Leo XIV met members of five different houses of priestly formation on Monday, presenting guidance on their spiritual and intellectual training",
+   "url": "https://thecatholicherald.com/article/adoration-key-to-priestly-formation-leo-tells-british-and-irish-seminarians",
+   "canonical": "https://thecatholicherald.com/article/adoration-key-to-priestly-formation-leo-tells-british-and-irish-seminarians",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Haynes",
+   "date": "2026-12-07T11:52:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom",
+    "Ireland"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Pope%20Scots%20college.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4aae9de8bb",
+   "slug": "at-least-80-killed-in-three-days-of-attacks-in-nigerias-plateau-state-4aae9de8bb",
+   "title": "At least 80 killed in three days of attacks in Nigeria's Plateau State",
+   "summary": "At least 80 people have been killed and hundreds injured in three days of attacks on Christian-majority communities in Nigeria's Plateau State, according to Open Doors.",
+   "url": "https://www.christiantoday.com/news/at-least-80-killed-in-three-days-of-attacks-in-nigeria-s-plateau-state",
+   "canonical": "https://christiantoday.com/news/at-least-80-killed-in-three-days-of-attacks-in-nigeria-s-plateau-state",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T11:37:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145968.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2aac198e24",
+   "slug": "pope-nativity-scene-and-christmas-tree-convey-living-memory-of-faith-2aac198e24",
+   "title": "Pope: Nativity scene and Christmas tree convey living memory of faith",
+   "summary": "Pope Leo XIV meets with donors of the Christmas displays in St.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-nativity-scene-christmas-tree-vatican-audience-donors.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-nativity-scene-christmas-tree-vatican-audience-donors.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T11:32:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-delegazione-dei-donatori-dell-albero-di-natale-e-del-/1796642221182.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c64f8a665c",
+   "slug": "for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-c64f8a665c",
+   "title": "‘For such a time as this': Faith leaders revisit Nostra Aetate as religious tensions rise worldwide",
+   "summary": "U. S. Catholic, Jewish and Muslim leaders gathered in Houston to discuss the Second Vatican Council document’s enduring impact on interfaith relations.",
+   "url": "https://www.ewtnnews.com/world/us/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-tise-worldwide",
+   "canonical": "https://ewtnnews.com/world/us/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-tise-worldwide",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Amira Abuzeid",
+   "date": "2026-12-07T11:30:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cdn1.ewtn.com/image/upload/9dbe1b5a-a9c8-40e6-b018-320d73353978",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/07/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-rise-worldwide/",
+     "canonical": "https://catholicworldreport.com/2026/12/07/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-rise-worldwide",
+     "date": "2026-12-07T11:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "6d60a97765",
+   "slug": "bishop-emeritus-of-south-africas-kroonstad-diocese-dies-at-74-6d60a97765",
+   "title": "Bishop Emeritus of South Africa’s Kroonstad Diocese Dies at 74, Eulogized As “a devoted and faithful shepherd”",
+   "summary": "Bishop Peter John Holiday , the Bishop Emeritus of South Africa’s Catholic Diocese of Kroonstad has passed on after an illness. He was aged 74.",
+   "url": "https://www.aciafrica.org/news/25815/bishop-emeritus-of-south-africas-kroonstad-diocese-dies-at-74-eulogized-as-a-devoted-and-faithful-shepherd",
+   "canonical": "https://aciafrica.org/news/25815/bishop-emeritus-of-south-africas-kroonstad-diocese-dies-at-74-eulogized-as-a-devoted-and-faithful-shepherd",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T11:24:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "South Africa",
+   "countries": [
+    "South Africa"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-07t092928_1796642785.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1dd1d28e43",
+   "slug": "pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027-1dd1d28e43",
+   "title": "Pope Leo XIV to visit Croatia and Slovenia in May 2027",
+   "summary": "The pope is also expected to travel to Seoul, South Korea for World Youth Day 2027 next August.",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
+   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Hannah Brockhaus",
+   "date": "2026-12-07T11:19:26.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Slovenia",
+   "countries": [
+    "Slovenia",
+    "Croatia",
+    "South Korea"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/_MAR1138_52.JPG_o8ybhs",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "OSV News",
+     "url": "https://www.osvnews.com/vatican-pope-leo-to-visit-croatia-slovenia-in-may-2027/?utm_source=rss&utm_medium=rss&utm_campaign=vatican-pope-leo-to-visit-croatia-slovenia-in-may-2027",
+     "canonical": "https://osvnews.com/vatican-pope-leo-to-visit-croatia-slovenia-in-may-2027",
+     "date": "2026-12-07T14:20:10.000Z"
+    },
+    {
+     "publisher": "Vatican News",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html",
+     "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html",
+     "date": "2026-12-07T11:02:42.000Z"
+    },
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/07/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027/",
+     "canonical": "https://catholicworldreport.com/2026/12/07/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
+     "date": "2026-12-07T11:19:26.000Z"
+    },
+    {
+     "publisher": "CBCP News",
+     "url": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027/",
+     "canonical": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
+     "date": "2026-12-07T14:15:04.000Z"
+    },
+    {
+     "publisher": "Yahoo News",
+     "url": "https://www.yahoo.com/news/articles/pope-leo-xiv-visit-croatia-122204946.html",
+     "canonical": "https://yahoo.com/news/articles/pope-leo-xiv-visit-croatia-122204946.html",
+     "date": "2026-12-07T05:25:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "4388eb148b",
+   "slug": "christian-leaders-say-churches-must-adapt-to-a-world-shaped-by-ai-4388eb148b",
+   "title": "Christian leaders say churches must adapt to a world shaped by AI, social media and gaming",
+   "summary": "Speakers at the Digital Day Conference discussed what AI means for Christian identity, how churches can reach young people through gaming and why online evangelism needs to lead to personal relationships.",
+   "url": "https://www.christiantoday.com/news/christian-leaders-say-churches-must-adapt-to-a-world-shaped-by-ai-social-media-and-gaming",
+   "canonical": "https://christiantoday.com/news/christian-leaders-say-churches-must-adapt-to-a-world-shaped-by-ai-social-media-and-gaming",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T11:15:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145967.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ba944f230f",
+   "slug": "cardinal-ravasi-fraternity-means-building-harmony-amid-diversity-ba944f230f",
+   "title": "Cardinal Ravasi: Fraternity means building harmony amid diversity",
+   "summary": "Some 380 nominations from over 92 countries have been submitted for the 2027 Zayed Award for Human Fraternity. Meeting in Rome, the international jury includes Judge Mohamed Abdelsalam, who describes human fraternity as “the antidote to the problems and challenges facing humanity”, including wars and conflicts.",
+   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/zayed-award-cardinal-ravasi-fraternity-means-building-harmony.html",
+   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/zayed-award-cardinal-ravasi-fraternity-means-building-harmony.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T11:13:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-comitato-del-premio-zayed-per-la-fraternita--umana/1796468511899.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "946bb851f6",
+   "slug": "pope-protection-of-human-dignity-must-prevail-in-every-circumstance-946bb851f6",
+   "title": "Pope: Protection of human dignity must prevail in every circumstance",
+   "summary": "In a message to a conference on international humanitarian law, Pope Leo XIV says “it is imperative to uphold in all circumstances the inherent God-given dignity of every person.”",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-protection-of-human-dignity-must-prevail.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-protection-of-human-dignity-must-prevail.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T11:04:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/06/07/2026-06-07-viaggio-apostolico-in-spagna---santa-messa-in-plaza-d/1780821663482.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1cf8ff7b17",
+   "slug": "an-ai-generated-tim-keller-voice-will-deliver-his-sermons-in-30-1cf8ff7b17",
+   "title": "An AI-Generated Tim Keller Voice Will Deliver His Sermons in 30 Languages",
+   "summary": "While Victor Cruz was studying at Reformed Theological Seminary in Orlando, Florida, in the mid-1990s, one of his professors shared some advice: Before starting a new congregation, you should have at least a year’s worth of sermons prepared in advance so that you can focus on spending time with people and getting to know the",
+   "url": "https://www.christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global/",
+   "canonical": "https://christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global",
+   "publisher": "Christianity Today",
+   "publisherHome": "https://www.christianitytoday.com",
+   "sourceId": "ct",
+   "kind": "christian",
+   "tier": 1,
+   "author": "James Thompson",
+   "date": "2026-12-07T11:00:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/tim-keller-preaching.jpeg?resize=1200,628",
+   "imageCredit": "Christianity Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f7c9648536",
+   "slug": "archbishop-sherrington-shocked-as-one-in-three-viable-pregnancies-in-f7c9648536",
+   "title": "Archbishop Sherrington ‘shocked’ as one in three viable pregnancies in England and Wales end in abortion",
+   "summary": "Official figures show that 292,015 abortions took place in England and Wales in 2024, the highest annual total since the Abortion Act was introduced",
+   "url": "https://thecatholicherald.com/article/archbishop-sherrington-shocked-as-one-in-three-viable-pregnancies-in-england-and-wales-end-in-abortion",
+   "canonical": "https://thecatholicherald.com/article/archbishop-sherrington-shocked-as-one-in-three-viable-pregnancies-in-england-and-wales-end-in-abortion",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "The Catholic Herald",
+   "date": "2026-12-07T11:00:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/archbishop-sherrington-2.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6f8c516823",
+   "slug": "bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-6f8c516823",
+   "title": "Bishops in Nigeria plan to monitor over 60% of polling stations to help ensure ethical elections",
+   "summary": "The president of the country’s bishops conference, Archbishop Matthew Man-Oso Ndagoso, said the Church is committed to supporting the government to ensure just and fair elections.",
+   "url": "https://www.ewtnnews.com/world/africa/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections",
+   "canonical": "https://ewtnnews.com/world/africa/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Sabrine Amboka",
+   "date": "2026-12-07T10:58:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/af/images/nigeria_1632524872",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/07/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections/",
+     "canonical": "https://catholicworldreport.com/2026/12/07/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections",
+     "date": "2026-12-07T10:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "806c17cff4",
+   "slug": "pope-to-seminarians-make-time-for-christ-in-prayer-806c17cff4",
+   "title": "Pope to seminarians: Make time for Christ in prayer",
+   "summary": "Pope Leo XIV meets with three English-speaking Pontifical Colleges and urges seminarians and lay students to make time for prayer, persevere in their studies, and draw on their own experience to share the joy of knowing Christ.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-students-and-seminarians-make-time-for-christ-in-prayer.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-to-students-and-seminarians-make-time-for-christ-in-prayer.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T10:28:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-comunita--dei-pontifici-collegi-irlandese--scozzese-e/1796639813446.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9be5779a4f",
+   "slug": "ukrainian-church-in-ankara-dedicated-to-sts-andrew-nicholas-and-george-9be5779a4f",
+   "title": "Ukrainian Church in Ankara dedicated to Sts. Andrew, Nicholas, and George",
+   "summary": "Photo: pomisna. info",
+   "url": "https://orthodoxtimes.com/ukrainian-church-in-ankara-dedicated-to-sts-andrew-nicholas-and-george/",
+   "canonical": "https://orthodoxtimes.com/ukrainian-church-in-ankara-dedicated-to-sts-andrew-nicholas-and-george",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T10:13:12.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Turkey"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/ecumenical-patriarch-and-metropolitan-epifaniy-attend-consecration-of-ukrainian-church-in-ankara-1.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "449a03301b",
+   "slug": "complementary-not-contradictory-reading-leo-xivs-question-to-the-449a03301b",
+   "title": "Complementary, not contradictory: Reading Leo XIV’s question to the Phanar",
+   "summary": "On the feast of St. Andrew, Pope Leo XIV sent the Ecumenical Patriarch Bartholomew a message, and one sentence in it deserves a closer look. The Pope asks whether the remaining differences between Catholics and",
+   "url": "https://www.catholicworldreport.com/2026/12/07/complementary-not-contradictory-reading-leo-xivs-question-to-the-phanar/",
+   "canonical": "https://catholicworldreport.com/2026/12/07/complementary-not-contradictory-reading-leo-xivs-question-to-the-phanar",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Fr. Dcn. Robert Klesko",
+   "date": "2026-12-07T10:00:01.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2025/11/Screenshot-2025-11-30-065613-150x150.png",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f64be0bcc9",
+   "slug": "5-secular-holiday-movies-with-hidden-christian-messages-you-may-have-f64be0bcc9",
+   "title": "5 Secular Holiday Movies With Hidden Christian Messages You May Have Missed",
+   "summary": "Christmas movies are often associated with Santa Claus, holiday magic, family reunions and feel-good stories. Beneath all the festive entertainment, some of Hollywood’s most beloved holiday films explore surprisingly deep spiritual themes.",
+   "url": "https://religionunplugged.com/news/christmas-2026-5-secular-holiday-movies-with-hidden-christian-messages",
+   "canonical": "https://religionunplugged.com/news/christmas-2026-5-secular-holiday-movies-with-hidden-christian-messages",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Clemente Lisi",
+   "date": "2026-12-07T10:00:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796216732115-N6TP130QD6AFQNVLQ8VS/Home+Alone+movie.webp?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9cb3502660",
+   "slug": "wcc-jerusalem-team-completes-solidarity-visit-with-palestinian-9cb3502660",
+   "title": "WCC Jerusalem team completes solidarity visit with Palestinian Christians, victims of settler violence",
+   "summary": "The Jerusalem team of the World Council of Churches (WCC) visited the Palestinian villages of Taybeh and Aboud, in the aftermath of terrorist attacks by Israeli settlers targeting churches.",
+   "url": "https://www.oikoumene.org/news/wcc-jerusalem-team-completes-solidarity-visit-with-palestinian-christians-victims-of-settler-violence",
+   "canonical": "https://oikoumene.org/news/wcc-jerusalem-team-completes-solidarity-visit-with-palestinian-christians-victims-of-settler-violence",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T09:52:32.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine",
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Solidarity-visit-WCC-JerusalemTeam-2026-december-1.jpg?itok=MshykFT5",
+   "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c051c7b996",
+   "slug": "catholic-bishop-in-mozambique-condemns-growing-religious-intolerance-c051c7b996",
+   "title": "Catholic Bishop in Mozambique Condemns Growing Religious Intolerance after Statue of Mary Beheaded",
+   "summary": "Bishop António Juliasse Ferreira Sandramo of the Catholic Diocese of Pemba in Mozambique has condemned the violence against civilians and the growing religious intolerance in the country's Cabo Delgado province, warning that hostility driven by political or religious ideologies threatens coexistence among communities and could prolong conflict.",
+   "url": "https://www.aciafrica.org/news/25805/catholic-bishop-in-mozambique-condemns-growing-religious-intolerance-after-statue-of-mary-beheaded",
+   "canonical": "https://aciafrica.org/news/25805/catholic-bishop-in-mozambique-condemns-growing-religious-intolerance-after-statue-of-mary-beheaded",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T09:47:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-07t093449_1796633336.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a50ddcc56d",
+   "slug": "today-december-7-we-celebrate-st-ambrose-a50ddcc56d",
+   "title": "Today, December 7, We Celebrate St. Ambrose",
+   "summary": "Today the Catholic Church celebrates the memory of St. Ambrose, the brilliant Bishop of Milan who influenced St. Augustine's conversion and was named a Doctor of the Church.",
+   "url": "https://www.aciafrica.org/news/4834/today-december-7-we-celebrate-st-ambrose",
+   "canonical": "https://aciafrica.org/news/4834/today-december-7-we-celebrate-st-ambrose",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T09:15:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/ambrose_7december_1638546452.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "aa41fa073c",
+   "slug": "us-and-japanese-bishops-join-delegation-in-nyc-calling-for-nuclear-aa41fa073c",
+   "title": "US and Japanese bishops join delegation in NYC calling for nuclear disarmament",
+   "summary": "Three days of Catholic and interfaith initiatives accompanied the first review conference of the Treaty on the Prohibition of Nuclear Weapons, which took place at the United Nations Nov.",
+   "url": "https://www.ncronline.org/news/us-and-japanese-bishops-join-delegation-nyc-calling-nuclear-disarmament",
+   "canonical": "https://ncronline.org/news/us-and-japanese-bishops-join-delegation-nyc-calling-nuclear-disarmament",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Camillo Barone",
+   "date": "2026-12-07T09:00:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Japan",
+   "countries": [
+    "Japan",
+    "United States"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "33aefeb574",
+   "slug": "amid-reports-of-deadly-house-to-house-attacks-in-nigerias-plateau-33aefeb574",
+   "title": "Amid Reports of Deadly House-to-House Attacks in Nigeria’s Plateau State, Jos Archbishop Awaits Assessment",
+   "summary": "Archbishop Matthew Ishaya Audu of the Metropolitan See of Jos has told ACI Africa on Monday, December 7, that he was awaiting a report from a team assessing the house-to-house attacks in Nigeria’s Plateau State.",
+   "url": "https://www.aciafrica.org/news/25813/amid-reports-of-deadly-house-to-house-attacks-in-nigerias-plateau-state-jos-archbishop-awaits-assessment",
+   "canonical": "https://aciafrica.org/news/25813/amid-reports-of-deadly-house-to-house-attacks-in-nigerias-plateau-state-jos-archbishop-awaits-assessment",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-07T08:53:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-07t095449_1796633705.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": [
+    {
+     "publisher": "EWTN News",
+     "url": "https://www.ewtnnews.com/world/africa/amid-reports-of-deadly-attacks-in-nigeria-s-plateau-state-jos-archbishop-awaits-assessment",
+     "canonical": "https://ewtnnews.com/world/africa/amid-reports-of-deadly-attacks-in-nigeria-s-plateau-state-jos-archbishop-awaits-assessment",
+     "date": "2026-12-07T07:04:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "b59ae261c7",
+   "slug": "bangkoks-two-francis-xaviers-unite-in-call-for-renewed-missionary-b59ae261c7",
+   "title": "Bangkok’s two ‘Francis Xaviers’ unite in call for renewed missionary commitment",
+   "summary": "Bangkok’s Catholic community celebrates St. Francis Xavier’s feast with a renewed call to missionary courage, evangelization and unity",
+   "url": "https://www.licas.news/2026/12/07/bangkoks-two-francis-xaviers-unite-in-call-for-renewed-missionary-commitment/",
+   "canonical": "https://licas.news/2026/12/07/bangkoks-two-francis-xaviers-unite-in-call-for-renewed-missionary-commitment",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Chainarong Monthienvichienchai",
+   "date": "2026-12-07T08:20:11.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Thailand",
+   "countries": [
+    "Thailand"
+   ],
+   "region": "asia",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/1-1-1-768x477.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5feef77ebd",
+   "slug": "bishops-call-catholics-to-put-away-phones-during-mass-5feef77ebd",
+   "title": "Bishops call Catholics to put away phones during Mass",
+   "summary": "Catholic bishops in the ecclesiastical province of Cebu urged the faithful to set",
+   "url": "https://cbcpnews.net/cbcpnews/bishops-call-catholics-to-put-away-phones-during-mass/",
+   "canonical": "https://cbcpnews.net/cbcpnews/bishops-call-catholics-to-put-away-phones-during-mass",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-07T08:12:44.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20260403-GoodFriday-BaclayonChurch-Bohol.jpeg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d57358d8ce",
+   "slug": "i-went-on-a-pilgrimage-to-the-us-border-marias-story-is-the-one-i-d57358d8ce",
+   "title": "I went on a pilgrimage to the US border. Maria’s story is the one I can’t forget.",
+   "summary": "(RNS) — Maria showed up to a regular ICE check-in as part of her pending immigration case. ICE agents arrested her and held her in detention for months.",
+   "url": "https://religionnews.com/2026/12/07/i-went-on-a-pilgrimage-to-the-us-border-marias-story-is-the-one-i-cant-forget-2/",
+   "canonical": "https://religionnews.com/2026/12/07/i-went-on-a-pilgrimage-to-the-us-border-marias-story-is-the-one-i-cant-forget-2",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns-opinion",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jana Riess",
+   "date": "2026-12-07T08:05:51.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Jana-Border1.jpg/",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "308090d982",
+   "slug": "is-grand-theft-auto-vi-haram-for-muslim-gamers-308090d982",
+   "title": "Is Grand Theft Auto VI haram for Muslim gamers?",
+   "summary": "(RNS) — How can young Muslims engage with popular culture without compromising their faith values?",
+   "url": "https://religionnews.com/2026/12/07/is-grand-theft-auto-vi-haram-for-muslim-gamers-2/",
+   "canonical": "https://religionnews.com/2026/12/07/is-grand-theft-auto-vi-haram-for-muslim-gamers-2",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns-opinion",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Hamzah Imtiyaz",
+   "date": "2026-12-07T08:05:38.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cf42e7cb32",
+   "slug": "skipping-sunday-mass-is-a-grave-sin-in-singapore-we-treat-it-lightly-cf42e7cb32",
+   "title": "Skipping Sunday Mass is a grave sin. In Singapore, we treat it lightly",
+   "summary": "Singapore’s Catholics are urged to take Sunday Mass seriously while recognizing the barriers domestic workers face in attending",
+   "url": "https://www.licas.news/2026/12/07/skipping-sunday-mass-is-a-grave-sin-in-singapore-we-treat-it-lightly/",
+   "canonical": "https://licas.news/2026/12/07/skipping-sunday-mass-is-a-grave-sin-in-singapore-we-treat-it-lightly",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Benedict Tang",
+   "date": "2026-12-07T08:03:57.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Singapore",
+   "countries": [
+    "Singapore"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20170215__LP6VR__v1__HighRes__SingaporeReligionCatholicChurch-768x511.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "afdd5db664",
+   "slug": "faith-forward-senators-ready-to-welcome-wave-of-religious-democrats-afdd5db664",
+   "title": "Faith-forward senators ready to welcome wave of religious Democrats to Congress",
+   "summary": "(RNS) — An array of Bible studies and prayer groups on Capitol Hill await the new congressmembers, as do an array of policy battles in which religious appeals could play a role.",
+   "url": "https://religionnews.com/2026/12/07/faith-forward-senators-welcome-religious-democrats-congress/",
+   "canonical": "https://religionnews.com/2026/12/07/faith-forward-senators-welcome-religious-democrats-congress",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Jack Jenkins",
+   "date": "2026-12-07T08:00:42.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://religionnews.com/wp-content/uploads/2025/06/webRNS-BBB-Protest7.jpg",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9bdf4912aa",
+   "slug": "ayaan-hirsi-ali-raises-plight-of-middle-easts-struggling-christians-9bdf4912aa",
+   "title": "Ayaan Hirsi Ali raises plight of Middle East's struggling Christians",
+   "summary": "Former New Atheist Ayaan Hirsi Ali has warned that Western Christians might one day share the fate of their Middle Eastern brothers and sisters.",
+   "url": "https://www.christiantoday.com/news/ayaan-hirsi-ali-raises-plight-of-middle-east-s-struggling-christians",
+   "canonical": "https://christiantoday.com/news/ayaan-hirsi-ali-raises-plight-of-middle-east-s-struggling-christians",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T07:59:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Asia",
+   "countries": [],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145955.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a51b0f8ea8",
+   "slug": "archdiocese-of-america-responds-to-suspension-of-four-orthodox-a51b0f8ea8",
+   "title": "Archdiocese of America responds to suspension of four Orthodox Jurisdictions’ participation in Assembly of Bishops",
+   "summary": "The Greek Orthodox Archdiocese of America has issued a statement following the decision of hierarchs from four Orthodox jurisdictions in the United States to suspend their participation in the Assembly of Canonical Orthodox Bishops of the United States of America, chaired by Archbishop Elpidophoros of America.",
+   "url": "https://orthodoxtimes.com/archdiocese-of-america-responds-to-suspension-of-four-orthodox-jurisdictions-participation-in-assembly-of-bishops/",
+   "canonical": "https://orthodoxtimes.com/archdiocese-of-america-responds-to-suspension-of-four-orthodox-jurisdictions-participation-in-assembly-of-bishops",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T07:45:58.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/assembly-of-orthodox-bishops-1.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "75917e2a58",
+   "slug": "archbishop-of-albania-celebrates-feast-of-saint-nicholas-in-his-75917e2a58",
+   "title": "Archbishop of Albania celebrates Feast of Saint Nicholas in his ancestral region of Përmet",
+   "summary": "On Sunday, December 6, 2026, Archbishop Ioannis of Tirana, Durrës, and All Albania visited the city of Përmet, his ancestral region, at the invitation of Metropolitan Nathanael of Gjirokastër, to celebrate the feast of Saint Nicholas.",
+   "url": "https://orthodoxtimes.com/archbishop-of-albania-celebrates-feast-of-saint-nicholas-in-his-ancestral-region-of-permet/",
+   "canonical": "https://orthodoxtimes.com/archbishop-of-albania-celebrates-feast-of-saint-nicholas-in-his-ancestral-region-of-permet",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T07:25:35.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Albania",
+   "countries": [
+    "Albania"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/girokaster-and-albania.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2f065a4d5f",
+   "slug": "new-drama-fjord-highlights-plight-of-christian-family-whose-children-2f065a4d5f",
+   "title": "New drama, Fjord, highlights plight of Christian family whose children were taken by the state",
+   "summary": "The movie won the Palme d'Or at the 2026 Cannes Film Festival.",
+   "url": "https://www.christiantoday.com/news/new-drama-fjord-highlights-plight-of-christian-family-whose-children-were-taken-by-the-state",
+   "canonical": "https://christiantoday.com/news/new-drama-fjord-highlights-plight-of-christian-family-whose-children-were-taken-by-the-state",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T07:22:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/58/145897.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4e3735128d",
+   "slug": "evangelicals-examine-modern-leadership-challenges-4e3735128d",
+   "title": "Evangelicals examine modern leadership challenges",
+   "summary": "It was warned that even faithful leaders can go on to fall.",
+   "url": "https://www.christiantoday.com/news/evangelicals-examine-modern-leadership-challenges",
+   "canonical": "https://christiantoday.com/news/evangelicals-examine-modern-leadership-challenges",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T07:18:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145949.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "eba7ba3249",
+   "slug": "no-leader-is-immune-from-falling-evangelicals-warn-eba7ba3249",
+   "title": "No leader is immune from falling, evangelicals warn",
+   "summary": "Speakers at an evangelical gathering in Spain stressed the need for humility and mutual accountability, warning that Christian leaders can be undone by their own failings.",
+   "url": "https://www.christiantoday.com/news/no-leader-is-immune-from-falling-evangelicals-warn",
+   "canonical": "https://christiantoday.com/news/no-leader-is-immune-from-falling-evangelicals-warn",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T07:18:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Spain",
+   "countries": [
+    "Spain"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145949.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "aadc2d0023",
+   "slug": "metropolitan-nikolaos-of-mesogaia-celebrates-the-eve-of-his-name-day-aadc2d0023",
+   "title": "Metropolitan Nikolaos of Mesogaia celebrates the eve of his Name Day in New York",
+   "summary": "In 22 years as a bishop, Metropolitan Nikolaos of Mesogaia and Lavreotiki has almost never spent his name day away from his own flock. This year, on its eve, he was in Queens.",
+   "url": "https://orthodoxtimes.com/metropolitan-nikolaos-of-mesogaia-celebrates-the-eve-of-his-name-day-in-new-york/",
+   "canonical": "https://orthodoxtimes.com/metropolitan-nikolaos-of-mesogaia-celebrates-the-eve-of-his-name-day-in-new-york",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T07:07:28.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/lavreontiki-metropolitan-and-elpidophoros-in-usa.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4ba0bc58ba",
+   "slug": "new-resource-pack-details-the-lives-of-8-northern-saints-4ba0bc58ba",
+   "title": "New resource pack details the lives of 8 northern saints",
+   "summary": "The Venerable Bede is a key source of information about Dark Age England.",
+   "url": "https://www.christiantoday.com/news/new-resource-pack-details-the-lives-of-8-northern-saints",
+   "canonical": "https://christiantoday.com/news/new-resource-pack-details-the-lives-of-8-northern-saints",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-07T07:01:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145939.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4c15e617de",
+   "slug": "metropolitan-epifaniy-to-ecumenical-patriarch-continue-to-defend-the-4c15e617de",
+   "title": "Metropolitan Epifaniy to Ecumenical Patriarch: Continue to defend the Unity of the Church against false teachings",
+   "summary": "Metropolitan Epifaniy of Kyiv and All Ukraine highlighted the deep and enduring spiritual bonds between the Orthodox Church of Ukraine and the Ecumenical Patriarchate in his address following the consecration of the church at the Ukrainian Embassy in Ankara on Sunday, December 6, 2026.",
+   "url": "https://orthodoxtimes.com/metropolitan-epifaniy-to-ecumenical-patriarch-continue-to-defend-the-unity-of-the-church-against-false-teachings/",
+   "canonical": "https://orthodoxtimes.com/metropolitan-epifaniy-to-ecumenical-patriarch-continue-to-defend-the-unity-of-the-church-against-false-teachings",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-07T07:00:06.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/kyiv-epifaniy.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2448c14c97",
+   "slug": "6-archaeological-finds-of-2026-that-illuminate-biblical-history-early-2448c14c97",
+   "title": "6 archaeological finds of 2026 that illuminate biblical history, early Christianity",
+   "summary": "From charred wood near Mount Ararat to a 1,500-year-old Nile Delta monastery, here are six archaeological finds CP reported in 2026 that shed light on the Bible and early Christianity.",
+   "url": "https://www.christianpost.com/news/6-archaeological-finds-that-illuminate-biblical-history-in-2026.html",
+   "canonical": "https://christianpost.com/news/6-archaeological-finds-that-illuminate-biblical-history-in-2026.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Anugrah Kumar",
+   "date": "2026-12-07T06:28:43.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273012_w_550_367.jpg?v=20261207085323",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2b5867e2e5",
+   "slug": "william-wolfe-urges-us-churches-to-speak-english-2b5867e2e5",
+   "title": "William Wolfe urges US churches to speak English",
+   "summary": "“American churches should advertise their services and have their websites in English. The spiritual gospel mission is not license to undermine the most foundational civil & national ties like a shared language.",
+   "url": "https://baptistnews.com/article/william-wolfe-urges-us-churches-to-speak-english/",
+   "canonical": "https://baptistnews.com/article/william-wolfe-urges-us-churches-to-speak-english",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Mark Wingfield",
+   "date": "2026-12-07T06:26:01.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/04/wwolfe.jpg?fit=150%2C63&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d64be2afc8",
+   "slug": "does-catholic-dogma-teach-a-different-gospel-d64be2afc8",
+   "title": "Does Catholic dogma teach a different gospel?",
+   "summary": "Catholics and Protestants share important beliefs. The question is whether doctrines such as Purgatory, papal infallibility and the Marian dogmas belong in the Gospel itself.",
+   "url": "https://www.christianpost.com/voices/does-catholic-dogma-teach-a-different-gospel.html",
+   "canonical": "https://christianpost.com/voices/does-catholic-dogma-teach-a-different-gospel.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Dan Delzell",
+   "date": "2026-12-07T05:24:06.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273009_w_550_367.jpg?v=20261207010946",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4ba50641e7",
+   "slug": "the-grinch-descends-on-cape-cod-school-to-ban-christmas-4ba50641e7",
+   "title": "The Grinch descends on Cape Cod school to ban Christmas",
+   "summary": "Harwich, Mass. , was once best known for cranberries. Now it may be remembered as the town that tried to cancel Christmas.",
+   "url": "https://www.christianpost.com/voices/the-grinch-descends-on-cape-cod-school-to-ban-christmas.html",
+   "canonical": "https://christianpost.com/voices/the-grinch-descends-on-cape-cod-school-to-ban-christmas.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Joshua Arnold",
+   "date": "2026-12-07T05:18:16.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273005_w_550_383.jpg?v=20261207010857",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cd869f7ddc",
+   "slug": "a-romantics-use-of-ai-cd869f7ddc",
+   "title": "A Romantic’s Use of AI",
+   "summary": "If we reserve creative tasks, including writing, for humans, there must be certain tasks for which we can rightly use AI, even in ministry.",
+   "url": "https://livingchurch.org/covenant/a-romantic-use-of-ai/",
+   "canonical": "https://livingchurch.org/covenant/a-romantic-use-of-ai",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Steve Rice",
+   "date": "2026-12-07T05:13:03.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-Fountain_pen_writing_literacy.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3ec2921bd1",
+   "slug": "sharing-a-platform-is-not-an-endorsement-sbc-president-says-3ec2921bd1",
+   "title": "Sharing a platform is not an endorsement, SBC president says",
+   "summary": "“Appearing at a conference does not imply endorsement of others who may be speaking,” Willy Rice told a conservative Christian news outlet while defending his planned platform sharing with Christian nationalist Doug Wilson.",
+   "url": "https://baptistnews.com/article/sharing-a-platform-is-not-an-endorsement-sbc-president-says/",
+   "canonical": "https://baptistnews.com/article/sharing-a-platform-is-not-an-endorsement-sbc-president-says",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Mark Wingfield",
+   "date": "2026-12-07T05:03:13.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/06/RNS-Willy-Rice-SBC-2026-2048x1360-1.jpg?fit=150%2C63&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c0ff656def",
+   "slug": "never-underestimate-the-destructive-power-of-the-collectively-stupid-c0ff656def",
+   "title": "Never underestimate the destructive power of the collectively stupid",
+   "summary": "On the 10th anniversary of Hitler's rise to power, Dietrich Bonhoeffer warned his fellow conspirators of a danger greater than malice: mass stupidity. More than 80 years later, his warning describes our own moment with unsettling accuracy.",
+   "url": "https://www.christianpost.com/voices/never-underestimate-the-destructive-power-of-stupid-people.html",
+   "canonical": "https://christianpost.com/voices/never-underestimate-the-destructive-power-of-stupid-people.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Robin Schumacher",
+   "date": "2026-12-07T05:01:13.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272993_w_550_413_565_414.jpg?v=20261207010640",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "9a53bad731",
    "slug": "zimbabwes-preachers-wield-power-beyond-the-pulpit-9a53bad731",
@@ -29,6 +2189,91 @@
    "sections": [],
    "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1789139657581-H00NZ2CGCRXSWUJZFG0R/pentecostal-zimbabwe.jpg?format=1500w",
    "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "55dc81fb06",
+   "slug": "nigeria-attacks-kill-80-most-of-them-christians-sources-say-worthy-55dc81fb06",
+   "title": "Nigeria Attacks Kill 80, Most Of Them Christians, Sources Say (Worthy News Investigation)",
+   "summary": "Nigeria attacks kill 80 people, mostly Christians, according to local sources, as gunmen destroy churches and homes and displace thousands in Plateau State.",
+   "url": "https://www.worthynews.com/119633-nigeria-attacks-kill-80-mostly-christians",
+   "canonical": "https://worthynews.com/119633-nigeria-attacks-kill-80-mostly-christians",
+   "publisher": "Worthy Christian News",
+   "publisherHome": "https://worthynews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-07T04:54:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "special-reports"
+   ],
+   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=111904&type=gif&hash=44f4f83d1569aa8ff279ede2bdc3664e",
+   "imageCredit": "Worthy Christian News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "25927fbcb9",
+   "slug": "church-disengagement-hurts-giving-to-secular-charities-study-finds-25927fbcb9",
+   "title": "Church disengagement hurts giving to secular charities, study finds",
+   "summary": "When people leave a church, their money usually leaves with them, decreasing donations to churches. But a new study says disengagement from church typically leads to declines in charitable giving to both religious and secular causes.",
+   "url": "https://baptistnews.com/article/church-disengagement-hurts-giving-to-secular-charities-study-finds/",
+   "canonical": "https://baptistnews.com/article/church-disengagement-hurts-giving-to-secular-charities-study-finds",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Steve Rabey",
+   "date": "2026-12-07T04:32:43.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2018/02/Offering-Plate.jpg?fit=150%2C150&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b939419739",
+   "slug": "if-jesus-walked-the-earth-this-christmas-b939419739",
+   "title": "If Jesus walked the earth this Christmas",
+   "summary": "He would serve meals at the homeless shelter, and he would wash the feet of the patrons. He would visit Christian leaders, and most would not enjoy the visit.",
+   "url": "https://baptistnews.com/article/if-jesus-walked-the-earth-this-christmas/",
+   "canonical": "https://baptistnews.com/article/if-jesus-walked-the-earth-this-christmas",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Tommy McDearis",
+   "date": "2026-12-07T03:55:16.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2025/12/shutterstock_1850533870.jpg?fit=150%2C150&ssl=1",
+   "imageCredit": "Baptist News Global",
    "alsoReportedBy": []
   },
   {
@@ -306,6 +2551,65 @@
    ]
   },
   {
+   "id": "ba47ccf19a",
+   "slug": "diocesan-pilgrimage-to-togos-kovie-marian-shrine-ends-with-call-to-ba47ccf19a",
+   "title": "Diocesan Pilgrimage to Togo’s Kovié Marian Shrine Ends With Call to Put Love and Justice into Practice",
+   "summary": "The 29th Diocesan pilgrimage to the Shrine of Our Lady of Sorrows Kovié in Togo concluded on Sunday, December 6, with Archbishop Isaac Jogues Kodjo Agbéménya Gaglo of Lomé Archdioecse encouraging pilgrims to put love and justice into practice in their daily lives.",
+   "url": "https://www.aciafrica.org/news/25811/diocesan-pilgrimage-to-togos-kovie-marian-shrine-ends-with-call-to-put-love-and-justice-into-practice",
+   "canonical": "https://aciafrica.org/news/25811/diocesan-pilgrimage-to-togos-kovie-marian-shrine-ends-with-call-to-put-love-and-justice-into-practice",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T19:51:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Togo",
+   "countries": [
+    "Togo"
+   ],
+   "region": "africa",
+   "category": "events",
+   "categories": [
+    "events",
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-07t092849_1796633564.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6c0c395bcd",
+   "slug": "catholic-bishop-in-guinea-bissau-appeals-for-national-reconciliation-6c0c395bcd",
+   "title": "Catholic Bishop in Guinea-Bissau Appeals for National Reconciliation amid Crisis of Military Rule",
+   "summary": "Bishop Víctor Luís Quematcha of Guinea-Bissau’s Catholic Diocese of Bissau has warned of a crisis of trust, social divisions and institutional weaknesses in the West African nation, calling on citizens and political leaders to take up their responsibilities in building a more just and reconciled society.",
+   "url": "https://www.aciafrica.org/news/25809/catholic-bishop-in-guinea-bissau-appeals-for-national-reconciliation-amid-crisis-of-military-rule",
+   "canonical": "https://aciafrica.org/news/25809/catholic-bishop-in-guinea-bissau-appeals-for-national-reconciliation-amid-crisis-of-military-rule",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T18:50:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Guinea-Bissau",
+   "countries": [
+    "Guinea-Bissau"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-07t093240_1796633491.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "2b39199c91",
    "slug": "pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-2b39199c91",
    "title": "Pope Leo XIV: Rome is a place of extraordinary beauty but has its own deserts",
@@ -338,6 +2642,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/06/pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-deserts/",
      "canonical": "https://catholicworldreport.com/2026/12/06/pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-deserts",
      "date": "2026-12-06T18:42:40.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/25803/pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-deserts",
+     "canonical": "https://aciafrica.org/news/25803/pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-deserts",
+     "date": "2026-12-06T10:28:00.000Z"
     }
    ]
   },
@@ -688,6 +2998,12 @@
      "url": "https://www.ncregister.com/cna/pope-leo-angelus-ukraine-gaza",
      "canonical": "https://ncregister.com/cna/pope-leo-angelus-ukraine-gaza",
      "date": "2026-12-06T07:38:00.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/25799/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza",
+     "canonical": "https://aciafrica.org/news/25799/pope-leo-xiv-calls-for-end-to-war-in-ukraine-urgent-aid-for-flood-hit-gaza",
+     "date": "2026-12-06T11:40:00.000Z"
     }
    ]
   },
@@ -934,6 +3250,35 @@
      "date": "2026-12-06T14:00:00.000Z"
     }
    ]
+  },
+  {
+   "id": "ebb7e8712f",
+   "slug": "angolan-spiritan-archbishop-calls-for-concrete-gestures-to-welcome-ebb7e8712f",
+   "title": "Angolan Spiritan Archbishop Calls for Concrete Gestures to Welcome the Vulnerable at Close of Pastoral Assembly",
+   "summary": "Archbishop Gabriel Mbilingi of Angola’s Archdiocese of Lubango has called on pastoral agents to move beyond Church activities and structures and show concrete gestures of welcome and appreciation towards the poor and the oppressed.",
+   "url": "https://www.aciafrica.org/news/25807/angolan-spiritan-archbishop-calls-for-concrete-gestures-to-welcome-the-vulnerable-at-close-of-pastoral-assembly",
+   "canonical": "https://aciafrica.org/news/25807/angolan-spiritan-archbishop-calls-for-concrete-gestures-to-welcome-the-vulnerable-at-close-of-pastoral-assembly",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T13:49:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Angola",
+   "countries": [
+    "Angola"
+   ],
+   "region": "africa",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-07t093318_1796633400.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
   },
   {
    "id": "890f3476d4",
@@ -1293,6 +3638,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "410877ecf1",
+   "slug": "iraq-church-bells-ring-again-but-where-are-the-christians-410877ecf1",
+   "title": "Iraq: Church bells ring again, but where are the Christians?",
+   "summary": "by Marie-Lucile Kubacki Mosul – In the al-Mayyāsā district, southwest of Mosul’s Old City, the bell of the Chaldean Church of the Martyr Meskinta rang again in late November, after years of silence.",
+   "url": "https://www.fides.org/en/news/78521-Iraq_Church_bells_ring_again_but_where_are_the_Christians",
+   "canonical": "https://fides.org/en/news/78521-Iraq_Church_bells_ring_again_but_where_are_the_Christians",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T10:03:07.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Iraq",
+   "countries": [
+    "Iraq"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23104.jpg",
+   "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
    "id": "9c119a8377",
    "slug": "you-better-watch-out-st-nicholas-is-coming-to-town-9c119a8377",
    "title": "You better watch out—St. Nicholas is coming to town!",
@@ -1375,9 +3751,16 @@
     "persecution"
    ],
    "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
+   "image": "https://www.eurasiareview.com/wp-content/uploads/2026/12/b-17.jpg",
+   "imageCredit": "Eurasia Review",
+   "alsoReportedBy": [
+    {
+     "publisher": "Eurasia Review",
+     "url": "https://www.eurasiareview.com/07122026-why-are-us-christians-not-outraged-by-attacks-on-palestinian-brethren-oped/",
+     "canonical": "https://eurasiareview.com/07122026-why-are-us-christians-not-outraged-by-attacks-on-palestinian-brethren-oped",
+     "date": "2026-12-06T16:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "62ac767497",
@@ -1674,6 +4057,36 @@
    ],
    "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/SaintEzekielMorenoNovitiate-Recoletos-AntipoloCT.jpg",
    "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ff3a040f61",
+   "slug": "today-december-6-we-celebrate-st-nicholas-of-myra-ff3a040f61",
+   "title": "Today, December 6, We Celebrate St. Nicholas of Myra",
+   "summary": "On Dec. 6, the faithful commemorate a bishop in the early church who was known for generosity and love of children. Born in Lycia in Asia Minor around the late third or fourth century, St.",
+   "url": "https://www.aciafrica.org/news/4833/today-december-6-we-celebrate-st-nicholas-of-myra",
+   "canonical": "https://aciafrica.org/news/4833/today-december-6-we-celebrate-st-nicholas-of-myra",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-06T08:15:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/nicholas_6december_1638546194.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2289,6 +4702,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/05/pope-leo-xiv-at-concert-with-the-poor-beauty-cannot-be-bought-or-conquered/",
      "canonical": "https://catholicworldreport.com/2026/12/05/pope-leo-xiv-at-concert-with-the-poor-beauty-cannot-be-bought-or-conquered",
      "date": "2026-12-05T18:42:06.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/25801/pope-leo-xiv-at-concert-with-the-poor-beauty-cannot-be-bought-or-conquered",
+     "canonical": "https://aciafrica.org/news/25801/pope-leo-xiv-at-concert-with-the-poor-beauty-cannot-be-bought-or-conquered",
+     "date": "2026-12-06T16:43:00.000Z"
     }
    ]
   },
@@ -10674,6 +13093,35 @@
    ],
    "image": "https://www.fides.org/app/webroot/files/appendeds/230/primopiano_23093.JPG",
    "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2da533b1a8",
+   "slug": "cathedral-dean-who-wrote-gullivers-travels-features-in-new-art-2da533b1a8",
+   "title": "Cathedral dean who wrote 'Gulliver's Travels' features in new art catalogue",
+   "summary": "What links Jonathan Swift to Saint Patrick's Cathedral?",
+   "url": "https://www.christiantoday.com/news/cathedral-dean-who-wrote-gulliver-s-travels-features-in-new-art-catalogue",
+   "canonical": "https://christiantoday.com/news/cathedral-dean-who-wrote-gulliver-s-travels-features-in-new-art-catalogue",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-03T13:20:00.000Z",
+   "firstSeen": "2026-12-07T15:21:57.303Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145950.png",
+   "imageCredit": "Christian Today",
    "alsoReportedBy": []
   },
   {
