@@ -185,7 +185,7 @@
   ]
  },
  "12-08": {
-  "fetched": "2026-12-06T03:17:27.320Z",
+  "fetched": "2026-12-08T05:03:47.218Z",
   "events": [
    {
     "year": 1854,
@@ -233,6 +233,35 @@
     "text": "British and Irish authorities sign the Sunningdale Agreement in an attempt to establish a power-sharing Northern Ireland Executive and a cross-border Council of Ireland.",
     "url": "https://en.wikipedia.org/wiki/Sunningdale_Agreement",
     "page": "Sunningdale Agreement"
+   }
+  ]
+ },
+ "12-10": {
+  "fetched": "2026-12-08T05:03:47.218Z",
+  "events": [
+   {
+    "year": 1123,
+    "text": "Bishop Raymond of Barbastro consecrates the church of Sant Climent de Taull. The paintings of the apse of the church are considered a masterpiece of European Romanesque.",
+    "url": "https://en.wikipedia.org/wiki/Raymond_of_Barbastro",
+    "page": "Raymond of Barbastro"
+   },
+   {
+    "year": 1508,
+    "text": "The League of Cambrai is formed by Pope Julius II, Louis XII of France, Maximilian I, Holy Roman Emperor and Ferdinand II of Aragon as an alliance against Venice.",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai",
+    "page": "War of the League of Cambrai"
+   },
+   {
+    "year": 1520,
+    "text": "Martin Luther burns his copy of the papal bull Exsurge Domine outside Wittenberg's Elster Gate.",
+    "url": "https://en.wikipedia.org/wiki/Martin_Luther",
+    "page": "Martin Luther"
+   },
+   {
+    "year": 1953,
+    "text": "British Prime Minister Winston Churchill receives the Nobel Prize in Literature.",
+    "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "page": "United Kingdom"
    }
   ]
  }
