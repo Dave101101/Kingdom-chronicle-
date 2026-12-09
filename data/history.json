@@ -220,7 +220,7 @@
   ]
  },
  "12-09": {
-  "fetched": "2026-12-07T03:32:51.027Z",
+  "fetched": "2026-12-09T04:50:29.234Z",
   "events": [
    {
     "year": 1905,
@@ -262,6 +262,35 @@
     "text": "British Prime Minister Winston Churchill receives the Nobel Prize in Literature.",
     "url": "https://en.wikipedia.org/wiki/United_Kingdom",
     "page": "United Kingdom"
+   }
+  ]
+ },
+ "12-11": {
+  "fetched": "2026-12-09T04:50:29.234Z",
+  "events": [
+   {
+    "year": 1041,
+    "text": "Michael V, adoptive son of Empress Zoë of Byzantium, is proclaimed emperor of the Eastern Roman Empire.",
+    "url": "https://en.wikipedia.org/wiki/Byzantine_Empire",
+    "page": "Byzantine Empire"
+   },
+   {
+    "year": 1317,
+    "text": "The Nyköping Banquet (Swedish: Nyköpings gästabud) takes place as King Birger of Sweden celebrates Christmas at Nyköping Castle. Among the guests are his two brothers Duke Valdemar and Duke Eric, who later that night are imprisoned and eventually starved to death in the castle dungeon.",
+    "url": "https://en.wikipedia.org/wiki/Nyk%C3%B6ping_Banquet",
+    "page": "Nyköping Banquet"
+   },
+   {
+    "year": 1901,
+    "text": "Guglielmo Marconi transmits the first transatlantic radio signal from Poldhu, Cornwall, England to St. John's, Newfoundland.",
+    "url": "https://en.wikipedia.org/wiki/Poldhu",
+    "page": "Poldhu"
+   },
+   {
+    "year": 1925,
+    "text": "Roman Catholic papal encyclical Quas primas introduces the Feast of Christ the King.",
+    "url": "https://en.wikipedia.org/wiki/Catholic_Church",
+    "page": "Catholic Church"
    }
   ]
  }

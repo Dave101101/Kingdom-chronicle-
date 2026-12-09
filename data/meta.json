@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08T18:26:58.684Z",
+ "updated": "2026-12-09T04:48:20.859Z",
  "stats": {
-  "raw": 1661,
-  "old": 527,
-  "known": 919,
-  "offTopic": 128,
+  "raw": 1731,
+  "old": 525,
+  "known": 1014,
+  "offTopic": 134,
   "invalid": 1,
-  "kept": 86,
-  "added": 81,
-  "total": 1417
+  "kept": 57,
+  "added": 40,
+  "total": 1457
  },
  "feeds": [
   {
@@ -19,7 +19,7 @@
    "kind": "christian",
    "ok": true,
    "items": 20,
-   "ms": 215
+   "ms": 226
   },
   {
    "id": "adventistreview",
@@ -38,7 +38,7 @@
    "kind": "official",
    "ok": true,
    "items": 20,
-   "ms": 723
+   "ms": 1172
   },
   {
    "id": "acn",
@@ -46,8 +46,9 @@
    "url": "https://www.churchinneed.org/feed/",
    "homepage": "https://www.churchinneed.org",
    "kind": "advocacy",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 10,
+   "ms": 117
   },
   {
    "id": "aleteia",
@@ -57,7 +58,7 @@
    "kind": "christian",
    "ok": true,
    "items": 20,
-   "ms": 102
+   "ms": 65
   },
   {
    "id": "anabaptistworld",
@@ -67,7 +68,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 498
+   "ms": 489
   },
   {
    "id": "acns",
@@ -77,7 +78,7 @@
    "kind": "official",
    "ok": true,
    "items": 19,
-   "ms": 191
+   "ms": 863
   },
   {
    "id": "anglican-ink",
@@ -86,7 +87,7 @@
    "homepage": "https://anglican.ink",
    "kind": "christian",
    "ok": false,
-   "error": "fetch failed"
+   "error": "This operation was aborted"
   },
   {
    "id": "article18",
@@ -96,7 +97,7 @@
    "kind": "advocacy",
    "ok": true,
    "items": 100,
-   "ms": 418
+   "ms": 748
   },
   {
    "id": "bng",
@@ -106,7 +107,7 @@
    "kind": "christian",
    "ok": true,
    "items": 12,
-   "ms": 26
+   "ms": 46
   },
   {
    "id": "baptistpress",
@@ -116,7 +117,7 @@
    "kind": "christian",
    "ok": true,
    "items": 0,
-   "ms": 122
+   "ms": 116
   },
   {
    "id": "bwa",
@@ -126,7 +127,7 @@
    "kind": "official",
    "ok": true,
    "items": 10,
-   "ms": 64
+   "ms": 221
   },
   {
    "id": "crs",
@@ -136,7 +137,7 @@
    "kind": "official",
    "ok": true,
    "items": 10,
-   "ms": 120
+   "ms": 97
   },
   {
    "id": "cwr",
@@ -146,7 +147,7 @@
    "kind": "christian",
    "ok": true,
    "items": 25,
-   "ms": 23
+   "ms": 162
   },
   {
    "id": "cbcp",
@@ -156,7 +157,7 @@
    "kind": "official",
    "ok": true,
    "items": 10,
-   "ms": 1984
+   "ms": 1965
   },
   {
    "id": "christiandaily",
@@ -165,8 +166,8 @@
    "homepage": "https://www.christiandaily.com",
    "kind": "christian",
    "ok": true,
-   "items": 500,
-   "ms": 154
+   "items": 550,
+   "ms": 395
   },
   {
    "id": "csw",
@@ -176,7 +177,7 @@
    "kind": "advocacy",
    "ok": true,
    "items": 12,
-   "ms": 544
+   "ms": 1196
   },
   {
    "id": "christiantoday",
@@ -186,7 +187,7 @@
    "kind": "christian",
    "ok": true,
    "items": 200,
-   "ms": 57
+   "ms": 147
   },
   {
    "id": "ct",
@@ -196,7 +197,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 105
+   "ms": 135
   },
   {
    "id": "crosswalk",
@@ -206,7 +207,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 46
+   "ms": 179
   },
   {
    "id": "crux",
@@ -216,7 +217,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 70
+   "ms": 121
   },
   {
    "id": "episcopal",
@@ -235,7 +236,7 @@
    "kind": "christian",
    "ok": true,
    "items": 50,
-   "ms": 184
+   "ms": 481
   },
   {
    "id": "icc",
@@ -245,7 +246,7 @@
    "kind": "advocacy",
    "ok": true,
    "items": 10,
-   "ms": 219
+   "ms": 319
   },
   {
    "id": "licas",
@@ -255,7 +256,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 285
+   "ms": 172
   },
   {
    "id": "lwf",
@@ -265,7 +266,7 @@
    "kind": "official",
    "ok": true,
    "items": 4,
-   "ms": 545
+   "ms": 1112
   },
   {
    "id": "mnn",
@@ -275,7 +276,7 @@
    "kind": "christian",
    "ok": true,
    "items": 0,
-   "ms": 176
+   "ms": 240
   },
   {
    "id": "morningstar",
@@ -285,7 +286,7 @@
    "kind": "advocacy",
    "ok": true,
    "items": 10,
-   "ms": 1514
+   "ms": 1273
   },
   {
    "id": "ncr",
@@ -295,7 +296,7 @@
    "kind": "christian",
    "ok": true,
    "items": 25,
-   "ms": 70
+   "ms": 105
   },
   {
    "id": "opendoors-au",
@@ -305,7 +306,7 @@
    "kind": "advocacy",
    "ok": true,
    "items": 9,
-   "ms": 526
+   "ms": 324
   },
   {
    "id": "orthodoxtimes",
@@ -315,7 +316,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 642
+   "ms": 1092
   },
   {
    "id": "osv",
@@ -325,7 +326,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 58
+   "ms": 44
   },
   {
    "id": "rns",
@@ -335,7 +336,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 54
+   "ms": 88
   },
   {
    "id": "rns-opinion",
@@ -345,7 +346,7 @@
    "kind": "christian",
    "ok": true,
    "items": 10,
-   "ms": 70
+   "ms": 92
   },
   {
    "id": "religionunplugged",
@@ -355,7 +356,7 @@
    "kind": "christian",
    "ok": true,
    "items": 20,
-   "ms": 196
+   "ms": 681
   },
   {
    "id": "samaritanspurse",
@@ -365,7 +366,7 @@
    "kind": "official",
    "ok": true,
    "items": 10,
-   "ms": 547
+   "ms": 355
   },
   {
    "id": "sat7",
@@ -384,7 +385,7 @@
    "kind": "christian",
    "ok": true,
    "items": 50,
-   "ms": 98
+   "ms": 205
   },
   {
    "id": "catholicweekly",
@@ -392,8 +393,9 @@
    "url": "https://www.catholicweekly.com.au/feed/",
    "homepage": "https://www.catholicweekly.com.au",
    "kind": "christian",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 12,
+   "ms": 6346
   },
   {
    "id": "christianpost",
@@ -403,7 +405,7 @@
    "kind": "christian",
    "ok": true,
    "items": 30,
-   "ms": 1054
+   "ms": 464
   },
   {
    "id": "livingchurch",
@@ -413,7 +415,7 @@
    "kind": "christian",
    "ok": true,
    "items": 5,
-   "ms": 329
+   "ms": 313
   },
   {
    "id": "pillar",
@@ -423,7 +425,7 @@
    "kind": "christian",
    "ok": true,
    "items": 20,
-   "ms": 36
+   "ms": 112
   },
   {
    "id": "ucanews",
@@ -433,7 +435,7 @@
    "kind": "christian",
    "ok": true,
    "items": 100,
-   "ms": 67
+   "ms": 90
   },
   {
    "id": "vaticannews",
@@ -443,7 +445,7 @@
    "kind": "official",
    "ok": true,
    "items": 50,
-   "ms": 35
+   "ms": 54
   },
   {
    "id": "wcc",
@@ -453,7 +455,7 @@
    "kind": "official",
    "ok": true,
    "items": 10,
-   "ms": 732
+   "ms": 1621
   },
   {
    "id": "worldvision",
@@ -463,14 +465,19 @@
    "kind": "official",
    "ok": true,
    "items": 10,
-   "ms": 54
+   "ms": 137
   }
  ],
  "bing": [
   {
+   "q": "Christians Nigeria church",
+   "ok": true,
+   "items": 6
+  },
+  {
    "q": "church South Africa",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "q": "church Kenya",
@@ -478,17 +485,12 @@
    "items": 7
   },
   {
-   "q": "Christians Nigeria church",
-   "ok": true,
-   "items": 8
-  },
-  {
-   "q": "Catholic church Congo OR Cameroon OR Burkina Faso",
+   "q": "church Ghana OR Uganda OR Zambia",
    "ok": true,
    "items": 0
   },
   {
-   "q": "church Ghana OR Uganda OR Zambia",
+   "q": "Catholic church Congo OR Cameroon OR Burkina Faso",
    "ok": true,
    "items": 0
   },
@@ -503,6 +505,11 @@
    "items": 12
   },
   {
+   "q": "Orthodox Church Ukraine OR Russia",
+   "ok": true,
+   "items": 0
+  },
+  {
    "q": "church Ireland OR Scotland",
    "ok": true,
    "items": 0
@@ -510,10 +517,15 @@
   {
    "q": "Christians Europe church",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
-   "q": "Orthodox Church Ukraine OR Russia",
+   "q": "Christians India church",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "q": "church Germany OR France OR Italy OR Spain",
    "ok": true,
    "items": 0
   },
@@ -523,14 +535,9 @@
    "items": 11
   },
   {
-   "q": "church Germany OR France OR Italy OR Spain",
+   "q": "church Philippines",
    "ok": true,
-   "items": 0
-  },
-  {
-   "q": "Christians India church",
-   "ok": true,
-   "items": 12
+   "items": 9
   },
   {
    "q": "Christians Pakistan",
@@ -538,9 +545,9 @@
    "items": 5
   },
   {
-   "q": "church Philippines",
+   "q": "Christians Middle East church",
    "ok": true,
-   "items": 8
+   "items": 12
   },
   {
    "q": "church South Korea",
@@ -553,14 +560,9 @@
    "items": 0
   },
   {
-   "q": "Christians Middle East church",
-   "ok": true,
-   "items": 12
-  },
-  {
    "q": "Catholic church Brazil",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "q": "evangelical church Latin America",
@@ -575,7 +577,7 @@
   {
    "q": "church Mexico",
    "ok": true,
-   "items": 9
+   "items": 7
   },
   {
    "q": "church Canada",
@@ -590,12 +592,7 @@
   {
    "q": "church Australia",
    "ok": true,
-   "items": 5
-  },
-  {
-   "q": "church New Zealand",
-   "ok": true,
-   "items": 8
+   "items": 4
   },
   {
    "q": "church Papua New Guinea OR Fiji OR Samoa OR Tonga",
@@ -603,14 +600,24 @@
    "items": 0
   },
   {
-   "q": "Christian persecution",
+   "q": "church New Zealand",
    "ok": true,
-   "items": 12
+   "items": 8
   },
   {
    "q": "Pope Leo Vatican",
    "ok": true,
    "items": 12
+  },
+  {
+   "q": "Christian persecution",
+   "ok": true,
+   "items": 12
+  },
+  {
+   "q": "Christian missionaries",
+   "ok": true,
+   "items": 7
   },
   {
    "q": "religious freedom Christians",
@@ -623,37 +630,37 @@
    "items": 3
   },
   {
-   "q": "Christian missionaries",
-   "ok": true,
-   "items": 8
-  },
-  {
    "q": "Christian university seminary",
    "ok": true,
-   "items": 7
-  },
-  {
-   "q": "Anglican Communion",
-   "ok": true,
-   "items": 10
+   "items": 6
   },
   {
    "q": "evangelical leaders",
    "ok": true,
-   "items": 8
+   "items": 11
   },
   {
    "q": "Pentecostal church",
    "ok": true,
-   "items": 8
+   "items": 9
+  },
+  {
+   "q": "Anglican Communion",
+   "ok": true,
+   "items": 11
+  },
+  {
+   "q": "church Sydney OR Melbourne OR Brisbane",
+   "ok": true,
+   "items": 0
   },
   {
    "q": "Christians Australia",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
-   "q": "church Sydney OR Melbourne OR Brisbane",
+   "q": "Catholic bishops Venezuela OR Nicaragua OR Ecuador",
    "ok": true,
    "items": 0
   },
@@ -663,22 +670,17 @@
    "items": 9
   },
   {
-   "q": "Catholic bishops Venezuela OR Nicaragua OR Ecuador",
-   "ok": true,
-   "items": 0
-  },
-  {
    "q": "church Zimbabwe OR Malawi OR Rwanda",
    "ok": true,
    "items": 0
   },
   {
-   "q": "Christians Vietnam OR Laos OR Nepal",
+   "q": "Christians Iran OR Iraq OR Syria",
    "ok": true,
    "items": 0
   },
   {
-   "q": "Christians Iran OR Iraq OR Syria",
+   "q": "Christians Vietnam OR Laos OR Nepal",
    "ok": true,
    "items": 0
   }
@@ -692,7 +694,7 @@
   {
    "region": "asia",
    "ok": false,
-   "error": "HTTP 429"
+   "error": "fetch failed"
   },
   {
    "region": "europe",
