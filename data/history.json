@@ -266,7 +266,7 @@
   ]
  },
  "12-11": {
-  "fetched": "2026-12-09T04:50:29.234Z",
+  "fetched": "2026-12-11T05:54:35.385Z",
   "events": [
    {
     "year": 1041,
@@ -289,8 +289,8 @@
    {
     "year": 1925,
     "text": "Roman Catholic papal encyclical Quas primas introduces the Feast of Christ the King.",
-    "url": "https://en.wikipedia.org/wiki/Catholic_Church",
-    "page": "Catholic Church"
+    "url": "https://en.wikipedia.org/wiki/Pope",
+    "page": "Pope"
    }
   ]
  },
@@ -302,6 +302,35 @@
     "text": "Election of pope Alexander IV following the death of pope Innocent IV a couple of days prior.",
     "url": "https://en.wikipedia.org/wiki/1254_papal_election",
     "page": "1254 papal election"
+   }
+  ]
+ },
+ "12-13": {
+  "fetched": "2026-12-11T05:54:35.385Z",
+  "events": [
+   {
+    "year": 1294,
+    "text": "Saint Celestine V resigns the papacy after only five months to return to his previous life as an ascetic hermit.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V",
+    "page": "Pope Celestine V"
+   },
+   {
+    "year": 1545,
+    "text": "The Council of Trent begins as the embodiment of the Counter-Reformation.",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Trent",
+    "page": "Council of Trent"
+   },
+   {
+    "year": 1818,
+    "text": "Cyril VI of Constantinople resigns from his position as Ecumenical Patriarch under pressure from the Ottoman Empire.",
+    "url": "https://en.wikipedia.org/wiki/Cyril_VI_of_Constantinople",
+    "page": "Cyril VI of Constantinople"
+   },
+   {
+    "year": 1959,
+    "text": "Archbishop Makarios III becomes the first President of Cyprus.",
+    "url": "https://en.wikipedia.org/wiki/List_of_archbishops_of_Cyprus",
+    "page": "List of archbishops of Cyprus"
    }
   ]
  }
