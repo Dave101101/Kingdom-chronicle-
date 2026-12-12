@@ -295,7 +295,7 @@
   ]
  },
  "12-12": {
-  "fetched": "2026-12-10T10:27:10.185Z",
+  "fetched": "2026-12-12T14:51:04.914Z",
   "events": [
    {
     "year": 1254,
@@ -331,6 +331,29 @@
     "text": "Archbishop Makarios III becomes the first President of Cyprus.",
     "url": "https://en.wikipedia.org/wiki/List_of_archbishops_of_Cyprus",
     "page": "List of archbishops of Cyprus"
+   }
+  ]
+ },
+ "12-14": {
+  "fetched": "2026-12-12T14:51:04.914Z",
+  "events": [
+   {
+    "year": 872,
+    "text": "Pope John VIII is elected following the death of Hadrian II.",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_VIII",
+    "page": "Pope John VIII"
+   },
+   {
+    "year": 1287,
+    "text": "St. Lucia's flood: The Zuiderzee sea wall in the Netherlands collapses, killing over 50,000 people.",
+    "url": "https://en.wikipedia.org/wiki/St._Lucia's_flood",
+    "page": "St. Lucia's flood"
+   },
+   {
+    "year": 1971,
+    "text": "Bangladesh Liberation War: Over 200 of East Pakistan's intellectuals are executed by the Pakistan Army and their local allies. (The date is commemorated in Bangladesh as Martyred Intellectuals Day.)",
+    "url": "https://en.wikipedia.org/wiki/East_Pakistan",
+    "page": "East Pakistan"
    }
   ]
  }
