@@ -1,21 +1,4 @@
 {
- "12-01": {
-  "fetched": "2026-12-01T17:00:49.255Z",
-  "events": [
-   {
-    "year": 800,
-    "text": "A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III.",
-    "url": "https://en.wikipedia.org/wiki/Apostolic_Palace",
-    "page": "Apostolic Palace"
-   },
-   {
-    "year": 1958,
-    "text": "The Our Lady of the Angels School fire in Chicago kills 92 children and three nuns.",
-    "url": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Angels_School_fire",
-    "page": "Our Lady of the Angels School fire"
-   }
-  ]
- },
  "12-02": {
   "fetched": "2026-12-02T13:55:45.489Z",
   "events": [
@@ -306,7 +289,7 @@
   ]
  },
  "12-13": {
-  "fetched": "2026-12-11T05:54:35.385Z",
+  "fetched": "2026-12-13T06:28:16.266Z",
   "events": [
    {
     "year": 1294,
@@ -354,6 +337,35 @@
     "text": "Bangladesh Liberation War: Over 200 of East Pakistan's intellectuals are executed by the Pakistan Army and their local allies. (The date is commemorated in Bangladesh as Martyred Intellectuals Day.)",
     "url": "https://en.wikipedia.org/wiki/East_Pakistan",
     "page": "East Pakistan"
+   }
+  ]
+ },
+ "12-15": {
+  "fetched": "2026-12-13T06:28:16.266Z",
+  "events": [
+   {
+    "year": 687,
+    "text": "Pope Sergius I is elected as a compromise between antipopes Paschal and Theodore.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Sergius_I",
+    "page": "Pope Sergius I"
+   },
+   {
+    "year": 1778,
+    "text": "American Revolutionary War: British and French fleets clash in the Battle of St. Lucia.",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Great_Britain",
+    "page": "Kingdom of Great Britain"
+   },
+   {
+    "year": 1905,
+    "text": "The Pushkin House is established in Saint Petersburg, Russia, to preserve the cultural heritage of Alexander Pushkin.",
+    "url": "https://en.wikipedia.org/wiki/Pushkin_House",
+    "page": "Pushkin House"
+   },
+   {
+    "year": 2010,
+    "text": "A boat carrying 90 asylum seekers crashes into rocks off the coast of Christmas Island, Australia, killing 48 people.",
+    "url": "https://en.wikipedia.org/wiki/2010_Christmas_Island_boat_disaster",
+    "page": "2010 Christmas Island boat disaster"
    }
   ]
  }
