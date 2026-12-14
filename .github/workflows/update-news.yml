@@ -2,21 +2,23 @@ name: Update news
 
 on:
   schedule:
-    # Every two hours, at 17 minutes past (avoids the top-of-hour rush on GitHub's scheduler).
+    # GitHub's scheduler often skips runs on free accounts, so each run also schedules the next one
+    # (job "schedule-next" below). This cron is the backup that restarts the cycle if it ever stops.
     - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
-
-concurrency:
-  group: update-news
-  cancel-in-progress: false
+  actions: write
 
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    # Only one update at a time; a second one waits its turn.
+    concurrency:
+      group: update-news
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -71,3 +73,27 @@ jobs:
             sleep $((i * 10))
           done
           exit 1
+
+  # Self-scheduling: wait, then start the next update. Free for public repositories, needs no token.
+  schedule-next:
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 125
+    steps:
+      - name: Wait about two hours, then start the next update
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          sleep 6300
+          # If another update has started since this one (backup schedule or a manual run),
+          # let that one carry on the cycle so only one cycle ever exists.
+          NEWER=$(gh api "repos/$REPO/actions/workflows/update-news.yml/runs?per_page=10" --jq "[.workflow_runs[] | select(.run_number > $RUN_NUMBER)] | length")
+          if [ "$NEWER" -gt 0 ]; then
+            echo "A newer update run exists; it will schedule the next one."
+            exit 0
+          fi
+          gh api -X POST "repos/$REPO/actions/workflows/update-news.yml/dispatches" -f ref=main
+          echo "Next update started."

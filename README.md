@@ -90,7 +90,7 @@ npm run dev     # build and preview at http://localhost:4173
 
 ## Automation (GitHub Actions)
 
-- `.github/workflows/update-news.yml` runs every two hours and can also be started from the **Actions** tab (**Run workflow**). It collects news, runs the tests and a trial build, then commits `data/` only if something changed.
+- `.github/workflows/update-news.yml` runs about every two hours. GitHub's scheduler often skips runs on free accounts, so after each update a `schedule-next` job waits about 1 h 50 min and starts the next run itself (no token needed; Actions minutes are free for public repositories). The cron schedule is a backup that restarts the cycle if it stops. It can also be started from the **Actions** tab (**Run workflow**). It collects news, translates it, runs the tests and a trial build, then commits `data/` only if something changed.
 - `.github/workflows/ci.yml` tests and builds every code change.
 - `.github/workflows/check-feeds.yml` checks that every feed (or candidate URLs you paste in) responds and parses.
 - `.github/workflows/update-bibles.yml` refreshes the public-domain Bible texts (rarely needed).
