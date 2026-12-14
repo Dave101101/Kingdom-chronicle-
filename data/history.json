@@ -1,33 +1,4 @@
 {
- "12-02": {
-  "fetched": "2026-12-02T13:55:45.489Z",
-  "events": [
-   {
-    "year": 1244,
-    "text": "Pope Innocent IV arrives at Lyon for the First Council of Lyon.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_IV",
-    "page": "Pope Innocent IV"
-   },
-   {
-    "year": 1697,
-    "text": "St Paul's Cathedral, rebuilt to the design of Sir Christopher Wren following the Great Fire of London, is consecrated.",
-    "url": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
-    "page": "St Paul's Cathedral"
-   },
-   {
-    "year": 1804,
-    "text": "At Notre Dame Cathedral in Paris, Napoleon Bonaparte crowns himself Emperor of the French.",
-    "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
-    "page": "Notre-Dame de Paris"
-   },
-   {
-    "year": 1980,
-    "text": "Salvadoran Civil War: Four American missionaries are raped and murdered by a death squad.",
-    "url": "https://en.wikipedia.org/wiki/1980_murders_of_U.S._missionaries_in_El_Salvador",
-    "page": "1980 murders of U.S. missionaries in El Salvador"
-   }
-  ]
- },
  "12-03": {
   "fetched": "2026-12-03T16:37:44.892Z",
   "events": [
@@ -318,7 +289,7 @@
   ]
  },
  "12-14": {
-  "fetched": "2026-12-12T14:51:04.914Z",
+  "fetched": "2026-12-14T14:07:09.750Z",
   "events": [
    {
     "year": 872,
@@ -366,6 +337,29 @@
     "text": "A boat carrying 90 asylum seekers crashes into rocks off the coast of Christmas Island, Australia, killing 48 people.",
     "url": "https://en.wikipedia.org/wiki/2010_Christmas_Island_boat_disaster",
     "page": "2010 Christmas Island boat disaster"
+   }
+  ]
+ },
+ "12-16": {
+  "fetched": "2026-12-14T14:07:09.750Z",
+  "events": [
+   {
+    "year": 882,
+    "text": "Pope John VIII is murdered by members of his entourage.",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_VIII",
+    "page": "Pope John VIII"
+   },
+   {
+    "year": 1968,
+    "text": "Second Vatican Council: Official revocation of the Edict of Expulsion of Jews from Spain.",
+    "url": "https://en.wikipedia.org/wiki/Second_Vatican_Council",
+    "page": "Second Vatican Council"
+   },
+   {
+    "year": 2024,
+    "text": "The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.",
+    "url": "https://en.wikipedia.org/wiki/2024_Abundant_Life_Christian_School_shooting",
+    "page": "2024 Abundant Life Christian School shooting"
    }
   ]
  }
