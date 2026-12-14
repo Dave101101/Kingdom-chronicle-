@@ -107,7 +107,7 @@ All sources are listed in [`config/sources.json`](config/sources.json):
 
 After each run, `data/meta.json` shows the status of every feed. Failing feeds are skipped automatically, and the [Sources page](/sources/) marks them as temporarily unavailable.
 
-Tunable environment variables for `npm run fetch`: `KC_KEEP_DAYS` (archive window, default 60), `KC_MAX_ARTICLES` (default 3000), `KC_MAX_AGE_DAYS` (ignore older items when first seen, default 10), `KC_ENRICH_LIMIT` (publisher pages checked per run, default 160), `KC_SKIP_GDELT=1`.
+Tunable environment variables for `npm run fetch`: `KC_KEEP_DAYS` (archive window, default 30), `KC_MAX_ARTICLES` (default 1500, whichever limit is reached first), `KC_MAX_AGE_DAYS` (ignore older items when first seen, default 10), `KC_ENRICH_LIMIT` (publisher pages checked per run, default 260), `KC_SKIP_GDELT=1`.
 
 ## Classification
 

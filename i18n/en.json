@@ -195,7 +195,7 @@
     "all_sections": "All sections",
     "all_sections_desc": "Every section of Kingdom Chronicle.",
     "not_found": "Page not found",
-    "not_found_blurb": "This page has moved or no longer exists. Stories leave the archive after thirty days.",
+    "not_found_blurb": "This page has moved or no longer exists. Older stories leave the archive as new ones arrive.",
     "front_page": "Go to the front page",
     "search_news": "Search the news"
   },
@@ -277,7 +277,7 @@
     "how_feeds": "<strong>{n} public RSS feeds</strong> from Christian newsrooms, official church and denominational news services, and religious-freedom monitors;",
     "how_bing": "<strong>Bing News</strong> searches covering every region, from Nigeria and Kenya to India, Brazil and the Pacific;",
     "how_gdelt": "the <strong>GDELT Project</strong>, an open index of English-language news from around the world.",
-    "how_after": "Each story is then checked for relevance to Christianity, sorted into a category, assigned the country it concerns, compared against other reports so the same event is shown once with every outlet that covered it, and published to this site. The archive currently holds {n} stories, kept for thirty days.",
+    "how_after": "Each story is then checked for relevance to Christianity, sorted into a category, assigned the country it concerns, compared against other reports so the same event is shown once with every outlet that covered it, and published to this site. The archive currently holds the {n} most recent stories, going back to {since}.",
     "std_h": "Editorial standards",
     "std": [
       "<strong>We do not invent news.</strong> Every story links to a report by a named, original publisher. Kingdom Chronicle does not write, rewrite or embellish stories.",

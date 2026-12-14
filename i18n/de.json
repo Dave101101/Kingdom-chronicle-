@@ -195,7 +195,7 @@
     "all_sections": "Alle Rubriken",
     "all_sections_desc": "Alle Rubriken von Kingdom Chronicle.",
     "not_found": "Seite nicht gefunden",
-    "not_found_blurb": "Diese Seite wurde verschoben oder existiert nicht mehr. Meldungen verlassen das Archiv nach dreißig Tagen.",
+    "not_found_blurb": "Diese Seite wurde verschoben oder existiert nicht mehr. Ältere Meldungen verlassen das Archiv, sobald neue hinzukommen.",
     "front_page": "Zur Startseite",
     "search_news": "Nachrichten durchsuchen"
   },
@@ -277,7 +277,7 @@
     "how_feeds": "<strong>{n} öffentliche RSS-Feeds</strong> christlicher Redaktionen, offizieller kirchlicher und konfessioneller Nachrichtendienste sowie von Beobachtungsstellen für Religionsfreiheit;",
     "how_bing": "<strong>Bing-News</strong>-Suchen für alle Regionen – von Nigeria und Kenia bis Indien, Brasilien und den Pazifik;",
     "how_gdelt": "das <strong>GDELT-Projekt</strong>, einen offenen Index englischsprachiger Nachrichten aus aller Welt.",
-    "how_after": "Jede Meldung wird anschließend auf ihren Bezug zum Christentum geprüft, einer Rubrik und dem betroffenen Land zugeordnet, mit anderen Berichten abgeglichen, damit dasselbe Ereignis nur einmal mit allen berichtenden Medien erscheint, und auf dieser Website veröffentlicht. Das Archiv umfasst derzeit {n} Meldungen und wird dreißig Tage aufbewahrt.",
+    "how_after": "Jede Meldung wird anschließend auf ihren Bezug zum Christentum geprüft, einer Rubrik und dem betroffenen Land zugeordnet, mit anderen Berichten abgeglichen, damit dasselbe Ereignis nur einmal mit allen berichtenden Medien erscheint, und auf dieser Website veröffentlicht. Das Archiv umfasst derzeit die {n} neuesten Meldungen, zurück bis zum {since}.",
     "std_h": "Redaktionelle Grundsätze",
     "std": [
       "<strong>Wir erfinden keine Nachrichten.</strong> Jede Meldung verlinkt auf den Bericht eines namentlich genannten Herausgebers. Kingdom Chronicle schreibt, verändert oder schmückt keine Berichte aus.",

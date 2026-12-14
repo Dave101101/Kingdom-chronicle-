@@ -195,7 +195,7 @@
     "all_sections": "Todas las secciones",
     "all_sections_desc": "Todas las secciones de Kingdom Chronicle.",
     "not_found": "Página no encontrada",
-    "not_found_blurb": "Esta página se ha movido o ya no existe. Las noticias salen del archivo a los treinta días.",
+    "not_found_blurb": "Esta página se ha movido o ya no existe. Las noticias más antiguas salen del archivo a medida que llegan otras nuevas.",
     "front_page": "Ir a la portada",
     "search_news": "Buscar noticias"
   },
@@ -277,7 +277,7 @@
     "how_feeds": "<strong>{n} canales RSS públicos</strong> de redacciones cristianas, servicios de noticias oficiales de iglesias y confesiones, y observatorios de la libertad religiosa;",
     "how_bing": "búsquedas de <strong>Bing News</strong> que cubren todas las regiones, desde Nigeria y Kenia hasta la India, Brasil y el Pacífico;",
     "how_gdelt": "el <strong>Proyecto GDELT</strong>, un índice abierto de noticias en inglés de todo el mundo.",
-    "how_after": "Después, cada noticia se comprueba en cuanto a su relación con el cristianismo, se clasifica en una sección, se asigna al país correspondiente, se compara con otras informaciones para que un mismo hecho aparezca una sola vez con todos los medios que lo cubrieron, y se publica en este sitio. El archivo contiene actualmente {n} noticias, conservadas durante treinta días.",
+    "how_after": "Después, cada noticia se comprueba en cuanto a su relación con el cristianismo, se clasifica en una sección, se asigna al país correspondiente, se compara con otras informaciones para que un mismo hecho aparezca una sola vez con todos los medios que lo cubrieron, y se publica en este sitio. El archivo contiene actualmente las {n} noticias más recientes, desde el {since}.",
     "std_h": "Principios editoriales",
     "std": [
       "<strong>No inventamos noticias.</strong> Cada noticia enlaza a la información de un editor original identificado. Kingdom Chronicle no redacta, reescribe ni adorna las noticias.",

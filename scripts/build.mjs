@@ -309,7 +309,7 @@ ${s.catBlocks.map(({ slug, items }) => `<section class="wrap band cat-block">${T
 <script src="/assets/search.js?v=${site.assetVersion}" defer></script>` }));
 
     // ABOUT, SOURCES, 404
-    await page('/about/', T.layout({ ...common, path: '/about/', title: t('about.title'), description: t('about.desc'), body: aboutPage(L, T, site, sources, all.length) }));
+    await page('/about/', T.layout({ ...common, path: '/about/', title: t('about.title'), description: t('about.desc'), body: aboutPage(L, T, site, sources, all.length, all.length ? all[all.length - 1].date : null) }));
     await page('/sources/', T.layout({ ...common, path: '/sources/', title: t('sources.title'), description: t('sources.desc'), body: sourcesPage(L, T, sources, meta, all, study) }));
     await write(`${code === 'en' ? '' : code + '/'}404.html`, T.layout({ ...common, path: '/404.html', title: t('ui.not_found'), noindex: true, alternates: false,
       body: `${T.pageHead({ title: t('ui.not_found'), blurb: esc(t('ui.not_found_blurb')) })}<div class="wrap"><p><a class="btn btn-primary" href="${u('/')}">${esc(t('ui.front_page'))}</a> <a class="btn" href="${u('/search/')}">${esc(t('ui.search_news'))}</a></p>${T.sectionHead(t('nav.latest'), u('/latest/'))}${T.grid(all.slice(0, 6), { summary: false })}</div>` }));
@@ -410,7 +410,7 @@ function onThisDay(L, history, now, limit = 5) {
 <ol class="otd" lang="en">${day.events.slice(0, limit).map((e) => `<li><span class="otd-year">${esc(e.year)}</span><p>${esc(e.text)}${e.url ? ` <a href="${esc(e.url)}" rel="noopener" target="_blank" class="otd-link">Wikipedia</a>` : ''}</p></li>`).join('')}</ol>
 <p class="fine">${esc(L.t('ui.wiki_note'))}</p>`;
 }
-function aboutPage(L, T, site, sources, count) {
+function aboutPage(L, T, site, sources, count, since) {
   const t = L.t;
   const vars = { correction: `${site.repo}/issues/new?title=Correction%3A%20`, contact: `${site.repo}/issues/new?title=Publisher%20request%3A%20`, repo: site.repo, sources: L.url('/sources/') };
   const f = (s) => L.fill(s, vars);
@@ -421,7 +421,7 @@ function aboutPage(L, T, site, sources, count) {
 <h2>${esc(t('about.how_h'))}</h2>
 <p>${esc(t('about.how_intro'))}</p>
 <ul><li>${t('about.how_feeds', { n: sources.feeds.length })}</li><li>${t('about.how_bing')}</li><li>${t('about.how_gdelt')}</li></ul>
-<p>${esc(t('about.how_after', { n: count }))}</p>
+<p>${esc(t('about.how_after', { n: count.toLocaleString(L.meta.intl), since: since ? L.fmtDayMonth(since) : '—' }))}</p>
 <h2>${esc(t('about.std_h'))}</h2>
 <ul>${L.raw('about.std').map((s) => `<li>${f(s)}</li>`).join('')}</ul>
 <h2>${esc(t('about.lang_h'))}</h2>

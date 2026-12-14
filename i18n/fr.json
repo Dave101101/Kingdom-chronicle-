@@ -195,7 +195,7 @@
     "all_sections": "Toutes les rubriques",
     "all_sections_desc": "Toutes les rubriques de Kingdom Chronicle.",
     "not_found": "Page introuvable",
-    "not_found_blurb": "Cette page a été déplacée ou n’existe plus. Les articles quittent les archives après trente jours.",
+    "not_found_blurb": "Cette page a été déplacée ou n’existe plus. Les articles les plus anciens quittent les archives à mesure que de nouveaux arrivent.",
     "front_page": "Aller à la une",
     "search_news": "Rechercher dans l’actualité"
   },
@@ -277,7 +277,7 @@
     "how_feeds": "<strong>{n} flux RSS publics</strong> de rédactions chrétiennes, de services d’information officiels d’Églises et de confessions, et d’observatoires de la liberté religieuse ;",
     "how_bing": "des recherches <strong>Bing News</strong> couvrant toutes les régions, du Nigeria et du Kenya à l’Inde, au Brésil et au Pacifique ;",
     "how_gdelt": "le <strong>projet GDELT</strong>, un index ouvert de l’actualité anglophone du monde entier.",
-    "how_after": "Chaque article est ensuite vérifié pour sa pertinence chrétienne, classé dans une rubrique, rattaché au pays concerné, comparé aux autres articles pour qu’un même événement n’apparaisse qu’une fois avec tous les médias qui l’ont couvert, puis publié sur ce site. Les archives contiennent actuellement {n} articles, conservés trente jours.",
+    "how_after": "Chaque article est ensuite vérifié pour sa pertinence chrétienne, classé dans une rubrique, rattaché au pays concerné, comparé aux autres articles pour qu’un même événement n’apparaisse qu’une fois avec tous les médias qui l’ont couvert, puis publié sur ce site. Les archives contiennent actuellement les {n} articles les plus récents, depuis le {since}.",
     "std_h": "Principes éditoriaux",
     "std": [
       "<strong>Nous n’inventons pas d’informations.</strong> Chaque article renvoie à un éditeur d’origine identifié. Kingdom Chronicle n’écrit, ne réécrit ni n’embellit les articles.",
