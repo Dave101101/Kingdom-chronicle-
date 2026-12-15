@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-15T10:49:30.857Z",
+ "updated": "2026-12-15T11:27:16.784Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "e7d40632ef",
+   "slug": "patriarch-of-moscow-it-was-with-profound-sorrow-that-i-learned-of-the-e7d40632ef",
+   "title": "Patriarch of Moscow: “It was with profound sorrow that I learned of the earthquake in Gansu Province”",
+   "summary": "Patriarch Kirill of Moscow expressed his condolences to the President of the People’s Republic of China, Xi Jinping, following the devastating earthquake that struck Gansu Province. The Patriarch stated in his message: To His Excellency Mr.",
+   "url": "https://orthodoxtimes.com/patriarch-of-moscow-it-was-with-profound-sorrow-that-i-learned-of-the-earthquake-in-gansu-province/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-moscow-it-was-with-profound-sorrow-that-i-learned-of-the-earthquake-in-gansu-province",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-15T11:12:45.000Z",
+   "firstSeen": "2026-12-15T11:27:16.784Z",
+   "country": "Russia",
+   "countries": [
+    "Russia"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/moscow-kyrill-1140x570-1-1024x512-1.jpeg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "beaa4c3b40",
+   "slug": "popes-world-peace-day-message-politics-must-disarm-technology-to-beaa4c3b40",
+   "title": "Pope’s World Peace Day Message: Politics must disarm technology to serve peace",
+   "summary": "In his Message for the 60th World Day of Peace, Pope Leo XIV warns that the military use of artificial intelligence could allow it to “make decisions in our place,” and calls on governments and civil society to “guide technological development in good time” to build a future “in justice and fraternity.”",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T11:01:00.000Z",
+   "firstSeen": "2026-12-15T11:27:16.784Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government",
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/10/28/2026-10-28-udienza-generale/1793183415843.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
   {
    "id": "36980b468a",
    "slug": "four-choirs-celebrate-the-nativity-of-christ-at-the-cathedral-of-agia-36980b468a",
@@ -59,6 +121,33 @@
    "sections": [],
    "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-92.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ade581f5b1",
+   "slug": "addicted-to-control-an-advent-invitation-to-surrender-ade581f5b1",
+   "title": "Addicted to control? An Advent invitation to surrender",
+   "summary": "Once in a while you hear a story of transformation — of a life turned upside down, inside out, and then put back together again — that takes your breath away.",
+   "url": "https://aleteia.org/2026/12/15/addicted-to-control-an-advent-invitation-to-surrender/",
+   "canonical": "https://aleteia.org/2026/12/15/addicted-to-control-an-advent-invitation-to-surrender",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Soren and Ever Johnson",
+   "date": "2026-12-15T10:07:59.000Z",
+   "firstSeen": "2026-12-15T11:27:16.784Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Faddicted-to-control-an-advent-invitation-to-surrender",
+   "imageCredit": "Aleteia",
    "alsoReportedBy": []
   },
   {
@@ -134,12 +223,11 @@
    "author": "Matthew Green",
    "date": "2026-12-15T09:57:16.000Z",
    "firstSeen": "2026-12-15T10:49:30.857Z",
-   "country": "United States",
+   "country": "Vatican City",
    "countries": [
-    "United States",
-    "Croatia"
+    "Vatican City"
    ],
-   "region": "north-america",
+   "region": "europe",
    "category": "leaders",
    "categories": [
     "leaders"
@@ -1583,9 +1671,9 @@
     "Kenya"
    ],
    "region": "africa",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/collage_800x500-1_1797330109.jpg/640",
@@ -3411,6 +3499,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "f6bf30381c",
+   "slug": "pope-leo-xiv-commends-cardinal-wamalas-decades-of-service-to-church-f6bf30381c",
+   "title": "Pope Leo XIV Commends Cardinal Wamala’s Decades of Service to Church in Uganda at 100th Birthday",
+   "summary": "Pope Leo XIV has commended Emmanuel Cardinal Wamala , the Archbishop Emeritus of Uganda’s Catholic Archdiocese of Kampala , for his years of devoted service to the Catholic Church and the people of God in the East African nation.",
+   "url": "https://www.aciafrica.org/news/25997/pope-leo-xiv-commends-cardinal-wamalas-decades-of-service-to-church-in-uganda-at-100th-birthday",
+   "canonical": "https://aciafrica.org/news/25997/pope-leo-xiv-commends-cardinal-wamalas-decades-of-service-to-church-in-uganda-at-100th-birthday",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-14T14:44:00.000Z",
+   "firstSeen": "2026-12-15T11:27:16.784Z",
+   "country": "Uganda",
+   "countries": [
+    "Uganda"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/collage_set3_800x500_1797331793.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "d6253603a6",
    "slug": "joy-does-not-mean-absence-of-suffering-christians-in-nigeria-d6253603a6",
    "title": "“Joy does not mean absence of suffering”: Christians in Nigeria Encouraged to Endure amid “disturbing realities”",
@@ -3430,9 +3547,9 @@
     "Nigeria"
    ],
    "region": "africa",
-   "category": "missions",
+   "category": "church-news",
    "categories": [
-    "missions"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/collage_4photos_800x500_1797331214.jpg/640",
@@ -3818,9 +3935,9 @@
     "Cameroon"
    ],
    "region": "africa",
-   "category": "missions",
+   "category": "church-news",
    "categories": [
-    "missions"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/collage_set2_800x500_1797331457.jpg/640",
@@ -45669,127 +45786,6 @@
    "sections": [],
    "image": "https://catholicweekly.com.au/wp-content/uploads/2018/10/Flader808-e1796169349799.gif",
    "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "bdedda6fa6",
-   "slug": "disneys-hexed-is-a-familiar-but-likable-take-on-witchcraft-bdedda6fa6",
-   "title": "Disney’s ‘Hexed’ is a familiar but likable take on witchcraft",
-   "summary": "(RNS) — Despite some religious objections to its subject matter, ‘Hexed,’ Disney's latest animated film, is less about witchcraft than telling a family story.",
-   "url": "https://religionnews.com/2026/12/02/disneys-hexed-is-a-familiar-but-likeable-take-on-witchcraft/",
-   "canonical": "https://religionnews.com/2026/12/02/disneys-hexed-is-a-familiar-but-likeable-take-on-witchcraft",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Heather Greene",
-   "date": "2026-12-02T23:12:11.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Disney-HEXED2.jpg",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "70c3e752dc",
-   "slug": "midterm-victories-bring-the-real-work-of-serving-are-muslim-70c3e752dc",
-   "title": "Midterm victories bring the real work of serving: Are Muslim communities ready?",
-   "summary": "(RNS) — With at least seven Muslims elected to Congress and numerous other candidates who won in the midterms, are the Muslim communities who supported them ready for leaders who will balance religion with serving broadly?",
-   "url": "https://religionnews.com/2026/12/02/midterm-victories-bring-the-real-work-of-serving-are-muslim-communities-ready/",
-   "canonical": "https://religionnews.com/2026/12/02/midterm-victories-bring-the-real-work-of-serving-are-muslim-communities-ready",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Dilshad Ali",
-   "date": "2026-12-02T23:07:52.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "99cfeb440f",
-   "slug": "cardinal-repole-offers-5-keys-for-a-synodal-approach-to-priestly-99cfeb440f",
-   "title": "Cardinal Repole offers 5 keys for a synodal approach to priestly ministry",
-   "summary": "The Archbishop of Turin called the process “a journey of spiritual renewal and structural reform, aimed at making the Church more participatory and missionary.”",
-   "url": "https://www.ewtnnews.com/world/europe/italian-cardinal-offers-5-keys-for-a-synodal-approach-to-priestly-ministry",
-   "canonical": "https://ewtnnews.com/world/europe/italian-cardinal-offers-5-keys-for-a-synodal-approach-to-priestly-ministry",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Nicolás de Cárdenas",
-   "date": "2026-12-02T23:00:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Italy",
-   "countries": [
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/sacerdotes_CEE261130_c02hpb_fzdl6n.jpg",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/02/cardinal-repole-offers-5-keys-for-a-synodal-approach-to-priestly-ministry/",
-     "canonical": "https://catholicworldreport.com/2026/12/02/cardinal-repole-offers-5-keys-for-a-synodal-approach-to-priestly-ministry",
-     "date": "2026-12-02T23:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "de9e39c016",
-   "slug": "shawn-mendes-and-bruna-marquezines-vatican-visit-sparks-wedding-de9e39c016",
-   "title": "Shawn Mendes and Bruna Marquezine's Vatican visit sparks wedding rumours, here's why they asked Pope Leo XIV to bless two rings",
-   "summary": "Shawn Mendes and Bruna Marquezine attended Pope Leo XIV's weekly general audience on Wednesday, December 2, at the Paul VI Audience Hall in Rome.",
-   "url": "https://www.hindustantimes.com/entertainment/music/shawn-mendes-and-bruna-marquezine-vatican-visit-sparks-wedding-rumours-here-is-why-they-asked-pope-leo-xiv-to-bless-two-rings-101796277458347.html",
-   "canonical": "https://hindustantimes.com/entertainment/music/shawn-mendes-and-bruna-marquezine-vatican-visit-sparks-wedding-rumours-here-is-why-they-asked-pope-leo-xiv-to-bless-two-rings-101796277458347.html",
-   "publisher": "Hindustan Times",
-   "publisherHome": "https://hindustantimes.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-02T22:18:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/logo/POPE-AUDIENCE--22_1796278131796_qORM_1796278142160_M0Tx_9a4e7fbf-b40a-46db-aaeb-073191e3c47a_Nzgg.JPG",
-   "imageCredit": "Hindustan Times",
    "alsoReportedBy": []
   }
  ]
