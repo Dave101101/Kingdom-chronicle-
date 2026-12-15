@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:48:04.291Z",
+ "updated": "2026-12-15T03:36:21.711Z",
  "count": 1500,
  "articles": [
   {
@@ -59,6 +59,42 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/1fee2e56-ead6-465f-b357-3ef24e6d888b?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/14/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year/",
+     "canonical": "https://catholicworldreport.com/2026/12/14/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year",
+     "date": "2026-12-15T00:39:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "0fcfbf7010",
+   "slug": "book-details-the-work-of-missionaries-in-south-sudan-during-four-0fcfbf7010",
+   "title": "Book details the work of missionaries in South Sudan during four decades",
+   "summary": "A new book, Moving with the People: St. Patrick’s Missionary Society in South Sudan, 1983–2022, by Ydo Jacobs, an Irish lay missionary, was published recently by the St. Patrick’s Missionary Society.",
+   "url": "https://www.catholicworldreport.com/2026/12/14/new-book-details-a-mission-tested-by-war/",
+   "canonical": "https://catholicworldreport.com/2026/12/14/new-book-details-a-mission-tested-by-war",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Ngala Killian Chimtom",
+   "date": "2026-12-15T00:15:04.000Z",
+   "firstSeen": "2026-12-15T03:36:21.711Z",
+   "country": "South Sudan",
+   "countries": [
+    "South Sudan"
+   ],
+   "region": "africa",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/SPSimagehd-150x150.jpg",
+   "imageCredit": "Catholic World Report",
    "alsoReportedBy": []
   },
   {
@@ -119,7 +155,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/a6486e43-164c-4c9d-aedb-747fb85b7e17?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/14/3-republicans-urge-trump-to-confront-christian-persecution-with-nigerian-president-at-g20-summit/",
+     "canonical": "https://catholicworldreport.com/2026/12/14/3-republicans-urge-trump-to-confront-christian-persecution-with-nigerian-president-at-g20-summit",
+     "date": "2026-12-14T23:44:33.000Z"
+    }
+   ]
   },
   {
    "id": "16bc265de2",
@@ -1466,7 +1509,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/14/2026-12-14-concerto-di-natale-in-onore-del-santo-padre/1797268613216.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "LiCAS.news",
+     "url": "https://www.licas.news/2026/12/15/pope-at-christmas-concert-rediscover-silence-to-hear-song-of-peace/",
+     "canonical": "https://licas.news/2026/12/15/pope-at-christmas-concert-rediscover-silence-to-hear-song-of-peace",
+     "date": "2026-12-15T01:49:15.000Z"
+    }
+   ]
   },
   {
    "id": "b2dd8cad21",
@@ -2510,6 +2560,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "e2e0d264ba",
+   "slug": "pope-leo-rediscover-the-value-of-silence-e2e0d264ba",
+   "title": "Pope Leo: Rediscover the value of silence",
+   "summary": "\"May the Lord grant us the grace to experience silence as a place where we can listen to the song of peace that Christmas proclaims and that our age so greatly needs,\" Pope Leo concluded.",
+   "url": "https://www.yahoo.com/news/world/articles/pope-leo-rediscover-value-silence-221248521.html",
+   "canonical": "https://yahoo.com/news/world/articles/pope-leo-rediscover-value-silence-221248521.html",
+   "publisher": "Yahoo News",
+   "publisherHome": "https://yahoo.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-14T14:12:00.000Z",
+   "firstSeen": "2026-12-15T03:36:21.711Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/04789e530c8b86ebbd1376e80a77364b5ad89d67b3ac524b706d839ca0b54fed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnewsnation_articles_600%2F48aa32e9faea29844bb03366ec2a5c5d.jpg_up.jpg",
+   "imageCredit": "Yahoo",
+   "alsoReportedBy": []
+  },
+  {
    "id": "8aa588d50c",
    "slug": "lebanon-bishop-chami-appeals-for-fasting-and-prayer-for-peace-8aa588d50c",
    "title": "Lebanon: Bishop Chami appeals for fasting and prayer for peace",
@@ -3469,6 +3548,35 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273107_w_550_370_604_264.jpg?v=20261214054307",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "70fed7970d",
+   "slug": "pope-leo-names-new-cardinal-who-challenged-trumps-immigration-raids-70fed7970d",
+   "title": "Pope Leo Names New Cardinal Who Challenged Trump’s Immigration Raids",
+   "summary": "Archbishop Ronald A. Hicks of New York has said his goal was to “amplify” the voice of Pope Leo XIV—a pointed Trump critic.",
+   "url": "https://www.newsweek.com/pope-leo-names-new-cardinal-who-challenged-trumps-immigration-raids-12822127",
+   "canonical": "https://newsweek.com/pope-leo-names-new-cardinal-who-challenged-trumps-immigration-raids-12822127",
+   "publisher": "Newsweek",
+   "publisherHome": "https://newsweek.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-14T10:27:00.000Z",
+   "firstSeen": "2026-12-15T03:36:21.711Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26036845180169.jpg?w=1200&crop=1",
+   "imageCredit": "Newsweek",
    "alsoReportedBy": []
   },
   {
@@ -4511,7 +4619,14 @@
    "sections": [],
    "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/ABP-CHARLES-BROWN-CBCP-02-scaled.jpg",
    "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Catholic Leader",
+     "url": "https://catholicleader.com.au/news/australia/church-welcomes-new-papal-nuncio-to-australia/",
+     "canonical": "https://catholicleader.com.au/news/australia/church-welcomes-new-papal-nuncio-to-australia",
+     "date": "2026-12-14T16:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "3208a8528d",
@@ -45716,93 +45831,6 @@
    ],
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/Lilly-Endowment-.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b0bbf3c354",
-   "slug": "bishops-advent-mental-health-prayer-service-guide-offers-comfort-amid-b0bbf3c354",
-   "title": "Bishops’ Advent mental health prayer service guide offers comfort amid ‘joyous’ but ‘stressful’ season",
-   "summary": "The U. S. Catholic bishops have released their first-ever guide to an Advent prayer service for mental health. The post Bishops’ Advent mental health prayer service guide offers comfort amid ‘joyous’ but ‘stressful’ season first appeared on OSV News .",
-   "url": "https://www.osvnews.com/bishops-advent-mental-health-prayer-service-guide-offers-comfort-amid-joyous-but-stressful-season/?utm_source=rss&utm_medium=rss&utm_campaign=bishops-advent-mental-health-prayer-service-guide-offers-comfort-amid-joyous-but-stressful-season",
-   "canonical": "https://osvnews.com/bishops-advent-mental-health-prayer-service-guide-offers-comfort-amid-joyous-but-stressful-season",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Gina Christian",
-   "date": "2026-12-02T18:27:22.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/11/20241202T0844-ADVENT-FORDHAM-UNIVERSITY-1785795.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "0b9c5c8640",
-   "slug": "full-text-pope-leo-xivs-general-audience-given-december-2-2026-0b9c5c8640",
-   "title": "Full text: Pope Leo XIV’s general audience given December 2, 2026",
-   "summary": "The following is the full text of Pope Leo XIV’s general audience address given Dec. 2 in Paul VI Audience Hall. The post Full text: Pope Leo XIV’s general audience given December 2, 2026 first appeared on OSV News .",
-   "url": "https://www.osvnews.com/full-text-pope-leo-xivs-general-audience-given-december-2-2026/?utm_source=rss&utm_medium=rss&utm_campaign=full-text-pope-leo-xivs-general-audience-given-december-2-2026",
-   "canonical": "https://osvnews.com/full-text-pope-leo-xivs-general-audience-given-december-2-2026",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Pope Leo XIV",
-   "date": "2026-12-02T18:23:50.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261202T1200-WEDNESDAY-AUDIENCE-FULL-TEXT-DEC-02-2026-1831728.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5300bb8fac",
-   "slug": "the-metropolitan-of-sweden-at-the-apostolic-nuncios-christmas-5300bb8fac",
-   "title": "The Metropolitan of Sweden at the Apostolic Nuncio’s Christmas Reception",
-   "summary": "On Wednesday, December 2, 2026, Metropolitan Cleopas of Sweden and All Scandinavia, responding to the gracious invitation of the Apostolic Nuncio to Sweden, Archbishop Julio Murat of Orange, attended the Christmas reception (Advent Reception), accompanied by Bishop Bartholomew of Elaia.",
-   "url": "https://orthodoxtimes.com/the-metropolitan-of-sweden-at-the-apostolic-nuncios-christmas-reception/",
-   "canonical": "https://orthodoxtimes.com/the-metropolitan-of-sweden-at-the-apostolic-nuncios-christmas-reception",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-02T18:03:47.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Sweden",
-   "countries": [
-    "Sweden"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/o-mitropolitis-souidias-stin-christougenniatiki-dexiosi-tou-apostolikou-nountsiou-2.jpg",
    "imageCredit": "Orthodox Times",
    "alsoReportedBy": []
   }
