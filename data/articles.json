@@ -1,7 +1,293 @@
 {
- "updated": "2026-12-14T22:10:26.704Z",
+ "updated": "2026-12-14T23:58:59.859Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "16bc265de2",
+   "slug": "nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks-16bc265de2",
+   "title": "Nigerian Security Agencies Arrest 7 Suspects in Plateau Attacks",
+   "summary": "Nigerian security agencies have arrested seven suspects accused of masterminding and participating in attacks on communities in Barkin Ladi Local Government Area of Plateau state, where Christian communities have experienced repeated deadly violence.",
+   "url": "https://persecution.org/2026/12/14/nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks/",
+   "canonical": "https://persecution.org/2026/12/14/nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks",
+   "publisher": "International Christian Concern",
+   "publisherHome": "https://www.persecution.org",
+   "sourceId": "icc",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "commsmanager",
+   "date": "2026-12-14T23:38:54.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://persecution.org/wp-content/uploads/2026/12/Nigerian-suspects.jpg",
+   "imageCredit": "International Christian Concern",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ff4da72826",
+   "slug": "venezuelan-evangelical-councils-nominee-interviewed-for-supreme-court-ff4da72826",
+   "title": "Venezuelan evangelical council's nominee interviewed for Supreme Court seat",
+   "summary": "Lawyer Nelly Josefina Cuenca de Ramírez, the Evangelical Council of Venezuela's nominee for the country's Supreme Court of Justice (TSJ), appeared before the Judicial Nominations Committee in Caracas on Dec.",
+   "url": "https://www.christiandaily.com/news/venezuelan-evangelical-council-s-nominee-interviewed-for-supreme-court-seat",
+   "canonical": "https://christiandaily.com/news/venezuelan-evangelical-council-s-nominee-interviewed-for-supreme-court-seat",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-14T23:25:00.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "Venezuela",
+   "countries": [
+    "Venezuela"
+   ],
+   "region": "south-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4532.png",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "91017b94d8",
+   "slug": "ghanas-anglican-bishops-urge-clergy-to-stop-prophesying-a-third-term-91017b94d8",
+   "title": "Ghana’s Anglican bishops urge clergy to stop prophesying a third term for Mahama",
+   "summary": "The Anglican bishops of Ghana have asked the country’s clergy to stop invoking God in support of a third term for President John Dramani Mahama, warning that true prophecy exists “to uphold truth and edify the nation, never to create confusion around the established laws of the land.”",
+   "url": "https://anglican.ink/2026/12/14/ghanas-anglican-bishops-urge-clergy-to-stop-prophesying-a-third-term-for-mahama/",
+   "canonical": "https://anglican.ink/2026/12/14/ghanas-anglican-bishops-urge-clergy-to-stop-prophesying-a-third-term-for-mahama",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "George Conger",
+   "date": "2026-12-14T23:06:10.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "Ghana",
+   "countries": [
+    "Ghana"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2025/09/Cyril-Ben-Smith.webp",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8a5d85d341",
+   "slug": "was-jesus-a-refugee-talaricos-comments-spark-renewed-debate-over-holy-8a5d85d341",
+   "title": "Was Jesus a refugee? Talarico’s comments spark renewed debate over Holy Family’s immigration status",
+   "summary": "(RNS) — A little-told part of the Christmas story has sparked an ongoing debate over immigration.",
+   "url": "https://religionnews.com/2026/12/14/was-jesus-a-refugee-talaricos-comments-spark-renewed-debate-over-holy-familys-immigration-status/",
+   "canonical": "https://religionnews.com/2026/12/14/was-jesus-a-refugee-talaricos-comments-spark-renewed-debate-over-holy-familys-immigration-status",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Bob Smietana",
+   "date": "2026-12-14T23:00:30.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2025/12/webRNS-Nativity-Ice2-807x606.jpg/",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cf239494d2",
+   "slug": "general-synod-approves-amended-safeguarding-code-cf239494d2",
+   "title": "General Synod approves amended safeguarding Code",
+   "summary": "General Synod has approved the Amending Managing Safeguarding Concerns and Allegations Code of Practice.",
+   "url": "https://anglican.ink/2026/12/14/general-synod-approves-amended-safeguarding-code/",
+   "canonical": "https://anglican.ink/2026/12/14/general-synod-approves-amended-safeguarding-code",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Press Release",
+   "date": "2026-12-14T22:45:33.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://anglican.ink/wp-content/uploads/2026/12/OnlineGeneralSynod.jpg",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c138434ea9",
+   "slug": "rebuke-combined-with-an-injunction-has-been-imposed-on-the-former-c138434ea9",
+   "title": "Rebuke combined with an injunction has been imposed on the former Bishop of Durham",
+   "summary": "At a previous hearing Bishop Paul had admitted misconduct over his handling of information disclosed to him concerning the abuse perpetrated by John Smyth.",
+   "url": "https://anglican.ink/2026/12/14/rebuke-combined-with-an-injunction-has-been-imposed-on-the-former-bishop-of-durham/",
+   "canonical": "https://anglican.ink/2026/12/14/rebuke-combined-with-an-injunction-has-been-imposed-on-the-former-bishop-of-durham",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Press Release",
+   "date": "2026-12-14T22:43:38.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2025/06/Paul-Butler-of-Durham.jpg",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5656866fb5",
+   "slug": "who-is-st-lucy-the-martyr-celebrated-with-wreath-crowns-and-candles-5656866fb5",
+   "title": "Who is St. Lucy, the martyr celebrated with wreath-crowns and candles?",
+   "summary": "(OSV News) — St. Lucy came from the Sicilian city of Syracuse and died in 304 when she was around 21 years old. Not much is known about her aside… The post Who is St.",
+   "url": "https://www.osvnews.com/the-holiness-of-the-virgin-martyr-st-lucy/?utm_source=rss&utm_medium=rss&utm_campaign=the-holiness-of-the-virgin-martyr-st-lucy",
+   "canonical": "https://osvnews.com/the-holiness-of-the-virgin-martyr-st-lucy",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-14T22:42:10.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261209T1430-ST-LUCY-FAITHFULNESS-1832225-1024x653.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a412900aeb",
+   "slug": "christian-man-challenges-looksmaxxer-braden-peters-to-find-self-worth-a412900aeb",
+   "title": "Christian man challenges 'looksmaxxer' Braden Peters to find self-worth in Christ",
+   "summary": "A young Christian man pressed \"looksmaxxer\" Braden Peters, better known as \"Clavicular,\" to find his value in Jesus Christ instead of his appearance during an episode of \"Surrounded\" that aired Sunday.",
+   "url": "https://www.christianpost.com/news/looksmaxxer-braden-peters-urged-to-find-self-worth-in-christ.html",
+   "canonical": "https://christianpost.com/news/looksmaxxer-braden-peters-urged-to-find-self-worth-in-christ.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jon Brown",
+   "date": "2026-12-14T22:22:00.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273115_w_550_309.jpg?v=20261214172349",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "930e389864",
+   "slug": "the-christmas-journey-remains-too-far-for-billions-of-believers-930e389864",
+   "title": "The Christmas journey remains too far for billions of believers",
+   "summary": "Drawing on the extraordinary journey the wise men made to worship Jesus in Bethlehem, we are challenged to consider something many of us take for granted at Christmas—having a church close to home.",
+   "url": "https://www.christiandaily.com/news/the-christmas-journey-remains-too-far-for-billions-of-believers",
+   "canonical": "https://christiandaily.com/news/the-christmas-journey-remains-too-far-for-billions-of-believers",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-14T22:20:00.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4534.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2a883d4c55",
+   "slug": "cuba-is-sick-cubas-bishops-call-for-urgent-changes-in-their-2026-2a883d4c55",
+   "title": "‘Cuba is sick’: Cuba’s bishops call for urgent changes in their 2026 Christmas message",
+   "summary": "While the bishops warned of the serious crisis facing the island nation and called for urgent changes, they encouraged Cubans to have hope amid the difficulties.",
+   "url": "https://www.ewtnnews.com/world/americas/cuba-is-sick-bishops-call-for-urgent-changes-in-their-2026-christmas-message",
+   "canonical": "https://ewtnnews.com/world/americas/cuba-is-sick-bishops-call-for-urgent-changes-in-their-2026-christmas-message",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Diego López Marina",
+   "date": "2026-12-14T21:55:47.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/9db51821-d824-4c12-8b78-f6428545ba17?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
   {
    "id": "2ea93378a7",
    "slug": "leos-lesson-in-conclave-math-2ea93378a7",
@@ -78,9 +364,9 @@
     "Venezuela"
    ],
    "region": "south-america",
-   "category": "humanitarian",
+   "category": "church-news",
    "categories": [
-    "humanitarian"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -227,6 +513,35 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ddecb5df1c",
+   "slug": "u-s-catholic-bishops-express-prayerful-solidarity-following-milwaukee-ddecb5df1c",
+   "title": "U.S. Catholic bishops express ‘prayerful solidarity’ following Milwaukee mosque attack",
+   "summary": "“Violence and hatred have no place in our community,” Milwaukee Archbishop Jeffrey Grob said.",
+   "url": "https://www.ewtnnews.com/world/us/u-s-catholic-bishops-express-prayerful-solidarity-with-muslims-after-gunman-attacks-mosque",
+   "canonical": "https://ewtnnews.com/world/us/u-s-catholic-bishops-express-prayerful-solidarity-with-muslims-after-gunman-attacks-mosque",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Tyler Arnold",
+   "date": "2026-12-14T20:55:49.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/1ffbf830-a5ee-4c95-af82-f20291cf9907?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -462,7 +777,14 @@
    ],
    "image": "https://cdn.ewtn.com/v1/ewtn-news/es/Cardenal_Parolin_Daniel_Ibanez_EWTN_News_03082026_fgthl0?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/14/vatican-secretary-of-state-continues-direct-diplomacy-with-irans-president/",
+     "canonical": "https://catholicworldreport.com/2026/12/14/vatican-secretary-of-state-continues-direct-diplomacy-with-irans-president",
+     "date": "2026-12-14T20:05:39.000Z"
+    }
+   ]
   },
   {
    "id": "36f5191cde",
@@ -883,7 +1205,14 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2024/12/unnamed-file.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Catholic Weekly",
+     "url": "https://catholicweekly.com.au/pope-urges-priests-to-rethink-ministry-type/?utm_source=rss&utm_medium=rss&utm_campaign=pope-urges-priests-to-rethink-ministry-type",
+     "canonical": "https://catholicweekly.com.au/pope-urges-priests-to-rethink-ministry-type",
+     "date": "2026-12-14T22:18:51.000Z"
+    }
+   ]
   },
   {
    "id": "e87aa4a455",
@@ -3368,6 +3697,35 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/mmb.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1b95b8ce4f",
+   "slug": "dwindling-christian-community-in-syrias-aleppo-struggles-amid-exodus-1b95b8ce4f",
+   "title": "Dwindling Christian community in Syria's Aleppo struggles amid exodus",
+   "summary": "According to figures compiled by local churches, Aleppo’s Christian population has fallen from an estimated 300,000 before the outbreak of Syria’s civil war in 2011 to about 22,000 in 2026 — a decline ...",
+   "url": "https://www.voanews.com/a/dwindling-christian-community-in-syria-s-aleppo-struggles-amid-exodus/8234973.html",
+   "canonical": "https://voanews.com/a/dwindling-christian-community-in-syria-s-aleppo-struggles-amid-exodus/8234973.html",
+   "publisher": "Voice of America",
+   "publisherHome": "https://voanews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-14T08:36:00.000Z",
+   "firstSeen": "2026-12-14T23:58:59.859Z",
+   "country": "Syria",
+   "countries": [
+    "Syria"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://gdb.voanews.com/852aac3d-705c-4811-c3ab-08df3efe370f_cx0_cy2_cw0_w1200_h630.jpg",
+   "imageCredit": "Voice of America",
    "alsoReportedBy": []
   },
   {
@@ -14959,6 +15317,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/10/south-korea-approves-first-abortion-pill-drawing-catholic-criticism/",
      "canonical": "https://catholicworldreport.com/2026/12/10/south-korea-approves-first-abortion-pill-drawing-catholic-criticism",
      "date": "2026-12-10T14:45:00.000Z"
+    },
+    {
+     "publisher": "INFOVATICANA",
+     "url": "https://infovaticana.com/en/2026/12/14/south-korea-approves-its-first-abortion-pill-despite-opposition-from-the-catholic-church/",
+     "canonical": "https://infovaticana.com/en/2026/12/14/south-korea-approves-its-first-abortion-pill-despite-opposition-from-the-catholic-church",
+     "date": "2026-12-13T16:00:00.000Z"
     }
    ]
   },
@@ -45428,368 +45792,6 @@
      "date": "2026-12-02T23:43:48.000Z"
     }
    ]
-  },
-  {
-   "id": "0a9dd5af9f",
-   "slug": "religious-sister-who-remained-in-syria-receives-award-for-courage-0a9dd5af9f",
-   "title": "Religious sister who remained in Syria receives award for courage",
-   "summary": "Sister Annie says that in Syria, every family has “a story of patience, loss, and hope.” A religious sister who remained in Aleppo, Syria, as bombs fell and one of the Middle East’s oldest Christian communities faced extinction has received a prestigious award recognizing her courage and faith.",
-   "url": "https://www.churchinneed.org/religious-sister-who-remained-in-syria-receives-courage-award/",
-   "canonical": "https://churchinneed.org/religious-sister-who-remained-in-syria-receives-courage-award",
-   "publisher": "Aid to the Church in Need",
-   "publisherHome": "https://www.churchinneed.org",
-   "sourceId": "acn",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "ACN Staff",
-   "date": "2026-12-02T17:27:17.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Syria",
-   "countries": [
-    "Syria"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-49.png",
-   "imageCredit": "Aid to the Church in Need",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "adb6d903cd",
-   "slug": "christians-beaten-in-india-threatened-with-expulsion-adb6d903cd",
-   "title": "Christians beaten in India threatened with expulsion",
-   "summary": "Hindu extremists who beat Christians worshipping in a home in October have threatened to expel them from their village if police take action against them, sources said.",
-   "url": "https://www.christiandaily.com/news/christians-beaten-in-india-threatened-with-expulsion",
-   "canonical": "https://christiandaily.com/news/christians-beaten-in-india-threatened-with-expulsion",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-02T17:22:00.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/44/4492.jpeg",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a022f112cc",
-   "slug": "european-rights-court-asked-to-rule-on-turkiye-missionary-bans-a022f112cc",
-   "title": "European rights court asked to rule on Türkiye missionary bans",
-   "summary": "A global religious freedom law group is urging the European Court of Human Rights to intervene on behalf of more than 200 foreign Christians whom Türkiye banned alongside their families.",
-   "url": "https://www.christiandaily.com/news/european-rights-court-asked-to-rule-on-turkiye-missionary-bans",
-   "canonical": "https://christiandaily.com/news/european-rights-court-asked-to-rule-on-turkiye-missionary-bans",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-02T16:46:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Turkey",
-   "countries": [
-    "Turkey"
-   ],
-   "region": "asia",
-   "category": "religious-freedom",
-   "categories": [
-    "religious-freedom",
-    "missions",
-    "government"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/44/4491.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d7f63e275e",
-   "slug": "women-of-the-bible-to-take-center-stage-in-vatican-advent-meditations-d7f63e275e",
-   "title": "Women of the Bible to take center stage in Vatican Advent meditations",
-   "summary": "Pope Leo XIV will attend three Friday reflections exploring the biblical women who prepared the way for Mary's \"yes\" to God.",
-   "url": "https://www.ewtnnews.com/vatican/women-of-the-bible-to-take-center-stage-in-vatican-advent-meditations",
-   "canonical": "https://ewtnnews.com/vatican/women-of-the-bible-to-take-center-stage-in-vatican-advent-meditations",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Almudena Martínez-Bordiú",
-   "date": "2026-12-02T16:32:46.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn1.ewtn.com/image/upload/260403_GOOD_FRIDAY_CELEBRATION_OF_THE_PASSION_OF_THE_LORD_Daniel_Ib%C3%A1%C3%B1ez_20_oefqjw.jpg",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/02/women-of-the-bible-to-take-center-stage-in-vatican-advent-meditations/",
-     "canonical": "https://catholicworldreport.com/2026/12/02/women-of-the-bible-to-take-center-stage-in-vatican-advent-meditations",
-     "date": "2026-12-02T16:32:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "8dde1d91ac",
-   "slug": "latin-patriarchate-to-crux-now-us-has-responsibility-to-influence-8dde1d91ac",
-   "title": "Latin Patriarchate to Crux Now: US has ‘responsibility’ to influence Israel following latest attack on West Bank Christians",
-   "summary": "Following the attack on two Christians villages on Tuesday by Israeli settlers, an expert from the region said that countries such as the United States that support Israel have a responsibility to influence the current government.",
-   "url": "https://cruxnow.com/church-in-the-middle-east/2026/12/latin-patriarchate-to-crux-now-us-has-responsibility-to-influence-israel-following-latest-attack-on-west-bank-christians/",
-   "canonical": "https://cruxnow.com/church-in-the-middle-east/2026/12/latin-patriarchate-to-crux-now-us-has-responsibility-to-influence-israel-following-latest-attack-on-west-bank-christians",
-   "publisher": "Crux",
-   "publisherHome": "https://cruxnow.com",
-   "sourceId": "crux",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Fionn Shiner",
-   "date": "2026-12-02T16:31:43.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Israel",
-   "countries": [
-    "Israel",
-    "United States",
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://cruxnow.com/wp-content/uploads/2026/12/priest-in-gaza.png",
-   "imageCredit": "Crux",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2ffbe073ae",
-   "slug": "new-report-finds-fundraising-is-faith-based-nonprofits-weakest-2ffbe073ae",
-   "title": "New report finds fundraising is faith-based nonprofits’ weakest capability and strongest link to growth",
-   "summary": "Mission Increase",
-   "url": "https://religionnews.com/2026/12/02/new-report-finds-fundraising-is-faith-based-nonprofits-weakest-capability-and-strongest-link-to-growth/",
-   "canonical": "https://religionnews.com/2026/12/02/new-report-finds-fundraising-is-faith-based-nonprofits-weakest-capability-and-strongest-link-to-growth",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "RNS Press Release Distribution Service",
-   "date": "2026-12-02T16:26:41.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "special-reports"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3d9131c880",
-   "slug": "youversion-reveals-bible-verse-people-turned-to-most-in-2026-hint-its-3d9131c880",
-   "title": "YouVersion reveals Bible verse people turned to most in 2026. Hint: It's in the New Testament",
-   "summary": "YouVersion has announced its Bible verse of the year: the verse users of its globally popular Bible app engaged with most.",
-   "url": "https://www.christianpost.com/news/youversion-reveals-bible-verse-people-turned-to-most-in-2026.html",
-   "canonical": "https://christianpost.com/news/youversion-reveals-bible-verse-people-turned-to-most-in-2026.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Gryboski",
-   "date": "2026-12-02T16:21:24.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272958_w_550_367_556_317.jpg?v=20261202113519",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "00a590d5ae",
-   "slug": "vatican-says-a-cardinal-will-represent-holy-see-at-davos-conference-00a590d5ae",
-   "title": "Vatican says a cardinal will represent Holy See at Davos conference",
-   "summary": "The Vatican already has a longstanding working relationship with the World Economic Forum’s Davos conference, but no pope has ever visited",
-   "url": "https://thecatholicherald.com/article/vatican-says-a-cardinal-will-represent-holy-see-at-davos-conference",
-   "canonical": "https://thecatholicherald.com/article/vatican-says-a-cardinal-will-represent-holy-see-at-davos-conference",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Haynes",
-   "date": "2026-12-02T15:53:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders",
-    "events"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/leo%20audience.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cf827efcff",
-   "slug": "bossey-global-alumni-network-strengthens-ecumenical-connections-cf827efcff",
-   "title": "Bossey global alumni network strengthens ecumenical connections worldwide",
-   "summary": "Launched in October during the commemorations of the 80th anniversary of the World Council of Churches (WCC) Ecumenical Institute at Bossey, the global alumni network, offers a digital meeting place for more than 3,000 former students worldwide.",
-   "url": "https://www.oikoumene.org/news/bossey-global-alumni-network-strengthens-ecumenical-connections-worldwide",
-   "canonical": "https://oikoumene.org/news/bossey-global-alumni-network-strengthens-ecumenical-connections-worldwide",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T15:41:20.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Screenshot%202026-12-02%20at%2012.49.13.png?itok=uZong4Ch",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "41315aa09a",
-   "slug": "trump-ends-sanctions-against-azerbaijan-after-ethnic-cleansing-of-41315aa09a",
-   "title": "Trump ends sanctions against Azerbaijan after ethnic cleansing of ancient Christian homeland",
-   "summary": "President Donald Trump moved Tuesday to permanently lift U. S.",
-   "url": "https://www.christianpost.com/news/trump-ends-sanctions-against-azerbaijan-after-ethnic-cleansing.html",
-   "canonical": "https://christianpost.com/news/trump-ends-sanctions-against-azerbaijan-after-ethnic-cleansing.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Anugrah Kumar",
-   "date": "2026-12-02T15:34:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Azerbaijan",
-   "countries": [
-    "Azerbaijan"
-   ],
-   "region": "asia",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272952_w_550_371.jpg?v=20261202105939",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "71b8fab652",
-   "slug": "shawn-mendes-marriage-report-shut-down-after-pope-leo-blessed-rings-71b8fab652",
-   "title": "Shawn Mendes Marriage Report Shut Down After Pope Leo Blessed Rings for Him & Girlfriend Bruna Marquezine",
-   "summary": "No, Shawn Mendes and Bruna Marquezine are not preparing for marriage. Reports started swirling that the couple are planning to wed after they had Pope Leo ...",
-   "url": "https://www.justjared.com/2026/12/02/shawn-mendes-marriage-report-shut-down-after-pope-leo-blessed-rings-for-him-girlfriend-bruna-marquezine/",
-   "canonical": "https://justjared.com/2026/12/02/shawn-mendes-marriage-report-shut-down-after-pope-leo-blessed-rings-for-him-girlfriend-bruna-marquezine",
-   "publisher": "Just Jared",
-   "publisherHome": "https://justjared.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-02T15:28:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "69a04cf177",
-   "slug": "sally-phillips-backs-christian-charitys-christmas-appeal-to-tackle-69a04cf177",
-   "title": "Sally Phillips backs Christian charity’s Christmas appeal to tackle childhood blindness",
-   "summary": "British actress and comedian Sally Phillips is lending her support to a Christmas fundraising campaign aimed at removing barriers to sight-saving treatment for children living in poverty.",
-   "url": "https://www.christiantoday.com/news/sally-phillips-backs-christian-charitys-christmas-appeal-to-tackle-childhood-blindness",
-   "canonical": "https://christiantoday.com/news/sally-phillips-backs-christian-charitys-christmas-appeal-to-tackle-childhood-blindness",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-02T15:23:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145942.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
   }
  ]
 }

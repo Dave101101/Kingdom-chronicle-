@@ -1,21 +1,4 @@
 {
- "12-03": {
-  "fetched": "2026-12-03T16:37:44.892Z",
-  "events": [
-   {
-    "year": 915,
-    "text": "Pope John X crowns Berengar I of Italy as Holy Roman Emperor (probable date).",
-    "url": "https://en.wikipedia.org/wiki/Pope_John_X",
-    "page": "Pope John X"
-   },
-   {
-    "year": 1859,
-    "text": "Nigeria's first newspaper, missionary Henry Townsend's Iwe Irohin, was published.",
-    "url": "https://en.wikipedia.org/wiki/Henry_Townsend_(missionary)",
-    "page": "Henry Townsend (missionary)"
-   }
-  ]
- },
  "12-04": {
   "fetched": "2026-12-04T19:06:07.234Z",
   "events": [
@@ -312,7 +295,7 @@
   ]
  },
  "12-15": {
-  "fetched": "2026-12-13T06:28:16.266Z",
+  "fetched": "2026-12-15T00:01:03.969Z",
   "events": [
    {
     "year": 687,
@@ -360,6 +343,41 @@
     "text": "The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.",
     "url": "https://en.wikipedia.org/wiki/2024_Abundant_Life_Christian_School_shooting",
     "page": "2024 Abundant Life Christian School shooting"
+   }
+  ]
+ },
+ "12-17": {
+  "fetched": "2026-12-15T00:01:03.969Z",
+  "events": [
+   {
+    "year": 283,
+    "text": "Election of pope Caius following the death of pope Eutychian some days prior.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Caius",
+    "page": "Pope Caius"
+   },
+   {
+    "year": 546,
+    "text": "Siege of Rome: The Ostrogoths under king Totila plunder the city, by bribing the Eastern Roman garrison.",
+    "url": "https://en.wikipedia.org/wiki/Totila",
+    "page": "Totila"
+   },
+   {
+    "year": 1538,
+    "text": "Pope Paul III excommunicates Henry VIII of England.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Paul_III",
+    "page": "Pope Paul III"
+   },
+   {
+    "year": 1837,
+    "text": "A fire in the Winter Palace of Saint Petersburg kills 30 guards.",
+    "url": "https://en.wikipedia.org/wiki/Fire_in_the_Winter_Palace",
+    "page": "Fire in the Winter Palace"
+   },
+   {
+    "year": 1945,
+    "text": "Kurdistan flag day, the flag of Kurdistan is raised for the first time in Mahabad in eastern Kurdistan.",
+    "url": "https://en.wikipedia.org/wiki/Kurdistan",
+    "page": "Kurdistan"
    }
   ]
  }
