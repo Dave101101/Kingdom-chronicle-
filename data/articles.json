@@ -1,7 +1,348 @@
 {
- "updated": "2026-12-15T20:32:22.517Z",
+ "updated": "2026-12-15T22:21:14.110Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "2dd5fff254",
+   "slug": "new-catholic-group-seeks-to-unite-pro-life-and-environmental-causes-2dd5fff254",
+   "title": "New Catholic group seeks to unite pro-life and environmental causes",
+   "summary": "Founded by two Catholics with backgrounds in the pro-life movement and environmental policy, Vita et Terra plans to launch a parish toolkit and podcast to encourage greater care for creation",
+   "url": "https://thecatholicherald.com/article/new-catholic-group-seeks-to-unite-pro-life-and-environmental-causes",
+   "canonical": "https://thecatholicherald.com/article/new-catholic-group-seeks-to-unite-pro-life-and-environmental-causes",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christine Rousselle",
+   "date": "2026-12-15T22:10:05.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Screenshot%202026-12-15%20at%205.09.11%E2%80%AFPM.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7c4e488a30",
+   "slug": "reading-the-bible-ecumenically-in-georgia-7c4e488a30",
+   "title": "Reading the Bible Ecumenically in Georgia",
+   "summary": "Walking with the Word, an initiative begun by two Episcopal dioceses and their UMC and ELCA counterparts, features prayers and readings throughout the year.",
+   "url": "https://livingchurch.org/news/news-episcopal-church/reading-the-bible-across-denominations-in-georgia/",
+   "canonical": "https://livingchurch.org/news/news-episcopal-church/reading-the-bible-across-denominations-in-georgia",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Neva Rae Fox",
+   "date": "2026-12-15T21:52:37.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-3.44.50-PM-scaled-e1797371447797-1024x576.png",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "77cb8789f8",
+   "slug": "singer-charlotte-church-sparks-controversy-after-changing-a-lyric-in-77cb8789f8",
+   "title": "Singer Charlotte Church Sparks Controversy After Changing a Lyric in ‘O Holy Night’",
+   "summary": "Singer Charlotte Church sparked intense social media backlash after altering a classic Christmas hymn's lyrics to replace the name of Christ during a televised performance.",
+   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/singer-charlotte-church-sparks-controversy-after-changing-a-lyric-in-o-holy-night.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/singer-charlotte-church-sparks-controversy-after-changing-a-lyric-in-o-holy-night.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T21:51:00.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/15/109630/109630-charlotte-church_source_file.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ab9e9cc3e8",
+   "slug": "new-study-to-explore-what-happens-to-faith-after-cancer-diagnosis-ab9e9cc3e8",
+   "title": "New study to explore what happens to faith after cancer diagnosis",
+   "summary": "With a growing population of Americans living with cancer, a new national study spearheaded by Barna Group and faith-based health system AdventHealth is set to explore what happens to the faith of believers diagnosed with the disease.",
+   "url": "https://www.christianpost.com/news/study-to-explore-what-happens-to-faith-after-cancer-diagnosis.html",
+   "canonical": "https://christianpost.com/news/study-to-explore-what-happens-to-faith-after-cancer-diagnosis.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leonardo Blair",
+   "date": "2026-12-15T21:47:00.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273117_w_550_368.jpg?v=20261215165420",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d0ef85098f",
+   "slug": "can-a-simpler-christmas-be-more-of-a-christ-centered-christmas-d0ef85098f",
+   "title": "Can a Simpler Christmas Be More of a Christ-Centered Christmas?",
+   "summary": "With many Americans cutting back on holiday spending, families may find themselves facing a Christmas that looks different from years past. But the humble circumstances of Jesus' birth remind us that the greatest treasures of Christmas have never depended on what we can afford.",
+   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/simpler-christmas-be-more-christ-centered-christmas.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/simpler-christmas-be-more-christ-centered-christmas.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T21:36:00.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/2022/12/08/28681/28681-istockgetty-images-plusudra-6_source_file.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6d8a6da31a",
+   "slug": "bill-gothard-iblp-founder-who-resigned-amid-harassment-allegations-6d8a6da31a",
+   "title": "Bill Gothard, IBLP founder who resigned amid harassment allegations, dies at 92",
+   "summary": "Bill Gothard, an influential Christian educator who was forced to resign from his organization over sexual harassment allegations, has died at age 92.",
+   "url": "https://www.christianpost.com/news/bill-gothard-iblp-founder-christian-educator-dies-at-92.html",
+   "canonical": "https://christianpost.com/news/bill-gothard-iblp-founder-christian-educator-dies-at-92.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Gryboski",
+   "date": "2026-12-15T21:20:06.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273134_w_550_441_400_236.jpg?v=20261215165202",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cc006b1cca",
+   "slug": "why-america-must-become-catholic-to-be-a-christian-nation-again-cc006b1cca",
+   "title": "Why America must become Catholic to be a Christian nation again",
+   "summary": "The Protestant consensus that once underpinned American society contained within it the seeds of its own destruction",
+   "url": "https://thecatholicherald.com/article/why-america-must-become-catholic-to-be-a-christian-nation-again",
+   "canonical": "https://thecatholicherald.com/article/why-america-must-become-catholic-to-be-a-christian-nation-again",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Patrick Neve",
+   "date": "2026-12-15T21:00:21.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-15T151030.750.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a25a160751",
+   "slug": "bill-gothard-disgraced-ministry-leader-and-subject-of-shiny-happy-a25a160751",
+   "title": "Bill Gothard, disgraced ministry leader and subject of ‘Shiny Happy People,’ dies at 92",
+   "summary": "(RNS) — After building a Christian homeschooling and education empire, Gothard resigned in 2014 in the wake of abuse allegations from over 30 individuals, including some minors, though he never faced criminal charges.",
+   "url": "https://religionnews.com/2026/12/15/bill-gothard-disgraced-ministry-leader-and-subject-of-shiny-happy-people-dies-at-92/",
+   "canonical": "https://religionnews.com/2026/12/15/bill-gothard-disgraced-ministry-leader-and-subject-of-shiny-happy-people-dies-at-92",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Kathryn Post, David Katibah",
+   "date": "2026-12-15T20:59:26.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "education"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2026/06/webRNS-Gothard-Umbrella1-261x369.jpg/",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f71b7de08b",
+   "slug": "the-chosen-christmas-special-dallas-jenkins-addresses-angel-f71b7de08b",
+   "title": "‘The Chosen’ Christmas special: Dallas Jenkins addresses angel controversy, Taye Diggs shares ‘holy’ moment",
+   "summary": "“The Chosen” creator Dallas Jenkins addresses controversy surrounding his depiction of angels and reflects on how career failure taught him to surrender to God, while actor Taye Diggs shares a spiritual experience filming the Christmas special “The Three Kings.”",
+   "url": "https://www.christianpost.com/news/the-chosen-christmas-special-dallas-jenkins-addresses-angels.html",
+   "canonical": "https://christianpost.com/news/the-chosen-christmas-special-dallas-jenkins-addresses-angels.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leah MarieAnn Klett",
+   "date": "2026-12-15T20:56:16.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273126_w_550_254.jpg?v=20261215155646",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5284b8a17f",
+   "slug": "hindu-priest-invokes-ganesha-at-la-mayors-inauguration-prompts-5284b8a17f",
+   "title": "Hindu priest invokes Ganesha at LA mayor's inauguration, prompts backlash: 'Deuteronomic curse'",
+   "summary": "Hindu priest Pandit Prakashkumar Pandya recited Vedic mantras and invoked Ganesha during a multi-faith inauguration ceremony for Democratic Los Angeles Mayor Nithya Raman, prompting some to suggest the U.",
+   "url": "https://www.christianpost.com/news/hindu-priest-invokes-ganesha-at-los-angeles-mayors-inauguration.html",
+   "canonical": "https://christianpost.com/news/hindu-priest-invokes-ganesha-at-los-angeles-mayors-inauguration.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jon Brown",
+   "date": "2026-12-15T20:56:01.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273130_w_550_309.jpg?v=20261215155725",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a870313329",
+   "slug": "jennie-allen-says-revival-is-spreading-beyond-college-campuses-im-so-a870313329",
+   "title": "Jennie Allen Says Revival Is Spreading Beyond College Campuses: ‘I’m So Encouraged’",
+   "summary": "Author and speaker Jennie Allen shares inspiring observations that the current wave of spiritual awakening among college students is now expanding into local churches, prisons and communities worldwide.",
+   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/jennie-allen-says-revival-is-spreading-beyond-college-campuses-im-so-encouraged.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/jennie-allen-says-revival-is-spreading-beyond-college-campuses-im-so-encouraged.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T20:48:00.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/15/109598/109598-jennie-allen_source_file.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ed2a2bbed1",
+   "slug": "pastor-philip-anthony-mitchell-says-nccu-robbed-students-of-absolute-ed2a2bbed1",
+   "title": "Pastor Philip Anthony Mitchell says NCCU robbed students of ‘absolute blessing’ of his axed address",
+   "summary": "Philip Anthony Mitchell, the lead pastor and founder of 2819 Church in Atlanta, Georgia, who was axed as North Carolina Central University’s fall commencement speaker following complaints from some students, says the school robbed graduates of a testimony he believes would have been an “absolute blessing.”",
+   "url": "https://www.christianpost.com/news/philip-anthony-mitchell-says-nccu-robbed-students-of-blessing.html",
+   "canonical": "https://christianpost.com/news/philip-anthony-mitchell-says-nccu-robbed-students-of-blessing.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leonardo Blair",
+   "date": "2026-12-15T20:29:32.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273129_w_550_336.jpg?v=20261215153442",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "2d19124fbe",
    "slug": "holy-land-catholic-school-for-deaf-children-in-bethlehem-faces-2d19124fbe",
@@ -174,6 +515,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "73d4ac5852",
+   "slug": "pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-73d4ac5852",
+   "title": "Pope Leo’s 2027 peace message raises alarm over dangers of AI use in warfare and space",
+   "summary": "Pope Leo critiqued the argument that the AI arms race is improving security, saying that it is actually \"contributing to an atmosphere of growing insecurity.\"",
+   "url": "https://www.osvnews.com/pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space",
+   "canonical": "https://osvnews.com/pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Courtney Mares",
+   "date": "2026-12-15T19:22:00.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T1344-POPE-LEO-AI-PEACE-MESSAGE-1832536.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
    "id": "7d322f3840",
    "slug": "fear-is-dictatorships-strategy-says-author-of-nicaragua-a-persecuted-7d322f3840",
    "title": "Fear is dictatorship’s strategy, says author of ‘Nicaragua: A Persecuted Church’ report",
@@ -200,6 +570,39 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/ewtn-news/en/ManaguaNicaraguaCathedral072426_fwx3c2?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4a41790bb6",
+   "slug": "brazil-aotearoa-archbishops-sign-covenant-supporting-indigenous-4a41790bb6",
+   "title": "Brazil, Aotearoa archbishops sign covenant supporting Indigenous people, leadership",
+   "summary": "[Anglican Taonga] At the closing Eucharist of the Diocese of Amazonia’s 21st diocesan synod in Belém, Brazil, Brazil Archbishop Marinez Santos Bassotto, who also serves as Anglican bishop of the Amazon, and Te Pīhopatanga o Aotearoa Archbishop Don Tamihere signed a “covenant of kinship and solidarity,” giving formal…",
+   "url": "https://episcopalnewsservice.org/2026/12/15/brazil-aotearoa-archbishops-sign-covenant-supporting-indigenous-people-leadership/",
+   "canonical": "https://episcopalnewsservice.org/2026/12/15/brazil-aotearoa-archbishops-sign-covenant-supporting-indigenous-people-leadership",
+   "publisher": "Episcopal News Service",
+   "publisherHome": "https://www.episcopalnewsservice.org",
+   "sourceId": "episcopal",
+   "kind": "official",
+   "tier": 2,
+   "author": "Shireen Korkzan",
+   "date": "2026-12-15T19:08:18.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "Brazil",
+   "countries": [
+    "Brazil",
+    "New Zealand"
+   ],
+   "region": "south-america",
+   "category": "education",
+   "categories": [
+    "education",
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
+   "imageCredit": "Episcopal News Service",
    "alsoReportedBy": []
   },
   {
@@ -1899,6 +2302,35 @@
    "sections": [],
    "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/cameroon-ap-photo.png?fit=1024%2C686&ssl=1",
    "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "02a311d673",
+   "slug": "organization-of-american-states-recognizes-significance-of-christmas-02a311d673",
+   "title": "Organization of American States recognizes significance of Christmas amid Christian persecution",
+   "summary": "A resolution noted “the profound spiritual significance of Christmas” for Christians and expressed “solidarity with Christians who are persecuted or otherwise mistreated because of their faith.” ...",
+   "url": "https://www.ewtnnews.com/world/us/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution",
+   "canonical": "https://ewtnnews.com/world/us/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution",
+   "publisher": "EWTN News",
+   "publisherHome": "https://ewtnnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T12:47:00.000Z",
+   "firstSeen": "2026-12-15T22:21:14.110Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/6e6f6b23-12cd-4f8e-8a7d-59c4feb994a8?f=auto",
+   "imageCredit": "EWTN",
    "alsoReportedBy": []
   },
   {
@@ -45273,458 +45705,6 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "dbf833ccf3",
-   "slug": "catholic-bishop-in-angola-calls-for-sincere-evaluation-of-pastoral-dbf833ccf3",
-   "title": "Catholic Bishop in Angola Calls for Sincere Evaluation of Pastoral Work as Diocese Plans 2027 Activities",
-   "summary": "Bishop Firmino David of Angola’s Catholic Diocese of Sumbe has called for a sincere evaluation of the work done in parishes and communities during the year 2026, challenging pastoral agents to ask whether their activities have given hope to the faithful as the Diocese prepares its activities for 2027.",
-   "url": "https://www.aciafrica.org/news/25769/catholic-bishop-in-angola-calls-for-sincere-evaluation-of-pastoral-work-as-diocese-plans-2027-activities",
-   "canonical": "https://aciafrica.org/news/25769/catholic-bishop-in-angola-calls-for-sincere-evaluation-of-pastoral-work-as-diocese-plans-2027-activities",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T16:10:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t171248_1796314386.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6a7c09222f",
-   "slug": "uk-appeals-court-backs-christian-denied-job-over-marriage-views-6a7c09222f",
-   "title": "UK appeals court backs Christian denied job over marriage views",
-   "summary": "A social worker in England denied a mental health role out of fear his Christian beliefs on marriage could lead to the “death” of LGBT+ service users won his case at the Court of Appeal on Friday (Nov.",
-   "url": "https://www.christiandaily.com/news/uk-appeals-court-backs-christian-denied-job-over-marriage-views",
-   "canonical": "https://christiandaily.com/news/uk-appeals-court-backs-christian-denied-job-over-marriage-views",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-03T16:05:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/44/4494.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2e403a0fd1",
-   "slug": "cardinal-onaiyekan-foundation-seeks-to-move-nigerians-from-apathy-to-2e403a0fd1",
-   "title": "Cardinal Onaiyekan Foundation Seeks to Move Nigerians \"from apathy to action\" Ahead of 2027 Elections",
-   "summary": "The Cardinal Onaiyekan Foundation for Peace (COFP) has held a two-day workshop in Abuja aimed at strengthening civic engagement ahead of Nigeria's 2027 general elections, stressing that a credible election is not the responsibility of the Independent National Electoral Commission (INEC) alone.",
-   "url": "https://www.aciafrica.org/news/25765/cardinal-onaiyekan-foundation-seeks-to-move-nigerians-from-apathy-to-action-ahead-of-2027-elections",
-   "canonical": "https://aciafrica.org/news/25765/cardinal-onaiyekan-foundation-seeks-to-move-nigerians-from-apathy-to-action-ahead-of-2027-elections",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T16:04:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t170639_1796314068.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "91720ec709",
-   "slug": "acna-the-verdict-and-the-cost-91720ec709",
-   "title": "ACNA: The Verdict and the Cost",
-   "summary": "Reflections on the trial of Archbishop Steve Wood and the future of the Anglican Church in North America. By David Roseberry.",
-   "url": "https://anglican.ink/2026/12/03/acna-the-verdict-and-the-cost/",
-   "canonical": "https://anglican.ink/2026/12/03/acna-the-verdict-and-the-cost",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "David Roseberry",
-   "date": "2026-12-03T16:02:55.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "North America",
-   "countries": [],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/12/featured-crop-8.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5979d556a2",
-   "slug": "pope-leo-xiv-urges-catholic-bishops-in-chad-to-promote-peace-and-5979d556a2",
-   "title": "Pope Leo XIV Urges Catholic Bishops in Chad to Promote Peace and Interreligious Dialogue",
-   "summary": "Pope Leo XIV has assured members of the Episcopal Conference of Chad (CET) of his closeness and expressed the hope that their ongoing Plenary Assembly will bring about a renewal of ecclesial life and strengthen the communion of the Church in the Central African nation.",
-   "url": "https://www.aciafrica.org/news/25763/pope-leo-xiv-urges-catholic-bishops-in-chad-to-promote-peace-and-interreligious-dialogue",
-   "canonical": "https://aciafrica.org/news/25763/pope-leo-xiv-urges-catholic-bishops-in-chad-to-promote-peace-and-interreligious-dialogue",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T16:01:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Chad",
-   "countries": [
-    "Chad"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders",
-    "events"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t170355_1796313851.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9a2ed11763",
-   "slug": "father-pasolini-god-acts-through-women-we-must-recognize-and-value-9a2ed11763",
-   "title": "Father Pasolini: God acts through women, we must recognize and value their role",
-   "summary": "The Preacher of the Papal Household, Father Roberto Pasolini, speaks to the Vatican’s media outlets about Biblical women who prepared the way for Mary’s “yes,” the theme chosen for this year’s Advent meditations, which begin on December 4.",
-   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/father-pasolini-biblical-women-advent-meditations-mary-christmas.html",
-   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/father-pasolini-biblical-women-advent-meditations-mary-christmas.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T16:00:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/03/28/2025-03-28-predica-di-quaresima/1743151667303.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d933137ecf",
-   "slug": "jennifer-hudson-bursts-into-song-at-vatican-press-office-d933137ecf",
-   "title": "Jennifer Hudson bursts into song at Vatican press office",
-   "summary": "Jennifer Hudson broke into song at the Vatican press office. She’s headlining Saturday’s Concert with the Poor, with Pope Leo XIV in attendance.",
-   "url": "https://apnews.com/video/jennifer-hudson-bursts-into-song-at-vatican-press-office-81d20684ad8d4d6b87f0ab3749a6d839",
-   "canonical": "https://apnews.com/video/jennifer-hudson-bursts-into-song-at-vatican-press-office-81d20684ad8d4d6b87f0ab3749a6d839",
-   "publisher": "Associated Press News",
-   "publisherHome": "https://apnews.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T16:00:00.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d849364d78",
-   "slug": "uganda-catholic-archbishop-calls-for-compassion-care-for-people-d849364d78",
-   "title": "Uganda Catholic Archbishop Calls for Compassion, Care for People Living with HIV/AIDS",
-   "summary": "The Archbishop of Uganda’s Catholic Archdiocese of Kampala has urged Ugandans to demonstrate compassion and extend care and support to people living with HIV/AIDS in the East African nation.",
-   "url": "https://www.aciafrica.org/news/25759/uganda-catholic-archbishop-calls-for-compassion-care-for-people-living-with-hivaids",
-   "canonical": "https://aciafrica.org/news/25759/uganda-catholic-archbishop-calls-for-compassion-care-for-people-living-with-hivaids",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T15:54:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Uganda",
-   "countries": [
-    "Uganda"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t165708_1796313449.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c676396546",
-   "slug": "a-missionary-cannot-become-indifferent-vatican-diplomat-at-regional-c676396546",
-   "title": "“A missionary cannot become indifferent,” Vatican Diplomat at Regional Assembly in Kenya",
-   "summary": "The Chargé d’Affaires at the Apostolic Nunciature in Kenya has challenged Missionaries of the Congregation of the Holy Spirit (Spiritans/Holy Ghost Fathers) to remain sensitive to human suffering, warning that indifference to people's needs risks reducing evangelization to an institutional activity rather than a genuine expression of Christ's compassion.",
-   "url": "https://www.aciafrica.org/news/25757/a-missionary-cannot-become-indifferent-vatican-diplomat-at-regional-assembly-in-kenya",
-   "canonical": "https://aciafrica.org/news/25757/a-missionary-cannot-become-indifferent-vatican-diplomat-at-regional-assembly-in-kenya",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T15:52:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya",
-    "Vatican City"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions",
-    "events"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t165439_1796313293.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d2845da0ff",
-   "slug": "wcc-accompaniment-programme-in-palestine-and-israel-convenes-annual-d2845da0ff",
-   "title": "WCC accompaniment programme in Palestine and Israel convenes annual meeting",
-   "summary": "The World Council of Churches Ecumenical Accompaniment Programme in Palestine and Israel (WCC-EAPPI) convened its annual meeting for national coordinators on 23 –25 November.",
-   "url": "https://www.oikoumene.org/news/wcc-accompaniment-programme-in-palestine-and-israel-convenes-annual-meeting-0",
-   "canonical": "https://oikoumene.org/news/wcc-accompaniment-programme-in-palestine-and-israel-convenes-annual-meeting-0",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T15:49:31.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Palestine",
-   "countries": [
-    "Palestine",
-    "Israel"
-   ],
-   "region": "asia",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/PhotoByAlbinHillert_20181008_AH1_3448.jpg?itok=IuZp_1bM",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a5985bee3c",
-   "slug": "southern-african-catholic-bishops-condemn-attacks-on-churches-and-a5985bee3c",
-   "title": "Southern African Catholic Bishops Condemn Attacks on Churches and Monastery in Holy Land, Call for End to Violence",
-   "summary": "The Southern African Catholic Bishops’ Conference (SACBC) has called for an immediate end to violence against Palestinian communities following attacks on churches in Abboud and Taybeh and a monastery near Jericho in the Holy Land.",
-   "url": "https://www.aciafrica.org/news/25755/southern-african-catholic-bishops-condemn-attacks-on-churches-and-monastery-in-holy-land-call-for-end-to-violence",
-   "canonical": "https://aciafrica.org/news/25755/southern-african-catholic-bishops-condemn-attacks-on-churches-and-monastery-in-holy-land-call-for-end-to-violence",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T15:48:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Holy Land",
-   "countries": [
-    "Holy Land",
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t165211_1796313171.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "abc88e506d",
-   "slug": "christmas-hope-returns-to-bethlehem-as-market-reopens-after-years-of-abc88e506d",
-   "title": "Christmas hope returns to Bethlehem as market reopens after years of war, ongoing settler violence",
-   "summary": "\"This year I feel a little bit of hope. It is in a way good, but there are not a lot of tourists. It still is not like it was five or ten years ago.\"",
-   "url": "https://www.osvnews.com/christmas-hope-returns-to-bethlehem-as-market-reopens-after-years-of-war-ongoing-settler-violence/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-hope-returns-to-bethlehem-as-market-reopens-after-years-of-war-ongoing-settler-violence",
-   "canonical": "https://osvnews.com/christmas-hope-returns-to-bethlehem-as-market-reopens-after-years-of-war-ongoing-settler-violence",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Judith Sudilovsky",
-   "date": "2026-12-03T15:46:55.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Palestine",
-   "countries": [
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261203T1000-BETHLEHEM-CHRISTMAS-MARKET-1831701-1024x723.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Weekly",
-     "url": "https://catholicweekly.com.au/christmas-markets-bethlehem/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-markets-bethlehem",
-     "canonical": "https://catholicweekly.com.au/christmas-markets-bethlehem",
-     "date": "2026-12-03T21:51:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "2cd6f310df",
-   "slug": "catholic-bishops-in-nigeria-plan-to-monitor-over-60-percent-of-2cd6f310df",
-   "title": "Catholic Bishops in Nigeria Plan to Monitor Over 60 Percent of Polling Units to Promote Credible 2027 Polls",
-   "summary": "Members of the Catholic Bishops Conference in Nigeria (CBCN) have unveiled plans to monitor more than 60 per cent of the total polling units during the country's 2027 General Elections in a move aimed at promoting transparency, accountability and credibility in the electoral process.",
-   "url": "https://www.aciafrica.org/news/25753/catholic-bishops-in-nigeria-plan-to-monitor-over-60-percent-of-polling-units-to-promote-credible-2027-polls",
-   "canonical": "https://aciafrica.org/news/25753/catholic-bishops-in-nigeria-plan-to-monitor-over-60-percent-of-polling-units-to-promote-credible-2027-polls",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T15:46:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t163416_1796312911.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "fcb98d2181",
-   "slug": "archbishop-of-cyprus-meets-with-israeli-ambassador-to-discuss-fcb98d2181",
-   "title": "Archbishop of Cyprus meets with Israeli Ambassador to discuss interreligious relations",
-   "summary": "Archbishop Georgios of Cyprus received the Ambassador of Israel to Cyprus, Shuli Davidovich, with whom he discussed issues of mutual interest. The meeting focused on the role of religion in contemporary society, shared moral values, and the longstanding ties between Judaism and Orthodox Christianity.",
-   "url": "https://orthodoxtimes.com/archbishop-of-cyprus-meets-with-israeli-ambassador-to-discuss-interreligious-relations/",
-   "canonical": "https://orthodoxtimes.com/archbishop-of-cyprus-meets-with-israeli-ambassador-to-discuss-interreligious-relations",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-03T15:43:31.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Cyprus",
-   "countries": [
-    "Cyprus",
-    "Israel"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/israel-ambassador-and-archbishop-of-cyprus.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5ed65a161f",
-   "slug": "statement-from-the-christian-episcopal-church-on-fr-calvin-robinson-5ed65a161f",
-   "title": "Statement from the Christian Episcopal Church on Fr Calvin Robinson",
-   "summary": "St. Paul’s Church of Grand Rapids (the “Parish”) is a parish within the Christian Episcopal Church (XnEC). The XnEC authorized Fr. Calvin Robinson to function as the priest of the Parish at the request and with the consent of the Parish Vestry.",
-   "url": "https://anglican.ink/2026/12/03/statement-from-the-christian-episcopal-church-on-fr-calvin-robinson/",
-   "canonical": "https://anglican.ink/2026/12/03/statement-from-the-christian-episcopal-church-on-fr-calvin-robinson",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Anon",
-   "date": "2026-12-03T15:28:04.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/11/Calvin-Robinson-2026.jpg",
-   "imageCredit": "Anglican Ink",
    "alsoReportedBy": []
   }
  ]
