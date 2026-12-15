@@ -1,7 +1,126 @@
 {
- "updated": "2026-12-14T23:58:59.859Z",
+ "updated": "2026-12-15T01:48:04.291Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "72cb154fa2",
+   "slug": "knights-of-columbus-donate-2-millionth-coat-through-coats-for-kids-72cb154fa2",
+   "title": "Knights of Columbus donate 2 millionth coat through Coats for Kids programme",
+   "summary": "The milestone was marked with the distribution of 1,000 winter coats at Catholic schools across New York City, including the presentation of a symbolic golden coat to a Bronx pupil",
+   "url": "https://thecatholicherald.com/article/knights-of-columbus-donate-2-millionth-coat-through-coats-for-kids-programme",
+   "canonical": "https://thecatholicherald.com/article/knights-of-columbus-donate-2-millionth-coat-through-coats-for-kids-programme",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christine Rousselle",
+   "date": "2026-12-15T00:43:27.000Z",
+   "firstSeen": "2026-12-15T01:48:04.291Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Coats%20for%20Kids%20Two%20Millionth-3.JPG",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8e876733b7",
+   "slug": "russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-8e876733b7",
+   "title": "Russia announces ceasefire in Ukraine for Catholic and Orthodox Christmas, the New Year",
+   "summary": "During the ceasefires, “all artillery fire, missile strikes, air strikes, precision-guided weapons of all types, and unmanned aerial vehicles will be completely suspended” in Ukraine, Russia said.",
+   "url": "https://www.ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year",
+   "canonical": "https://ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Amira Abuzeid",
+   "date": "2026-12-15T00:39:14.000Z",
+   "firstSeen": "2026-12-15T01:48:04.291Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/1fee2e56-ead6-465f-b357-3ef24e6d888b?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "90330375d5",
+   "slug": "christmas-reading-for-the-long-lazy-days-of-summer-90330375d5",
+   "title": "Christmas reading for the long, lazy days of summer",
+   "summary": "From classics to modern favourites, these uplifting books offer adventure, wisdom, joy and hope for the long summer holidays.",
+   "url": "https://catholicweekly.com.au/christmas-reading-for-the-long-lazy-days-of-summer/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-reading-for-the-long-lazy-days-of-summer",
+   "canonical": "https://catholicweekly.com.au/christmas-reading-for-the-long-lazy-days-of-summer",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Staff Writers",
+   "date": "2026-12-15T00:03:18.000Z",
+   "firstSeen": "2026-12-15T01:48:04.291Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/a-christmas-carol-490b36.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cd900b5755",
+   "slug": "3-republicans-urge-trump-to-confront-christian-persecution-with-cd900b5755",
+   "title": "3 Republicans urge Trump to confront Christian persecution with Nigerian president at G20 Summit",
+   "summary": "Trump hasn’t commented on the recent slaughter of more than 130 Nigerians in Christian communities, though Nigeria’s president thanked him for U. S. support in the fight against terrorism in Africa.",
+   "url": "https://www.ewtnnews.com/world/us/3-republicans-urge-trump-to-confront-christian-persecution-with-nigerian-president-at-g20-summit",
+   "canonical": "https://ewtnnews.com/world/us/3-republicans-urge-trump-to-confront-christian-persecution-with-nigerian-president-at-g20-summit",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Tyler Arnold",
+   "date": "2026-12-14T23:44:33.000Z",
+   "firstSeen": "2026-12-15T01:48:04.291Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "government",
+    "events"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/a6486e43-164c-4c9d-aedb-747fb85b7e17?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
   {
    "id": "16bc265de2",
    "slug": "nigerian-security-agencies-arrest-7-suspects-in-plateau-attacks-16bc265de2",
@@ -250,9 +369,9 @@
     "Palestine"
    ],
    "region": "asia",
-   "category": "global",
+   "category": "church-news",
    "categories": [
-    "global"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4534.jpg",
@@ -286,7 +405,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/9db51821-d824-4c12-8b78-f6428545ba17?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/14/cuba-is-sick-cubas-bishops-call-for-urgent-changes-in-their-2026-christmas-message/",
+     "canonical": "https://catholicworldreport.com/2026/12/14/cuba-is-sick-cubas-bishops-call-for-urgent-changes-in-their-2026-christmas-message",
+     "date": "2026-12-14T21:55:47.000Z"
+    }
+   ]
   },
   {
    "id": "2ea93378a7",
@@ -542,7 +668,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/1ffbf830-a5ee-4c95-af82-f20291cf9907?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/14/u-s-catholic-bishops-express-prayerful-solidarity-following-milwaukee-mosque-attack/",
+     "canonical": "https://catholicworldreport.com/2026/12/14/u-s-catholic-bishops-express-prayerful-solidarity-following-milwaukee-mosque-attack",
+     "date": "2026-12-14T20:55:49.000Z"
+    }
+   ]
   },
   {
    "id": "7d98810035",
@@ -1545,6 +1678,38 @@
    "sections": [],
    "image": "https://persecution.org/wp-content/uploads/2025/10/IMG_8105-1-300x300.jpeg",
    "imageCredit": "International Christian Concern",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "fc71521824",
+   "slug": "chicago-father-whose-son-was-shot-and-killed-to-meet-pope-leo-xiv-at-fc71521824",
+   "title": "Chicago father whose son was shot and killed to meet Pope Leo XIV at the Vatican",
+   "summary": "Donald Williams' 13-year-old son, Deon, was shot and killed in 2019. This week, Williams is in Vatican City with Pastor Donovan Price, and the two are scheduled to meet Pope Leo XIV on Wednesday.",
+   "url": "https://www.cbsnews.com/chicago/news/chicago-gun-violence-advocates-meet-pope-leo-vatican/",
+   "canonical": "https://cbsnews.com/chicago/news/chicago-gun-violence-advocates-meet-pope-leo-vatican",
+   "publisher": "CBS News",
+   "publisherHome": "https://cbsnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-14T17:27:00.000Z",
+   "firstSeen": "2026-12-15T01:48:04.291Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "United States"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/12/d5bf9e46-4fdb-4f95-9884-41033363f77a/thumbnail/1200x630/2bf4cd1212967add8dcf446b6ae05158/cbsn-fusion-pope-leo-enjoys-an-emotional-peruvian-homecoming-thumbnail.jpg",
+   "imageCredit": "CBS News",
    "alsoReportedBy": []
   },
   {
@@ -6931,6 +7096,35 @@
      "date": "2026-12-12T16:15:00.000Z"
     }
    ]
+  },
+  {
+   "id": "2470e4fe04",
+   "slug": "five-christians-two-of-them-pastors-arrested-in-uttar-pradesh-india-2470e4fe04",
+   "title": "Five Christians, two of them pastors, arrested in Uttar Pradesh (India) accused of a conversion network",
+   "summary": "Five Christians, including two pastors and two women, were detained in Pratapgarh under Uttar Pradesh's anti-conversion law.",
+   "url": "https://infovaticana.com/en/2026/12/13/five-christians-two-of-them-pastors-arrested-in-uttar-pradesh-india-accused-of-conversion-network/",
+   "canonical": "https://infovaticana.com/en/2026/12/13/five-christians-two-of-them-pastors-arrested-in-uttar-pradesh-india-accused-of-conversion-network",
+   "publisher": "INFOVATICANA",
+   "publisherHome": "https://infovaticana.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-12T16:00:00.000Z",
+   "firstSeen": "2026-12-15T01:48:04.291Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://infovaticana.com/wp-content/uploads/2026/12/1920px-Uttar_Pradesh_Police_Headquarters_28Signature_Building29_in_Gomti_Nagar_Extension2C_Lucknow_02.jpg",
+   "imageCredit": "InfoVaticana",
+   "alsoReportedBy": []
   },
   {
    "id": "715340fc3f",
@@ -24943,6 +25137,37 @@
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-08t053549_1796794565.jpg/640",
    "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3752a2bc41",
+   "slug": "indian-police-investigate-threat-to-burn-west-bengal-church-as-3752a2bc41",
+   "title": "Indian Police Investigate Threat To Burn West Bengal Church As Christians Seek Christmas Protection (Worthy News Investigation)",
+   "summary": "Indian police investigate a West Bengal church threat after alleged Hindu nationalists disrupted worship, as Christians seek protection ahead of Christmas.",
+   "url": "https://www.worthynews.com/119669-west-bengal-church-threat-investigation",
+   "canonical": "https://worthynews.com/119669-west-bengal-church-threat-investigation",
+   "publisher": "Worthy Christian News",
+   "publisherHome": "https://worthynews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-08T13:30:00.000Z",
+   "firstSeen": "2026-12-15T01:48:04.291Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "special-reports"
+   ],
+   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=112918&type=gif&hash=a7c5915b81cf16e43dd5a51a59edfe2f",
+   "imageCredit": "Worthy Christian News",
    "alsoReportedBy": []
   },
   {
@@ -45580,218 +45805,6 @@
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/o-mitropolitis-souidias-stin-christougenniatiki-dexiosi-tou-apostolikou-nountsiou-2.jpg",
    "imageCredit": "Orthodox Times",
    "alsoReportedBy": []
-  },
-  {
-   "id": "4dd751e34f",
-   "slug": "the-christmas-prequel-zero-ad-fails-to-live-up-to-a-striking-start-4dd751e34f",
-   "title": "The Christmas prequel Zero AD fails to live up to a striking start",
-   "summary": "MPAA Rating: PG-13 Reel Rating: 2 out of 5 reels In the opening scene of Zero AD: The Birth of Christ, Joachim and Anne bring their eight-year-old daughter Mary to the Jerusalem Temple for the",
-   "url": "https://www.catholicworldreport.com/2026/12/02/prequel-of-the-christ/",
-   "canonical": "https://catholicworldreport.com/2026/12/02/prequel-of-the-christ",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Nick Olszyk",
-   "date": "2026-12-02T18:00:11.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Holy Land",
-   "countries": [
-    "Holy Land"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/ZeroADdetailnicko-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9a7491e93b",
-   "slug": "walking-with-the-god-who-sees-9a7491e93b",
-   "title": "Walking with the God who sees",
-   "summary": "How churches can stand against domestic violence. Across the globe, women sit in our church pews each Sunday carrying scars that no one sees.",
-   "url": "https://www.oikoumene.org/blog/walking-with-the-god-who-sees",
-   "canonical": "https://oikoumene.org/blog/walking-with-the-god-who-sees",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T17:59:13.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion",
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Screenshot%202026-12-02%20at%2014.56.56.png?itok=GwnaEsUa",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e8beb98644",
-   "slug": "episcopal-presiding-officers-voice-support-for-assault-rifle-bans-e8beb98644",
-   "title": "Episcopal presiding officers voice support for ‘assault rifle’ bans under review by Supreme Court",
-   "summary": "[Episcopal News Service] The U. S. Supreme Court is hearing oral arguments Dec. 2 about state and local bans on military-style semiautomatic rifles, with The Episcopal Church’s presiding officers joining calls for the court to uphold those bans.",
-   "url": "https://episcopalnewsservice.org/2026/12/02/episcopal-presiding-officers-voice-support-for-assault-rifle-bans-under-review-by-supreme-court/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/02/episcopal-presiding-officers-voice-support-for-assault-rifle-bans-under-review-by-supreme-court",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "David Paulsen",
-   "date": "2026-12-02T17:43:28.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2026/12/ENS_120226_Guns.jpg?resize=700%2C467&ssl=1",
-   "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "183f4f3a78",
-   "slug": "acna-court-convicts-archbishop-wood-of-violating-his-ordination-vows-183f4f3a78",
-   "title": "ACNA court convicts Archbishop Wood of violating his ordination vows, clears him of sexual immorality",
-   "summary": "The Anglican Church in North America’s Court for the Trial of a Bishop has found the Most Rev. Stephen D. Wood guilty of violating his ordination vows, while acquitting him of sexual immorality and of conduct giving just cause for scandal or offense.",
-   "url": "https://anglican.ink/2026/12/02/acna-court-convicts-archbishop-wood-of-violating-his-ordination-vows-clears-him-of-sexual-immorality/",
-   "canonical": "https://anglican.ink/2026/12/02/acna-court-convicts-archbishop-wood-of-violating-his-ordination-vows-clears-him-of-sexual-immorality",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "George Conger",
-   "date": "2026-12-02T17:43:16.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "North America",
-   "countries": [],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/12/featured-crop-1.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5629e716f3",
-   "slug": "missionary-hospital-in-kerman-partly-destroyed-after-deadly-blast-5629e716f3",
-   "title": "Missionary hospital in Kerman partly destroyed after deadly blast",
-   "summary": "A hospital founded by missionaries in the early 1900s has been partially destroyed following an explosion that left at least seven people dead and two injured.",
-   "url": "https://articleeighteen.com/news/24883/",
-   "canonical": "https://articleeighteen.com/news/24883",
-   "publisher": "Article 18",
-   "publisherHome": "https://articleeighteen.com",
-   "sourceId": "article18",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "Steve Dew-Jones",
-   "date": "2026-12-02T17:39:52.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Iran",
-   "countries": [
-    "Iran"
-   ],
-   "region": "asia",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://articleeighteen.com/wp-content/uploads/2026/12/image.png",
-   "imageCredit": "Article 18",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c52ce9e7ee",
-   "slug": "most-americans-celebrate-christmas-even-most-of-the-religiously-c52ce9e7ee",
-   "title": "Most Americans Celebrate Christmas—Even Most of the Religiously Unaffiliated, Poll Finds",
-   "summary": "A recent survey reveals that while an overwhelming 91 percent of Americans celebrate Christmas, half admit they can recall little to no part of the biblical Nativity story.",
-   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/most-americans-celebrate-christmaseven-most-of-the-religiously-unaffiliated-poll-finds.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/most-americans-celebrate-christmaseven-most-of-the-religiously-unaffiliated-poll-finds.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-02T17:37:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/16416-istockgetty-images-pluslukbar-1.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "593e82fb3d",
-   "slug": "bishop-prosecution-of-british-pro-lifers-for-praying-at-abortion-593e82fb3d",
-   "title": "Bishop: Prosecution of British pro-lifers for praying at abortion clinics a ‘modern martyrdom’",
-   "summary": "The Public Order Act 2023 created buffer zones around all abortion facilities and included no exemptions for silent prayer outside a clinic. The post Bishop: Prosecution of British pro-lifers for praying at abortion clinics a ‘modern martyrdom’ first appeared on OSV News .",
-   "url": "https://www.osvnews.com/bishop-prosecution-of-british-pro-lifers-for-praying-at-abortion-clinics-a-modern-martyrdom/?utm_source=rss&utm_medium=rss&utm_campaign=bishop-prosecution-of-british-pro-lifers-for-praying-at-abortion-clinics-a-modern-martyrdom",
-   "canonical": "https://osvnews.com/bishop-prosecution-of-british-pro-lifers-for-praying-at-abortion-clinics-a-modern-martyrdom",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Simon Caldwell",
-   "date": "2026-12-02T17:34:30.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "persecution",
-   "categories": [
-    "persecution",
-    "religious-freedom"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/YESUSETHIS20261202T1119-UK-ABORTION-FACILITIES-1831704.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Weekly",
-     "url": "https://catholicweekly.com.au/abortion-prosecution-in-britain/?utm_source=rss&utm_medium=rss&utm_campaign=abortion-prosecution-in-britain",
-     "canonical": "https://catholicweekly.com.au/abortion-prosecution-in-britain",
-     "date": "2026-12-02T23:43:48.000Z"
-    }
-   ]
   }
  ]
 }
