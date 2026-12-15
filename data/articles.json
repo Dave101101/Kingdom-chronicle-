@@ -1,7 +1,328 @@
 {
- "updated": "2026-12-15T09:01:37.764Z",
+ "updated": "2026-12-15T10:49:30.857Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "36980b468a",
+   "slug": "four-choirs-celebrate-the-nativity-of-christ-at-the-cathedral-of-agia-36980b468a",
+   "title": "Four choirs celebrate the Nativity of Christ at the Cathedral of Agia Sophia in Bayswater",
+   "summary": "On Wednesday, 9th December 2026, the Fifth Annual Archdiocesan Christmas Concert took place at the historic Greek Orthodox Cathedral of the Divine Wisdom in Bayswater, London.",
+   "url": "https://orthodoxtimes.com/four-choirs-celebrate-the-nativity-of-christ-at-the-cathedral-of-agia-sophia-in-bayswater/",
+   "canonical": "https://orthodoxtimes.com/four-choirs-celebrate-the-nativity-of-christ-at-the-cathedral-of-agia-sophia-in-bayswater",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-15T10:33:53.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-94.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a510792b69",
+   "slug": "patriarch-of-antioch-received-the-dutch-charge-daffaires-to-syria-a510792b69",
+   "title": "Patriarch of Antioch received the Dutch Chargé d’Affaires to Syria",
+   "summary": "Patriarch John X of Antioch and All the East received the Dutch Chargé d’Affaires to Syria, Alexander Gerrets, at the Patriarchate in Damascus. The meeting revolved around the Christians in the region, as well as current matters of public concern.",
+   "url": "https://orthodoxtimes.com/patriarch-of-antioch-received-the-dutch-charge-daffaires-to-syria/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-antioch-received-the-dutch-charge-daffaires-to-syria",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-15T10:09:18.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "Syria",
+   "countries": [
+    "Syria",
+    "Netherlands"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-92.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b3f8cff811",
+   "slug": "the-future-of-evangelicals-in-a-post-trump-america-b3f8cff811",
+   "title": "The Future Of Evangelicals In A Post-Trump America",
+   "summary": "(ANALYSIS) As Donald Trump’s political influence wanes, American evangelicals face a pivotal question about their future. Their challenge extends beyond partisan loyalty to rebuilding public trust, resisting Christian nationalism and rediscovering a spiritual mission that does not depend on any political movement.",
+   "url": "https://religionunplugged.com/news/2026/12/15/the-future-of-evangelicals-in-a-post-trump-america",
+   "canonical": "https://religionunplugged.com/news/2026/12/15/the-future-of-evangelicals-in-a-post-trump-america",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Richard Ostling",
+   "date": "2026-12-15T10:00:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797251568111-4T1E4K3OJYFSQAI5U2R4/unsplash-image-YZ0WfHcOHSI.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "090aa739c3",
+   "slug": "religious-freedom-must-be-at-heart-of-uk-foreign-policy-says-special-090aa739c3",
+   "title": "Religious freedom must be at heart of UK foreign policy, says special envoy",
+   "summary": "A new report sets out Britain's efforts to tackle religious persecution around the world and identifies priorities for action in 2027.",
+   "url": "https://www.christiantoday.com/news/religious-freedom-must-be-at-heart-of-uk-foreign-policy-says-special-envoy",
+   "canonical": "https://christiantoday.com/news/religious-freedom-must-be-at-heart-of-uk-foreign-policy-says-special-envoy",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-15T09:59:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146032.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2418e34762",
+   "slug": "meet-the-seven-new-cardinals-named-by-pope-leo-xiv-2418e34762",
+   "title": "Meet the seven new cardinals named by Pope Leo XIV",
+   "summary": "After leading the midday Angelus in St. Peter’s Square on Sunday, December 13, 2026, Pope Leo XIV announced that he will create seven new cardinals at a consistory on February 22, 2027.",
+   "url": "https://aleteia.org/2026/12/15/meet-the-seven-new-cardinals-named-by-pope-leo-xiv/",
+   "canonical": "https://aleteia.org/2026/12/15/meet-the-seven-new-cardinals-named-by-pope-leo-xiv",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Matthew Green",
+   "date": "2026-12-15T09:57:16.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Croatia"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Fmeet-the-seven-new-cardinals-named-by-pope-leo-xiv",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7b4fb44e21",
+   "slug": "patriarch-of-alexandria-held-high-level-meetings-in-cote-divoire-7b4fb44e21",
+   "title": "Patriarch of Alexandria held high-level meetings in Côte d’Ivoire",
+   "summary": "The official visit of Pope and Patriarch Theodore II of Alexandria and All Africa to Côte d’Ivoire continued on Monday, 14 December 2026, with a series of significant diplomatic, institutional and pastoral engagements.",
+   "url": "https://orthodoxtimes.com/patriarch-of-alexandria-held-high-level-meetings-in-cote-divoire/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-alexandria-held-high-level-meetings-in-cote-divoire",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-15T09:51:26.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/2-83.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d2e9a55895",
+   "slug": "christian-groups-warn-new-charity-commission-powers-could-threaten-d2e9a55895",
+   "title": "Christian groups warn new Charity Commission powers could threaten freedom to preach",
+   "summary": "The Government is consulting on plans to strengthen the regulator's ability to prevent individuals associated with extremism from serving as charity trustees or senior managers.",
+   "url": "https://www.christiantoday.com/news/christian-groups-warn-new-charity-commission-powers-could-threaten-freedom-to-preach",
+   "canonical": "https://christiantoday.com/news/christian-groups-warn-new-charity-commission-powers-could-threaten-freedom-to-preach",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-15T09:36:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146031.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3031db324b",
+   "slug": "us-catholics-must-push-their-bishops-for-net-zero-emissions-3031db324b",
+   "title": "US Catholics must push their bishops for net-zero emissions",
+   "summary": "Catholic scholar Dan DiLeo shares insights from his book Climate Justice: A Diocesan Response and Guide to help everyday Catholics advocate for creation care in their dioceses.",
+   "url": "https://www.ncronline.org/opinion/us-catholics-must-push-their-bishops-net-zero-emissions",
+   "canonical": "https://ncronline.org/opinion/us-catholics-must-push-their-bishops-net-zero-emissions",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Daniel R. DiLeo",
+   "date": "2026-12-15T09:00:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "16972ac1f7",
+   "slug": "pope-francis-friends-in-argentina-say-his-diary-reflects-his-defining-16972ac1f7",
+   "title": "Pope Francis' friends in Argentina say his diary reflects his defining traits",
+   "summary": "While some parts of Pope Francis' recently published private diary attracted international attention, those who had known him well since his years in Buenos Aires were not surprised by any of it.",
+   "url": "https://www.ncronline.org/news/pope-francis-friends-argentina-say-his-diary-reflects-his-defining-traits",
+   "canonical": "https://ncronline.org/news/pope-francis-friends-argentina-say-his-diary-reflects-his-defining-traits",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Eduardo Campos Lima",
+   "date": "2026-12-15T09:00:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "Argentina",
+   "countries": [
+    "Argentina"
+   ],
+   "region": "south-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a526a0c5cb",
+   "slug": "the-leo-chronicles-not-the-end-a526a0c5cb",
+   "title": "The Leo Chronicles: Not the end",
+   "summary": "The Leo Chronicles: Leo XIV may be pope for another 10 years.",
+   "url": "https://www.ncronline.org/vatican/leo-chronicles/leo-chronicles-not-end",
+   "canonical": "https://ncronline.org/vatican/leo-chronicles/leo-chronicles-not-end",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Pat Marrin",
+   "date": "2026-12-15T09:00:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c8bc2883be",
+   "slug": "are-there-really-9-ranks-of-angels-c8bc2883be",
+   "title": "Are there really 9 ranks of angels?",
+   "summary": "Scripture gives us seraphim, cherubim, an archangel and chief princes. Paul adds thrones, dominions, rulers and authorities. So how did Christians come to speak of nine orders of angels?",
+   "url": "https://www.christianpost.com/voices/are-there-really-9-ranks-of-angels.html",
+   "canonical": "https://christianpost.com/voices/are-there-really-9-ranks-of-angels.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jamie Strickler",
+   "date": "2026-12-15T08:56:10.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273124_w_550_368.jpg?v=20261215045909",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "81dacdb8d1",
    "slug": "memory-of-hieromartyr-eleutherius-and-his-mother-anthia-81dacdb8d1",
@@ -51,13 +372,71 @@
     "Sudan"
    ],
    "region": "africa",
-   "category": "humanitarian",
+   "category": "leaders",
    "categories": [
-    "humanitarian"
+    "leaders"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/news/25989/logo-globe-default.png",
    "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7e42b2ed1b",
+   "slug": "christians-welcome-removal-of-rape-fantasy-book-from-scottish-school-7e42b2ed1b",
+   "title": "Christians welcome removal of 'rape fantasy' book from Scottish school reading list",
+   "summary": "A Christian education group has welcomed the removal of a controversial book on sexuality from a Scottish schools reading list, saying children deserve an education that protects their innocence and prepares them for the future.",
+   "url": "https://www.christiantoday.com/news/christians-welcome-removal-of-rape-fantasy-book-from-scottish-school-reading-list",
+   "canonical": "https://christiantoday.com/news/christians-welcome-removal-of-rape-fantasy-book-from-scottish-school-reading-list",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-15T08:50:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146018.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ebd531b125",
+   "slug": "christians-send-real-christmas-cards-to-school-at-centre-of-winter-ebd531b125",
+   "title": "Christians send 'real' Christmas cards to school at centre of 'winter card' debacle",
+   "summary": "The Kaimhill School Christmas card debacle is the latest in a long line of incidents in which Christian language is removed in deference to minorities or multiculturalism.",
+   "url": "https://www.christiantoday.com/news/christians-send-real-christmas-cards-to-school-at-centre-of-winter-card-debacle",
+   "canonical": "https://christiantoday.com/news/christians-send-real-christmas-cards-to-school-at-centre-of-winter-card-debacle",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-15T08:48:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146017.jpg",
+   "imageCredit": "Christian Today",
    "alsoReportedBy": []
   },
   {
@@ -77,8 +456,7 @@
    "firstSeen": "2026-12-15T09:01:37.764Z",
    "country": "Egypt",
    "countries": [
-    "Egypt",
-    "Russia"
+    "Egypt"
    ],
    "region": "africa",
    "category": "leaders",
@@ -88,6 +466,35 @@
    "sections": [],
    "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-88.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "03790f8389",
+   "slug": "are-campus-preachers-weaponizing-religion-03790f8389",
+   "title": "Are campus preachers 'weaponizing religion'?",
+   "summary": "A first-year NC State student said he understands why campus preachers feel they have to warn people. What he objects to is the attempt to insult people into believing.",
+   "url": "https://www.christianpost.com/voices/are-campus-preachers-weaponizing-religion.html",
+   "canonical": "https://christianpost.com/voices/are-campus-preachers-weaponizing-religion.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mark Creech",
+   "date": "2026-12-15T08:06:39.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273114_w_550_367_516_186.jpg?v=20261215045752",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -1154,6 +1561,35 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "04111fd258",
+   "slug": "at-kenyas-oldest-inland-catholic-parish-family-day-puts-faith-and-04111fd258",
+   "title": "At Kenya’s Oldest Inland Catholic Parish, Family Day Puts Faith and Forgiveness at the Heart of the Home",
+   "summary": "Bishop David Kamau Ng’ang’a has urged Catholic families to face hardship with faith and dialogue, drawing on the example of the Holy Family of Mary, Joseph, and Jesus. Presiding during 2026 Family Day of St.",
+   "url": "https://www.aciafrica.org/news/25991/at-kenyas-oldest-inland-catholic-parish-family-day-puts-faith-and-forgiveness-at-the-heart-of-the-home",
+   "canonical": "https://aciafrica.org/news/25991/at-kenyas-oldest-inland-catholic-parish-family-day-puts-faith-and-forgiveness-at-the-heart-of-the-home",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-14T20:45:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/collage_800x500-1_1797330109.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2636,6 +3072,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "79a38b539a",
+   "slug": "is-the-church-of-england-making-progress-on-safeguarding-79a38b539a",
+   "title": "Is the Church of England making progress on safeguarding?",
+   "summary": "The General Synod of the Church of England has had another debate about safeguarding, and improved its mandatory code. But has this been a sign that safeguarding is now being treated as important?",
+   "url": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding/",
+   "canonical": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-14T16:00:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "74a8978df8",
    "slug": "in-secular-sweden-a-christian-saint-lights-up-midwinter-74a8978df8",
    "title": "In secular Sweden, a Christian saint lights up midwinter",
@@ -2943,6 +3408,35 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273099_w_550_275_556_262.jpg?v=20261214101532",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d6253603a6",
+   "slug": "joy-does-not-mean-absence-of-suffering-christians-in-nigeria-d6253603a6",
+   "title": "“Joy does not mean absence of suffering”: Christians in Nigeria Encouraged to Endure amid “disturbing realities”",
+   "summary": "Archbishop Ignatius Ayau Kaigama of the Catholic Archdiocese of Abuja has encouraged Christians to remain steadfast in their faith amid the country's challenges, reminding them that Christian joy does not mean the absence of suffering but the ability to find hope and strength in Christ despite difficult circumstances.",
+   "url": "https://www.aciafrica.org/news/25993/joy-does-not-mean-absence-of-suffering-christians-in-nigeria-encouraged-to-endure-amid-disturbing-realities",
+   "canonical": "https://aciafrica.org/news/25993/joy-does-not-mean-absence-of-suffering-christians-in-nigeria-encouraged-to-endure-amid-disturbing-realities",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-14T14:38:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/collage_4photos_800x500_1797331214.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -3302,6 +3796,35 @@
    ],
    "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23120.jpg",
    "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2628995387",
+   "slug": "cameroon-catholic-communicators-seek-stronger-media-networks-2628995387",
+   "title": "Cameroon Catholic Communicators Seek Stronger Media Networks, Responsible AI Use at National Forum",
+   "summary": "Catholic communicators in Cameroon have called for stronger national media networks, improved professional training and responsible use of artificial intelligence (AI) to strengthen the Church’s communication mission and respond to the challenges of the digital age.",
+   "url": "https://www.aciafrica.org/news/25995/cameroon-catholic-communicators-seek-stronger-media-networks-responsible-ai-use-at-national-forum",
+   "canonical": "https://aciafrica.org/news/25995/cameroon-catholic-communicators-seek-stronger-media-networks-responsible-ai-use-at-national-forum",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-14T12:40:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "Cameroon",
+   "countries": [
+    "Cameroon"
+   ],
+   "region": "africa",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/collage_set2_800x500_1797331457.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -45267,542 +45790,6 @@
    ],
    "image": "https://www.hindustantimes.com/ht-img/img/2026/12/03/1600x900/logo/POPE-AUDIENCE--22_1796278131796_qORM_1796278142160_M0Tx_9a4e7fbf-b40a-46db-aaeb-073191e3c47a_Nzgg.JPG",
    "imageCredit": "Hindustan Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "fc2458ed17",
-   "slug": "church-court-anglican-archbishop-steve-wood-guilty-on-one-count-fc2458ed17",
-   "title": "Church Court: Anglican Archbishop Steve Wood Guilty on One Count",
-   "summary": "The top official in the Anglican Church in North America (ACNA) has been found guilty by a church court of one of three charges brought against him following a trial held in September.",
-   "url": "https://anglican.ink/2026/12/02/acna-archbishop-steve-wood-guilty-one-count/",
-   "canonical": "https://anglican.ink/2026/12/02/acna-archbishop-steve-wood-guilty-one-count",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Jeffrey Walton",
-   "date": "2026-12-02T22:14:46.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "North America",
-   "countries": [],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/12/featured-crop-6.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4bfc2b94d5",
-   "slug": "nba-player-credits-relationship-with-jesus-for-his-positive-attitude-4bfc2b94d5",
-   "title": "NBA player credits 'relationship with Jesus' for his 'positive attitude': 'I’m going to get spiritual'",
-   "summary": "Portland Trail Blazers big man Micah Potter credited his “relationship with Jesus” as the source of his “positive attitude” in a postgame interview reflecting on his team’s loss Tuesday.",
-   "url": "https://www.christianpost.com/news/nba-player-credits-walk-with-jesus-im-going-to-get-spiritual.html",
-   "canonical": "https://christianpost.com/news/nba-player-credits-walk-with-jesus-im-going-to-get-spiritual.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ryan Foley",
-   "date": "2026-12-02T22:02:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272964_w_550_310_217_77.jpg?v=20261202170252",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "138b26b11b",
-   "slug": "weapons-occupation-displacement-are-emptying-holy-land-of-christians-138b26b11b",
-   "title": "Weapons, occupation, displacement are ’emptying’ Holy Land of Christians, coalition says",
-   "summary": "\"This is how a community disappears -- not all at once,\" Thaljieh noted. \"Family by family; home by home; generation by generation.\" The post Weapons, occupation, displacement are ’emptying’ Holy Land of Christians, coalition says first appeared on OSV News .",
-   "url": "https://www.osvnews.com/weapons-occupation-displacement-are-emptying-holy-land-of-christians-coalition-says/?utm_source=rss&utm_medium=rss&utm_campaign=weapons-occupation-displacement-are-emptying-holy-land-of-christians-coalition-says",
-   "canonical": "https://osvnews.com/weapons-occupation-displacement-are-emptying-holy-land-of-christians-coalition-says",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kimberley Heatherington",
-   "date": "2026-12-02T21:55:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Holy Land",
-   "countries": [
-    "Holy Land"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261202T1823-NOT-IN-CHRISTS-NAME-PRESSER-1831707.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b4eff8c053",
-   "slug": "executive-council-creates-trust-funds-to-receive-proceeds-from-b4eff8c053",
-   "title": "Executive Council creates trust funds to receive proceeds from pending Church Center sale",
-   "summary": "[Episcopal News Service] The Episcopal Church Executive Council voted Dec. 2 to create two new trust funds from the anticipated proceeds from the pending sale of the church’s New York headquarters.",
-   "url": "https://episcopalnewsservice.org/2026/12/02/executive-council-creates-trust-funds-to-receive-proceeds-from-pending-church-center-sale/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/02/executive-council-creates-trust-funds-to-receive-proceeds-from-pending-church-center-sale",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "David Paulsen",
-   "date": "2026-12-02T21:07:34.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2022/12/18F41173-73DE-4F68-AD9D-C47D2B2CB647_1_105_c.jpeg?resize=700%2C525&ssl=1",
-   "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9435f518db",
-   "slug": "the-king-who-hides-in-the-least-9435f518db",
-   "title": "The King who hides in the least",
-   "summary": "The parable of the sheep and the goats challenges conservatives and progressives alike, revealing why Christian charity cannot be understood apart from Christ",
-   "url": "https://thecatholicherald.com/article/the-king-who-hides-in-the-least",
-   "canonical": "https://thecatholicherald.com/article/the-king-who-hides-in-the-least",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Gavin Ashenden",
-   "date": "2026-12-02T21:00:21.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-02T102558.756.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f7aea43205",
-   "slug": "do-not-let-anyone-take-away-your-hope-catholic-bishop-in-mozambique-f7aea43205",
-   "title": "\"Do not let anyone take away your hope\": Catholic Bishop in Mozambique to Young People",
-   "summary": "Bishop António Juliasse Ferreira Sandramo of Mozambique’s Catholic Diocese of Pemba has called on young people not to give in to discouragement in the face of life's difficulties. In his homily during the closing Mass of the 12th Diocesan Youth Day (JDJ) at St.",
-   "url": "https://www.aciafrica.org/news/25741/do-not-let-anyone-take-away-your-hope-catholic-bishop-in-mozambique-to-young-people",
-   "canonical": "https://aciafrica.org/news/25741/do-not-let-anyone-take-away-your-hope-catholic-bishop-in-mozambique-to-young-people",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:55:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Mozambique",
-   "countries": [
-    "Mozambique"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t060011_1796274786.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9082501334",
-   "slug": "jose-chameleones-music-united-hearts-south-sudanese-catholic-bishop-9082501334",
-   "title": "Jose Chameleone’s Music “united hearts”: South Sudanese Catholic Bishop Pays Tribute to Legendary Ugandan Musician",
-   "summary": "The Bishop of the Catholic Diocese of Tombura-Yambio (CDTY) in South Sudan has paid tribute to celebrated Ugandan musician Joseph Mayanja, popularly known as Jose Chameleone, describing the late musician’s work as a unifying force that transcended national borders and radiated joy across Africa.",
-   "url": "https://www.aciafrica.org/news/25729/jose-chameleones-music-united-hearts-south-sudanese-catholic-bishop-pays-tribute-to-legendary-ugandan-musician",
-   "canonical": "https://aciafrica.org/news/25729/jose-chameleones-music-united-hearts-south-sudanese-catholic-bishop-pays-tribute-to-legendary-ugandan-musician",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:50:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "South Sudan",
-   "countries": [
-    "South Sudan",
-    "Uganda"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t055332_1796274364.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5d75cbf3d9",
-   "slug": "nigerian-catholic-bishop-warns-against-rising-political-violence-5d75cbf3d9",
-   "title": "Nigerian Catholic Bishop Warns Against Rising Political Violence Ahead of 2027 Elections",
-   "summary": "Bishop Callistus Chukwuma Valentine Onaga of Nigeria’s Catholic Diocese of Enugu has expressed dismay over increasing reports of killings and political violence ahead of the West African nation’s 2027 General Elections, warning young Nigerians against becoming instruments of violence in pursuit of politicians’ ambitions.",
-   "url": "https://www.aciafrica.org/news/25735/nigerian-catholic-bishop-warns-against-rising-political-violence-ahead-of-2027-elections",
-   "canonical": "https://aciafrica.org/news/25735/nigerian-catholic-bishop-warns-against-rising-political-violence-ahead-of-2027-elections",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:45:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t055709_1796274563.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c773bd285a",
-   "slug": "america-antilles-appointment-of-bishop-of-saint-georges-in-grenada-c773bd285a",
-   "title": "AMERICA/ANTILLES - Appointment of bishop of Saint George’s in Grenada",
-   "summary": "Vatican City - The Holy Father has appointed as bishop of Saint George’s in Grenada, Grenada, the Reverend Hugh Kendal Logan, of the clergy of the same diocese, until now delegate of the apostolic administrator, parish priest of the parish of Blessed Sacrament in Grand Anse and chaplain…",
-   "url": "https://www.fides.org/en/news/78511-AMERICA_ANTILLES_Appointment_of_bishop_of_Saint_George_s_in_Grenada",
-   "canonical": "https://fides.org/en/news/78511-AMERICA_ANTILLES_Appointment_of_bishop_of_Saint_George_s_in_Grenada",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:44:11.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Grenada",
-   "countries": [
-    "Grenada"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "73c91af8ac",
-   "slug": "the-chosen-crucifixion-trailer-offers-a-powerful-glimpse-of-jesus-73c91af8ac",
-   "title": "‘The Chosen: Crucifixion’ Trailer Offers a Powerful Glimpse of Jesus’ Final Hours",
-   "summary": "The powerful new trailer for “The Chosen: Crucifixion” offers an emotional glimpse into Jesus’ final hours, highlighting His unwavering love, sacrifice and forgiveness.",
-   "url": "https://www.crosswalk.com/video/the-chosen-crucifixion-trailer-offers-a-powerful-glimpse-of-jesus-final-hours-1.html",
-   "canonical": "https://crosswalk.com/video/the-chosen-crucifixion-trailer-offers-a-powerful-glimpse-of-jesus-final-hours-1.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-02T20:44:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/02/102209/102209-jesus_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6f10391b48",
-   "slug": "can-christian-music-have-explicit-lyrics-6f10391b48",
-   "title": "Can Christian Music Have Explicit Lyrics?",
-   "summary": "Kid Rock's faith-based album has sparked a conversation about profanity in Christian music. What does Scripture teach about the words we use, the entertainment we consume, and the witness we present to the world?",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/can-christian-music-have-explicit-lyrics.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/can-christian-music-have-explicit-lyrics.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-02T20:41:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/2022/11/15/28320/28320-gettyimages-161838634_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "513566d099",
-   "slug": "africa-south-africa-malawian-missionary-priest-killed-in-south-africa-513566d099",
-   "title": "AFRICA/SOUTH AFRICA - Malawian missionary priest killed in South Africa",
-   "summary": "Johannesburg – The Apostolic Vicariate of Ingwavuma, South Africa, has announced with deep sorrow and shock the death of Father David Dalitso Gowelo, a Malawian missionary priest belonging to the Congregation of the Missionaries of Mariannhill .",
-   "url": "https://www.fides.org/en/news/78508-AFRICA_SOUTH_AFRICA_Malawian_missionary_priest_killed_in_South_Africa",
-   "canonical": "https://fides.org/en/news/78508-AFRICA_SOUTH_AFRICA_Malawian_missionary_priest_killed_in_South_Africa",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:40:04.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "South Africa",
-   "countries": [
-    "South Africa",
-    "Malawi"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/230/primopiano_23086.jpg",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1d40806d3a",
-   "slug": "vatican-diplomat-encourages-spiritans-in-africa-to-embrace-1d40806d3a",
-   "title": "Vatican Diplomat Encourages Spiritans in Africa to Embrace Interculturality and Solidarity in Mission",
-   "summary": "The Chargé d’Affaires at the Apostolic Nunciature in Kenya has called on members of the Congregation of the Holy Spirit (Spiritans/Holy Ghost Fathers) to embrace cultural diversity, mutual understanding and solidarity, saying these values are essential to strengthening missionary commitment in Africa and the Islands.",
-   "url": "https://www.aciafrica.org/news/25731/vatican-diplomat-encourages-spiritans-in-africa-to-embrace-interculturality-and-solidarity-in-mission",
-   "canonical": "https://aciafrica.org/news/25731/vatican-diplomat-encourages-spiritans-in-africa-to-embrace-interculturality-and-solidarity-in-mission",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:40:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-03t055223_1796274423.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7f1e440e81",
-   "slug": "asia-philippines-truth-commission-documents-more-than-8-000-victims-7f1e440e81",
-   "title": "ASIA/PHILIPPINES - Truth Commission documents more than 8,000 victims of former President Duterte’s “War on Drugs”",
-   "summary": "by Paolo Affatato Manila – “Words can kill. And they have.” This is what Vincentian Father Daniel Franklin Pilario, a Filipino theologian and member of the Truth and Reconciliation Commission, told Agenzia Fides.",
-   "url": "https://www.fides.org/en/news/78509-ASIA_PHILIPPINES_Truth_Commission_documents_more_than_8_000_victims_of_former_President_Duterte_s_War_on_Drugs",
-   "canonical": "https://fides.org/en/news/78509-ASIA_PHILIPPINES_Truth_Commission_documents_more_than_8_000_victims_of_former_President_Duterte_s_War_on_Drugs",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:34:10.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/230/primopiano_23087.JPG",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b0c7b4e569",
-   "slug": "churches-are-burning-in-the-holy-land-how-much-do-you-care-b0c7b4e569",
-   "title": "Churches are burning in the Holy Land. How much do you care?",
-   "summary": "As Christians around the world begin the Advent season, preparing to celebrate the birth of our Lord Jesus Christ, Palestinian Christians are once again confronted with hatred, violence, and intimidation in the very land where Christianity was born, and against a two thousand year-old Christian presence in the land.",
-   "url": "https://www.christiandaily.com/news/churches-are-burning-in-the-holy-land-how-much-do-you-care",
-   "canonical": "https://christiandaily.com/news/churches-are-burning-in-the-holy-land-how-much-do-you-care",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-02T20:30:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Holy Land",
-   "countries": [
-    "Holy Land"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/44/4493.jpg",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a441be919c",
-   "slug": "vatican-approves-u-s-bishops-new-english-bible-translation-for-mass-a441be919c",
-   "title": "Vatican approves U.S. bishops’ new English Bible translation for Mass",
-   "summary": "The bishops are trying to ensure Catholics have the same translation for both personal Bibles and the lectionaries used at Mass.",
-   "url": "https://www.ewtnnews.com/world/us/holy-see-approves-cab",
-   "canonical": "https://ewtnnews.com/world/us/holy-see-approves-cab",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Tyler Arnold",
-   "date": "2026-12-02T20:29:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City",
-    "United States"
-   ],
-   "region": "europe",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn1.ewtn.com/image/upload/manuscritobiblia-290426-1777488331_k4jxo3.webp",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/02/vatican-approves-u-s-bishops-new-english-bible-translation-for-mass/",
-     "canonical": "https://catholicworldreport.com/2026/12/02/vatican-approves-u-s-bishops-new-english-bible-translation-for-mass",
-     "date": "2026-12-02T20:29:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "adda34f695",
-   "slug": "dave-chappelle-pushes-back-on-backlash-over-charlie-kirk-death-joke-adda34f695",
-   "title": "Dave Chappelle pushes back on backlash over Charlie Kirk death joke",
-   "summary": "Comedian Dave Chappelle pushed back against backlash over his mockery of Christian activist Charlie Kirk’s death, in which he suggested Kirk was in Hell.",
-   "url": "https://www.christianpost.com/news/dave-chappelle-denies-saying-he-felt-good-charlie-kirk-killed.html",
-   "canonical": "https://christianpost.com/news/dave-chappelle-denies-saying-he-felt-good-charlie-kirk-killed.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ian M. Giatti",
-   "date": "2026-12-02T20:26:47.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272947_w_550_367_509_290.jpg?v=20261202153141",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "acc0b56e7f",
-   "slug": "africa-sierra-leone-1856-2026-in-the-footsteps-of-bishop-de-bresillac-acc0b56e7f",
-   "title": "AFRICA/SIERRA LEONE - 1856-2026: In the Footsteps of Bishop de Brésillac, the mission continues",
-   "summary": "by Antonella Prenna Freetown – One hundred and seventy years of mission, faith and hope: following in the footsteps of French missionary Bishop Melchior de Marion Brésillac, the Society of African Missions is preparing to celebrate the 170th anniversary of its foundation, renewing its commitment to proclaim the…",
-   "url": "https://www.fides.org/en/news/78507-AFRICA_SIERRA_LEONE_1856_2026_In_the_Footsteps_of_Bishop_de_Bresillac_the_mission_continues",
-   "canonical": "https://fides.org/en/news/78507-AFRICA_SIERRA_LEONE_1856_2026_In_the_Footsteps_of_Bishop_de_Bresillac_the_mission_continues",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-02T20:14:19.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Sierra Leone",
-   "countries": [
-    "Sierra Leone"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/230/primopiano_23085.jpg",
-   "imageCredit": "Agenzia Fides",
    "alsoReportedBy": []
   }
  ]
