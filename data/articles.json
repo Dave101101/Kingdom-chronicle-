@@ -1,7 +1,434 @@
 {
- "updated": "2026-12-15T13:15:27.291Z",
+ "updated": "2026-12-15T15:04:26.663Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "1e016949c1",
+   "slug": "america-haiti-violence-and-humanitarian-crisis-elections-postponed-1e016949c1",
+   "title": "AMERICA/HAITI - Violence and humanitarian crisis: elections postponed until 2027. Church communities continue to help people in need",
+   "summary": "Port-au-Prince – Haiti is facing a serious political and humanitarian crisis. The violence has also affected the Church, forcing dozens of parishes to close. Prime Minister Alix Didier Fils-Aimé has called the fight against armed gangs a “turning point”.",
+   "url": "https://www.fides.org/en/news/78549-AMERICA_HAITI_Violence_and_humanitarian_crisis_elections_postponed_until_2027_Church_communities_continue_to_help_people_in_need",
+   "canonical": "https://fides.org/en/news/78549-AMERICA_HAITI_Violence_and_humanitarian_crisis_elections_postponed_until_2027_Church_communities_continue_to_help_people_in_need",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T14:55:09.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Haiti",
+   "countries": [
+    "Haiti"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23130.jpg",
+   "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8184649f04",
+   "slug": "archbishop-of-america-congratulated-cardinal-designate-hicks-8184649f04",
+   "title": "Archbishop of America congratulated Cardinal-designate Hicks",
+   "summary": "In warm words of fraternal affection, Archbishop Elpidophoros of America extended his congratulations to Roman Catholic Archbishop Ronald A. Hicks of New York following Pope Leo XIV’s decision to elevate him to the College of Cardinals.",
+   "url": "https://orthodoxtimes.com/archbishop-of-america-congratulated-cardinal-designate-hicks/",
+   "canonical": "https://orthodoxtimes.com/archbishop-of-america-congratulated-cardinal-designate-hicks",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-15T14:45:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front-18.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f4fff0e0f7",
+   "slug": "serbian-cardinal-thanks-pope-for-support-doubts-russian-role-in-f4fff0e0f7",
+   "title": "Serbian cardinal thanks pope for support, doubts Russian role in deadly munitions blast",
+   "summary": "Serbian Cardinal Ladislav Nemet of Belgrade expressed his gratitude to Pope Leo XIV for his support following a deadly blast at a munitions factory that killed over a dozen people and injured thousands.",
+   "url": "https://www.osvnews.com/serbian-cardinal-thanks-pope-for-support-doubts-russian-role-in-deadly-munitions-blast/?utm_source=rss&utm_medium=rss&utm_campaign=serbian-cardinal-thanks-pope-for-support-doubts-russian-role-in-deadly-munitions-blast",
+   "canonical": "https://osvnews.com/serbian-cardinal-thanks-pope-for-support-doubts-russian-role-in-deadly-munitions-blast",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Junno Arocho Esteves",
+   "date": "2026-12-15T14:38:50.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Serbia",
+   "countries": [
+    "Serbia",
+    "Russia"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T0800-SERBIA-BLAST-1832517-1024x682.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "990930d7b0",
+   "slug": "nobel-laureates-join-pope-leos-call-to-make-ai-a-tool-for-peace-990930d7b0",
+   "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
+   "summary": "At a summit in Rome, speakers warned that AI could make it easier to wage war and called for international regulations to guide the development and use of the technology.",
+   "url": "https://anabaptistworld.org/nobel-laureates-join-pope-leos-call-to-make-ai-a-tool-for-peace/",
+   "canonical": "https://anabaptistworld.org/nobel-laureates-join-pope-leos-call-to-make-ai-a-tool-for-peace",
+   "publisher": "Anabaptist World",
+   "publisherHome": "https://anabaptistworld.org",
+   "sourceId": "anabaptistworld",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Eileen Kinch",
+   "date": "2026-12-15T14:33:07.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/webRNS-Pope-Leo-Vatican3.jpg",
+   "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "66a68e541d",
+   "slug": "carrie-underwood-leaves-chris-tomlin-blown-away-with-viral-christmas-66a68e541d",
+   "title": "Carrie Underwood Leaves Chris Tomlin ‘Blown Away’ with Viral Christmas Performance in Church",
+   "summary": "Carrie Underwood’s performance of Chris Tomlin’s Christmas worship song “The Manger to the Cross” at her home church went viral, leaving the Christian recording artist stunned.",
+   "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/carrie-underwood-leaves-chris-tomlin-blown-away-with-viral-christmas-performance-in-church.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/milton-quintanilla/carrie-underwood-leaves-chris-tomlin-blown-away-with-viral-christmas-performance-in-church.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T14:30:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/9964-chris-tomlin-gettyimages-dia-dipasupil-staff.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8aacf16fce",
+   "slug": "christians-in-the-holy-land-an-exclusive-interview-with-cardinal-8aacf16fce",
+   "title": "Christians in the Holy Land: An exclusive interview with Cardinal Gugerotti",
+   "summary": "The head of the Vatican office for Eastern Catholic Churches spoke about the recent removal of two patriarchs and other topics.",
+   "url": "https://www.ewtnnews.com/vatican/christians-in-the-holy-land-an-exclusive-interview-with-cardinal-gugerotti",
+   "canonical": "https://ewtnnews.com/vatican/christians-in-the-holy-land-an-exclusive-interview-with-cardinal-gugerotti",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Elias Turk",
+   "date": "2026-12-15T14:25:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "special-reports"
+   ],
+   "image": "https://cdn.ewtn.com/v1/ec537e51-b98d-4686-b223-99e85d9ce5ae?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b2d681a097",
+   "slug": "asia-pakistan-advent-christians-come-together-and-support-the-b2d681a097",
+   "title": "ASIA/PAKISTAN - Advent: Christians come together and support the education of young people",
+   "summary": "Islamabad – Meeting to celebrate Christmas, overcome divisions between Christian denominations and strengthen bonds of friendship among different Christian communities: in Pakistan, Advent is an opportunity to promote ecumenical dialogue and work together for peace and reconciliation.",
+   "url": "https://www.fides.org/en/news/78546-ASIA_PAKISTAN_Advent_Christians_come_together_and_support_the_education_of_young_people",
+   "canonical": "https://fides.org/en/news/78546-ASIA_PAKISTAN_Advent_Christians_come_together_and_support_the_education_of_young_people",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T14:10:40.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "education",
+   "categories": [
+    "education",
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23123.JPG",
+   "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "635a6b9caa",
+   "slug": "africa-chad-appointment-of-coadjutor-archbishop-of-ndjamena-635a6b9caa",
+   "title": "AFRICA/CHAD - Appointment of coadjutor archbishop of N’Djaména",
+   "summary": "Vatican City - The Holy Father has appointed Bishop Martin Waïngue Bani of Doba as coadjutor archbishop of the archdiocese of N’Djaména, Chad. Bishop Martin Waïngue Bani was born on 12 February 1963 in Laï, Chad.",
+   "url": "https://www.fides.org/en/news/78552-AFRICA_CHAD_Appointment_of_coadjutor_archbishop_of_N_Djamena",
+   "canonical": "https://fides.org/en/news/78552-AFRICA_CHAD_Appointment_of_coadjutor_archbishop_of_N_Djamena",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:50:07.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Chad",
+   "countries": [
+    "Chad"
+   ],
+   "region": "africa",
+   "category": "education",
+   "categories": [
+    "education",
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b55d167362",
+   "slug": "asia-philippines-ambassador-lotilla-the-philippines-and-the-holy-see-b55d167362",
+   "title": "ASIA/PHILIPPINES - Ambassador Lotilla: “The Philippines and the Holy See: working together for peace and the dignity of migrants”",
+   "summary": "by Paolo Affatato Vatican City – Working together for peace, defending the dignity and rights of migrants and displaced persons, supporting multilateralism and promoting the rights of the most vulnerable: these are some of the areas in which the Holy See and the Philippines share common concerns and objectives, and can work more closely together.",
+   "url": "https://www.fides.org/en/news/78537-ASIA_PHILIPPINES_Ambassador_Lotilla_The_Philippines_and_the_Holy_See_working_together_for_peace_and_the_dignity_of_migrants",
+   "canonical": "https://fides.org/en/news/78537-ASIA_PHILIPPINES_Ambassador_Lotilla_The_Philippines_and_the_Holy_See_working_together_for_peace_and_the_dignity_of_migrants",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:46:42.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "Philippines"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government",
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23114.JPG",
+   "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "55727961a7",
+   "slug": "pope-leo-xiv-praises-musicians-at-vatican-christmas-concert-55727961a7",
+   "title": "Pope Leo XIV praises musicians at Vatican Christmas concert",
+   "summary": "The pontiff reflected on silence and \"the quiet of the heart\" as essential antidotes to modern conflict.",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-praises-santa-cecilia-musicians-at-vatican-christmas-concert",
+   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-praises-santa-cecilia-musicians-at-vatican-christmas-concert",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Isabella Reed",
+   "date": "2026-12-15T13:45:20.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cdn.ewtn.com/v1/706e3b02-434d-41ba-9089-3bd9a68c11b2?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/pope-leo-xiv-praises-musicians-at-vatican-christmas-concert/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/pope-leo-xiv-praises-musicians-at-vatican-christmas-concert",
+     "date": "2026-12-15T13:45:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "56db358872",
+   "slug": "watch-meryl-streeps-aslan-speaks-in-new-trailer-for-greta-gerwigs-56db358872",
+   "title": "Watch: Meryl Streep’s Aslan speaks in new trailer for Greta Gerwig’s ‘Narnia’",
+   "summary": "A new trailer has dropped for Greta Gerwig’s Netflix adaptation of “Narnia: The Magician’s Nephew,” giving a first look at Meryl Streep as the voice of Aslan, the Christ figure at the heart of C.",
+   "url": "https://www.christianpost.com/news/aslan-speaks-in-new-trailer-for-greta-gerwigs-narnia.html",
+   "canonical": "https://christianpost.com/news/aslan-speaks-in-new-trailer-for-greta-gerwigs-narnia.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leah MarieAnn Klett",
+   "date": "2026-12-15T13:41:22.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273125_w_550_284.jpg?v=20261215090159",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c3961c2ac5",
+   "slug": "nigerian-bishop-its-misleading-to-ignore-the-religious-dimension-of-c3961c2ac5",
+   "title": "Nigerian bishop: It's ‘misleading to ignore the religious dimension’ of violence",
+   "summary": "Bishop Gokum spoke about the directly anti-Christian nature of violence in his diocese, after another bloody attack on Nigerian villagers",
+   "url": "https://thecatholicherald.com/article/nigerian-bishop-misleading-to-ignore-the-religious-dimension-of-violence",
+   "canonical": "https://thecatholicherald.com/article/nigerian-bishop-misleading-to-ignore-the-religious-dimension-of-violence",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Haynes",
+   "date": "2026-12-15T13:39:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Plateau.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0c86f20e2f",
+   "slug": "dominican-pastor-urges-churches-to-tell-members-how-tithes-are-used-0c86f20e2f",
+   "title": "Dominican pastor urges churches to tell members how tithes are used",
+   "summary": "Churches should regularly tell their members how they use tithes and offerings, Dominican pastor José Agüero told a gathering of church leaders in Santo Domingo Este.",
+   "url": "https://www.christiandaily.com/news/dominican-pastor-urges-churches-to-tell-members-how-tithes-are-used",
+   "canonical": "https://christiandaily.com/news/dominican-pastor-urges-churches-to-tell-members-how-tithes-are-used",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-15T13:35:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Dominican Republic",
+   "countries": [
+    "Dominican Republic"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4531.png",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "75cc01359c",
+   "slug": "spurgeons-colleges-former-site-becomes-global-headquarters-of-kharis-75cc01359c",
+   "title": "Spurgeon's College's former site becomes global headquarters of Kharis Ministries",
+   "summary": "An international church has acquired the former site of Spurgeon's College in south London, with plans to continue its historic legacy of training pastors and missionaries.",
+   "url": "https://www.christiandaily.com/news/spurgeon-s-college-s-former-site-becomes-global-headquarters-of-kharis-ministries",
+   "canonical": "https://christiandaily.com/news/spurgeon-s-college-s-former-site-becomes-global-headquarters-of-kharis-ministries",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-15T13:18:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education",
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4535.png",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
   {
    "id": "50cda22a36",
    "slug": "more-than-500-myanmar-pastors-pledge-to-put-disciple-making-first-at-50cda22a36",
@@ -256,8 +683,7 @@
    "region": "europe",
    "category": "leaders",
    "categories": [
-    "leaders",
-    "events"
+    "leaders"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Fpope-leo-and-john-of-the-cross-the-importance-of-silence",
@@ -438,7 +864,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/e6eb7e31-f503-414c-861d-dfdd366c8f1c?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/as-its-a-wonderful-life-turns-80-hallow-reflects-on-what-makes-a-life-wonderful/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/as-its-a-wonderful-life-turns-80-hallow-reflects-on-what-makes-a-life-wonderful",
+     "date": "2026-12-15T11:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "71c496ca1e",
@@ -1197,6 +1630,65 @@
    "alsoReportedBy": []
   },
   {
+   "id": "2728247928",
+   "slug": "evangelical-leaders-tony-perkins-and-al-mohler-criticise-donald-trump-2728247928",
+   "title": "Evangelical Leaders Tony Perkins and Al Mohler Criticise Donald Trump Over NVIDIA CEO Reinstatement",
+   "summary": "Donald Trump faces criticism from evangelical leaders Tony Perkins and Albert Mohler over his defence of reinstated NVIDIA CEO Jensen Huang ...",
+   "url": "https://www.ibtimes.co.uk/evangelical-leaders-tony-perkins-al-mohler-criticise-donald-trump-over-nvidia-ceo-reinstatement-1838913",
+   "canonical": "https://ibtimes.co.uk/evangelical-leaders-tony-perkins-al-mohler-criticise-donald-trump-over-nvidia-ceo-reinstatement-1838913",
+   "publisher": "International Business Times UK",
+   "publisherHome": "https://ibtimes.co.uk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T06:24:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://d.ibtimes.co.uk/en/full/1843185/donald-trump-jensen-huang.png",
+   "imageCredit": "International Business Times UK",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8cf92e53a7",
+   "slug": "mexico-says-pope-leo-xiv-agreed-to-visit-though-vatican-sets-no-date-8cf92e53a7",
+   "title": "Mexico Says Pope Leo XIV Agreed to Visit, Though Vatican Sets No Date",
+   "summary": "Pope Leo XIV has agreed in principle to visit Mexico, according to the Interior Ministry, but the Vatican has not confirmed a date, venue or itinerary.",
+   "url": "https://www.latintimes.com/mexico-says-pope-leo-xiv-agreed-visit-though-vatican-sets-no-date-602765",
+   "canonical": "https://latintimes.com/mexico-says-pope-leo-xiv-agreed-visit-though-vatican-sets-no-date-602765",
+   "publisher": "Latin Times",
+   "publisherHome": "https://latintimes.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T06:15:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "Mexico"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://d.latintimes.com/en/full/596209/pope-leo-visits-peru.jpg",
+   "imageCredit": "Latin Times",
+   "alsoReportedBy": []
+  },
+  {
    "id": "22a3119f18",
    "slug": "thai-catholics-adjust-christmas-observances-to-mourn-queen-mother-22a3119f18",
    "title": "Thai Catholics adjust Christmas observances to mourn Queen Mother Sirikit",
@@ -1306,6 +1798,35 @@
    "sections": [],
    "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1794946721035-LDS0X65Q4N4U59NC3JXX/image-asset.jpeg?format=1500w",
    "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d160fdd850",
+   "slug": "church-draws-doj-backing-after-accusing-dem-led-city-of-crossing-the-d160fdd850",
+   "title": "Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom",
+   "summary": "The Department of Justice backs St. George Greek Orthodox Church against Norwalk, saying its zoning fight over live music may reflect religious discrimination.",
+   "url": "https://www.yahoo.com/news/us/articles/church-draws-doj-backing-accusing-110042395.html",
+   "canonical": "https://yahoo.com/news/us/articles/church-draws-doj-backing-accusing-110042395.html",
+   "publisher": "Yahoo News",
+   "publisherHome": "https://yahoo.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T03:00:00.000Z",
+   "firstSeen": "2026-12-15T15:04:26.663Z",
+   "country": "Greece",
+   "countries": [
+    "Greece"
+   ],
+   "region": "europe",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/8dccc79573acf107a8c0775aa6b2df6afa79bb56ab87a2cd3b1bb6a6ca10debc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2Ff1b4256b1c7c7d5c7b6edd069dda56ee.jpg",
+   "imageCredit": "Yahoo",
    "alsoReportedBy": []
   },
   {
@@ -3574,35 +4095,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "79a38b539a",
-   "slug": "is-the-church-of-england-making-progress-on-safeguarding-79a38b539a",
-   "title": "Is the Church of England making progress on safeguarding?",
-   "summary": "The General Synod of the Church of England has had another debate about safeguarding, and improved its mandatory code. But has this been a sign that safeguarding is now being treated as important?",
-   "url": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding/",
-   "canonical": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T16:00:00.000Z",
-   "firstSeen": "2026-12-15T10:49:30.857Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "a078829635",
    "slug": "brazil-renewed-commitment-to-be-a-church-that-offers-hope-a078829635",
    "title": "Brazil: Renewed commitment to be a church that offers hope",
@@ -3629,6 +4121,35 @@
    "sections": [],
    "image": "https://lutheranworld.org/sites/default/files/2026-12/Installation-IECLB-President-Mauro-1.jpg",
    "imageCredit": "The Lutheran World Federation",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "79a38b539a",
+   "slug": "is-the-church-of-england-making-progress-on-safeguarding-79a38b539a",
+   "title": "Is the Church of England making progress on safeguarding?",
+   "summary": "The General Synod of the Church of England has had another debate about safeguarding, and improved its mandatory code. But has this been a sign that safeguarding is now being treated as important?",
+   "url": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding/",
+   "canonical": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-14T16:00:00.000Z",
+   "firstSeen": "2026-12-15T10:49:30.857Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45291,501 +45812,6 @@
    "sections": [],
    "image": "https://www.aciafrica.org/images/xavier_3december_1638379088.jpg/640",
    "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "952026435e",
-   "slug": "talibon-diocese-celebrates-40-years-of-faith-and-pastoral-growth-952026435e",
-   "title": "Talibon diocese celebrates 40 years of faith and pastoral growth",
-   "summary": "The Diocese of Talibon celebrated 40 years of faith and pastoral growth Thursday, marking the milestone with",
-   "url": "https://cbcpnews.net/cbcpnews/talibon-diocese-celebrates-40-years-of-faith-and-pastoral-growth/",
-   "canonical": "https://cbcpnews.net/cbcpnews/talibon-diocese-celebrates-40-years-of-faith-and-pastoral-growth",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-03T09:04:43.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "history",
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261203-DioceseofTalibon-40thAnniv-TalibonCathedral-Cadcom-01.jpeg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7389faefb8",
-   "slug": "remembering-st-francis-xaviers-missionary-zeal-7389faefb8",
-   "title": "Remembering St. Francis Xavier’s missionary zeal",
-   "summary": "On Dec. 3, the Catholic Church honors St. Francis Xavier, one of the first Jesuits who evangelized vast portions of Asia.",
-   "url": "https://www.ewtnnews.com/vatican/st-francis-xaviers-missionary-zeal-remembered-dec-3",
-   "canonical": "https://ewtnnews.com/vatican/st-francis-xaviers-missionary-zeal-remembered-dec-3",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "EWTN News Staff",
-   "date": "2026-12-03T09:00:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Asia",
-   "countries": [],
-   "region": "asia",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/images/A_Japanese_depiction_of_Francis_Xavier_dated_to_the_17th_century_From_the_Kobe_City_Museum_collection_Public_Domain_CNA",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/03/remembering-st-francis-xaviers-missionary-zeal-2/",
-     "canonical": "https://catholicworldreport.com/2026/12/03/remembering-st-francis-xaviers-missionary-zeal-2",
-     "date": "2026-12-03T09:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "4653fe1a9c",
-   "slug": "new-york-archdiocese-to-mortgage-parish-properties-to-help-pay-800m-4653fe1a9c",
-   "title": "New York Archdiocese to mortgage parish properties to help pay $800M abuse settlement",
-   "summary": "The New York Archdiocese is mortgaging church structures and properties at six Manhattan parishes to secure $160 million in loans toward funding its $800 million settlement with sex abuse survivors.",
-   "url": "https://www.ncronline.org/news/new-york-archdiocese-mortgage-parish-properties-help-pay-800m-abuse-settlement",
-   "canonical": "https://ncronline.org/news/new-york-archdiocese-mortgage-parish-properties-help-pay-800m-abuse-settlement",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Brian Fraga",
-   "date": "2026-12-03T09:00:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/20261026T1119-ARCH-NY-ABUSE-SETTLEMENT-1828897%20resize.jpg?h=de162969&itok=T_zCty60",
-   "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5886214ccd",
-   "slug": "the-first-quadriplegic-priest-why-fr-bill-atkinsons-cause-for-5886214ccd",
-   "title": "The first quadriplegic priest: Why Fr. Bill Atkinson's cause for sainthood matters",
-   "summary": "Augustinian prior provincial Fr. Robert Hagan recalls the witness of a fellow Augustinian, Fr. Bill Atkinson — the Catholic Church's first-known quadriplegic priest.",
-   "url": "https://www.ncronline.org/opinion/guest-voices/first-quadriplegic-priest-why-fr-bill-atkinsons-cause-sainthood-matters",
-   "canonical": "https://ncronline.org/opinion/guest-voices/first-quadriplegic-priest-why-fr-bill-atkinsons-cause-sainthood-matters",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Robert P. Hagan",
-   "date": "2026-12-03T09:00:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/19981208T0900-Bill%20Atkinson-1243957%20CROP.jpg?h=4ed63de5&itok=O32O6DIm",
-   "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8c5e2fca0d",
-   "slug": "interview-years-of-war-have-changed-cardinal-pizzaballa-hes-still-8c5e2fca0d",
-   "title": "Interview: Years of war have changed Cardinal Pizzaballa. He's still coming to terms with it.",
-   "summary": "More than three years after the Hamas-led attacks on Israel on Oct. 7, 2023, and the ensuing war in Gaza, the Latin Patriarch of Jerusalem spoke about his shortcomings and the personal toll of shepherding a wounded church.",
-   "url": "https://www.ncronline.org/news/interview-years-war-have-changed-cardinal-pizzaballa-hes-still-coming-terms-it",
-   "canonical": "https://ncronline.org/news/interview-years-war-have-changed-cardinal-pizzaballa-hes-still-coming-terms-it",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Camillo Barone",
-   "date": "2026-12-03T09:00:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Holy Land",
-   "countries": [
-    "Holy Land"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/20261201T0745-CARDINAL-PIZZABALLA-NY-ADVENT-MASS-1831596.jpg?h=8b9c984c&itok=8OyiMQFd",
-   "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e1e44dca70",
-   "slug": "pope-dignity-of-every-man-and-woman-at-risk-today-of-being-obscured-e1e44dca70",
-   "title": "Pope: Dignity of every man and woman 'at risk today of being obscured'",
-   "summary": "Pope Leo XIV receives the credential letters of new Ambassadors to the Holy See from Guinea-Bissau, Norway, Estonia, Botswana, and the Marshall Islands, and says respect for human dignity and solidarity must guide cooperation between nations.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-welcomes-five-new-ambassadors-urging-dialogue.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-welcomes-five-new-ambassadors-urging-dialogue.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-03T08:56:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/03/2026-12-03-presentazione-delle-lettere-credenziali-degli-ambasci/1796290329218.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d6f6782c59",
-   "slug": "shawn-mendes-and-bruna-marquezine-pack-on-the-pda-during-an-audience-d6f6782c59",
-   "title": "Shawn Mendes and Bruna Marquezine pack on the PDA during an audience with Pope Leo XIV",
-   "summary": "Shawn Mendes and Bruna Marquezine pack on the PDA at the Vatican, sharing kisses and meeting Pope Leo XIV as their romantic outing sparks unexpected new wedding rumors ...",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/shawn-mendes-bruna-marquezine-pack-161625491.html",
-   "canonical": "https://yahoo.com/entertainment/celebrity/articles/shawn-mendes-bruna-marquezine-pack-161625491.html",
-   "publisher": "Yahoo Entertainment",
-   "publisherHome": "https://yahoo.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T08:16:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://s.yimg.com/lo/mysterio/api/160ee55c3a5f50c9133a212cbee740414fd487ca3e185ae9bbfdee577fcc4e4d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2Ffc7e680c894bd7cc64aaa46d61f2584a.jpg",
-   "imageCredit": "Yahoo",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7fee1e9b31",
-   "slug": "petition-against-drag-show-that-mocked-baby-jesus-surpasses-150-000-7fee1e9b31",
-   "title": "Petition against drag show that mocked baby Jesus surpasses 150,000 signatures",
-   "summary": "The petition has been delivered to the venue and the Mayor of Hackney.",
-   "url": "https://www.christiantoday.com/news/petition-against-drag-show-that-mocked-baby-jesus-surpasses-150-000-signatures",
-   "canonical": "https://christiantoday.com/news/petition-against-drag-show-that-mocked-baby-jesus-surpasses-150-000-signatures",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-03T08:09:00.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145940.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c99815f0be",
-   "slug": "the-british-jesuits-need-greater-transparency-over-safeguarding-c99815f0be",
-   "title": "The British Jesuits need greater transparency over safeguarding",
-   "summary": "The handling of the Oxford chaplaincy case and the experiences of historic abuse survivors raise difficult questions about the Society’s pastoral responsibilities",
-   "url": "https://thecatholicherald.com/article/the-british-jesuits-need-greater-transparency-over-safeguarding",
-   "canonical": "https://thecatholicherald.com/article/the-british-jesuits-need-greater-transparency-over-safeguarding",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "HJA Sire",
-   "date": "2026-12-03T08:00:21.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-02T233134.056.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "75eb9ba213",
-   "slug": "emergency-upgrades-needed-for-new-zealands-oldest-union-church-75eb9ba213",
-   "title": "'Emergency' upgrades needed for New Zealand's oldest union church",
-   "summary": "Community volunteers are being called on to help with a long-overdue upgrade of a 154-year-old church in a small Mackenzie town after major electrical issues came to light. Built in 1872, the category ...",
-   "url": "https://www.odt.co.nz/canterbury/south-canterbury/emergency-upgrades-needed-for-new-zealands-oldest-union-church-pwuwtwzu",
-   "canonical": "https://odt.co.nz/canterbury/south-canterbury/emergency-upgrades-needed-for-new-zealands-oldest-union-church-pwuwtwzu",
-   "publisher": "Otago Daily Times",
-   "publisherHome": "https://odt.co.nz",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T08:00:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "New Zealand",
-   "countries": [
-    "New Zealand"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://images.odt.co.nz/view/acePublic/alias/contentid/1vh0m7t3ogcmrw5yf4l/0/onecms_1vgyf82l5ld3cz2g11z-jpg.jpeg?f=3%3A2",
-   "imageCredit": "Otago Daily Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ad02db7e6c",
-   "slug": "pastoral-letter-re-trial-of-steve-wood-ad02db7e6c",
-   "title": "Pastoral Letter Re: Trial of Steve Wood",
-   "summary": "Bishop Alex Farmer asks the Gulf Atlantic Diocese to read the ACNA court's Final Judgment on Archbishop Steve Wood, pray, and refrain from public commentary.",
-   "url": "https://anglican.ink/2026/12/03/gulf-atlantic-bishop-farmer-pastoral-letter-wood-trial/",
-   "canonical": "https://anglican.ink/2026/12/03/gulf-atlantic-bishop-farmer-pastoral-letter-wood-trial",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Alex Farmer",
-   "date": "2026-12-03T07:55:51.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/12/featured-crop-7.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1a151a0c5c",
-   "slug": "four-anglican-communion-networks-to-mark-human-rights-day-at-the-1a151a0c5c",
-   "title": "Four Anglican Communion networks to mark Human Rights Day at the conclusion of 16 Days of Activism",
-   "summary": "Four Anglican Communion Networks will mark Human Rights Day on December 10, with a webinar that coincides with the conclusion of the 16 Days of Activism to End Violence Against Women.",
-   "url": "https://www.anglicannews.org/news/2026/12/four-anglican-communion-networks-to-mark-human-rights-day-at-the-conclusion-of-16-days-of-activism.aspx",
-   "canonical": "https://anglicannews.org/news/2026/12/four-anglican-communion-networks-to-mark-human-rights-day-at-the-conclusion-of-16-days-of-activism.aspx",
-   "publisher": "Anglican Communion News Service",
-   "publisherHome": "https://anglicannews.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T07:07:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "religious-freedom",
-   "categories": [
-    "religious-freedom"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "88b7ef0729",
-   "slug": "memory-of-prophet-zephaniah-88b7ef0729",
-   "title": "Memory of Prophet Zephaniah",
-   "summary": "The Prophet Zephaniah (Sophonias) was a contemporary of the Prophet Jeremiah and the Prophetess Oldama. He was from the tribe of Simeon, and was the ninth of the Twelve Minor Prophets of the Old Testament.",
-   "url": "https://orthodoxtimes.com/memory-of-prophet-zephaniah-2/",
-   "canonical": "https://orthodoxtimes.com/memory-of-prophet-zephaniah-2",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-03T06:21:37.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/1-3-2-1-750x375-1.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "bbab2826bb",
-   "slug": "the-private-diary-of-pope-francis-fighting-demons-and-winning-bbab2826bb",
-   "title": "‘The Private Diary of Pope Francis,’ fighting demons and winning",
-   "summary": "Selected passages from the diary were compiled and contextualized in the book by his close collaborator, Cardinal Víctor Manuel Fernández",
-   "url": "https://www.licas.news/2026/12/03/the-private-diary-of-pope-francis-fighting-demons-and-winning/",
-   "canonical": "https://licas.news/2026/12/03/the-private-diary-of-pope-francis-fighting-demons-and-winning",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Father Shay Cullen",
-   "date": "2026-12-03T06:08:28.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2019/11/LiCAS-StLouis-0332-768x512.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b6b1a9abb7",
-   "slug": "st-francis-xavier-from-love-to-service-from-service-to-holiness-from-b6b1a9abb7",
-   "title": "St. Francis Xavier: From love to service, from service to holiness, from holiness to eternal communion with God",
-   "summary": "The verses summarize the Christian vocation: love, service, and the desire to imitate Christ and attain eternal life",
-   "url": "https://www.licas.news/2026/12/03/st-francis-xavier-from-love-to-service-from-service-to-holiness-from-holiness-to-eternal-communion-with-god/",
-   "canonical": "https://licas.news/2026/12/03/st-francis-xavier-from-love-to-service-from-service-to-holiness-from-holiness-to-eternal-communion-with-god",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Bro. Malvino Alfonso, OCD, India",
-   "date": "2026-12-03T05:57:52.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20141122__Del6371214__v2__HighRes__IndiaReligionChristianity-768x473.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "abd76ff48f",
-   "slug": "philippine-redemptorists-filmmaker-decry-censorship-of-film-about-abd76ff48f",
-   "title": "Philippine Redemptorists, filmmaker decry censorship of film about disappeared priest",
-   "summary": "The controversy renews concerns over artistic freedom, historical revisionism and younger generations’ access to stories documenting human rights violations",
-   "url": "https://www.licas.news/2026/12/03/philippine-redemptorists-filmmaker-decry-censorship-of-film-about-disappeared-priest/",
-   "canonical": "https://licas.news/2026/12/03/philippine-redemptorists-filmmaker-decry-censorship-of-film-about-disappeared-priest",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Mark Saludes",
-   "date": "2026-12-03T05:38:27.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/Romano_burgos--768x745.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5cb0f6d31c",
-   "slug": "whats-so-wonderful-about-its-a-wonderful-life-part-1-5cb0f6d31c",
-   "title": "What’s So Wonderful about It’s A Wonderful Life? (Part 1)",
-   "summary": "Frank Capra's It's a Wonderful Life presents contrasting sets of values. Examination of this classic reveals a deeply Christian perspective.",
-   "url": "https://livingchurch.org/covenant/the-contrasting-values-of-its-a-wonderful-life-part-1/",
-   "canonical": "https://livingchurch.org/covenant/the-contrasting-values-of-its-a-wonderful-life-part-1",
-   "publisher": "The Living Church",
-   "publisherHome": "https://livingchurch.org",
-   "sourceId": "livingchurch",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Devin Brown",
-   "date": "2026-12-03T05:02:03.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1280px-Its_a_Wonderful_Life_1946_poster-1.jpeg",
-   "imageCredit": "The Living Church",
    "alsoReportedBy": []
   }
  ]
