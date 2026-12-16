@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-16T05:57:06.980Z",
+ "updated": "2026-12-16T07:45:24.470Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "a889776525",
+   "slug": "cardinal-says-public-cynicism-fuels-corruption-a889776525",
+   "title": "Cardinal says public cynicism fuels corruption",
+   "summary": "Corruption becomes harder to fight when people begin to accept dishonesty as normal and believe nothing can change, Cardinal Jose Advincula of Manila said.",
+   "url": "https://cbcpnews.net/cbcpnews/cardinal-says-public-cynicism-fuels-corruption/",
+   "canonical": "https://cbcpnews.net/cbcpnews/cardinal-says-public-cynicism-fuels-corruption",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-16T07:30:11.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261216-CARDINALADVINCULA-MISADEAGUINALDO-MANILACATHEDRAL-EJA-CBCPNEWS-2.jpg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e1e57323fe",
+   "slug": "open-doors-takes-fight-for-african-christians-to-un-e1e57323fe",
+   "title": "Open Doors Takes Fight For African Christians To UN",
+   "summary": "Open Doors has presented a petition with more than 1 million signatures to the United Nations, urging stronger action against Christian persecution in sub-Saharan Africa. The campaign highlights killings, displacement and discrimination while calling for greater protection, justice and partnerships with local faith leaders.",
+   "url": "https://religionunplugged.com/news/2026/12/15/in-response-to-africa-christian-persecution-crisis-open-doors-submits-million-signature-petition-to-un",
+   "canonical": "https://religionunplugged.com/news/2026/12/15/in-response-to-africa-christian-persecution-crisis-open-doors-submits-million-signature-petition-to-un",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Matthew Peterson",
+   "date": "2026-12-16T07:00:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Africa",
+   "countries": [],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797330658177-8VVP2NGKE6QKO0IX5JDY/unsplash-image-0HJWobhGhJs.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1df883a4e9",
+   "slug": "philippine-bishops-back-film-on-disappeared-priest-urge-faithful-to-1df883a4e9",
+   "title": "Philippine bishops back film on disappeared priest, urge faithful to confront historical injustices",
+   "summary": "Church leaders underscore the importance of historical memory as filmmakers confront age restrictions and barriers to cinema access",
+   "url": "https://www.licas.news/2026/12/16/philippine-bishops-back-film-on-disappeared-priest-urge-faithful-to-confront-historical-injustices/",
+   "canonical": "https://licas.news/2026/12/16/philippine-bishops-back-film-on-disappeared-priest-urge-faithful-to-confront-historical-injustices",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mark Saludes",
+   "date": "2026-12-16T06:43:06.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/IMG_1779-768x576.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
   {
    "id": "49b5ac65b2",
    "slug": "state-scrutiny-on-atomy-sparks-debate-over-religious-freedom-49b5ac65b2",
@@ -24,8 +113,7 @@
    "region": "asia",
    "category": "religious-freedom",
    "categories": [
-    "religious-freedom",
-    "government"
+    "religious-freedom"
    ],
    "sections": [],
    "image": "https://persecution.org/wp-content/uploads/2026/12/Malaysia-1.jpg",
@@ -144,7 +232,14 @@
    "sections": [],
    "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20251224__88YQ9NQ__v1__HighRes__PakistanReligionChristanityChristmas-768x512.jpg",
    "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Herald Malaysia",
+     "url": "https://www.heraldmalaysia.com/news/how-do-christians-celebrate-christmas-in-pakistan/93838/2",
+     "canonical": "https://heraldmalaysia.com/news/how-do-christians-celebrate-christmas-in-pakistan/93838/2",
+     "date": "2026-12-15T16:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "7fe79bcc4d",
@@ -2537,6 +2632,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "089315ab37",
+   "slug": "pope-francis-diary-bishops-in-ethiopia-caution-against-089315ab37",
+   "title": "Pope Francis’ Diary: Bishops in Ethiopia Caution against Misinterpreting Late Pontiff’s Spiritual Experiences",
+   "summary": "Members of the Catholic Bishops’ Conference of Ethiopia (CBCE) have weighed in on alleged misinterpretations surrounding the publication of Pope Francis’ personal diary , cautioning against interpreting every unusual spiritual experience as evidence of demonic activity.",
+   "url": "https://www.aciafrica.org/news/26009/pope-francis-diary-bishops-in-ethiopia-caution-against-misinterpreting-late-pontiffs-spiritual-experiences",
+   "canonical": "https://aciafrica.org/news/26009/pope-francis-diary-bishops-in-ethiopia-caution-against-misinterpreting-late-pontiffs-spiritual-experiences",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T14:30:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Ethiopia",
+   "countries": [
+    "Ethiopia"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180114_1797402729.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "8aacf16fce",
    "slug": "christians-in-the-holy-land-an-exclusive-interview-with-cardinal-8aacf16fce",
    "title": "Christians in the Holy Land: An exclusive interview with Cardinal Gugerotti",
@@ -2573,6 +2697,37 @@
      "date": "2026-12-15T14:25:00.000Z"
     }
    ]
+  },
+  {
+   "id": "9530a8dba4",
+   "slug": "malawis-pms-readies-for-global-gathering-to-showcase-contribution-to-9530a8dba4",
+   "title": "Malawi’s PMS Readies for Global Gathering to Showcase Contribution to Missionary Formation of Children",
+   "summary": "Malawi’s Pontifical Missionary Society (PMS) is set to present Africa’s contribution to the missionary formation of children at an international webinar organized to explore the significance of Epiphany Sunday and its role in nurturing missionary awareness among young Catholics.",
+   "url": "https://www.aciafrica.org/news/26005/malawis-pms-readies-for-global-gathering-to-showcase-contribution-to-missionary-formation-of-children",
+   "canonical": "https://aciafrica.org/news/26005/malawis-pms-readies-for-global-gathering-to-showcase-contribution-to-missionary-formation-of-children",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T14:25:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Malawi",
+   "countries": [
+    "Malawi"
+   ],
+   "region": "africa",
+   "category": "missions",
+   "categories": [
+    "missions",
+    "education",
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t074928_1797403806.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
   },
   {
    "id": "d895490227",
@@ -2662,6 +2817,93 @@
    "alsoReportedBy": []
   },
   {
+   "id": "72fd682770",
+   "slug": "we-are-all-builders-of-peace-catholic-archbishop-in-angola-urges-72fd682770",
+   "title": "“We are all builders of peace”: Catholic Archbishop in Angola Urges Christians to Reject Division",
+   "summary": "Archbishop Zeferino Zeca Martins of Angola’s Catholic Archdiocese of Huambo has challenged Christians to reject resentment, envy, revenge and other attitudes that fuel conflict and division, insisting that building peace and reconciliation must begin with personal transformation.",
+   "url": "https://www.aciafrica.org/news/26031/we-are-all-builders-of-peace-catholic-archbishop-in-angola-urges-christians-to-reject-division",
+   "canonical": "https://aciafrica.org/news/26031/we-are-all-builders-of-peace-catholic-archbishop-in-angola-urges-christians-to-reject-division",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T14:02:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Angola",
+   "countries": [
+    "Angola"
+   ],
+   "region": "africa",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180903_1797404597.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "15635fee04",
+   "slug": "church-in-nigeria-closed-after-desecration-theft-of-tabernacle-15635fee04",
+   "title": "Church in Nigeria Closed after Desecration, Theft of Tabernacle",
+   "summary": "The Catholic Diocese of Lafia in Nigeria’s Nasarawa State has closed a church for public worship following the desecration of the sacred space and the theft of a tabernacle that contained the sacred species.",
+   "url": "https://www.aciafrica.org/news/26027/church-in-nigeria-closed-after-desecration-theft-of-tabernacle",
+   "canonical": "https://aciafrica.org/news/26027/church-in-nigeria-closed-after-desecration-theft-of-tabernacle",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:53:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t075930_1797404425.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f56962e8c1",
+   "slug": "justice-is-not-about-revenge-catholic-bishop-in-nigeria-calls-for-f56962e8c1",
+   "title": "“Justice is not about revenge”: Catholic Bishop in Nigeria Calls for Promotion of Reconciliation",
+   "summary": "Bishop Wilfred Chikpa Anagbe of Nigeria’s Catholic Diocese of Makurdi has called for justice as an essential part of the peace-building process in Benue State, distinguishing genuine justice from revenge.",
+   "url": "https://www.aciafrica.org/news/26025/justice-is-not-about-revenge-catholic-bishop-in-nigeria-calls-for-promotion-of-reconciliation",
+   "canonical": "https://aciafrica.org/news/26025/justice-is-not-about-revenge-catholic-bishop-in-nigeria-calls-for-promotion-of-reconciliation",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:51:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t174943_1797404000.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "635a6b9caa",
    "slug": "africa-chad-appointment-of-coadjutor-archbishop-of-ndjamena-635a6b9caa",
    "title": "AFRICA/CHAD - Appointment of coadjutor archbishop of N’Djaména",
@@ -2690,6 +2932,35 @@
    ],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2873863df0",
+   "slug": "secular-franciscans-in-mozambique-challenged-to-deepen-solidarity-2873863df0",
+   "title": "Secular Franciscans in Mozambique Challenged to Deepen Solidarity with Vulnerable Communities",
+   "summary": "Archbishop Francisco Chimoio has challenged members of the Secular Franciscan Order (OFS) in Mozambique to make their perpetual vows the beginning of a deeper journey of self-giving and solidarity with people in need.",
+   "url": "https://www.aciafrica.org/news/26023/secular-franciscans-in-mozambique-challenged-to-deepen-solidarity-with-vulnerable-communities",
+   "canonical": "https://aciafrica.org/news/26023/secular-franciscans-in-mozambique-challenged-to-deepen-solidarity-with-vulnerable-communities",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:50:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t181327_1797403913.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2769,6 +3040,35 @@
    ]
   },
   {
+   "id": "75b490a359",
+   "slug": "catholic-bishops-in-angola-hail-archbishop-imbambas-appointment-as-75b490a359",
+   "title": "Catholic Bishops in Angola Hail Archbishop Imbamba’s Appointment as Cardinal, Say Role Comes with Great Responsibility",
+   "summary": "Catholic Bishops in Angola have expressed joy at the appointment of Archbishop J osé Manuel Imbamba of Saurimo Archdiocese to the College of Cardinals, saying the elevation recognizes the vitality of the Church in the Southern African nation but also carries added responsibility.",
+   "url": "https://www.aciafrica.org/news/26019/catholic-bishops-in-angola-hail-archbishop-imbambas-appointment-as-cardinal-say-role-comes-with-great-responsibility",
+   "canonical": "https://aciafrica.org/news/26019/catholic-bishops-in-angola-hail-archbishop-imbambas-appointment-as-cardinal-say-role-comes-with-great-responsibility",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:44:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Angola",
+   "countries": [
+    "Angola"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/moment-solennel-entre-deux-clercs-africains_1797403575.png/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "56db358872",
    "slug": "watch-meryl-streeps-aslan-speaks-in-new-trailer-for-greta-gerwigs-56db358872",
    "title": "Watch: Meryl Streep’s Aslan speaks in new trailer for Greta Gerwig’s ‘Narnia’",
@@ -2825,6 +3125,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "1d84442686",
+   "slug": "enough-of-the-killing-catholic-bishops-demand-end-to-violence-after-1d84442686",
+   "title": "“Enough of the killing!”: Catholic Bishops Demand End to Violence After Reported Massacre in Mozambique",
+   "summary": "Catholic Bishops in Mozambique have demanded an end to the killing of civilians in the northernmost province of Cabo Delgado, following a reported massacre on December 8 in Nkumpe region of the embattled province.",
+   "url": "https://www.aciafrica.org/news/26017/enough-of-the-killing-catholic-bishops-demand-end-to-violence-after-reported-massacre-in-mozambique",
+   "canonical": "https://aciafrica.org/news/26017/enough-of-the-killing-catholic-bishops-demand-end-to-violence-after-reported-massacre-in-mozambique",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:39:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t074359_1797403451.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "0c86f20e2f",
    "slug": "dominican-pastor-urges-churches-to-tell-members-how-tithes-are-used-0c86f20e2f",
    "title": "Dominican pastor urges churches to tell members how tithes are used",
@@ -2851,6 +3180,126 @@
    "sections": [],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4531.png",
    "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "370f68c559",
+   "slug": "coadjutor-of-chads-ndjamena-archdiocese-named-as-incumbent-nears-370f68c559",
+   "title": "Coadjutor of Chad’s N’Djaména Archdiocese Named as Incumbent Nears Retirement",
+   "summary": "Pope Leo XIV has appointed Bishop Martin Waïngue Bani of Chad’s Catholic Diocese of Doba Coadjutor Archbishop of the Catholic Archdiocese of N’Djaména with the canonical right of succession to Archbishop Goetbé Edmond Djitangar , who turned 74 years old on November 2.",
+   "url": "https://www.aciafrica.org/news/26015/coadjutor-of-chads-ndjamena-archdiocese-named-as-incumbent-nears-retirement",
+   "canonical": "https://aciafrica.org/news/26015/coadjutor-of-chads-ndjamena-archdiocese-named-as-incumbent-nears-retirement",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:35:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Chad",
+   "countries": [
+    "Chad"
+   ],
+   "region": "africa",
+   "category": "education",
+   "categories": [
+    "education",
+    "leaders",
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t073831_1797403133.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5835e6007a",
+   "slug": "comboni-missionaries-offer-shelter-aid-to-hundreds-fleeing-violence-5835e6007a",
+   "title": "Comboni Missionaries Offer Shelter, Aid to Hundreds Fleeing Violence in DR Congo",
+   "summary": "Members of the Comboni Missionaries of the Heart of Jesus (M. C. C. J.) in the Democratic Republic of the Congo (DRC) are providing shelter and humanitarian assistance to hundreds of people displaced by fresh violence in the country's eastern region.",
+   "url": "https://www.aciafrica.org/news/26013/comboni-missionaries-offer-shelter-aid-to-hundreds-fleeing-violence-in-dr-congo",
+   "canonical": "https://aciafrica.org/news/26013/comboni-missionaries-offer-shelter-aid-to-hundreds-fleeing-violence-in-dr-congo",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:34:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t175753_1797402943.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f7795f3484",
+   "slug": "indian-native-who-became-first-daughter-of-st-paul-in-tanzania-dies-f7795f3484",
+   "title": "Indian Native who Became First Daughter of St. Paul in Tanzania Dies at 88",
+   "summary": "A native of India who grew up in Tanzania and became the first member of the Congregation of the Daughters of St. Paul (FSP), also known as the Pauline Sisters, has passed on at the age of 88.",
+   "url": "https://www.aciafrica.org/news/26011/indian-native-who-became-first-daughter-of-st-paul-in-tanzania-dies-at-88",
+   "canonical": "https://aciafrica.org/news/26011/indian-native-who-became-first-daughter-of-st-paul-in-tanzania-dies-at-88",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:32:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "India",
+   "countries": [
+    "India",
+    "Tanzania"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180755_1797402834.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e7acd15d3f",
+   "slug": "catholic-bishop-in-eswatini-calls-for-peace-hope-and-generous-love-in-e7acd15d3f",
+   "title": "Catholic Bishop in Eswatini Calls for Peace, Hope and Generous Love in Christmas Message",
+   "summary": "The Local Ordinary of Eswatini’s Catholic Diocese of Manzini has called on the faithful entrusted to his pastoral care to embrace peace, hope and generous love as they prepare to celebrate the birth of Jesus Christ.",
+   "url": "https://www.aciafrica.org/news/26007/catholic-bishop-in-eswatini-calls-for-peace-hope-and-generous-love-in-christmas-message",
+   "canonical": "https://aciafrica.org/news/26007/catholic-bishop-in-eswatini-calls-for-peace-hope-and-generous-love-in-christmas-message",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:28:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Eswatini",
+   "countries": [
+    "Eswatini"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180551_1797402572.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2913,6 +3362,66 @@
    "alsoReportedBy": []
   },
   {
+   "id": "26eff12c62",
+   "slug": "kenyan-catholic-bishop-calls-for-protection-of-school-going-children-26eff12c62",
+   "title": "Kenyan Catholic Bishop Calls for Protection of School Going Children During Christmas Break",
+   "summary": "Bishop Mark Kadima Wamukoya of Kenya’s Catholic Diocese of Bungoma has cautioned against ‘fraudsters” out to mislead school going children while they are away for the Christmas break, noting that children must be kept safe until schools reopen.",
+   "url": "https://www.aciafrica.org/news/26035/kenyan-catholic-bishop-calls-for-protection-of-school-going-children-during-christmas-break",
+   "canonical": "https://aciafrica.org/news/26035/kenyan-catholic-bishop-calls-for-protection-of-school-going-children-during-christmas-break",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:04:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180043_1797404793.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6faaed8f81",
+   "slug": "catholic-priests-consecrated-persons-in-nigeria-cautioned-against-6faaed8f81",
+   "title": "Catholic Priests, Consecrated Persons in Nigeria Cautioned against Rivalry, Told to Prioritize Evangelization",
+   "summary": "The Vicar General of the Claretian Missionaries has called on diocesan and religious priests in Nigeria to stop unnecessary rivalry, selfishness and divisions, urging them to place the mission of evangelisation above personal interests.",
+   "url": "https://www.aciafrica.org/news/26033/catholic-priests-consecrated-persons-in-nigeria-cautioned-against-rivalry-told-to-prioritize-evangelization",
+   "canonical": "https://aciafrica.org/news/26033/catholic-priests-consecrated-persons-in-nigeria-cautioned-against-rivalry-told-to-prioritize-evangelization",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:03:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "missions",
+   "categories": [
+    "missions",
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t175423_1797404689.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "a72fdfefb0",
    "slug": "the-annunciation-and-the-davidic-covenant-a72fdfefb0",
    "title": "The Annunciation and the Davidic covenant",
@@ -2937,6 +3446,36 @@
    "sections": [],
    "image": "https://substackcdn.com/image/fetch/$s_!kaDX!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F229345481%2Fd5e53084-c33b-4380-ac32-42cd096d7fb0%2Ftranscoded-1797283843.png",
    "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b2d1662929",
+   "slug": "catholic-bishops-in-africa-urge-women-youth-to-take-lead-in-b2d1662929",
+   "title": "Catholic Bishops in Africa Urge Women, Youth to Take Lead in Protecting Continent’s “common home”",
+   "summary": "Members of the Symposium of Episcopal Conferences of Africa and Madagascar (SECAM) have called for stronger participation of women and young people in environmental preservation, biodiversity conservation and ecosystem restoration across Africa.",
+   "url": "https://www.aciafrica.org/news/26029/catholic-bishops-in-africa-urge-women-youth-to-take-lead-in-protecting-continents-common-home",
+   "canonical": "https://aciafrica.org/news/26029/catholic-bishops-in-africa-urge-women-youth-to-take-lead-in-protecting-continents-common-home",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T13:00:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Cameroon",
+   "countries": [
+    "Cameroon"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t174711_1797404526.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -3003,6 +3542,35 @@
      "date": "2026-12-15T20:47:07.000Z"
     }
    ]
+  },
+  {
+   "id": "2c45dcf58c",
+   "slug": "priesthood-is-not-a-career-catholic-archbishop-in-angola-tells-new-2c45dcf58c",
+   "title": "“Priesthood is not a career”: Catholic Archbishop in Angola Tells New Priests",
+   "summary": "Archbishop Filomeno do Nascimento Vieira Dias of Angola’s Archdiocese of Luanda has challenged 10 Deacons he ordained to take up the priestly ministry as a mission of self-giving, service and sacrifice.",
+   "url": "https://www.aciafrica.org/news/26021/priesthood-is-not-a-career-catholic-archbishop-in-angola-tells-new-priests",
+   "canonical": "https://aciafrica.org/news/26021/priesthood-is-not-a-career-catholic-archbishop-in-angola-tells-new-priests",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T12:46:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "Angola",
+   "countries": [
+    "Angola"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t181444_1797403655.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
   },
   {
    "id": "16ff5d2152",
@@ -3149,7 +3717,14 @@
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Frussia-and-ukraine-agree-to-christmas-ceasefires",
    "imageCredit": "Aleteia",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Catholic Herald",
+     "url": "https://thecatholicherald.com/article/russia-and-ukraine-announce-christmas-and-new-year-ceasefires-amid-continued-attacks",
+     "canonical": "https://thecatholicherald.com/article/russia-and-ukraine-announce-christmas-and-new-year-ceasefires-amid-continued-attacks",
+     "date": "2026-12-16T07:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "29a913f106",
@@ -3957,6 +4532,35 @@
    "sections": [],
    "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-88.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "996015f8af",
+   "slug": "today-december-15-we-celebrate-st-virginia-centurione-bracelli-996015f8af",
+   "title": "Today, December 15, We Celebrate St. Virginia Centurione Bracelli",
+   "summary": "Born in Genoa Italy on April 2, 1587, Virginia was raised in an aristocratic family which was nonetheless pious, and from a young age she longed to consecrate herself to God in the religious life.",
+   "url": "https://www.aciafrica.org/news/4886/today-december-15-we-celebrate-st-virginia-centurione-bracelli",
+   "canonical": "https://aciafrica.org/news/4886/today-december-15-we-celebrate-st-virginia-centurione-bracelli",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-15T08:15:00.000Z",
+   "firstSeen": "2026-12-16T07:45:24.470Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/dec_1639147353.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -45126,625 +45730,6 @@
      "date": "2026-12-07T19:23:52.000Z"
     }
    ]
-  },
-  {
-   "id": "e653db8591",
-   "slug": "stolen-bones-and-bags-of-gold-the-strange-story-of-st-nicholas-e653db8591",
-   "title": "Stolen bones and bags of gold: the strange story of St Nicholas",
-   "summary": "Discover the fascinating history and enduring legends of St Nicholas, the 4th century bishop who inspired our modern traditions of Christmas charity.",
-   "url": "https://catholicweekly.com.au/stolen-bones-and-bags-of-gold-the-strange-story-of-st-nicholas/?utm_source=rss&utm_medium=rss&utm_campaign=stolen-bones-and-bags-of-gold-the-strange-story-of-st-nicholas",
-   "canonical": "https://catholicweekly.com.au/stolen-bones-and-bags-of-gold-the-strange-story-of-st-nicholas",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Michael Cook",
-   "date": "2026-12-03T23:38:19.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/CDN_WELL_6694i-001-e1796341031868.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7246474139",
-   "slug": "catholic-missionaries-bring-advent-hope-to-inmates-at-thailands-7246474139",
-   "title": "Catholic missionaries bring Advent hope to inmates at Thailand’s maximum-security prison",
-   "summary": "The pastoral visit underscores the Church’s commitment to human dignity, reconciliation, and spiritual accompaniment for people behind bars",
-   "url": "https://www.licas.news/2026/12/04/catholic-missionaries-bring-advent-hope-to-inmates-at-thailands-maximum-security-prison/",
-   "canonical": "https://licas.news/2026/12/04/catholic-missionaries-bring-advent-hope-to-inmates-at-thailands-maximum-security-prison",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Chainarong Monthienvichienchai",
-   "date": "2026-12-03T23:20:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Thailand",
-   "countries": [
-    "Thailand"
-   ],
-   "region": "asia",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/1-3-768x576.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "36d96a3faa",
-   "slug": "sydneys-daniel-ang-to-chair-australias-national-synod-team-36d96a3faa",
-   "title": "Sydney’s Daniel Ang to chair Australia’s national synod team",
-   "summary": "Sydney’s Daniel Ang will chair Australia’s National Synod Team as dioceses and eparchies prepare for local assemblies in 2027 and a global assembly in Rome.",
-   "url": "https://catholicweekly.com.au/daniel-ang-national-synod-team/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-ang-national-synod-team",
-   "canonical": "https://catholicweekly.com.au/daniel-ang-national-synod-team",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Staff Writers",
-   "date": "2026-12-03T23:00:52.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/10/AFTT-Daniel-Ang-scaled.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b1d24e3e0a",
-   "slug": "pope-leos-peru-years-helped-shape-a-blueprint-for-his-unity-strategy-b1d24e3e0a",
-   "title": "Pope Leo’s Peru years helped shape a blueprint for his unity strategy",
-   "summary": "Peruvians familiar with Leo’s years in Peru say he developed a strategy to advance unity, even in the face of significant friction.",
-   "url": "https://religionnews.com/2026/12/03/pope-leos-peru-years-helped-shape-a-blueprint-for-his-unity-strategy/",
-   "canonical": "https://religionnews.com/2026/12/03/pope-leos-peru-years-helped-shape-a-blueprint-for-his-unity-strategy",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Aleja Hertzler-McCain",
-   "date": "2026-12-03T22:55:29.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Peru",
-   "countries": [
-    "Peru"
-   ],
-   "region": "south-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://media.religionnews.com/uploads/2026/11/webRNS-Chiclayo-Prep01-807x538.jpg",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d2df4c40ca",
-   "slug": "former-baptist-seminary-board-chair-charged-with-sex-offenses-d2df4c40ca",
-   "title": "Former Baptist seminary board chair charged with sex offenses involving teenager",
-   "summary": "(RNS) — Carlos Goodrich, a former board chair at Southeastern Baptist Theological Seminary in Wake Forest, was recently removed from his leadership and volunteer roles at his church.",
-   "url": "https://religionnews.com/2026/12/03/former-baptist-seminary-board-chair-charged-with-sex-offenses-involving-teenager/",
-   "canonical": "https://religionnews.com/2026/12/03/former-baptist-seminary-board-chair-charged-with-sex-offenses-involving-teenager",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Jessi Dodge",
-   "date": "2026-12-03T22:52:48.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "469208a88f",
-   "slug": "dec-27-2026-the-holy-family-of-jesus-mary-and-joseph-469208a88f",
-   "title": "Dec. 27, 2026: The Holy Family of Jesus, Mary and Joseph",
-   "summary": "Today's readings provide us with wisdom on how to become \"in relationship\" with ourselves, one another and with the Divine.",
-   "url": "https://www.ncronline.org/spirituality/scripture-life/dec-27-2026-holy-family-jesus-mary-and-joseph",
-   "canonical": "https://ncronline.org/spirituality/scripture-life/dec-27-2026-holy-family-jesus-mary-and-joseph",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Sr. Carol J. Dempsey",
-   "date": "2026-12-03T22:49:24.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6fc21a4636",
-   "slug": "blood-of-st-francis-of-assisi-makes-pilgrimage-across-united-states-6fc21a4636",
-   "title": "Blood of St. Francis of Assisi makes pilgrimage across United States",
-   "summary": "A relic of St. Francis, which left Italy for the first time in honor of the 800th anniversary of the saint’s death, will travel across the U. S. this winter.",
-   "url": "https://www.ewtnnews.com/world/us/blood-of-st-francis-of-assisi-makes-pilgrimage-across-united-states",
-   "canonical": "https://ewtnnews.com/world/us/blood-of-st-francis-of-assisi-makes-pilgrimage-across-united-states",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kate Quiñones",
-   "date": "2026-12-03T22:41:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Italy",
-   "countries": [
-    "Italy",
-    "United States"
-   ],
-   "region": "europe",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/stfrancisbloodrelic_ubjwfr",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/03/blood-of-st-francis-of-assisi-makes-pilgrimage-across-united-states/",
-     "canonical": "https://catholicworldreport.com/2026/12/03/blood-of-st-francis-of-assisi-makes-pilgrimage-across-united-states",
-     "date": "2026-12-03T22:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "aaf3dadc28",
-   "slug": "dec-20-2026-fourth-sunday-of-advent-aaf3dadc28",
-   "title": "Dec. 20, 2026: Fourth Sunday of Advent",
-   "summary": "Scripture for Life: During this Advent season, we keep waiting for the systemic change needed within the church and world.",
-   "url": "https://www.ncronline.org/spirituality/dec-20-2026-fourth-sunday-advent",
-   "canonical": "https://ncronline.org/spirituality/dec-20-2026-fourth-sunday-advent",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Sr. Carol J. Dempsey",
-   "date": "2026-12-03T22:24:54.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/20150727T0900-SERRA-MISSIONS-567265.jpg?h=8b9c984c&itok=1Jh4FTvY",
-   "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "348838459c",
-   "slug": "elon-musk-says-there-is-a-good-chance-humans-are-created-in-the-image-348838459c",
-   "title": "Elon Musk says there is a 'good chance' humans are created in the image of God",
-   "summary": "Elon Musk believes there is a “good chance” that humans were created in the image of God and that the universe had to come from somewhere.",
-   "url": "https://www.christianpost.com/news/elon-musk-good-chance-humans-are-created-in-the-image-of-god.html",
-   "canonical": "https://christianpost.com/news/elon-musk-good-chance-humans-are-created-in-the-image-of-god.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ian M. Giatti",
-   "date": "2026-12-03T22:03:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272980_w_550_310.jpg?v=20261203170534",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": [
-    {
-     "publisher": "Christian Today",
-     "url": "https://www.christiantoday.com/news/were-humans-created-in-god-s-image-elon-musk-says-there-s-a-good-chance",
-     "canonical": "https://christiantoday.com/news/were-humans-created-in-god-s-image-elon-musk-says-there-s-a-good-chance",
-     "date": "2026-12-05T12:19:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "5f344d3632",
-   "slug": "what-does-the-bible-say-about-helping-those-in-need-5f344d3632",
-   "title": "What Does the Bible Say about Helping Those in Need?",
-   "summary": "As millions of American families struggle to put food on the table, Christians are invited to consider how their gratitude can become something more. Scripture reminds us that genuine thankfulness should inspire compassionate action, cheerful giving, and a willingness to share God's blessings with others.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/biblical-gratitude-and-generosity.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/biblical-gratitude-and-generosity.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T21:47:05.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/2022/09/07/27265-istockgetty-images-plushighwaystarz-photograp_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "34e3858ac4",
-   "slug": "how-to-trust-god-through-lifes-changing-seasons-34e3858ac4",
-   "title": "How to Trust God through Life’s Changing Seasons",
-   "summary": "As New York City prepares to say goodbye to its iconic horse-drawn carriages, we're reminded that even our most familiar traditions eventually change. Scripture teaches us how to navigate life's endings, embrace new seasons, and find lasting stability in Jesus Christ.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/how-to-trust-god-through-lifes-changing-seasons.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/how-to-trust-god-through-lifes-changing-seasons.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T21:29:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/03/102639/102639-godupdate-article-images---2026-12-03t090445_source_file.png",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "32663d66e8",
-   "slug": "vaticans-safeguarding-commission-publishes-report-highlighting-risks-32663d66e8",
-   "title": "Vatican’s safeguarding commission publishes report highlighting risks of abuse in religious life",
-   "summary": "The Vatican on Dec. 3 published the third annual report by the Pontifical Commission for the Protection of Minors, focusing on abuse in religious orders and calling for stronger accountability for superiors in the various forms of consecrated life.",
-   "url": "https://www.osvnews.com/vaticans-safeguarding-commission-publishes-report-highlighting-risks-of-abuse-in-religious-life/?utm_source=rss&utm_medium=rss&utm_campaign=vaticans-safeguarding-commission-publishes-report-highlighting-risks-of-abuse-in-religious-life",
-   "canonical": "https://osvnews.com/vaticans-safeguarding-commission-publishes-report-highlighting-risks-of-abuse-in-religious-life",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Courtney Mares",
-   "date": "2026-12-03T21:19:34.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261203T1429-PONTIFICAL-COMMISSION-MINORS-REPORT-1831760.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Weekly",
-     "url": "https://catholicweekly.com.au/vatican-safeguarding-commission-report/?utm_source=rss&utm_medium=rss&utm_campaign=vatican-safeguarding-commission-report",
-     "canonical": "https://catholicweekly.com.au/vatican-safeguarding-commission-report",
-     "date": "2026-12-03T21:31:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "fc86362e50",
-   "slug": "former-ihop-university-president-david-slikers-record-under-fire-fc86362e50",
-   "title": "Former IHOP University President David Sliker’s record under fire after pastoral installation",
-   "summary": "David Sliker, the new senior pastor of River in the Hills Church in Lakeway, Texas, and former International House of Prayer University president, remained in the pulpit Sunday after his ministerial credentials were revoked by a Pentecostal denomination over alleged mishandling of sexual abuse complaints while working with the 24/7 prayer ministry in Missouri.",
-   "url": "https://www.christianpost.com/news/pastor-david-slikers-record-under-fire-after-pastoral-hire.html",
-   "canonical": "https://christianpost.com/news/pastor-david-slikers-record-under-fire-after-pastoral-hire.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leonardo Blair",
-   "date": "2026-12-03T21:12:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272967_w_550_325.jpg?v=20261203161920",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d74567cd6f",
-   "slug": "contentious-case-in-ok-hinges-on-right-of-christians-schools-to-fire-d74567cd6f",
-   "title": "Contentious case in OK hinges on right of Christians schools to fire employees",
-   "summary": "A noteworthy case emerged recently in O’Keefe v. Oklahoma Christian University, in which officials fired a former professor of graphic design who taught at the university for forty-one years; he was also tenured for more",
-   "url": "https://www.catholicworldreport.com/2026/12/03/controversy-in-colorado-over-the-reach-of-the-church-autonomy-doctrine/",
-   "canonical": "https://catholicworldreport.com/2026/12/03/controversy-in-colorado-over-the-reach-of-the-church-autonomy-doctrine",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Charles J. Russo",
-   "date": "2026-12-03T21:03:25.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2022/04/fullclassroom_unsplash-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2b147e7adc",
-   "slug": "iraq-allows-christian-worship-but-not-conversion-from-islam-2b147e7adc",
-   "title": "Iraq Allows Christian Worship but Not Conversion From Islam, Archbishop Says",
-   "summary": "Archbishop Bashar Warda says Iraq protects Christian worship but not the right to leave Islam, as the country's Christian population continues to decline amid legal, political and security concerns.",
-   "url": "https://www.latintimes.com/iraq-christians-religious-freedom-emigration-602209",
-   "canonical": "https://latintimes.com/iraq-christians-religious-freedom-emigration-602209",
-   "publisher": "Latin Times",
-   "publisherHome": "https://latintimes.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T20:42:00.000Z",
-   "firstSeen": "2026-12-05T21:54:44.856Z",
-   "country": "Iraq",
-   "countries": [
-    "Iraq"
-   ],
-   "region": "asia",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://d.latintimes.com/en/full/595561/iraqi-christians-attend-mass-al-bishara-church-mosul.jpg",
-   "imageCredit": "Latin Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "37eb36603c",
-   "slug": "pew-majority-of-americans-believe-in-key-christian-doctrines-of-37eb36603c",
-   "title": "Pew: Majority of Americans believe in key Christian doctrines of Christmas",
-   "summary": "Around 60% of American adults believe the account of the Virgin Birth, the story of the Three Wise Men, and other biblical narratives.",
-   "url": "https://www.ewtnnews.com/world/us/pew-majority-of-americans-believe-in-key-christian-doctrines-of-christmas",
-   "canonical": "https://ewtnnews.com/world/us/pew-majority-of-americans-believe-in-key-christian-doctrines-of-christmas",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Daniel Payne",
-   "date": "2026-12-03T20:19:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/shutterstock_348740114-2_b6dmog.jpg",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/03/pew-majority-of-americans-believe-in-key-christian-doctrines-of-christmas/",
-     "canonical": "https://catholicworldreport.com/2026/12/03/pew-majority-of-americans-believe-in-key-christian-doctrines-of-christmas",
-     "date": "2026-12-03T20:19:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "3a5d71152d",
-   "slug": "pastor-philip-anthony-mitchell-offers-prayers-for-nccu-graduating-3a5d71152d",
-   "title": "Pastor Philip Anthony Mitchell offers prayers for NCCU graduating class after being axed as commencement speaker",
-   "summary": "Philip Anthony Mitchell, the lead pastor and founder of 2819 Church in Atlanta, Georgia, has offered prayers for the graduating class of his alma mater, North Carolina Central University, less than 24 hours after the school announced that he was being axed as its fall 2026 commencement speaker following complaints from some students.",
-   "url": "https://www.christianpost.com/news/philip-anthony-mitchell-offers-prayers-for-nccu-graduating-class.html",
-   "canonical": "https://christianpost.com/news/philip-anthony-mitchell-offers-prayers-for-nccu-graduating-class.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leonardo Blair",
-   "date": "2026-12-03T20:04:40.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272975_w_550_492_559_393.jpg?v=20261203150712",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": [
-    {
-     "publisher": "Crosswalk Headlines",
-     "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/philip-anthony-mitchell-responds-with-prayer-after-being-removed-as-university-commencement-speaker.html",
-     "canonical": "https://crosswalk.com/headlines/contributors/milton-quintanilla/philip-anthony-mitchell-responds-with-prayer-after-being-removed-as-university-commencement-speaker.html",
-     "date": "2026-12-04T15:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "eddd538363",
-   "slug": "paralyzed-augustinian-priest-on-path-to-sainthood-an-incredible-eddd538363",
-   "title": "Paralyzed Augustinian priest, on path to sainthood, an ‘incredible mirror’ of Christ",
-   "summary": "A paralyzed priest who entered the Augustinian order just a decade ahead of fellow U. S. Augustinian Pope Leo XIV is on the road to possible… The post Paralyzed Augustinian priest, on path to sainthood, an ‘incredible mirror’ of Christ first appeared on OSV News .",
-   "url": "https://www.osvnews.com/paralyzed-augustinian-priest-on-path-to-sainthood-an-incredible-mirror-of-christ/?utm_source=rss&utm_medium=rss&utm_campaign=paralyzed-augustinian-priest-on-path-to-sainthood-an-incredible-mirror-of-christ",
-   "canonical": "https://osvnews.com/paralyzed-augustinian-priest-on-path-to-sainthood-an-incredible-mirror-of-christ",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Gina Christian",
-   "date": "2026-12-03T19:53:36.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261203T1350-SAINTHOOD-CAUSE-ATKINSON-1831745-1024x653.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "44148f63a5",
-   "slug": "new-christian-in-somalia-loses-family-home-44148f63a5",
-   "title": "New Christian in Somalia Loses Family, Home",
-   "summary": "A new Christian in Somalia lost his wife, five children and home after area Muslims learned last month that he had accepted Christ, sources said. Abdul Mohammed, 40, put his faith in Christ on Nov.",
-   "url": "https://morningstarnews.org/2026/12/new-christian-in-somalia-loses-family-home/",
-   "canonical": "https://morningstarnews.org/2026/12/new-christian-in-somalia-loses-family-home",
-   "publisher": "Morning Star News",
-   "publisherHome": "https://morningstarnews.org",
-   "sourceId": "morningstar",
-   "kind": "advocacy",
-   "tier": 1,
-   "author": "Our East Africa Correspondent",
-   "date": "2026-12-03T19:50:43.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Somalia",
-   "countries": [
-    "Somalia"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://morningstarnews.org/wp-content/uploads/2026/12/Location-of-Lower-Juba-Region-Somalia.-Map-data-©-2026-Google-300x247.png",
-   "imageCredit": "Morning Star News",
-   "alsoReportedBy": [
-    {
-     "publisher": "Christian Daily International",
-     "url": "https://www.christiandaily.com/news/new-christian-in-somalia-loses-family-home",
-     "canonical": "https://christiandaily.com/news/new-christian-in-somalia-loses-family-home",
-     "date": "2026-12-04T16:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "01784608f0",
-   "slug": "gov-wes-moore-frames-ai-fears-in-biblical-terms-says-dominion-was-01784608f0",
-   "title": "Gov. Wes Moore frames AI fears in 'biblical terms,' says dominion was given to humanity, not robots",
-   "summary": "Maryland Gov. Wes Moore says he believes many people don't like artificial intelligence because it represents a loss of \"control” over “humanity’s God-given dominion.”",
-   "url": "https://www.christianpost.com/news/maryland-gov-wes-moore-frames-ai-fears-in-biblical-terms.html",
-   "canonical": "https://christianpost.com/news/maryland-gov-wes-moore-frames-ai-fears-in-biblical-terms.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ian M. Giatti",
-   "date": "2026-12-03T19:44:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272930_w_550_418_613_159.jpg?v=20261203144917",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
   }
  ]
 }
