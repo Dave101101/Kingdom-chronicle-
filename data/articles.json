@@ -1,7 +1,184 @@
 {
- "updated": "2026-12-16T15:02:02.608Z",
+ "updated": "2026-12-16T16:51:05.287Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "72ad66c534",
+   "slug": "local-community-steps-in-to-save-historic-church-of-scotland-church-72ad66c534",
+   "title": "Local community steps in to save historic Church of Scotland church",
+   "summary": "The Church of Scotland has been struggling to retain its historic buildings.",
+   "url": "https://www.christiantoday.com/news/local-community-steps-in-to-save-historic-church-of-scotland-church",
+   "canonical": "https://christiantoday.com/news/local-community-steps-in-to-save-historic-church-of-scotland-church",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-16T16:27:00.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146029.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a0d095ed6b",
+   "slug": "pope-leo-xiv-speaks-by-phone-with-israeli-president-herzog-a0d095ed6b",
+   "title": "Pope Leo XIV speaks by phone with Israeli President Herzog",
+   "summary": "Pope Leo XIV and Israeli President Isaac Herzog discuss the importance of Christian communities in the Holy Land, the humanitarian emergency in Gaza, and violence against civilians in the West Bank.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-phone-call-israel-president-herzog.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-phone-call-israel-president-herzog.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T16:10:00.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "Israel",
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2025/09/04/2025-09-04-s-e--il-signor-isaac-herzog--presidente-dello-stato-d/1756976497291.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3ea8fb4cec",
+   "slug": "5-reactions-to-supreme-courts-rejection-of-ten-commandments-cases-3ea8fb4cec",
+   "title": "5 reactions to Supreme Court's rejection of Ten Commandments cases",
+   "summary": "Conservative Christians and secular groups alike are reacting to a U. S. Supreme Court ruling which allows Texas and Louisiana to enforce laws requiring the display of the Ten Commandments in public school classrooms.",
+   "url": "https://www.christianpost.com/news/5-reactions-to-supreme-court-rejection-of-ten-commandments-cases.html",
+   "canonical": "https://christianpost.com/news/5-reactions-to-supreme-court-rejection-of-ten-commandments-cases.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Ian M. Giatti",
+   "date": "2026-12-16T15:57:00.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273136_w_550_369_574_421.jpg?v=20261216105802",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c06752321b",
+   "slug": "dallas-jenkins-defends-the-chosen-angels-reveals-how-failure-taught-c06752321b",
+   "title": "Dallas Jenkins defends ‘The Chosen’ angels, reveals how failure taught him to surrender to God",
+   "summary": "“The Chosen” creator Dallas Jenkins and actor Taye Diggs discuss the new Christmas special “The Three Kings,” the controversy surrounding its depiction of angels and the timeless lessons of humility, faith and surrendering to God.",
+   "url": "https://www.christianpost.com/video/dallas-jenkins-defends-the-chosen-angels.html",
+   "canonical": "https://christianpost.com/video/dallas-jenkins-defends-the-chosen-angels.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "CP Video",
+   "date": "2026-12-16T15:40:45.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273127_w_550_313.jpg?v=20261216104019",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a1e8f363a1",
+   "slug": "pope-leo-xiv-discusses-relationship-between-latin-and-eastern-a1e8f363a1",
+   "title": "Pope Leo XIV discusses relationship between Latin and Eastern Churches in Dec. 16 general audience",
+   "summary": "The following is the full text of Pope Leo XIV’s general audience address given Dec. 16 in Paul VI Audience Hall. The post Pope Leo XIV discusses relationship between Latin and Eastern Churches in Dec.",
+   "url": "https://www.osvnews.com/full-text-pope-leo-xivs-general-audience-given-december-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=full-text-pope-leo-xivs-general-audience-given-december-16-2026",
+   "canonical": "https://osvnews.com/full-text-pope-leo-xivs-general-audience-given-december-16-2026",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Pope Leo XIV",
+   "date": "2026-12-16T15:17:09.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261216T0930-WEDNESDAY-AUDIENCE-FULL-TEXT-DEC-16-2026-1832574.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "aa503b2d5a",
+   "slug": "cicw-awards-next-round-of-vital-worship-vital-preaching-grants-aa503b2d5a",
+   "title": "CICW awards next round of Vital Worship, Vital Preaching Grants",
+   "summary": "Calvin Institute of Christian Worship",
+   "url": "https://religionnews.com/2026/12/16/cicw-awards-next-round-of-vital-worship-vital-preaching-grants/",
+   "canonical": "https://religionnews.com/2026/12/16/cicw-awards-next-round-of-vital-worship-vital-preaching-grants",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Ron Ribiat",
+   "date": "2026-12-16T15:17:06.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
   {
    "id": "fc9a390660",
    "slug": "las-cruces-bishop-pledges-cooperation-with-vatican-visitation-fc9a390660",
@@ -31,6 +208,38 @@
    ],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/933424519_1616158237217956_9099030318321702817_n.jpg",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9438c964c3",
+   "slug": "hindu-artistic-tradition-inspires-nativity-scene-in-vatican-exhibition-9438c964c3",
+   "title": "Hindu artistic tradition inspires Nativity scene in Vatican exhibition",
+   "summary": "The faces and costumes of Jesus, Mary, and Joseph are portrayed in the tradition of Kathakali, a classical form of dance-drama from Kerala, India.",
+   "url": "https://www.ewtnnews.com/vatican/hindu-artitstic-tradition-inspires-one-of-100-nativity-scenes-at-the-vatican",
+   "canonical": "https://ewtnnews.com/vatican/hindu-artitstic-tradition-inspires-one-of-100-nativity-scenes-at-the-vatican",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Ishmael Adibuah",
+   "date": "2026-12-16T14:53:00.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "India"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cdn.ewtn.com/v1/9aea883a-c3a6-4d6a-ab12-45f17189c25d?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -118,6 +327,35 @@
    "sections": [],
    "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/16/110041/110041-gothard_source_file.jpg",
    "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e51e82425b",
+   "slug": "bishop-receives-formal-rebuke-over-handling-of-john-smyth-allegations-e51e82425b",
+   "title": "Bishop receives formal rebuke over handling of John Smyth allegations",
+   "summary": "Paul Butler is the former Bishop of Durham and previously served as lead bishop for safeguarding.",
+   "url": "https://www.christiantoday.com/news/bishop-receives-formal-rebuke-over-handling-of-john-smyth-allegations",
+   "canonical": "https://christiantoday.com/news/bishop-receives-formal-rebuke-over-handling-of-john-smyth-allegations",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-16T14:01:00.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146039.jpg",
+   "imageCredit": "Christian Today",
    "alsoReportedBy": []
   },
   {
@@ -786,7 +1024,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/575420e0-7226-4bc7-8b7d-fa9c1f86680b?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/16/brazils-bishop-rifan-addresses-legacy-of-traditionalists-break-from-and-return-to-rome/",
+     "canonical": "https://catholicworldreport.com/2026/12/16/brazils-bishop-rifan-addresses-legacy-of-traditionalists-break-from-and-return-to-rome",
+     "date": "2026-12-16T11:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "59435824d9",
@@ -1371,6 +1616,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "2b886c823f",
+   "slug": "herzog-invites-pope-leo-to-israel-in-pre-christmas-conversation-pope-2b886c823f",
+   "title": "Herzog invites Pope Leo to Israel in pre-Christmas conversation; pope urges peace",
+   "summary": "President Isaac Herzog speaks with Pope Leo XIV ahead of Christmas and invites him to visit Israel, according to the President’s Residence. In addition to wishing the pontiff, Christians in Israel and ...",
+   "url": "https://www.timesofisrael.com/liveblog_entry/herzog-invites-pope-leo-xiv-to-israel-in-pre-christmas-conversation/",
+   "canonical": "https://timesofisrael.com/liveblog_entry/herzog-invites-pope-leo-xiv-to-israel-in-pre-christmas-conversation",
+   "publisher": "The Times of Israel",
+   "publisherHome": "https://timesofisrael.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-16T08:34:00.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "Israel",
+   "countries": [
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "10bb96fb52",
    "slug": "patriarch-of-georgia-sent-message-of-condolences-to-patriarch-of-10bb96fb52",
    "title": "Patriarch of Georgia sent message of condolences to Patriarch of Serbia",
@@ -1513,6 +1787,35 @@
    "sections": [],
    "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797330658177-8VVP2NGKE6QKO0IX5JDY/unsplash-image-0HJWobhGhJs.jpg?format=1500w",
    "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "58cea42724",
+   "slug": "pope-stresses-equal-dignity-of-eastern-catholic-churches-58cea42724",
+   "title": "Pope stresses equal dignity of Eastern Catholic Churches",
+   "summary": "Pope Leo encouraged Catholics to deepen their understanding of Eastern Christian traditions, emphasizing that the diversity of rites strengthens rather than ...",
+   "url": "https://www.usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches",
+   "canonical": "https://usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches",
+   "publisher": "United States Conference of Catholic Bishops",
+   "publisherHome": "https://usccb.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-16T06:54:00.000Z",
+   "firstSeen": "2026-12-16T16:51:05.287Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.usccb.org/sites/default/files/usccb_logo_text_2025.png",
+   "imageCredit": "United States Conference of Catholic Bishops",
    "alsoReportedBy": []
   },
   {
@@ -45409,336 +45712,6 @@
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/30/dom-inacio-saure-arcebispo-nampula-presidente-cemaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
    "alsoReportedBy": []
-  },
-  {
-   "id": "64d240a0f4",
-   "slug": "serbian-bishop-nektarije-meets-with-king-charles-iii-in-london-64d240a0f4",
-   "title": "Serbian Bishop Nektarije meets with King Charles III in London",
-   "summary": "Bishop Nektarije of London and Great Britain and Ireland attended the celebrations marking the tenth anniversary of the consecration of the Syriac Orthodox Cathedral of Saint Thomas the Apostle in Acton, West London, on December 2, 2026.",
-   "url": "https://orthodoxtimes.com/serbian-bishop-nektarije-meets-with-king-charles-iii-in-london/",
-   "canonical": "https://orthodoxtimes.com/serbian-bishop-nektarije-meets-with-king-charles-iii-in-london",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-04T14:06:40.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom",
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/london-king-chales.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cc22c6e03f",
-   "slug": "dr-congo-government-official-meets-cardinal-ambongo-amid-tensions-cc22c6e03f",
-   "title": "DR Congo Government Official Meets Cardinal Ambongo amid Tensions Over Banned Catholic Events",
-   "summary": "The Deputy Prime Minister in charge of the Interior in the Democratic Republic of Congo (DRC), Jacquemain Shabani Lukoo, has met Fridolin Cardinal Ambongo of Kinshasa Archdiocese in an effort to ease tensions following the ban on a Catholic Mass in the capital and a march by Catholic bishops in Lubumbashi.",
-   "url": "https://www.aciafrica.org/news/25793/dr-congo-government-official-meets-cardinal-ambongo-amid-tensions-over-banned-catholic-events",
-   "canonical": "https://aciafrica.org/news/25793/dr-congo-government-official-meets-cardinal-ambongo-amid-tensions-over-banned-catholic-events",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T14:01:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Democratic Republic of the Congo",
-   "countries": [
-    "Democratic Republic of the Congo"
-   ],
-   "region": "africa",
-   "category": "government",
-   "categories": [
-    "government",
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-04t180235_1796403792.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8788eac9ac",
-   "slug": "mexican-priest-launches-book-looking-at-star-wars-from-a-faith-8788eac9ac",
-   "title": "Mexican priest launches book looking at Star Wars from a faith perspective",
-   "summary": "“With Fire and Light” explores the Star Wars film saga through the spirituality of St. Ignatius of Loyola.",
-   "url": "https://www.ewtnnews.com/world/europe/mexican-priest-launches-book-looking-at-star-wars-from-a-faith-perspective",
-   "canonical": "https://ewtnnews.com/world/europe/mexican-priest-launches-book-looking-at-star-wars-from-a-faith-perspective",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Diego López Colín",
-   "date": "2026-12-04T14:00:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Mexico",
-   "countries": [
-    "Mexico"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/STAR_WARS21226_dtqhnw",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/04/mexican-priest-launches-book-looking-at-star-wars-from-a-faith-perspective/",
-     "canonical": "https://catholicworldreport.com/2026/12/04/mexican-priest-launches-book-looking-at-star-wars-from-a-faith-perspective",
-     "date": "2026-12-04T14:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "e3e8ca02f1",
-   "slug": "zambian-catholic-bishop-prays-for-nations-renewal-in-advent-message-e3e8ca02f1",
-   "title": "Zambian Catholic Bishop Prays for Nation’s Renewal in Advent Message",
-   "summary": "The Bishop of the Catholic Diocese of Chipata in Zambia has prayed for the renewal of the country through “reconciliation and genuine fraternity,” calling on the faithful to embrace hope, conversion and solidarity with vulnerable members of society.",
-   "url": "https://www.aciafrica.org/news/25791/zambian-catholic-bishop-prays-for-nations-renewal-in-advent-message",
-   "canonical": "https://aciafrica.org/news/25791/zambian-catholic-bishop-prays-for-nations-renewal-in-advent-message",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T13:59:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Zambia",
-   "countries": [
-    "Zambia"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-04t180017_1796403673.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6d75321ece",
-   "slug": "advent-is-the-antidote-to-instant-gratification-6d75321ece",
-   "title": "Advent is the antidote to instant gratification",
-   "summary": "In a world that encourages us to buy now, have more and want everything instantly, Advent offers a radically different invitation: to wait, to hope and to discover what truly satisfies.",
-   "url": "https://www.christiantoday.com/news/advent-is-the-antidote-to-instant-gratification",
-   "canonical": "https://christiantoday.com/news/advent-is-the-antidote-to-instant-gratification",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-04T13:56:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145958.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "21c662ed00",
-   "slug": "patriarch-of-serbia-parents-must-make-god-the-foundation-of-their-21c662ed00",
-   "title": "Patriarch of Serbia: Parents must make God the foundation of their children’s lives",
-   "summary": "On December 4, 2026, the feast of the Entry of the Most Holy Theotokos into the Temple, Patriarch Porfirije of Serbia celebrated the Divine Liturgy at the monastery dedicated to the great feast in Belgrade.",
-   "url": "https://orthodoxtimes.com/patriarch-of-serbia-parents-must-make-god-the-foundation-of-their-childrens-lives/",
-   "canonical": "https://orthodoxtimes.com/patriarch-of-serbia-parents-must-make-god-the-foundation-of-their-childrens-lives",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-04T13:52:34.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/serbia-ana.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ad59a527e5",
-   "slug": "pope-leo-xiv-accepts-removal-of-syriac-and-armenian-catholic-ad59a527e5",
-   "title": "Pope Leo XIV accepts removal of Syriac and Armenian Catholic patriarchs",
-   "summary": "The decisions to remove the Eastern Catholic leaders were made in accordance with procedures set out by Pope Leo in August of this year.",
-   "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
-   "canonical": "https://ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Elias Turk",
-   "date": "2026-12-04T13:51:44.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Armenia",
-   "countries": [
-    "Armenia"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/9d0b5ab2-3e91-40af-8f31-7ff3ae0f5eba",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/04/pope-leo-xiv-accepts-removal-of-syriac-and-armenian-catholic-patriarchs/",
-     "canonical": "https://catholicworldreport.com/2026/12/04/pope-leo-xiv-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
-     "date": "2026-12-04T13:51:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "0a5b3e7dc8",
-   "slug": "philip-anthony-mitchell-says-biblical-illiteracy-soft-sermons-are-0a5b3e7dc8",
-   "title": "Philip Anthony Mitchell says biblical illiteracy, soft sermons are weakening the Church",
-   "summary": "Philip Anthony Mitchell warns that biblical illiteracy, cultural Christianity and a growing appetite for comfortable messages are weakening the Church.",
-   "url": "https://www.christianpost.com/video/philip-anthony-mitchell-warns-soft-sermons-weakening-the-church.html",
-   "canonical": "https://christianpost.com/video/philip-anthony-mitchell-warns-soft-sermons-weakening-the-church.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "CP Video",
-   "date": "2026-12-04T13:20:59.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/20/272048_w_550_420.jpg?v=20261204130747",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "715e25ed12",
-   "slug": "new-zealand-bishops-set-out-church-teaching-on-sex-and-gender-in-new-715e25ed12",
-   "title": "New Zealand bishops set out Church teaching on sex and gender in new guidance for schools",
-   "summary": "The Catholic Church in New Zealand has replaced its 2022 school guidance with a new document on Church teaching and a companion text of practical advice for school leaders.",
-   "url": "https://www.ewtnnews.com/world/asia-pacific/new-zealand-bishops-set-out-church-teaching-on-sex-and-gender-in-new-guidance-for-schools",
-   "canonical": "https://ewtnnews.com/world/asia-pacific/new-zealand-bishops-set-out-church-teaching-on-sex-and-gender-in-new-guidance-for-schools",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "EWTN News Staff",
-   "date": "2026-12-04T13:15:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "New Zealand",
-   "countries": [
-    "New Zealand"
-   ],
-   "region": "oceania",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/d846db03-4ee4-4ab0-9386-8f4cb54e0e4a",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/04/new-zealand-bishops-set-out-church-teaching-on-sex-and-gender-in-new-guidance-for-schools/",
-     "canonical": "https://catholicworldreport.com/2026/12/04/new-zealand-bishops-set-out-church-teaching-on-sex-and-gender-in-new-guidance-for-schools",
-     "date": "2026-12-04T13:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "b03c98c029",
-   "slug": "synod-ecclesial-assembly-rescheduled-to-early-2029-b03c98c029",
-   "title": "Synod Ecclesial Assembly rescheduled to early 2029",
-   "summary": "The General Secretariat of the Synod of Bishops announces that the Ecclesial Assembly has been rescheduled for January 24 to February 4, 2029, and will examine the fruits borne from the Synod on Synodality in recent years.",
-   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html",
-   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T13:14:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2024/10/02/16/1727879057449.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": [
-    {
-     "publisher": "EWTN News (Catholic News Agency)",
-     "url": "https://www.ewtnnews.com/vatican/synod-ecclesial-assembly-delayed-to-early-2029-vatican-says",
-     "canonical": "https://ewtnnews.com/vatican/synod-ecclesial-assembly-delayed-to-early-2029-vatican-says",
-     "date": "2026-12-04T21:49:53.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/04/vatican-delays-synod-ecclesial-assembly-to-early-2029/",
-     "canonical": "https://catholicworldreport.com/2026/12/04/vatican-delays-synod-ecclesial-assembly-to-early-2029",
-     "date": "2026-12-04T21:49:53.000Z"
-    },
-    {
-     "publisher": "CBCP News",
-     "url": "https://cbcpnews.net/cbcpnews/vatican-delays-synod-ecclesial-assembly-to-early-2029/",
-     "canonical": "https://cbcpnews.net/cbcpnews/vatican-delays-synod-ecclesial-assembly-to-early-2029",
-     "date": "2026-12-06T09:17:57.000Z"
-    }
-   ]
   }
  ]
 }
