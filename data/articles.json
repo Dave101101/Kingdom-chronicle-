@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-16T00:09:37.532Z",
+ "updated": "2026-12-16T01:57:54.400Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "4ee13467b5",
+   "slug": "the-mother-and-child-and-the-great-sign-of-advent-4ee13467b5",
+   "title": "The Mother and Child and the Great Sign of Advent",
+   "summary": "During Advent, the world turns its attention to a tender and moving sign of the Mother and Child. This is the great sign of salvation prophesied by Isaiah: Therefore the Lord himself will give you",
+   "url": "https://www.catholicworldreport.com/2026/12/15/the-mother-and-child-and-the-great-sign-of-advent/",
+   "canonical": "https://catholicworldreport.com/2026/12/15/the-mother-and-child-and-the-great-sign-of-advent",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Dr. R. Jared Staudt",
+   "date": "2026-12-16T00:51:04.000Z",
+   "firstSeen": "2026-12-16T01:57:54.400Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/Regina-Angelorum-detail-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "03f50464f0",
+   "slug": "christmas-begins-at-home-03f50464f0",
+   "title": "Christmas begins at home",
+   "summary": "From Iraqi hymns to a stunning front-yard nativity, six Sydney households tell how they keep Christ at the heart of Christmas.",
+   "url": "https://catholicweekly.com.au/christmas-in-sydney/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-in-sydney",
+   "canonical": "https://catholicweekly.com.au/christmas-in-sydney",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Elizabeth Nunes",
+   "date": "2026-12-16T00:31:03.000Z",
+   "firstSeen": "2026-12-16T01:57:54.400Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/GT10546-scaled.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "dff88bab41",
+   "slug": "bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-dff88bab41",
+   "title": "Bishop Walkowiak bans use of kneelers for receiving Communion in Grand Rapids Diocese",
+   "summary": "Catholics cannot be denied Communion if they continue to kneel, but parishes will not be allowed to accommodate the practice by setting up kneelers.",
+   "url": "https://www.ewtnnews.com/world/us/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese",
+   "canonical": "https://ewtnnews.com/world/us/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Tyler Arnold",
+   "date": "2026-12-15T23:26:00.000Z",
+   "firstSeen": "2026-12-16T01:57:54.400Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/SEEKFortWorth1010226_n8nxix?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese",
+     "date": "2026-12-15T23:26:00.000Z"
+    }
+   ]
+  },
   {
    "id": "5fee63ceaf",
    "slug": "philippa-martyr-taking-a-moment-with-mary-5fee63ceaf",
@@ -88,6 +178,42 @@
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T1700-LAS-CRUCES-APOSTOLIC-VISITATION-1832469-682x1024.jpg",
    "imageCredit": "OSV News",
    "alsoReportedBy": []
+  },
+  {
+   "id": "bcf8827f81",
+   "slug": "california-judge-to-fine-christian-charities-1-million-for-abortion-bcf8827f81",
+   "title": "California judge to fine Christian charities $1 million for abortion pill reversals",
+   "summary": "A tentative California ruling looks to fine Christian charities RealOption and Heartbeat International for offering abortion pill reversal options to women.",
+   "url": "https://www.ewtnnews.com/world/us/california-judge-to-fine-christian-charities-usd1-million-for-abortion-pill-reversals",
+   "canonical": "https://ewtnnews.com/world/us/california-judge-to-fine-christian-charities-usd1-million-for-abortion-pill-reversals",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Kate Quiñones",
+   "date": "2026-12-15T22:46:00.000Z",
+   "firstSeen": "2026-12-16T01:57:54.400Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/2de9db98-68f5-45e8-9324-89278fb9e2a4?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/california-judge-to-fine-christian-charities-1-million-for-abortion-pill-reversals/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/california-judge-to-fine-christian-charities-1-million-for-abortion-pill-reversals",
+     "date": "2026-12-15T22:46:00.000Z"
+    }
+   ]
   },
   {
    "id": "2dd5fff254",
@@ -1427,6 +1553,35 @@
    ],
    "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23125.JPG",
    "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cce5ad7902",
+   "slug": "pa-resolution-seeks-inclusion-of-christians-role-in-pakistan-movement-cce5ad7902",
+   "title": "PA resolution seeks inclusion of Christians’ role in Pakistan Movement in curriculum",
+   "summary": "LAHORE - A PML-N lawmaker has called for incorporating the contributions of the Christian community to the Pakistan Movement and the division of Punjab into ...",
+   "url": "https://www.nation.com.pk/16-Dec-2026/pa-resolution-seeks-inclusion-christians-role-pakistan-movement-curriculum",
+   "canonical": "https://nation.com.pk/16-Dec-2026/pa-resolution-seeks-inclusion-christians-role-pakistan-movement-curriculum",
+   "publisher": "The Nation",
+   "publisherHome": "https://nation.com.pk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T16:00:00.000Z",
+   "firstSeen": "2026-12-16T01:57:54.400Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+   "imageCredit": "The Nation",
    "alsoReportedBy": []
   },
   {
@@ -4123,7 +4278,14 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Miami Herald",
+     "url": "https://www.miamiherald.com/news/nation-world/world/article318561929.html",
+     "canonical": "https://miamiherald.com/news/nation-world/world/article318561929.html",
+     "date": "2026-12-15T08:44:00.000Z"
+    }
+   ]
   },
   {
    "id": "cd900b5755",
@@ -19587,6 +19749,35 @@
    "sections": [],
    "image": "https://pakistanchristianpost.com/assets/uploads/images/headlineNews/newsimage1796939073.jpg",
    "imageCredit": "Pakistan Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4111e9c056",
+   "slug": "uk-far-right-embraces-christianity-unsettling-church-4111e9c056",
+   "title": "UK far right embraces Christianity, unsettling Church",
+   "summary": "Wooden crucifixes, bible readings and this weekend a Christmas carol concert: Britain's far right is increasingly embracing Christian symbols, sparking pushback from England's established Anglican ...",
+   "url": "https://www.yahoo.com/news/world/articles/uk-far-embraces-christianity-unsettling-061751971.html",
+   "canonical": "https://yahoo.com/news/world/articles/uk-far-embraces-christianity-unsettling-061751971.html",
+   "publisher": "Yahoo News",
+   "publisherHome": "https://yahoo.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-10T16:00:00.000Z",
+   "firstSeen": "2026-12-16T01:57:54.400Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/a97a35188e6db9e421bdc6390111fcca2862b2e52d196660fcbd6bf4223fc846/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F6f0cc27318b01b2ecc6c020933097a54.jpg_up.jpg",
+   "imageCredit": "Yahoo",
    "alsoReportedBy": []
   },
   {
@@ -45543,217 +45734,6 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272970_w_550_367_501_214.jpg?v=20261203122225",
    "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "906590d069",
-   "slug": "archbishop-of-america-condemns-attacks-on-christian-holy-sites-in-the-906590d069",
-   "title": "Archbishop of America condemns attacks on Christian Holy Sites in the West Bank",
-   "summary": "Archbishop Elpidophoros of America strongly condemned the recent attacks carried out by extremist Israeli settlers against Christian places of worship in the West Bank, calling on the Israeli authorities to take immediate and effective measures to protect religious communities and their holy sites.",
-   "url": "https://orthodoxtimes.com/archbishop-of-america-condemns-attacks-on-christian-holy-sites-in-the-west-bank/",
-   "canonical": "https://orthodoxtimes.com/archbishop-of-america-condemns-attacks-on-christian-holy-sites-in-the-west-bank",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-03T17:19:06.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Palestine",
-   "countries": [
-    "Palestine",
-    "United States",
-    "Israel"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2024/05/elpi.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1efcdb3999",
-   "slug": "central-gulf-coast-bishop-announces-plan-to-retire-at-the-end-of-2027-1efcdb3999",
-   "title": "Central Gulf Coast bishop announces plan to retire at the end of 2027",
-   "summary": "[Episcopal News Service] Central Gulf Coast Bishop Russell Kendrick announced in a Dec. 3 letter to his diocese that he intends to retire at the end of 2027 and has called for the election of his successor.",
-   "url": "https://episcopalnewsservice.org/2026/12/03/central-gulf-coast-bishop-announces-plan-to-retire-at-end-of-2027/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/03/central-gulf-coast-bishop-announces-plan-to-retire-at-end-of-2027",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "David Paulsen",
-   "date": "2026-12-03T17:12:08.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
-   "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "67c228e653",
-   "slug": "u-s-bishops-urge-supreme-court-to-reject-trumps-third-country-67c228e653",
-   "title": "U.S. bishops urge Supreme Court to reject Trump’s third country deportations",
-   "summary": "The Supreme Court will hear oral arguments next week, as the bishops speak out against the policy.",
-   "url": "https://www.ewtnnews.com/world/us/usccb-scotus-third-country-deportations",
-   "canonical": "https://ewtnnews.com/world/us/usccb-scotus-third-country-deportations",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Tyler Arnold",
-   "date": "2026-12-03T17:10:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/GettyImages-2287296268_mzl4uu.jpg",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/03/u-s-bishops-urge-supreme-court-to-reject-trumps-third-country-deportations/",
-     "canonical": "https://catholicworldreport.com/2026/12/03/u-s-bishops-urge-supreme-court-to-reject-trumps-third-country-deportations",
-     "date": "2026-12-03T17:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "4e8d8c30b6",
-   "slug": "vatican-dicastery-for-consecrated-life-receives-24-000-abuse-4e8d8c30b6",
-   "title": "Vatican dicastery for consecrated life receives 24,000 abuse complaints in a single year",
-   "summary": "Complaints “are exploding because, also thanks to formation, many people are coming to call [abuse] by its proper name,” Sister Tiziana Merletti said on Thursday.",
-   "url": "https://www.ewtnnews.com/vatican/vatican-dicastery-for-consecrated-life-receives-24-000-abuse-complaints-in-a-single-year",
-   "canonical": "https://ewtnnews.com/vatican/vatican-dicastery-for-consecrated-life-receives-24-000-abuse-complaints-in-a-single-year",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Victoria Cardiel",
-   "date": "2026-12-03T17:10:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/261203_THIRD_ANNUAL_REPORT_ON_THE_CHURCH_S_SAFEGUARDING_POLICIES_AND_PROCEDURES_Daniel_Iba%CC%81n%CC%83ez_4_z1dmhc.jpg",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25773/vatican-dicastery-for-consecrated-life-receives-24000-abuse-complaints-in-a-single-year",
-     "canonical": "https://aciafrica.org/news/25773/vatican-dicastery-for-consecrated-life-receives-24000-abuse-complaints-in-a-single-year",
-     "date": "2026-12-03T10:10:00.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/03/vatican-dicastery-for-consecrated-life-receives-24000-abuse-complaints-in-a-single-year/",
-     "canonical": "https://catholicworldreport.com/2026/12/03/vatican-dicastery-for-consecrated-life-receives-24000-abuse-complaints-in-a-single-year",
-     "date": "2026-12-03T20:10:00.000Z"
-    },
-    {
-     "publisher": "CBCP News",
-     "url": "https://cbcpnews.net/cbcpnews/vatican-dicastery-for-consecrated-life-receives-24000-abuse-complaints-in-a-single-year/",
-     "canonical": "https://cbcpnews.net/cbcpnews/vatican-dicastery-for-consecrated-life-receives-24000-abuse-complaints-in-a-single-year",
-     "date": "2026-12-04T05:41:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "51baad9f18",
-   "slug": "ave-maria-university-founding-president-nick-healy-dies-at-88-51baad9f18",
-   "title": "Ave Maria University founding president Nick Healy dies at 88",
-   "summary": "Healy led the university “through its earliest years,” the school said of the lawyer-turned-Catholic education leader.",
-   "url": "https://www.ewtnnews.com/world/us/ave-maria-university-founding-president-nick-healy-dies-at-88",
-   "canonical": "https://ewtnnews.com/world/us/ave-maria-university-founding-president-nick-healy-dies-at-88",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Daniel Payne",
-   "date": "2026-12-03T17:10:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/Screenshot_2026-12-03_at_10.11.58_AM_jumngh.png",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/03/ave-maria-university-founding-president-nick-healy-dies-at-88/",
-     "canonical": "https://catholicworldreport.com/2026/12/03/ave-maria-university-founding-president-nick-healy-dies-at-88",
-     "date": "2026-12-03T17:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "8a94c20c56",
-   "slug": "major-retailers-pull-ai-toys-for-children-amid-concerns-8a94c20c56",
-   "title": "Major retailers pull AI toys for children amid concerns",
-   "summary": "In this busy Christmas retail season, Amazon, Walmart and Macy’s have stopped selling new AI-powered toys for children based on concerns about dangerous and explicit content. The new toys — such as GoLabs “AI Panda” and Alilo “Smart AI Bunny”...",
-   "url": "https://baptistnews.com/article/major-retailers-pull-ai-toys-for-children-amid-concerns/",
-   "canonical": "https://baptistnews.com/article/major-retailers-pull-ai-toys-for-children-amid-concerns",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Mark Wingfield",
-   "date": "2026-12-03T17:01:22.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "region": "south-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/AItoycollectionphoto.jpg?fit=150%2C62&ssl=1",
-   "imageCredit": "Baptist News Global",
    "alsoReportedBy": []
   }
  ]
