@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-16T03:46:28.321Z",
+ "updated": "2026-12-16T05:34:14.818Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "9530b606ae",
+   "slug": "ancient-taoist-practice-beyond-the-tao-te-ching-9530b606ae",
+   "title": "Ancient Taoist Practice Beyond The ‘Tao Te Ching’",
+   "summary": "Through parallel Buddhist and Taoist parables, the stories reveal a shared understanding of spiritual liberation: That worldly attachments must first be overcome and that enlightenment or immortality can only be attained through stillness, concentration and surrender to the illusory nature of suffering.",
+   "url": "https://religionunplugged.com/news/ancient-taoist-practice-beyond-the-tao-te-ching",
+   "canonical": "https://religionunplugged.com/news/ancient-taoist-practice-beyond-the-tao-te-ching",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Eric R. Stone",
+   "date": "2026-12-16T05:01:00.000Z",
+   "firstSeen": "2026-12-16T05:34:14.818Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1793101897291-3TPSPT27B7Z36FNDML4Q/unsplash-image-_jOjRTodMFk.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0f91fe4da8",
+   "slug": "jesuits-and-buddhist-monk-rebuild-homes-in-earthquake-hit-myanmar-0f91fe4da8",
+   "title": "Jesuits and Buddhist monk rebuild homes in earthquake-hit Myanmar",
+   "summary": "Religious leaders put interfaith dialogue into practice through community-led reconstruction efforts supporting vulnerable families",
+   "url": "https://www.licas.news/2026/12/16/jesuits-and-buddhist-monk-rebuild-homes-in-earthquake-hit-myanmar/",
+   "canonical": "https://licas.news/2026/12/16/jesuits-and-buddhist-monk-rebuild-homes-in-earthquake-hit-myanmar",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Chainarong Monthienvichienchai",
+   "date": "2026-12-16T04:58:19.000Z",
+   "firstSeen": "2026-12-16T05:34:14.818Z",
+   "country": "Myanmar",
+   "countries": [
+    "Myanmar"
+   ],
+   "region": "asia",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/3-7-768x497.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "667ec2e411",
+   "slug": "how-do-christians-celebrate-christmas-in-pakistan-667ec2e411",
+   "title": "How do Christians celebrate Christmas in Pakistan?",
+   "summary": "Christmas is an opportunity to renew faith, strengthen family relationships, and share the message of Jesus Christ with the wider community",
+   "url": "https://www.licas.news/2026/12/16/how-do-christians-celebrate-christmas-in-pakistan/",
+   "canonical": "https://licas.news/2026/12/16/how-do-christians-celebrate-christmas-in-pakistan",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Aftab Alexander Mughal",
+   "date": "2026-12-16T04:17:32.000Z",
+   "firstSeen": "2026-12-16T05:34:14.818Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20251224__88YQ9NQ__v1__HighRes__PakistanReligionChristanityChristmas-768x512.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7fe79bcc4d",
+   "slug": "think-jake-lang-is-an-outlier-not-so-fast-7fe79bcc4d",
+   "title": "Think Jake Lang is an outlier? Not so fast",
+   "summary": "Jake Lang and his co-conspirators in Milwaukee may appear to be extremist outliers. But what motivates them is the same thing that drives white evangelical leaders who are less flamboyant in their white supremacy.",
+   "url": "https://baptistnews.com/article/think-jake-lang-is-an-outlier-not-so-fast/",
+   "canonical": "https://baptistnews.com/article/think-jake-lang-is-an-outlier-not-so-fast",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Rick Pidcock",
+   "date": "2026-12-16T04:16:02.000Z",
+   "firstSeen": "2026-12-16T05:34:14.818Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/langdepart2.jpg?fit=150%2C62&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
   {
    "id": "474c19d201",
    "slug": "karnataka-moves-to-scrap-anti-conversion-law-474c19d201",
@@ -45629,118 +45741,6 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/GettyImages-2293977978-Bayeux-Tapestry.jpg?fit=150%2C100&ssl=1",
    "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "07a88f2475",
-   "slug": "upcoming-book-about-lebron-james-titled-the-king-james-bible-sparks-07a88f2475",
-   "title": "Upcoming Book About LeBron James Titled ‘The King James Bible’ Sparks Outrage and Accusations of Blasphemy",
-   "summary": "An upcoming book chronicling LeBron James's legendary basketball career has sparked immediate backlash and accusations of blasphemy over its provocative title.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/new-lebron-james-book-titled-the-king-james-bible-sparks-outrage-and-accusations-of-blasphemy.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/new-lebron-james-book-titled-the-king-james-bible-sparks-outrage-and-accusations-of-blasphemy.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T19:14:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/03/102725/102725-lebron_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cea68bb693",
-   "slug": "church-weddings-fall-below-half-of-all-marriages-in-poland-cea68bb693",
-   "title": "Church weddings fall below half of all marriages in Poland",
-   "summary": "Catholic marriages accounted for less than half of all marriages in Poland in 2025, according to new figures released Thursday, while Mass attendance continued its post-pandemic rise.",
-   "url": "https://www.pillarcatholic.com/p/church-weddings-fall-below-half-of",
-   "canonical": "https://pillarcatholic.com/p/church-weddings-fall-below-half-of",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Luke Coppen",
-   "date": "2026-12-03T18:59:05.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "Poland",
-   "countries": [
-    "Poland"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!lWNa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfee8a7c-ae03-47c3-8cad-8e8d136d31c7_900x600.jpeg",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "555a101c99",
-   "slug": "how-is-this-ok-ashley-judd-recalls-standing-up-in-church-over-sermon-555a101c99",
-   "title": "'How is this OK?' Ashley Judd recalls standing up in church over sermon on abortion",
-   "summary": "Actress Ashley Judd says she once “stood up” in protest during a church sermon on abortion.",
-   "url": "https://www.christianpost.com/news/ashley-judd-says-god-is-placeholder-word-for-higher-power.html",
-   "canonical": "https://christianpost.com/news/ashley-judd-says-god-is-placeholder-word-for-higher-power.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ian M. Giatti",
-   "date": "2026-12-03T18:45:22.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272966_w_550_312.jpg?v=20261203135143",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ffdb875a36",
-   "slug": "pastor-allegedly-shot-dead-by-son-vowed-nothing-could-stop-her-from-ffdb875a36",
-   "title": "Pastor allegedly shot dead by son vowed nothing could stop her from loving him",
-   "summary": "A North Carolina church is now grieving after their beloved pastor was shot dead by her mentally troubled adult son on Monday, according to local police.",
-   "url": "https://www.christianpost.com/news/pastor-allegedly-shot-dead-by-son-showered-him-with-love.html",
-   "canonical": "https://christianpost.com/news/pastor-allegedly-shot-dead-by-son-showered-him-with-love.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leonardo Blair",
-   "date": "2026-12-03T18:15:04.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272972_w_550_347.jpg?v=20261203131927",
-   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   }
  ]
