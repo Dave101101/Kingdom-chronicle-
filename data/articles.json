@@ -1,7 +1,503 @@
 {
- "updated": "2026-12-16T11:23:19.998Z",
+ "updated": "2026-12-16T13:12:50.616Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "6031868d9d",
+   "slug": "wcc-embarks-on-major-organisational-restructuring-for-2027-6031868d9d",
+   "title": "WCC embarks on major organisational restructuring for 2027",
+   "summary": "World Council of Churches (WCC) general secretary Rev. Prof. Dr Jerry Pillay offers an update on the new WCC office structure, which is scheduled to be implemented on 1 January 2027.",
+   "url": "https://www.oikoumene.org/news/wcc-embarks-on-major-organisational-restructuring-for-2027",
+   "canonical": "https://oikoumene.org/news/wcc-embarks-on-major-organisational-restructuring-for-2027",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T13:06:51.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Hawkey_Thailand_5-10-20266181.jpg?itok=oU754m8g",
+   "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ab90a95c49",
+   "slug": "women-urge-amish-leaders-to-protect-victims-of-sexual-abuse-ab90a95c49",
+   "title": "Women urge Amish leaders to protect victims of sexual abuse",
+   "summary": "A gathering to discuss sexual abuse and domestic violence in the Plain community of Amish and Mennonites drew more than 100 people to Millersburg, Ohio, Nov. 9.",
+   "url": "https://anabaptistworld.org/women-urge-amish-leaders-to-protect-victims-of-sexual-abuse/",
+   "canonical": "https://anabaptistworld.org/women-urge-amish-leaders-to-protect-victims-of-sexual-abuse",
+   "publisher": "Anabaptist World",
+   "publisherHome": "https://anabaptistworld.org",
+   "sourceId": "anabaptistworld",
+   "kind": "christian",
+   "tier": 3,
+   "author": "AW Staff",
+   "date": "2026-12-16T12:56:21.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/AP-amish-abuse1.jpg",
+   "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "54592071ad",
+   "slug": "arise-africa-delegation-brings-1-million-voices-on-violence-against-54592071ad",
+   "title": "Arise Africa delegation brings 1 million voices on violence against Christians to UN",
+   "summary": "Christian leaders from sub-Saharan Africa told diplomats and faith leaders gathered in New York last week that extremist violence against their communities has gone unheard for too long, as organizers celebrated a global petition that has drawn more than 1 million signatures.",
+   "url": "https://www.christiandaily.com/news/african-christians-urge-un-action-as-petition-tops-1-million",
+   "canonical": "https://christiandaily.com/news/african-christians-urge-un-action-as-petition-tops-1-million",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-16T12:44:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4538.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f6e2a5e23f",
+   "slug": "wcc-podcast-hears-indonesia-brazil-on-ecumenical-diakonia-f6e2a5e23f",
+   "title": "WCC podcast hears Indonesia, Brazil on ecumenical diakonia",
+   "summary": "In 2022, the World Council of Churches and the ACT Alliance published Called to Transformation: Ecumenical Diakonia . The document did not settle its subject. “ It ended by opening it,” said Rev.",
+   "url": "https://www.oikoumene.org/news/wcc-podcast-hears-indonesia-brazil-on-ecumenical-diakonia",
+   "canonical": "https://oikoumene.org/news/wcc-podcast-hears-indonesia-brazil-on-ecumenical-diakonia",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T12:41:28.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Indonesia",
+   "countries": [
+    "Indonesia",
+    "Brazil"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Ecu%20Diakonia.png?itok=yHhDR_cZ",
+   "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d82c1dc6f6",
+   "slug": "announcement-of-new-cardinals-not-helping-vaticanologists-in-their-d82c1dc6f6",
+   "title": "Announcement of new cardinals not helping Vaticanologists in their work",
+   "summary": "Pope Leo XIV is not giving much away as he announces he will make 7 new cardinals next year.",
+   "url": "https://cruxnow.com/news-analysis/2026/12/pope-leo-reveals-little-in-his-creation-of-cardinals/",
+   "canonical": "https://cruxnow.com/news-analysis/2026/12/pope-leo-reveals-little-in-his-creation-of-cardinals",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Charles Collins",
+   "date": "2026-12-16T12:36:13.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cruxnow.com/wp-content/uploads/2026/12/ap-cardinals-getting-hats.png",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "64aa66a188",
+   "slug": "europe-scotland-appointment-of-new-national-director-of-the-64aa66a188",
+   "title": "EUROPE/SCOTLAND - Appointment of New National Director of the Pontifical Mission Societies",
+   "summary": "Vatican City – On November 18, 2026, Cardinal Luis Antonio G. Tagle, Pro-Prefect of the Dicastery for Evangelization , appointed Fr Stephen Reilly, of the clergy of the Diocese of Motherwell, as National Director of the Pontifical Mission Societies in Scotland for the five-year term 2026–2031.",
+   "url": "https://www.fides.org/en/news/78555-EUROPE_SCOTLAND_Appointment_of_New_National_Director_of_the_Pontifical_Mission_Societies",
+   "canonical": "https://fides.org/en/news/78555-EUROPE_SCOTLAND_Appointment_of_New_National_Director_of_the_Pontifical_Mission_Societies",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T12:32:17.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education",
+    "missions"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a5ae838aea",
+   "slug": "british-bishop-tells-crux-now-that-merger-of-three-dioceses-is-not-a5ae838aea",
+   "title": "British bishop tells Crux Now that merger of three dioceses is not ‘managing decline’",
+   "summary": "A British bishop who has recommended to Rome the merger of three dioceses in northern England has hit back at critics who have suggested this is a process of \"managed decline.\"",
+   "url": "https://cruxnow.com/church-in-uk-and-ireland/2026/12/british-bishop-tells-crux-now-that-merger-of-three-dioceses-is-not-managing-decline/",
+   "canonical": "https://cruxnow.com/church-in-uk-and-ireland/2026/12/british-bishop-tells-crux-now-that-merger-of-three-dioceses-is-not-managing-decline",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Fionn Shiner",
+   "date": "2026-12-16T12:23:17.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cruxnow.com/wp-content/uploads/2026/12/Bishop-Marcus-Stock-Portrait-May-2025-scaled.jpg",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b46399baab",
+   "slug": "the-cutest-we-three-kings-with-epiphany-blessing-kit-b46399baab",
+   "title": "The cutest “We Three Kings” with Epiphany blessing kit",
+   "summary": "Bearing gifts, they travel afar — all the way to your doorstep and then on to your backpack, lunchbox, purse, or wherever you want to hang the cutest little set of three kings we ever did see.",
+   "url": "https://aleteia.org/2026/12/16/the-cutest-we-three-kings-with-epiphany-blessing-kit/",
+   "canonical": "https://aleteia.org/2026/12/16/the-cutest-we-three-kings-with-epiphany-blessing-kit",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Theresa Civantos Barber",
+   "date": "2026-12-16T12:20:10.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F16%2Fthe-cutest-we-three-kings-with-epiphany-blessing-kit",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "944e6b4cd4",
+   "slug": "benedict-xvis-biographer-calls-for-removal-of-cardinal-fernandez-944e6b4cd4",
+   "title": "Benedict XVI’s biographer calls for removal of Cardinal Fernández",
+   "summary": "Peter Seewald critically analysed the career of Cardinal Fernández, describing him as ‘incompetent’ and doctrinally lacking",
+   "url": "https://thecatholicherald.com/article/benedict-xvi-s-biographer-calls-for-removal-of-cardinal-fernandez",
+   "canonical": "https://thecatholicherald.com/article/benedict-xvi-s-biographer-calls-for-removal-of-cardinal-fernandez",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Haynes",
+   "date": "2026-12-16T12:15:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/fernandez.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9ae914b255",
+   "slug": "horrific-church-fire-but-christmas-finds-a-barn-9ae914b255",
+   "title": "Horrific church fire, but Christmas finds a barn",
+   "summary": "Last weekend the residents of Noke, a tiny village in Oxfordshire, England, had the perfect Sunday planned. There was supposed to be a Christmas carol service at their beautiful medieval church, perhaps followed by a mince pie or two.",
+   "url": "https://aleteia.org/2026/12/16/horrific-church-fire-but-christmas-finds-a-barn/",
+   "canonical": "https://aleteia.org/2026/12/16/horrific-church-fire-but-christmas-finds-a-barn",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Cerith Gardiner",
+   "date": "2026-12-16T12:02:58.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F16%2Fhorrific-church-fire-but-christmas-finds-a-barn",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "124ad6eb22",
+   "slug": "allen-hall-seminary-reaches-capacity-amid-rise-in-younger-vocations-124ad6eb22",
+   "title": "Allen Hall Seminary reaches capacity amid rise in younger vocations",
+   "summary": "The Westminster seminary has 67 men in formation, including non-resident seminarians and Religious. Its rector says a growing interest in the priesthood reflects a wider return to faith among younger Catholics",
+   "url": "https://thecatholicherald.com/article/allen-hall-seminary-reaches-capacity-amid-rise-in-younger-vocations",
+   "canonical": "https://thecatholicherald.com/article/allen-hall-seminary-reaches-capacity-amid-rise-in-younger-vocations",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-16T12:00:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/allen-hall-seminary.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c629e86e8e",
+   "slug": "holy-see-at-un-human-oversight-must-keep-pace-with-ai-development-c629e86e8e",
+   "title": "Holy See at UN: Human oversight must keep pace with AI development",
+   "summary": "The Holy See calls for greater investment in AI literacy, effective human oversight, and a more inclusive system of global governance to ensure that the benefits of artificial intelligence are shared by all.",
+   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/holy-see-at-un-human-oversight-must-keep-pace-with-ai.html",
+   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/holy-see-at-un-human-oversight-must-keep-pace-with-ai.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T11:45:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/10/15/1796912228752.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "65022f5f33",
+   "slug": "this-catholic-christmas-special-needs-your-help-to-finish-65022f5f33",
+   "title": "This Catholic Christmas special needs your help to finish",
+   "summary": "Every December, Catholic families scroll for something wholesome to watch together, and there aren’t a whole lot of options. A team of Catholic artists is working to change that, but they need our help to make it happen.",
+   "url": "https://aleteia.org/2026/12/16/this-catholic-christmas-special-needs-your-help-to-finish/",
+   "canonical": "https://aleteia.org/2026/12/16/this-catholic-christmas-special-needs-your-help-to-finish",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Theresa Civantos Barber",
+   "date": "2026-12-16T11:43:07.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F16%2Fthis-catholic-christmas-special-needs-your-help-to-finish",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f7968dd103",
+   "slug": "soccer-fans-give-bethlehem-the-ultimate-stadium-welcome-f7968dd103",
+   "title": "Soccer fans give Bethlehem the ultimate stadium welcome",
+   "summary": "Soccer fans are known for their devotion.",
+   "url": "https://aleteia.org/2026/12/16/soccer-fans-give-bethlehem-the-ultimate-stadium-welcome/",
+   "canonical": "https://aleteia.org/2026/12/16/soccer-fans-give-bethlehem-the-ultimate-stadium-welcome",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Cerith Gardiner",
+   "date": "2026-12-16T11:39:12.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F16%2Fsoccer-fans-give-bethlehem-the-ultimate-stadium-welcome",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b32a4daefc",
+   "slug": "pope-calls-for-ban-on-lethal-autonomous-weapons-and-binding-global-b32a4daefc",
+   "title": "Pope calls for ban on lethal autonomous weapons and binding global rules on AI",
+   "summary": "Pope Leo XIV on Tuesday called for an outright ban on lethal autonomous weapons and for binding, verifiable international rules on artificial intelligence. He urged world leaders to take moral responsibility for setting limits on the rapidly developing technology.",
+   "url": "https://cruxnow.com/vatican/2026/12/pope-calls-for-ban-on-lethal-autonomous-weapons-and-binding-global-rules-on-ai/",
+   "canonical": "https://cruxnow.com/vatican/2026/12/pope-calls-for-ban-on-lethal-autonomous-weapons-and-binding-global-rules-on-ai",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "by Nicole Winfield, Associated Press",
+   "date": "2026-12-16T11:37:49.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "global"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/ap-more-on-pope.png?fit=1024%2C681&ssl=1",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "437ce66c0f",
+   "slug": "synod-study-group-7-calls-for-ongoing-formation-of-bishops-437ce66c0f",
+   "title": "Synod Study Group 7 calls for ongoing formation of Bishops",
+   "summary": "The General Secretariat of the Synod publishes the third and final part of the report of Study Group No. 7, which proposes that Bishops set aside several days each year for their ongoing formation and that the faithful help identify the issues their pastors should address.",
+   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-study-group-7-formation-bishops.html",
+   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-study-group-7-formation-bishops.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T11:37:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2024/10/02/16/1727879057449.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cd7b696c41",
+   "slug": "concerns-over-church-closures-and-threats-against-christian-converts-cd7b696c41",
+   "title": "Concerns over church closures and threats against Christian converts in Europe",
+   "summary": "Repeated attacks on places of worship have forced several churches across Europe to temporarily close their doors, while reports of violence and intimidation against Christians have renewed concerns over the safety of believers, particularly converts.",
+   "url": "https://www.christiantoday.com/news/concerns-over-church-closures-and-threats-against-christian-converts-in-europe",
+   "canonical": "https://christiantoday.com/news/concerns-over-church-closures-and-threats-against-christian-converts-in-europe",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-16T11:26:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146036.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
   {
    "id": "1abd5c8574",
    "slug": "admiring-christ-is-not-following-him-1abd5c8574",
@@ -58,6 +554,36 @@
    "sections": [],
    "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/jensen-huang.jpeg?resize=1200,628",
    "imageCredit": "Christianity Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e96a745e38",
+   "slug": "brazils-bishop-rifan-addresses-legacy-of-traditionalists-break-from-e96a745e38",
+   "title": "Brazil’s Bishop Rifan addresses legacy of traditionalists’ break from, and return to, Rome",
+   "summary": "Rifan is the only bishop in full communion with Rome whose entire pastoral jurisdiction is expressly and exclusively dedicated to the Traditional Latin Mass.",
+   "url": "https://www.ewtnnews.com/world/americas/brazil-s-bishop-rifan-addresses-legacy-of-traditionalists-break-from-and-return-to-rome",
+   "canonical": "https://ewtnnews.com/world/americas/brazil-s-bishop-rifan-addresses-legacy-of-traditionalists-break-from-and-return-to-rome",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Natalia Zimbrão",
+   "date": "2026-12-16T11:00:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "Italy",
+   "countries": [
+    "Italy",
+    "Brazil"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/575420e0-7226-4bc7-8b7d-fa9c1f86680b?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -164,14 +690,12 @@
    "author": "",
    "date": "2026-12-16T10:14:46.000Z",
    "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Italy",
-   "countries": [
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "leaders",
+   "country": "Asia",
+   "countries": [],
+   "region": "asia",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [
     "history",
@@ -318,12 +842,12 @@
    "author": "NewsRoom",
    "date": "2026-12-16T09:45:12.000Z",
    "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "United States",
+   "country": "Russia",
    "countries": [
-    "United States",
-    "Russia"
+    "Russia",
+    "United States"
    ],
-   "region": "north-america",
+   "region": "europe",
    "category": "leaders",
    "categories": [
     "leaders"
@@ -447,9 +971,7 @@
    "region": "europe",
    "category": "global",
    "categories": [
-    "global",
-    "humanitarian",
-    "events"
+    "global"
    ],
    "sections": [
     "global-church"
@@ -546,6 +1068,33 @@
    "alsoReportedBy": []
   },
   {
+   "id": "2700b4cedf",
+   "slug": "how-to-pray-the-300-year-old-christmas-novena-2700b4cedf",
+   "title": "How to pray the 300-year-old ‘Christmas novena’",
+   "summary": "The nine-day prayer begins on Dec. 16 and concludes on Christmas Eve.",
+   "url": "https://www.ewtnnews.com/world/us/how-to-pray-the-300-year-old-christmas-novena",
+   "canonical": "https://ewtnnews.com/world/us/how-to-pray-the-300-year-old-christmas-novena",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Katie Yoder",
+   "date": "2026-12-16T09:00:00.000Z",
+   "firstSeen": "2026-12-16T11:23:19.998Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/images/shutterstock-61891489?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
    "id": "b82d6877c8",
    "slug": "ncr-names-cardinals-cupich-mcelroy-and-tobin-newsmakers-of-the-year-b82d6877c8",
    "title": "NCR names Cardinals Cupich, McElroy and Tobin 'Newsmakers of the Year'",
@@ -574,33 +1123,6 @@
    ],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2700b4cedf",
-   "slug": "how-to-pray-the-300-year-old-christmas-novena-2700b4cedf",
-   "title": "How to pray the 300-year-old ‘Christmas novena’",
-   "summary": "The nine-day prayer begins on Dec. 16 and concludes on Christmas Eve.",
-   "url": "https://www.ewtnnews.com/world/us/how-to-pray-the-300-year-old-christmas-novena",
-   "canonical": "https://ewtnnews.com/world/us/how-to-pray-the-300-year-old-christmas-novena",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Katie Yoder",
-   "date": "2026-12-16T09:00:00.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/images/shutterstock-61891489?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -983,6 +1505,35 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/langdepart2.jpg?fit=150%2C62&ssl=1",
    "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9283a45d03",
+   "slug": "kerala-catholic-church-launches-christian-only-halal-equivalent-9283a45d03",
+   "title": "Kerala Catholic Church launches Christian-only Halal-equivalent business network: All you need to know",
+   "summary": "The Kerala Catholic Bishops’ Council has launched the NICE business network to connect Catholic entrepreneurs from Church institutions.",
+   "url": "https://www.opindia.com/news-updates/kerala-catholic-church-launches-christian-only-halal-equivalent-business-network/",
+   "canonical": "https://opindia.com/news-updates/kerala-catholic-church-launches-christian-only-halal-equivalent-business-network",
+   "publisher": "OpIndia",
+   "publisherHome": "https://opindia.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-16T03:57:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -1996,6 +2547,12 @@
      "url": "https://www.catholicsun.org/2026/12/15/pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space/",
      "canonical": "https://catholicsun.org/2026/12/15/pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space",
      "date": "2026-12-15T12:40:00.000Z"
+    },
+    {
+     "publisher": "catholicnewsherald",
+     "url": "https://catholicnewsherald.com/146-news/vatican-header/13246-pope-leo-s-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space",
+     "canonical": "https://catholicnewsherald.com/146-news/vatican-header/13246-pope-leo-s-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space",
+     "date": "2026-12-16T05:02:00.000Z"
     }
    ]
   },
@@ -2816,6 +3373,35 @@
    "sections": [],
    "image": "https://theothercheek.com.au/wp-content/uploads/2026/12/Nigeria-Shelters-for-displaced-people-in-Benue-State.jpg",
    "imageCredit": "The Other Cheek",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d1db0c3ff5",
+   "slug": "fewer-than-half-of-church-of-england-headquarters-staff-are-christian-d1db0c3ff5",
+   "title": "Fewer than half of Church of England headquarters staff are Christian",
+   "summary": "Fewer than half of the staff at the Church of England’s national headquarters are Christian, this Substack can reveal. Just 48 per cent of employees of the National Church Institutions, the bodies ...",
+   "url": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian/",
+   "canonical": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T16:00:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -15025,6 +15611,35 @@
    ],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "11f981e4b4",
+   "slug": "lords-day-reflection-im-not-the-messiah-but-i-know-him-11f981e4b4",
+   "title": "Lord’s Day Reflection: ‘I’m not the Messiah…but I know Him!’",
+   "summary": "As the Church celebrates the Third Sunday of Advent, Jenny Kraska offers her thoughts on the day's liturgical readings, reflecting on the theme, “I’m not the Messiah…but I know Him!”",
+   "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-third-sunday-advent.html",
+   "canonical": "https://vaticannews.va/en/church/news/2026-12/gospel-reflection-third-sunday-advent.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-12T09:00:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/09/30/Sunday-Gospel-Reflection1AEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
    "alsoReportedBy": []
   },
   {
@@ -45116,631 +45731,6 @@
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F04%2Fjourneying-through-advent-with-5-december-saints",
    "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "75cae7ddad",
-   "slug": "andy-burnham-was-asked-if-he-would-remain-catholic-as-prime-minister-75cae7ddad",
-   "title": "Andy Burnham was asked if he would remain Catholic as Prime Minister",
-   "summary": "A senior official reportedly warned Burnham that his faith could prevent him from carrying out certain constitutional duties, such as advising the King on Church appointments",
-   "url": "https://thecatholicherald.com/article/andy-burnham-was-asked-if-he-would-remain-catholic-as-prime-minister",
-   "canonical": "https://thecatholicherald.com/article/andy-burnham-was-asked-if-he-would-remain-catholic-as-prime-minister",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Corrie Douglas-Young",
-   "date": "2026-12-04T12:00:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/burnham-december-2.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a8210b1711",
-   "slug": "why-a-bishop-prefers-bad-poems-to-perfect-grammar-a8210b1711",
-   "title": "Why a bishop prefers bad poems to perfect grammar",
-   "summary": "Bishop Daniel Flores of Brownsville, Texas, writes poems.",
-   "url": "https://aleteia.org/2026/12/04/why-a-bishop-prefers-bad-poems-to-perfect-grammar/",
-   "canonical": "https://aleteia.org/2026/12/04/why-a-bishop-prefers-bad-poems-to-perfect-grammar",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Daniel Esparza",
-   "date": "2026-12-04T11:46:16.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F04%2Fwhy-a-bishop-prefers-bad-poems-to-perfect-grammar",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9fac4557b6",
-   "slug": "a-franciscan-christmas-in-malta-the-crib-the-child-and-the-table-9fac4557b6",
-   "title": "A Franciscan Christmas in Malta: The Crib, the Child, and the Table",
-   "summary": "Christmas has always been a feast of small things. A stable instead of a palace, shepherds instead of courtiers, a newborn instead of a king on a throne. Eight hundred years after the death of Saint Francis of Assisi, that smallness is worth looking at again.",
-   "url": "https://aleteia.org/2026/12/04/a-franciscan-christmas-in-malta-the-crib-the-child-and-the-table/",
-   "canonical": "https://aleteia.org/2026/12/04/a-franciscan-christmas-in-malta-the-crib-the-child-and-the-table",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Jean Pierre Fava - VisitMalta",
-   "date": "2026-12-04T11:43:28.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Malta",
-   "countries": [
-    "Malta"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F04%2Fa-franciscan-christmas-in-malta-the-crib-the-child-and-the-table",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9e975cb21a",
-   "slug": "pope-leo-shawn-mendes-and-two-mysterious-rings-9e975cb21a",
-   "title": "Pope Leo, Shawn Mendes, and two mysterious rings",
-   "summary": "It’s not every day that a famous young couple turns up at the Vatican with two gold rings. And when the pope is involved, it’s hard for their fans not to get a teeny bit excited!",
-   "url": "https://aleteia.org/2026/12/04/pope-leo-shawn-mendes-and-two-mysterious-rings/",
-   "canonical": "https://aleteia.org/2026/12/04/pope-leo-shawn-mendes-and-two-mysterious-rings",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Cerith Gardiner",
-   "date": "2026-12-04T11:40:45.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F04%2Fpope-leo-shawn-mendes-and-two-mysterious-rings",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2d93a2e137",
-   "slug": "cardinal-tagle-on-the-feast-of-st-francis-xavier-with-the-love-of-2d93a2e137",
-   "title": "Cardinal Tagle on the Feast of St Francis Xavier: “With the love of Jesus, we lose everything and gain everything”",
-   "summary": "Rome – “A missionary disciple does not seek personal gain or advantage in preaching the Gospel.” Those who truly love Jesus find their reward in sharing the Word with others, becoming “all things to all people”, as St Paul and St Francis Xavier did.",
-   "url": "https://www.fides.org/en/news/78516-Cardinal_Tagle_on_the_Feast_of_St_Francis_Xavier_With_the_love_of_Jesus_we_lose_everything_and_gain_everything",
-   "canonical": "https://fides.org/en/news/78516-Cardinal_Tagle_on_the_Feast_of_St_Francis_Xavier_With_the_love_of_Jesus_we_lose_everything_and_gain_everything",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T11:33:42.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Italy",
-   "countries": [
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/230/primopiano_23096.jpg",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a74f474ae3",
-   "slug": "rachel-campos-duffy-to-her-kids-my-job-isnt-to-get-you-into-harvard-a74f474ae3",
-   "title": "Rachel Campos-Duffy to her kids: ‘My job isn’t to get you into Harvard; it’s to get you into heaven’",
-   "summary": "In an exclusive interview, the Fox News host and mother of 9 talks family life and how she and husband, U. S. Transportation Secretary Sean Duffy, live out their Catholic faith.",
-   "url": "https://www.ewtnnews.com/world/us/rachel-campos-duffy-to-her-kids-my-job-isn-t-to-get-you-into-harvard-it-s-to-get-you-into-heaven",
-   "canonical": "https://ewtnnews.com/world/us/rachel-campos-duffy-to-her-kids-my-job-isn-t-to-get-you-into-harvard-it-s-to-get-you-into-heaven",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Amira Abuzeid",
-   "date": "2026-12-04T11:30:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/0c913601-0f2e-4872-814d-fb29d7bd99f1",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/04/rachel-campos-duffy-to-her-kids-my-job-isnt-to-get-you-into-harvard-its-to-get-you-into-heaven/",
-     "canonical": "https://catholicworldreport.com/2026/12/04/rachel-campos-duffy-to-her-kids-my-job-isnt-to-get-you-into-harvard-its-to-get-you-into-heaven",
-     "date": "2026-12-04T11:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "54ba062efa",
-   "slug": "move-over-pantone-heres-our-catholic-color-for-2027-54ba062efa",
-   "title": "Move over, Pantone! Here’s our Catholic color for 2027",
-   "summary": "Every year, Pantone announces its Color of the Year — if you haven’t seen, 2027 is Aqua Splash — and some of us are left wondering whether our wardrobes, living rooms, and possibly even our kitchen appliances need updating.",
-   "url": "https://aleteia.org/2026/12/04/move-over-pantone-heres-our-catholic-color-for-2027/",
-   "canonical": "https://aleteia.org/2026/12/04/move-over-pantone-heres-our-catholic-color-for-2027",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Cerith Gardiner",
-   "date": "2026-12-04T11:21:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F04%2Fmove-over-pantone-heres-our-catholic-color-for-2027",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2ff8086538",
-   "slug": "exclusive-archbishop-fisher-on-eucharistic-congress-and-eucharistic-2ff8086538",
-   "title": "EXCLUSIVE: Archbishop Fisher on Eucharistic Congress and Eucharistic revival",
-   "summary": "Sydney’s Archbishop Fisher spoke to the Herald about the 2028 Eucharistic Congress’s plans to rekindle an understanding and love of the Eucharist in the Church",
-   "url": "https://thecatholicherald.com/article/exclusive-archbishop-fisher-on-eucharistic-congress-and-eucharistic-revival",
-   "canonical": "https://thecatholicherald.com/article/exclusive-archbishop-fisher-on-eucharistic-congress-and-eucharistic-revival",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Haynes",
-   "date": "2026-12-04T11:11:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [
-    "special-reports"
-   ],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Fisher.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1560707ef5",
-   "slug": "wow-that-was-a-lot-revisiting-ccm-jennifer-knapp-1560707ef5",
-   "title": "WOW, That Was a Lot: Revisiting CCM + Jennifer Knapp",
-   "summary": "Jennifer Knapp joins Roxy and Katelyn in a tour through the heyday of the Contemporary Christian Music industry — and to tell us what it felt like from the inside.",
-   "url": "https://religionnews.com/2026/12/04/wow-that-was-a-lot-revisiting-ccm-jennifer-knapp/",
-   "canonical": "https://religionnews.com/2026/12/04/wow-that-was-a-lot-revisiting-ccm-jennifer-knapp",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns-opinion",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Roxanne Stone",
-   "date": "2026-12-04T11:05:10.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "758e840454",
-   "slug": "synods-remove-patriarchs-of-antioch-of-syrians-and-of-cilicia-of-758e840454",
-   "title": "Synods remove Patriarchs of Antioch of Syrians and of Cilicia of Armenians",
-   "summary": "Pope Leo XIV grants his assent to the decisions taken by the respective Synods of Bishops, following the procedures established by the motu proprio Mutua concordia, aimed at healing wounded communion.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T11:02:32.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2021/11/21/258874798_1011858986325527_7541344195898968930_nAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f2fc197355",
-   "slug": "can-lego-and-minecraft-bring-young-people-to-christ-f2fc197355",
-   "title": "Can Lego and Minecraft bring young people to Christ?",
-   "summary": "The Church of England is investing in youth ministry.",
-   "url": "https://www.christiantoday.com/news/can-lego-and-minecraft-bring-young-people-to-christ",
-   "canonical": "https://christiantoday.com/news/can-lego-and-minecraft-bring-young-people-to-christ",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-04T11:01:00.000Z",
-   "firstSeen": "2026-12-05T13:21:11.786Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145956.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c2fbeb1828",
-   "slug": "ethiopian-christians-grapple-with-persistent-attacks-and-displacement-c2fbeb1828",
-   "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
-   "summary": "In early 2023, Yegezu Mebratu’s parents finished dinner and bolted the door on their farmhouse in Ethiopia’s Oromia Region. They went to sleep. But a few minutes later, a loud noise woke them up.",
-   "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
-   "canonical": "https://christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement",
-   "publisher": "Christianity Today",
-   "publisherHome": "https://www.christianitytoday.com",
-   "sourceId": "ct",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Emmanuel Nwachukwu",
-   "date": "2026-12-04T11:00:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Ethiopia",
-   "countries": [
-    "Ethiopia"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://www.christianitytoday.com/wp-content/uploads/2026/11/orthodox-attacks.png?resize=1200,628",
-   "imageCredit": "Christianity Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f0ecaaf977",
-   "slug": "its-the-most-wonderful-time-of-the-year-for-new-music-f0ecaaf977",
-   "title": "It’s The Most Wonderful Time of the Year—for New Music",
-   "summary": "I have a confession: I set up our Christmas tree before Thanksgiving this year. In my defense, I had been listening to Christmas music since the end of October, when artists started releasing their new Christmas albums, singles, and EPs.",
-   "url": "https://www.christianitytoday.com/2026/12/new-christmas-music-2026-john-rutter-johnnyswim-vince-guaraldi/",
-   "canonical": "https://christianitytoday.com/2026/12/new-christmas-music-2026-john-rutter-johnnyswim-vince-guaraldi",
-   "publisher": "Christianity Today",
-   "publisherHome": "https://www.christianitytoday.com",
-   "sourceId": "ct",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kelsey Kramer McGinnis",
-   "date": "2026-12-04T11:00:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/christmas-music-2026.png?resize=1200,628",
-   "imageCredit": "Christianity Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "208cc17896",
-   "slug": "reason-for-the-season-what-the-bible-says-about-christmas-208cc17896",
-   "title": "Reason For The Season: What The Bible Says About Christmas",
-   "summary": "’Tis the season for Nativity scenes depicting the birth of Jesus. Such scenes often portray Such scenes often portray parents Joseph and Mary with the holy infant in a manger alongside farm animals, shepherds, wise men bringing gifts — and perhaps angels.",
-   "url": "https://religionunplugged.com/news/2026/12/4/what-bible-says-about-christmas",
-   "canonical": "https://religionunplugged.com/news/2026/12/4/what-bible-says-about-christmas",
-   "publisher": "Religion Unplugged",
-   "publisherHome": "https://religionunplugged.com",
-   "sourceId": "religionunplugged",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Bobby Ross Jr.",
-   "date": "2026-12-04T11:00:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796242320472-I6PYU1NZPX9R31Q8KO3X/shutterstock_2075919649.jpg?format=1500w",
-   "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1a3afa9052",
-   "slug": "priests-in-times-of-disaster-who-cares-for-those-who-care-for-others-1a3afa9052",
-   "title": "Priests in times of disaster: Who cares for those who care for others?",
-   "summary": "by Laura Gómez Ruiz Bogotá – Who cares for priests when they themselves are affected by the suffering of their communities?",
-   "url": "https://www.fides.org/en/news/78515-Priests_in_times_of_disaster_Who_cares_for_those_who_care_for_others",
-   "canonical": "https://fides.org/en/news/78515-Priests_in_times_of_disaster_Who_cares_for_those_who_care_for_others",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T10:50:45.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Colombia",
-   "countries": [
-    "Colombia"
-   ],
-   "region": "south-america",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/230/primopiano_23094.jpg",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c57dd5328e",
-   "slug": "bishop-of-sheffield-reveals-terminal-cancer-diagnosis-c57dd5328e",
-   "title": "Bishop of Sheffield reveals terminal cancer diagnosis",
-   "summary": "The Bishop of Sheffield, Pete Wilcox, has confirmed he has terminal cancer and that there are no treatment options available to him.",
-   "url": "https://www.christiantoday.com/news/bishop-of-sheffield-reveals-terminal-cancer-diagnosis",
-   "canonical": "https://christiantoday.com/news/bishop-of-sheffield-reveals-terminal-cancer-diagnosis",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-04T10:48:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145957.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "26218b3a81",
-   "slug": "seven-things-to-know-about-st-john-of-damascus-the-last-church-father-26218b3a81",
-   "title": "Seven things to know about St. John of Damascus, the last Church Father",
-   "summary": "Church of Panagia tou Arakos, triumphal arch, wall paintings, Lagoudera, Cyprus — north side, St. John of Damascus. / Credit: Winfield, David, CC0, via Wikimedia Commons National Catholic Register, Dec 4, 2024 / 04:00 am (CNA).",
-   "url": "https://www.catholicworldreport.com/2026/12/04/7-things-to-know-about-the-last-church-father/",
-   "canonical": "https://catholicworldreport.com/2026/12/04/7-things-to-know-about-the-last-church-father",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Catholic News Agency",
-   "date": "2026-12-04T10:00:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Syria",
-   "countries": [
-    "Syria"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2024/12/StJohn-of-Damascus-cna-ja-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "fac5dc621f",
-   "slug": "the-secretary-general-of-the-anglican-communions-advent-message-fac5dc621f",
-   "title": "The Secretary General of the Anglican Communion's Advent message",
-   "summary": "The Secretary General of the Anglican Communion, the Rt Revd Anthony Poggo, has shared his Advent message.",
-   "url": "https://www.anglicannews.org/news/2026/12/the-secretary-general-of-the-anglican-communions-advent-message.aspx",
-   "canonical": "https://anglicannews.org/news/2026/12/the-secretary-general-of-the-anglican-communions-advent-message.aspx",
-   "publisher": "Anglican Communion News Service",
-   "publisherHome": "https://www.anglicannews.org",
-   "sourceId": "acns",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T09:50:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
-   "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": [
-    {
-     "publisher": "Episcopal News Service",
-     "url": "https://episcopalnewsservice.org/2026/12/04/anglican-communions-secretary-general-shares-2026-advent-message/",
-     "canonical": "https://episcopalnewsservice.org/2026/12/04/anglican-communions-secretary-general-shares-2026-advent-message",
-     "date": "2026-12-04T20:24:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "62dcd33518",
-   "slug": "kenyan-bishops-remind-priests-to-protect-churches-from-2027-political-62dcd33518",
-   "title": "Kenyan Bishops remind priests to protect Churches from 2027 political campaigns",
-   "summary": "Members of the Kenya Conference of Catholic Bishops (KCCB) have told priests in the country to restrict political addresses in the Church during liturgical celebrations, saying churches must be protected from political campaigns as the country heads towards the 2027 General Election.",
-   "url": "https://www.vaticannews.va/en/africa/news/2026-12/kenyan-bishops-remind-priests-to-protect-churches-from-2027-poli.html",
-   "canonical": "https://vaticannews.va/en/africa/news/2026-12/kenyan-bishops-remind-priests-to-protect-churches-from-2027-poli.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-04T09:46:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya"
-   ],
-   "region": "africa",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/giugno/24/Bishops-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "97830d3ca3",
-   "slug": "church-of-england-considers-merging-dioceses-amid-financial-pressures-97830d3ca3",
-   "title": "Church of England considers merging dioceses amid financial pressures",
-   "summary": "The Church of England is to explore the possibility of merging some of its dioceses amid worsening finances and growing pressure on diocesan teams to meet administrative and legal responsibilities.",
-   "url": "https://www.christiantoday.com/news/church-of-england-considers-merging-dioceses-amid-financial-pressures",
-   "canonical": "https://christiantoday.com/news/church-of-england-considers-merging-dioceses-amid-financial-pressures",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-04T09:44:00.000Z",
-   "firstSeen": "2026-12-04T19:04:11.341Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145953.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "eedcc4c477",
-   "slug": "master-p-earns-christian-leadership-masters-degree-at-56-eedcc4c477",
-   "title": "Master P earns Christian leadership master’s degree at 56",
-   "summary": "American rapper and businessman Master P announced on 3 December 2026 that he had earned a master's degree in Christian Leadership at the age of 56.",
-   "url": "https://newsghana.com.gh/master-p-earns-christian-leadership-masters-degree-at-56/",
-   "canonical": "https://newsghana.com.gh/master-p-earns-christian-leadership-masters-degree-at-56",
-   "publisher": "News Ghana",
-   "publisherHome": "https://newsghana.com.gh",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-04T09:25:00.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://newsghana.com.gh/wp-content/ng-webp/2026/12/its-never-too-late-to-graduate-rapper-master-p-earns-masters-degree-at.jpg.webp",
-   "imageCredit": "News Ghana",
    "alsoReportedBy": []
   }
  ]
