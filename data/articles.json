@@ -1,7 +1,94 @@
 {
- "updated": "2026-12-15T22:21:14.110Z",
+ "updated": "2026-12-16T00:09:37.532Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "5fee63ceaf",
+   "slug": "philippa-martyr-taking-a-moment-with-mary-5fee63ceaf",
+   "title": "Philippa Martyr: Taking a moment with Mary",
+   "summary": "Take your current weariness and the aching merry-go-round in your head and stop just for a moment, says Philippa Martyr",
+   "url": "https://catholicweekly.com.au/philippa-martyr-taking-a-moment-with-mary/?utm_source=rss&utm_medium=rss&utm_campaign=philippa-martyr-taking-a-moment-with-mary",
+   "canonical": "https://catholicweekly.com.au/philippa-martyr-taking-a-moment-with-mary",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Dr Philippa Martyr",
+   "date": "2026-12-15T23:19:26.000Z",
+   "firstSeen": "2026-12-16T00:09:37.532Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2024/11/1024px-The_Annunciation_MET_DT404-e1776234316245.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c7c1a36a50",
+   "slug": "with-ortega-wavering-could-change-come-for-church-in-nicaragua-c7c1a36a50",
+   "title": "With Ortega wavering, could change come for Church in Nicaragua?",
+   "summary": "Speculation in Nicaragua is spreading as dictator Daniel Ortega has almost disappeared from the public eye, and local media reports that he is hospitalized and in precarious health.",
+   "url": "https://www.pillarcatholic.com/p/with-ortega-wavering-could-change",
+   "canonical": "https://pillarcatholic.com/p/with-ortega-wavering-could-change",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Edgar Beltrán",
+   "date": "2026-12-15T23:00:33.000Z",
+   "firstSeen": "2026-12-16T00:09:37.532Z",
+   "country": "Nicaragua",
+   "countries": [
+    "Nicaragua"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!Gkj7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fb99847-7117-475f-80e5-1a44d9354cec_1024x662.jpeg",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c72efa9f6b",
+   "slug": "pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-c72efa9f6b",
+   "title": "Pope Leo orders apostolic visitation of Diocese of Las Cruces in New Mexico",
+   "summary": "Pope Leo XIV has ordered an apostolic visitation of the Diocese of Las Cruces, New Mexico, Bishop Peter Baldacchino announced in a Dec. 10 letter to faithful. The post Pope Leo orders apostolic visitation of Diocese of Las Cruces in New Mexico first appeared on OSV News .",
+   "url": "https://www.osvnews.com/pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-mexico",
+   "canonical": "https://osvnews.com/pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-mexico",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Gina Christian",
+   "date": "2026-12-15T22:54:13.000Z",
+   "firstSeen": "2026-12-16T00:09:37.532Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T1700-LAS-CRUCES-APOSTOLIC-VISITATION-1832469-682x1024.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
   {
    "id": "2dd5fff254",
    "slug": "new-catholic-group-seeks-to-unite-pro-life-and-environmental-causes-2dd5fff254",
@@ -30,6 +117,42 @@
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Screenshot%202026-12-15%20at%205.09.11%E2%80%AFPM.png",
    "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
+  },
+  {
+   "id": "19af47ff68",
+   "slug": "japans-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit-19af47ff68",
+   "title": "Japan’s bishops report 1 abuse allegation in latest safeguarding audit",
+   "summary": "The allegation concerned an incident more than 20 years old, and the accused is dead, the conference’s Safeguarding Committee said.",
+   "url": "https://www.ewtnnews.com/world/asia-pacific/japan-s-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit",
+   "canonical": "https://ewtnnews.com/world/asia-pacific/japan-s-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "EWTN News Staff",
+   "date": "2026-12-15T22:06:54.000Z",
+   "firstSeen": "2026-12-16T00:09:37.532Z",
+   "country": "Japan",
+   "countries": [
+    "Japan"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/images/Tokyo%20cathedral%20Sira%20Anamwong%20Shutterstock?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/japans-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/japans-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit",
+     "date": "2026-12-15T22:06:54.000Z"
+    }
+   ]
   },
   {
    "id": "7c4e488a30",
@@ -458,7 +581,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/c7408aad-c7f1-45f1-956a-4cb7e5765bf6?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/priest-joins-french-bishops-in-urging-court-to-recognize-anti-christian-motive-in-2020-attack-appeal/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/priest-joins-french-bishops-in-urging-court-to-recognize-anti-christian-motive-in-2020-attack-appeal",
+     "date": "2026-12-15T19:51:00.000Z"
+    }
+   ]
   },
   {
    "id": "16c93f7397",
@@ -541,7 +671,14 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T1344-POPE-LEO-AI-PEACE-MESSAGE-1832536.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Catholic Weekly",
+     "url": "https://catholicweekly.com.au/world-day-of-peace-pope-2027/?utm_source=rss&utm_medium=rss&utm_campaign=world-day-of-peace-pope-2027",
+     "canonical": "https://catholicweekly.com.au/world-day-of-peace-pope-2027",
+     "date": "2026-12-15T22:55:49.000Z"
+    }
+   ]
   },
   {
    "id": "7d322f3840",
@@ -570,7 +707,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/ewtn-news/en/ManaguaNicaraguaCathedral072426_fwx3c2?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/fear-is-dictatorships-strategy-says-author-of-nicaragua-a-persecuted-church-report/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/fear-is-dictatorships-strategy-says-author-of-nicaragua-a-persecuted-church-report",
+     "date": "2026-12-15T19:11:00.000Z"
+    }
+   ]
   },
   {
    "id": "4a41790bb6",
@@ -593,9 +737,8 @@
     "New Zealand"
    ],
    "region": "south-america",
-   "category": "education",
+   "category": "leaders",
    "categories": [
-    "education",
     "leaders"
    ],
    "sections": [
@@ -688,7 +831,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/be4cbc2a-e621-4924-8aee-78dcf0e83e5c?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/pope-leo-xiv-calls-for-binding-rules-on-military-use-of-ai/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/pope-leo-xiv-calls-for-binding-rules-on-military-use-of-ai",
+     "date": "2026-12-15T18:31:04.000Z"
+    }
+   ]
   },
   {
    "id": "06484689bb",
@@ -941,7 +1091,14 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T1210-IRAN-PAROLIN-CALL-1832539.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Catholic Weekly",
+     "url": "https://catholicweekly.com.au/peace-middle-east-concerns-cardinal-parolin/?utm_source=rss&utm_medium=rss&utm_campaign=peace-middle-east-concerns-cardinal-parolin",
+     "canonical": "https://catholicweekly.com.au/peace-middle-east-concerns-cardinal-parolin",
+     "date": "2026-12-15T23:46:37.000Z"
+    }
+   ]
   },
   {
    "id": "d4646761f1",
@@ -1998,6 +2155,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "a6cfee2f6d",
+   "slug": "pope-leo-xiv-strengthens-his-brethren-in-the-east-a6cfee2f6d",
+   "title": "Pope Leo XIV Strengthens His Brethren in the East",
+   "summary": "If you go to the great Basilica of Santa Maria Novella in Florence, you’ll find Byzantine Patriarch Joseph II of Constantinople buried there. Elsewhere in the city, a Catholic chapel features a ...",
+   "url": "https://www.ncregister.com/commentaries/fernandez-pope-strengthens-his-brethren",
+   "canonical": "https://ncregister.com/commentaries/fernandez-pope-strengthens-his-brethren",
+   "publisher": "National Catholic Register",
+   "publisherHome": "https://ncregister.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T14:03:00.000Z",
+   "firstSeen": "2026-12-16T00:09:37.532Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://publisher-assets.ncregister.com/pb-ncregister/swp/hv9hms/media/20261215141236_5e66048dc2b6e49a0fd57d3ddede1bcf59ea55540f4b951b185d2dd14d67cdbe.jpg",
+   "imageCredit": "National Catholic Register",
+   "alsoReportedBy": []
+  },
+  {
    "id": "635a6b9caa",
    "slug": "africa-chad-appointment-of-coadjutor-archbishop-of-ndjamena-635a6b9caa",
    "title": "AFRICA/CHAD - Appointment of coadjutor archbishop of N’Djaména",
@@ -2331,7 +2517,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/6e6f6b23-12cd-4f8e-8a7d-59c4feb994a8?f=auto",
    "imageCredit": "EWTN",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/15/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution/",
+     "canonical": "https://catholicworldreport.com/2026/12/15/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution",
+     "date": "2026-12-15T20:47:07.000Z"
+    }
+   ]
   },
   {
    "id": "16ff5d2152",
@@ -5824,6 +6017,35 @@
    ],
    "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/0B8A8614.JPG?itok=A7khVhYs",
    "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "dea800277e",
+   "slug": "youversion-partners-300-churches-200-content-creators-in-nigeria-dea800277e",
+   "title": "YouVersion partners 300 churches, 200 content creators in Nigeria",
+   "summary": "By Esther Onyegbula Global Bible technology platform, YouVersion, says it has partnered with more than 300 churches and over 200 content partners in Nigeria as part of efforts to deepen access to ...",
+   "url": "https://www.vanguardngr.com/2026/12/youversion-partners-300-churches-200-content-creators-in-nigeria/",
+   "canonical": "https://vanguardngr.com/2026/12/youversion-partners-300-churches-200-content-creators-in-nigeria",
+   "publisher": "Vanguard",
+   "publisherHome": "https://vanguardngr.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-14T16:39:00.000Z",
+   "firstSeen": "2026-12-16T00:09:37.532Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45532,179 +45754,6 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/AItoycollectionphoto.jpg?fit=150%2C62&ssl=1",
    "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ac8c731268",
-   "slug": "jamie-macdonald-says-jesus-remains-her-first-love-amid-fast-rise-in-ac8c731268",
-   "title": "Jamie MacDonald Says Jesus Remains Her ‘First Love’ Amid Fast Rise in Christian Music",
-   "summary": "Rising Christian music star Jamie MacDonald reflects on her meteoric journey from behind-the-scenes background vocalist to GMA Dove Award-winning New Artist of the Year.",
-   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/jamie-macdonald-says-jesus-remains-her-first-love-amid-fast-rise-in-christian-music.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/jamie-macdonald-says-jesus-remains-her-first-love-amid-fast-rise-in-christian-music.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T16:55:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/03/102663/102663-jamie_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9d7de5982f",
-   "slug": "pentagon-christmas-service-compares-military-members-to-isaiah-jesus-9d7de5982f",
-   "title": "Pentagon Christmas Service Compares Military Members to Isaiah, Jesus",
-   "summary": "The second annual Christmas service at the Pentagon celebrated military members by comparing them to Jesus as they volunteered to leave their homes and work to bring peace. The latest Pentagon monthly worship service on Wednesday (Dec.",
-   "url": "https://baptistnews.com/article/pentagon-christmas-service-compares-military-members-to-isaiah-jesus/",
-   "canonical": "https://baptistnews.com/article/pentagon-christmas-service-compares-military-members-to-isaiah-jesus",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Curated Content",
-   "date": "2026-12-03T16:45:32.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2022/10/wordway-LOGO3-1.png?fit=225%2C225&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "38e59f6594",
-   "slug": "federal-judge-halts-construction-of-border-wall-at-center-of-dispute-38e59f6594",
-   "title": "Federal judge halts construction of border wall at center of dispute with New Mexico diocese",
-   "summary": "The Diocese of Las Cruces has been fighting the proposed border wall throughout 2026.",
-   "url": "https://www.ewtnnews.com/world/us/federal-judge-halts-construction-of-border-wall-at-center-of-dispute-with-new-mexico-diocese",
-   "canonical": "https://ewtnnews.com/world/us/federal-judge-halts-construction-of-border-wall-at-center-of-dispute-with-new-mexico-diocese",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Daniel Payne",
-   "date": "2026-12-03T16:40:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/Unknown-3_bfnrab.jpg",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/03/federal-judge-halts-construction-of-border-wall-at-center-of-dispute-with-new-mexico-diocese/",
-     "canonical": "https://catholicworldreport.com/2026/12/03/federal-judge-halts-construction-of-border-wall-at-center-of-dispute-with-new-mexico-diocese",
-     "date": "2026-12-03T16:40:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "66cdd0a9c9",
-   "slug": "pastor-john-amanchukwu-kicked-out-of-school-board-meeting-after-66cdd0a9c9",
-   "title": "Pastor John Amanchukwu kicked out of school board meeting after trying read explicit book",
-   "summary": "A pastor who travels to school board meetings across the United States is calling on the U. S.",
-   "url": "https://www.christianpost.com/news/pastor-john-amanchukwu-kicked-out-of-school-board-meeting.html",
-   "canonical": "https://christianpost.com/news/pastor-john-amanchukwu-kicked-out-of-school-board-meeting.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ryan Foley",
-   "date": "2026-12-03T16:38:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272939_w_550_365_1167_111.jpg?v=20261203113912",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "21e82be37b",
-   "slug": "jeff-foxworthy-reveals-how-becoming-a-father-helped-him-understand-21e82be37b",
-   "title": "Jeff Foxworthy Reveals How Becoming a Father Helped Him Understand God’s Unconditional Love",
-   "summary": "Comedian Jeff Foxworthy recently opened up about how experiencing fatherhood transformed his understanding of God's unwavering and unconditional love.",
-   "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/jeff-foxworthy-reveals-how-becoming-a-father-helped-him-understand-gods-unconditional-love.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/milton-quintanilla/jeff-foxworthy-reveals-how-becoming-a-father-helped-him-understand-gods-unconditional-love.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-03T16:33:00.000Z",
-   "firstSeen": "2026-12-04T09:41:02.429Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/2026/03/05/45433/45433-jeff-foxworthy_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "0379983cb7",
-   "slug": "dio-gulf-coast-bishop-announces-retirement-0379983cb7",
-   "title": "Dio Gulf Coast Bishop Announces Retirement",
-   "summary": "",
-   "url": "https://livingchurch.org/news-from-elsewhere/dio-gulf-coast-bishop-announces-retirement/",
-   "canonical": "https://livingchurch.org/news-from-elsewhere/dio-gulf-coast-bishop-announces-retirement",
-   "publisher": "The Living Church",
-   "publisherHome": "https://livingchurch.org",
-   "sourceId": "livingchurch",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Mark Michael",
-   "date": "2026-12-03T16:22:45.000Z",
-   "firstSeen": "2026-12-03T16:35:47.101Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]

@@ -1,51 +1,4 @@
 {
- "12-04": {
-  "fetched": "2026-12-04T19:06:07.234Z",
-  "events": [
-   {
-    "year": 963,
-    "text": "The lay papal protonotary is elected pope and takes the name Leo VIII, being consecrated on 6 December after ordination.",
-    "url": "https://en.wikipedia.org/wiki/Protonotary_apostolic",
-    "page": "Protonotary apostolic"
-   },
-   {
-    "year": 1110,
-    "text": "An army led by Baldwin I of Jerusalem and Sigurd the Crusader of Norway captures Sidon at the end of the First Crusade.",
-    "url": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem",
-    "page": "Baldwin I of Jerusalem"
-   },
-   {
-    "year": 1154,
-    "text": "Election of pope Adrian IV following the death of pope Anastasius IV the day prior. Adrian IV is the only English pope.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Adrian_IV",
-    "page": "Pope Adrian IV"
-   },
-   {
-    "year": 1563,
-    "text": "The final session of the Council of Trent is held nearly 18 years after the body held its first session on December 13, 1545.",
-    "url": "https://en.wikipedia.org/wiki/Council_of_Trent",
-    "page": "Council of Trent"
-   },
-   {
-    "year": 1623,
-    "text": "50 Christians are executed in Edo, Japan, during the Great Martyrdom of Edo.",
-    "url": "https://en.wikipedia.org/wiki/Great_Martyrdom_of_Edo",
-    "page": "Great Martyrdom of Edo"
-   },
-   {
-    "year": 1786,
-    "text": "Mission Santa Barbara is dedicated (on the feast day of Saint Barbara).",
-    "url": "https://en.wikipedia.org/wiki/Mission_Santa_Barbara",
-    "page": "Mission Santa Barbara"
-   },
-   {
-    "year": 1928,
-    "text": "Cosmo Gordon Lang was enthroned as the Archbishop of Canterbury, the first bachelor to be appointed in 150 years.",
-    "url": "https://en.wikipedia.org/wiki/Cosmo_Gordon_Lang",
-    "page": "Cosmo Gordon Lang"
-   }
-  ]
- },
  "12-05": {
   "fetched": "2026-12-05T21:56:33.019Z",
   "events": [
@@ -324,7 +277,7 @@
   ]
  },
  "12-16": {
-  "fetched": "2026-12-14T14:07:09.750Z",
+  "fetched": "2026-12-16T00:11:26.108Z",
   "events": [
    {
     "year": 882,
@@ -378,6 +331,29 @@
     "text": "Kurdistan flag day, the flag of Kurdistan is raised for the first time in Mahabad in eastern Kurdistan.",
     "url": "https://en.wikipedia.org/wiki/Kurdistan",
     "page": "Kurdistan"
+   }
+  ]
+ },
+ "12-18": {
+  "fetched": "2026-12-16T00:11:26.108Z",
+  "events": [
+   {
+    "year": 1352,
+    "text": "Election of pope Innocent VI following the death of pope Clement VI earlier that month.",
+    "url": "https://en.wikipedia.org/wiki/1352_conclave",
+    "page": "1352 conclave"
+   },
+   {
+    "year": 1892,
+    "text": "The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia.",
+    "url": "https://en.wikipedia.org/wiki/The_Nutcracker",
+    "page": "The Nutcracker"
+   },
+   {
+    "year": 1972,
+    "text": "Vietnam War: President Richard Nixon announces that the United States will engage North Vietnam in Operation Linebacker II, a series of Christmas bombings, after peace talks collapsed with North Vietnam on the 13th.",
+    "url": "https://en.wikipedia.org/wiki/North_Vietnam",
+    "page": "North Vietnam"
    }
   ]
  }
