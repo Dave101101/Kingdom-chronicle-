@@ -271,7 +271,7 @@
   ]
  },
  "12-17": {
-  "fetched": "2026-12-17T14:56:27.200Z",
+  "fetched": "2026-12-17T16:45:22.745Z",
   "events": [
    {
     "year": 283,
@@ -290,6 +290,12 @@
     "text": "Pope Paul III excommunicates Henry VIII of England.",
     "url": "https://en.wikipedia.org/wiki/Pope_Paul_III",
     "page": "Pope Paul III"
+   },
+   {
+    "year": 1826,
+    "text": "The Old Church of Helsinki, designed by Carl Ludvig Engel, is consecrated by Dean Johan Borgström.",
+    "url": "https://en.wikipedia.org/wiki/Helsinki_Old_Church",
+    "page": "Helsinki Old Church"
    },
    {
     "year": 1837,
