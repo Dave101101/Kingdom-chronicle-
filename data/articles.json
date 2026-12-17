@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-17T05:52:35.302Z",
+ "updated": "2026-12-17T07:40:07.535Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "d2e2a43039",
+   "slug": "nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-d2e2a43039",
+   "title": "Nigeria faces calls to prevent further attacks on Christians over Christmas",
+   "summary": "Recent bloodshed in Plateau State and a history of attacks during Christian festivals have highlighted the need for preventative action to avert further loss of life.",
+   "url": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
+   "canonical": "https://christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-17T07:04:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146040.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "77fae86301",
+   "slug": "bill-lifting-historic-restrictions-on-catholic-prime-ministers-77fae86301",
+   "title": "Bill lifting historic restrictions on Catholic Prime Ministers receives Royal Assent",
+   "summary": "The Church Appointments (Repeal of Discriminatory Provision) Act has received Royal Assent, ending restrictions that prevented Catholic and Jewish Prime Ministers from advising the Sovereign on Church appointments",
+   "url": "https://thecatholicherald.com/article/bill-lifting-historic-restrictions-on-catholic-prime-ministers-receives-royal-assent",
+   "canonical": "https://thecatholicherald.com/article/bill-lifting-historic-restrictions-on-catholic-prime-ministers-receives-royal-assent",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-17T07:00:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/prime-minister-andy-burnham.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
   {
    "id": "671b4dcd04",
    "slug": "wwjd-the-gift-of-jesus-christ-671b4dcd04",
@@ -1642,6 +1700,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "746ebe7b0a",
+   "slug": "in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration-746ebe7b0a",
+   "title": "In Pakistan, Christmas fairs turn faith into a shared celebration",
+   "summary": "Church compounds and homes are decorated, and rooftops across Christian neighborhoods glow with colorful lights all night as families in cities and villages alike look forward to an older tradition: ...",
+   "url": "https://www.heraldmalaysia.com/news/in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration/93862/2",
+   "canonical": "https://heraldmalaysia.com/news/in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration/93862/2",
+   "publisher": "Herald Malaysia",
+   "publisherHome": "https://heraldmalaysia.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-16T16:00:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "3ea8fb4cec",
    "slug": "5-reactions-to-supreme-courts-rejection-of-ten-commandments-cases-3ea8fb4cec",
    "title": "5 reactions to Supreme Court's rejection of Ten Commandments cases",
@@ -1726,6 +1813,35 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273127_w_550_313.jpg?v=20261216104019",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c8302e922b",
+   "slug": "we-have-normalized-evil-cardinal-designate-in-angola-urges-christians-c8302e922b",
+   "title": "“We have normalized evil”: Cardinal-designate in Angola Urges Christians to Confront Injustice",
+   "summary": "Archbishop José Manuel Imbamba of the Catholic Archdiocese of Saurimo in Angola has challenged Christians to resist growing societal indifference to wrongdoing and commit themselves to fostering justice, peace, reconciliation, and love.",
+   "url": "https://www.aciafrica.org/news/26061/we-have-normalized-evil-cardinal-designate-in-angola-urges-christians-to-confront-injustice",
+   "canonical": "https://aciafrica.org/news/26061/we-have-normalized-evil-cardinal-designate-in-angola-urges-christians-to-confront-injustice",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T15:34:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Angola",
+   "countries": [
+    "Angola"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/photo_retouchee_1797492931.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2007,6 +2123,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "cc7ca04583",
+   "slug": "violence-has-no-place-in-christian-life-catholic-archbishop-in-cc7ca04583",
+   "title": "“Violence has no place in Christian life”: Catholic Archbishop in Mozambique Speaks Out against Domestic Abuse",
+   "summary": "Archbishop João Carlos Hatoa Nunes of Mozambique’s Catholic Archdiocese of Maputo has called for the protection of victims of domestic abuse, emphasizing that Christian commitment to marriage should never require anyone to endure violence in silence.",
+   "url": "https://www.aciafrica.org/news/26063/violence-has-no-place-in-christian-life-catholic-archbishop-in-mozambique-speaks-out-against-domestic-abuse",
+   "canonical": "https://aciafrica.org/news/26063/violence-has-no-place-in-christian-life-catholic-archbishop-in-mozambique-speaks-out-against-domestic-abuse",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T14:35:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t230440_1797493008.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "feb63d27e3",
    "slug": "harvesters-christian-centre-holds-mid-week-service-amid-pastor-bolaji-feb63d27e3",
    "title": "Harvesters Christian Centre Holds Mid-Week Service Amid Pastor Bolaji Idowu Scandal",
@@ -2183,6 +2328,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "7f67c4d391",
+   "slug": "we-cannot-give-up-nigerian-catholic-priest-urges-christians-to-turn-7f67c4d391",
+   "title": "“We cannot give up”: Nigerian Catholic Priest Urges Christians to Turn to the Holy Rosary amid Persecution",
+   "summary": "A Catholic Priest in Nigeria has encouraged Christians facing persecution to turn to the Holy Rosary as a spiritual weapon to overcome fear, sustain their hope, and remain steadfast in their faith amid persistent attacks in the West African nation.",
+   "url": "https://www.aciafrica.org/news/26059/we-cannot-give-up-nigerian-catholic-priest-urges-christians-to-turn-to-the-holy-rosary-amid-persecution",
+   "canonical": "https://aciafrica.org/news/26059/we-cannot-give-up-nigerian-catholic-priest-urges-christians-to-turn-to-the-holy-rosary-amid-persecution",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T13:31:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "government",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t225637_1797492804.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "0e03fdbecc",
    "slug": "museum-of-the-bible-opens-first-permanent-art-gallery-with-exhibit-0e03fdbecc",
    "title": "Museum of the Bible opens first permanent art gallery with exhibit exploring incarnation of Christ",
@@ -2207,6 +2383,64 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273138_w_550_309.jpg?v=20261216090632",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "486e7e9a9b",
+   "slug": "catholic-church-boosts-security-in-tanzania-with-new-police-station-486e7e9a9b",
+   "title": "Catholic Church Boosts Security in Tanzania with New Police Station, Officers’ Housing",
+   "summary": "Tanzania’s Catholic Archdiocese of Dar es Salaam has invested TZS 400 million (approximately US$146,721) in the construction of a police station and residential accommodation for police officers to enhance public safety, improve access to security services, and foster community development.",
+   "url": "https://www.aciafrica.org/news/26057/catholic-church-boosts-security-in-tanzania-with-new-police-station-officers-housing",
+   "canonical": "https://aciafrica.org/news/26057/catholic-church-boosts-security-in-tanzania-with-new-police-station-officers-housing",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T13:26:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Tanzania",
+   "countries": [
+    "Tanzania"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-17t025939_1797492708.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "42c7015860",
+   "slug": "with-god-everything-is-possible-kenyan-bishop-urges-catholics-not-to-42c7015860",
+   "title": "“With God everything is possible”: Kenyan Bishop Urges Catholics Not to Let Fear Hinder Church Projects",
+   "summary": "Bishop Cleophas Oseso Tuka of Kenya’s Catholic Diocese of Nakuru has urged Catholics to overcome fear and doubt that discourage their participation in Church development projects, encouraging them to undertake such initiatives with faith and confidence in God’s presence.",
+   "url": "https://www.aciafrica.org/news/26055/with-god-everything-is-possible-kenyan-bishop-urges-catholics-not-to-let-fear-hinder-church-projects",
+   "canonical": "https://aciafrica.org/news/26055/with-god-everything-is-possible-kenyan-bishop-urges-catholics-not-to-let-fear-hinder-church-projects",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-16T13:21:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t221717_1797492406.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -45489,238 +45723,6 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3a42d9467f",
-   "slug": "nobel-laureates-join-pope-leos-call-to-make-ai-a-tool-for-peace-3a42d9467f",
-   "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
-   "summary": "At a summit in Rome shaped by Leo XIV’s encyclical, speakers warned that AI could make it easier to wage war and called for international regulations to guide the development and use of the technology.",
-   "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
-   "canonical": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kathryn Post",
-   "date": "2026-12-04T22:15:18.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Nobel-Peace-Summit1.jpg/",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5171409012",
-   "slug": "cardinal-newman-society-receives-heritage-prize-for-catholic-school-5171409012",
-   "title": "Cardinal Newman Society receives Heritage prize for Catholic school accreditation",
-   "summary": "The Heritage Foundation recognised the Society’s National Association of Private Catholic and Independent Schools, which aims to make accreditation more affordable while prioritising Catholic formation and academic excellence",
-   "url": "https://thecatholicherald.com/article/cardinal-newman-society-receives-heritage-prize-for-catholic-school-accreditation",
-   "canonical": "https://thecatholicherald.com/article/cardinal-newman-society-receives-heritage-prize-for-catholic-school-accreditation",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Christine Rousselle",
-   "date": "2026-12-04T22:14:22.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/20261111_ErinGranzowFORUM_00842-1030x687.jpg",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3a0a3011ec",
-   "slug": "cycle-of-death-violence-continues-with-fort-hood-execution-say-3a0a3011ec",
-   "title": "‘Cycle of death, violence’ continues with Fort Hood execution, say Catholic anti-death penalty advocates",
-   "summary": "(OSV News) — Catholic advocates for ending the death penalty are lamenting the Supreme Court’s rejection of a last-minute bid to halt the firing squad execution of convicted Fort Hood shooter… The post ‘Cycle of death, violence’ continues with Fort Hood execution, say Catholic anti-death penalty advocates first appeared on OSV News .",
-   "url": "https://www.osvnews.com/cycle-of-death-violence-continues-with-fort-hood-execution-say-catholic-anti-death-penalty-advocates/?utm_source=rss&utm_medium=rss&utm_campaign=cycle-of-death-violence-continues-with-fort-hood-execution-say-catholic-anti-death-penalty-advocates",
-   "canonical": "https://osvnews.com/cycle-of-death-violence-continues-with-fort-hood-execution-say-catholic-anti-death-penalty-advocates",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Gina Christian",
-   "date": "2026-12-04T21:51:46.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261204T1635-SCOTUS-FORT-HOOD-EXECUTION-1831877-1024x682.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3075d4e18c",
-   "slug": "christian-family-rendered-homeless-by-hindu-nationalists-in-india-3075d4e18c",
-   "title": "Christian Family Rendered Homeless by Hindu Nationalists in India",
-   "summary": "Hindu nationalists demolished the home of a Christian family of eight in the Sukma district of Chhattisgarh, India. International Christian Concern revealed that the attack, which occurred on the ...",
-   "url": "https://www.westernjournal.com/christian-family-rendered-homeless-hindu-nationalists-india/",
-   "canonical": "https://westernjournal.com/christian-family-rendered-homeless-hindu-nationalists-india",
-   "publisher": "The Western Journal",
-   "publisherHome": "https://westernjournal.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-04T21:46:00.000Z",
-   "firstSeen": "2026-12-05T13:21:11.786Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "fe3c5565e5",
-   "slug": "broncos-quarterback-bo-nix-points-to-jesus-amid-heartbreaking-loss-fe3c5565e5",
-   "title": "Broncos Quarterback Bo Nix Points to Jesus Amid Heartbreaking Loss: ‘This Life Is but a Vapor’",
-   "summary": "Denver Broncos quarterback Bo Nix recently opened up about faith and salvation in the wake of the unexpected passing of defensive line coach Jamar Cain.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/broncos-quarterback-bo-nix-points-to-jesus-amid-heartbreaking-loss-this-life-is-but-a-vapor.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/broncos-quarterback-bo-nix-points-to-jesus-amid-heartbreaking-loss-this-life-is-but-a-vapor.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-04T21:33:00.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/04/103286/103286-nix_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cdbb3fa382",
-   "slug": "cubans-are-suffering-the-church-can-help-why-is-the-government-cdbb3fa382",
-   "title": "Cubans are suffering, the Church can help, why is the government resisting?",
-   "summary": "As Cuba struggles with one of its worst economic crises in decades, its government has found another target for repression: the churches helping ordinary Cubans survive.",
-   "url": "https://www.christiandaily.com/news/cubans-are-suffering-the-church-can-help",
-   "canonical": "https://christiandaily.com/news/cubans-are-suffering-the-church-can-help",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-04T21:20:00.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "Cuba",
-   "countries": [
-    "Cuba"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/44/4498.jpg",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9742a68ae3",
-   "slug": "midterm-election-results-signal-shift-in-us-political-landscape-9742a68ae3",
-   "title": "Midterm election results signal shift in US political landscape, Georgetown panel says",
-   "summary": "The landslide midterm election results suggest a shift in the American political landscape, panelists said at a Dec. 3 event hosted by Georgetown University’s Initiative on Catholic… The post Midterm election results signal shift in US political landscape, Georgetown panel says first appeared on OSV News .",
-   "url": "https://www.osvnews.com/midterm-election-results-signal-shift-in-us-political-landscape-georgetown-panel-says/?utm_source=rss&utm_medium=rss&utm_campaign=midterm-election-results-signal-shift-in-us-political-landscape-georgetown-panel-says",
-   "canonical": "https://osvnews.com/midterm-election-results-signal-shift-in-us-political-landscape-georgetown-panel-says",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kate Scanlon",
-   "date": "2026-12-04T21:15:23.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261204T1300-DIALOGUE-FAITH-ROLE-MIDTERMS-1831870-1024x683.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "64a041ee57",
-   "slug": "sbc-pres-willy-rice-defends-speaking-at-conference-featuring-doug-64a041ee57",
-   "title": "SBC Pres. Willy Rice defends speaking at conference featuring Doug Wilson: 'Doesn't imply endorsement'",
-   "summary": "Southern Baptist Convention President Willy Rice has defended a decision to take part in a conference alongside self-identified Christian nationalist Doug Wilson.",
-   "url": "https://www.christianpost.com/news/willy-rice-defends-speaking-at-conference-featuring-doug-wilson.html",
-   "canonical": "https://christianpost.com/news/willy-rice-defends-speaking-at-conference-featuring-doug-wilson.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Gryboski",
-   "date": "2026-12-04T21:00:04.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272990_w_550_552_389_214.jpg?v=20261204165913",
-   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   }
  ]
