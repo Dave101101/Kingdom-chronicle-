@@ -1,7 +1,325 @@
 {
- "updated": "2026-12-17T16:43:27.309Z",
+ "updated": "2026-12-17T18:32:59.154Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "9bb4baf32d",
+   "slug": "congressman-threatens-to-freeze-us-military-aid-to-egypt-over-jailed-9bb4baf32d",
+   "title": "Congressman threatens to freeze US military aid to Egypt over jailed Christian",
+   "summary": "Rep. Riley Moore says he will work with colleagues to freeze US military assistance unless Egypt releases Said Abdelrazek, who faces charges after converting from Islam to Christianity",
+   "url": "https://thecatholicherald.com/article/congressman-threatens-to-freeze-us-military-aid-to-egypt-over-jailed-christian",
+   "canonical": "https://thecatholicherald.com/article/congressman-threatens-to-freeze-us-military-aid-to-egypt-over-jailed-christian",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christine Rousselle",
+   "date": "2026-12-17T18:28:38.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt",
+    "United States"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "government"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Riley%20Moore.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "99a4db030c",
+   "slug": "listening-to-those-with-church-hurt-99a4db030c",
+   "title": "Listening to those with ‘church hurt’",
+   "summary": "They leave in ones and twos, and they rarely announce it. A woman slips out during the final hymn and never comes back. A man who taught fifth-grade Sunday school stops answering texts.",
+   "url": "https://baptistnews.com/article/listening-to-those-with-church-hurt/",
+   "canonical": "https://baptistnews.com/article/listening-to-those-with-church-hurt",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Jamie M. Strickler",
+   "date": "2026-12-17T18:18:11.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_2504929689.jpg?fit=150%2C63&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "09fdc43353",
+   "slug": "philippine-vp-duterte-ousted-after-clergy-backed-impeachment-trial-09fdc43353",
+   "title": "Philippine VP Duterte ousted after clergy-backed impeachment trial",
+   "summary": "Duterte can no longer run for president in 2028, even though surveys have consistently shown her as the front-runner.",
+   "url": "https://cruxnow.com/church-in-asia/2026/12/philippinevp-duterte-ousted-after-clergy-backed-impeachment-trial/",
+   "canonical": "https://cruxnow.com/church-in-asia/2026/12/philippinevp-duterte-ousted-after-clergy-backed-impeachment-trial",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Paterno R. Esmaquel II",
+   "date": "2026-12-17T18:16:12.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cruxnow.com/wp-content/uploads/2026/12/sara-duterte-senate-december-4-2026.jpeg",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "92c18499c5",
+   "slug": "man-flashes-gun-at-street-preacher-during-outreach-near-texas-92c18499c5",
+   "title": "Man flashes gun at street preacher during outreach near Texas Christian University",
+   "summary": "A Texas street preacher says he feared for his life after an angry man brandished a gun during an evangelism outreach.",
+   "url": "https://www.christianpost.com/news/man-flashes-gun-at-street-preacher-during-outreach-near-tcu.html",
+   "canonical": "https://christianpost.com/news/man-flashes-gun-at-street-preacher-during-outreach-near-tcu.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Ian M. Giatti",
+   "date": "2026-12-17T18:13:13.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "missions",
+   "categories": [
+    "missions",
+    "education"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273148_w_550_323.jpg?v=20261217131334",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "015953a1e4",
+   "slug": "cuba-the-danger-is-that-we-become-accustomed-to-surviving-and-stop-015953a1e4",
+   "title": "Cuba: “The danger is that we become accustomed to surviving and stop living”",
+   "summary": "Just days before Christmas, a leading Cuban bishop describes the dramatic effects of the economic crisis for the island’s population and for the Church.",
+   "url": "https://www.churchinneed.org/cuba-the-danger-is-that-we-become-accustomed-to-surviving-and-stop-living/",
+   "canonical": "https://churchinneed.org/cuba-the-danger-is-that-we-become-accustomed-to-surviving-and-stop-living",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-17T18:08:45.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-69-1.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a575f0e548",
+   "slug": "pope-herzog-discuss-gaza-holy-land-christians-and-possible-israel-a575f0e548",
+   "title": "Pope, Herzog discuss Gaza, Holy Land Christians and possible Israel visit",
+   "summary": "Israeli President Isaac Herzog renewed Leo’s invitation to Leo to visit, while the pope raised concern over the humanitarian crisis.",
+   "url": "https://www.pillarcatholic.com/p/pope-herzog-discuss-gaza-holy-land",
+   "canonical": "https://pillarcatholic.com/p/pope-herzog-discuss-gaza-holy-land",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Luke Coppen",
+   "date": "2026-12-17T17:59:51.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "Israel",
+   "countries": [
+    "Israel",
+    "Holy Land",
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!drRU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff9df5f5-1a8e-4d3f-b461-611f03ebcb49_900x600.jpeg",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "16bb1b8e75",
+   "slug": "kenya-sentences-cult-leader-to-200-years-in-prison-16bb1b8e75",
+   "title": "Kenya Sentences Cult Leader to 200 Years in Prison",
+   "summary": "The ruling has sparked debate over church regulation, religious manipulation, and how to protect the vulnerable from cults and religious extremism.",
+   "url": "https://livingchurch.org/news/kenya-sentences-cult-leader-to-200-years-in-prison/",
+   "canonical": "https://livingchurch.org/news/kenya-sentences-cult-leader-to-200-years-in-prison",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Shadrack Omuka",
+   "date": "2026-12-17T17:37:28.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/IMG-20261128-WA0000-e1797528051522.jpeg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1201c8e10d",
+   "slug": "mexico-we-do-not-want-to-be-remembered-only-after-we-have-been-killed-1201c8e10d",
+   "title": "Mexico: “We do not want to be remembered only after we have been killed”",
+   "summary": "Threatened with death by organized crime and forced to leave his home earlier this year, Fr. José Filiberto Velázquez Florencio, a Mexican priest from the Diocese of Chilpancingo-Chilapa, survived another attack on November 29 while preparing a march against violence with residents of El Parotal.",
+   "url": "https://www.churchinneed.org/mexico-we-do-not-want-to-be-remembered-only-after-we-have-been-killed/",
+   "canonical": "https://churchinneed.org/mexico-we-do-not-want-to-be-remembered-only-after-we-have-been-killed",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-17T17:24:28.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "Mexico",
+   "countries": [
+    "Mexico"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-68.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e1afed39f7",
+   "slug": "weve-already-blocked-mary-and-joseph-e1afed39f7",
+   "title": "We’ve already blocked Mary and Joseph",
+   "summary": "This past week, Texas Senator-elect James Talarico said if the Holy Family were here today, they would be picked up by ICE. Those comments have once again opened discussion on immigration and the Christian faith.",
+   "url": "https://baptistnews.com/article/weve-already-blocked-mary-and-joseph/",
+   "canonical": "https://baptistnews.com/article/weve-already-blocked-mary-and-joseph",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Will McCorkle",
+   "date": "2026-12-17T17:23:19.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/01/Holy-Family-in-Egypt.jpg?fit=150%2C150&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1da5fd6417",
+   "slug": "5-family-friendly-shows-to-stream-together-this-christmas-break-1da5fd6417",
+   "title": "5 family-friendly shows to stream together this Christmas break",
+   "summary": "Here are five shows worth adding to your family's Christmas break watchlist.",
+   "url": "https://www.christianpost.com/news/5-family-friendly-shows-to-stream-together-this-christmas-break.html",
+   "canonical": "https://christianpost.com/news/5-family-friendly-shows-to-stream-together-this-christmas-break.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leah MarieAnn Klett",
+   "date": "2026-12-17T17:13:41.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272957_w_550_287.jpg?v=20261217121407",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "798166f462",
+   "slug": "family-watchdog-warns-parents-to-think-twice-before-buying-these-4-798166f462",
+   "title": "Family Watchdog Warns Parents to Think Twice Before Buying These 4 Christmas Gifts",
+   "summary": "A prominent family watchdog group has released its annual holiday gift guide, exposing alarming hidden dangers associated with popular tech items like AI toys and Roblox gift cards.",
+   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/family-watchdog-warns-parents-to-think-twice-before-buying-these-4-christmas-gifts.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/family-watchdog-warns-parents-to-think-twice-before-buying-these-4-christmas-gifts.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-17T16:35:00.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/22617-christmas-gifts-gettyimages-kerkez.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
   {
    "id": "22908666f8",
    "slug": "christian-entrapped-in-blasphemy-case-acquitted-in-pakistan-22908666f8",
@@ -29,7 +347,14 @@
    "sections": [],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4543.jpg",
    "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Morning Star News",
+     "url": "https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan/",
+     "canonical": "https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan",
+     "date": "2026-12-17T17:08:33.000Z"
+    }
+   ]
   },
   {
    "id": "f337a40ab8",
@@ -117,6 +442,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "fea9de2e86",
+   "slug": "how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-fea9de2e86",
+   "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
+   "summary": "A gunman attacked the Islamic Dawah Center in Milwaukee on Dec. 11, 2026, killing 21-year-old David Alston, a volunteer security guard at the mosque, and injuring another person. Milwaukee police described the shooting as a targeted attack on the Muslim...",
+   "url": "https://baptistnews.com/article/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today/",
+   "canonical": "https://baptistnews.com/article/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Curated Content",
+   "date": "2026-12-17T16:16:39.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2024/04/The-Conversation-RED-logo.png?fit=512%2C512&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
    "id": "a878c2c0fe",
    "slug": "wcc-presses-un-water-conference-for-lasting-community-voice-a878c2c0fe",
    "title": "WCC presses UN Water Conference for lasting community voice",
@@ -138,15 +492,67 @@
    "region": "asia",
    "category": "events",
    "categories": [
-    "events",
-    "global",
-    "humanitarian"
+    "events"
    ],
    "sections": [
     "global-church"
    ],
    "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Water%20conference%202.jpg?itok=3SQTPnbH",
    "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "51ec5e9cc8",
+   "slug": "ministry-leader-prophet-eric-charged-with-alleged-tax-fraud-150k-51ec5e9cc8",
+   "title": "Ministry leader 'Prophet Eric' charged with alleged tax fraud, $150K COVID loan scheme",
+   "summary": "A ministry leader who calls himself \"Prophet Eric\" has been arrested and charged with filing false tax returns and fraudulently obtaining a $150,000 federal loan during the COVID-19 pandemic.",
+   "url": "https://www.christianpost.com/news/prophet-eric-charged-with-tax-fraud-150k-covid-loan-scheme.html",
+   "canonical": "https://christianpost.com/news/prophet-eric-charged-with-tax-fraud-150k-covid-loan-scheme.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Gryboski",
+   "date": "2026-12-17T16:15:27.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273151_w_550_308_648_166.jpg?v=20261217111712",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "16a127cce5",
+   "slug": "daily-show-comic-tees-off-on-advent-calendars-in-down-and-dirty-rant-16a127cce5",
+   "title": "‘Daily Show’ Comic Tees Off On Advent Calendars In Down And Dirty Rant",
+   "summary": "“Daily Show” contributor Lewis Black was in a giving mood for Christmas on Wednesday.",
+   "url": "https://baptistnews.com/article/daily-show-comic-tees-off-on-advent-calendars-in-down-and-dirty-rant/",
+   "canonical": "https://baptistnews.com/article/daily-show-comic-tees-off-on-advent-calendars-in-down-and-dirty-rant",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Curated Content",
+   "date": "2026-12-17T16:11:12.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2024/07/Huffpost-GREEN.png?fit=125%2C150&ssl=1",
+   "imageCredit": "Baptist News Global",
    "alsoReportedBy": []
   },
   {
@@ -179,6 +585,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "b2f8d59011",
+   "slug": "finding-his-voice-how-advocacy-in-action-helped-a-texas-pastor-turn-b2f8d59011",
+   "title": "Finding His Voice: How Advocacy in Action Helped a Texas Pastor Turn Passion into Purpose",
+   "summary": "When pastor of Community for Peace of Christ Church David Stippick received the invitation to attend Advocacy in Action this year, he jumped at the opportunity. He had several passionate stances, knew he was in a position to enact change...",
+   "url": "https://baptistnews.com/article/finding-his-voice-how-advocacy-in-action-helped-a-texas-pastor-turn-passion-into-purpose/",
+   "canonical": "https://baptistnews.com/article/finding-his-voice-how-advocacy-in-action-helped-a-texas-pastor-turn-passion-into-purpose",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Curated Content",
+   "date": "2026-12-17T16:07:45.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2024/10/CBF_Monogram_retina.png?fit=150%2C150&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
    "id": "a77df82b64",
    "slug": "cozy-christmas-chat-with-julia-gatta-a77df82b64",
    "title": "Cozy Christmas Chat with Julia Gatta",
@@ -203,6 +638,37 @@
    "sections": [],
    "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-10.40.04-AM-1024x652.png",
    "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6322b57420",
+   "slug": "dioceses-of-aotearoa-and-amazonia-sign-a-covenant-of-kinship-6322b57420",
+   "title": "Dioceses of Aotearoa and Amazônia sign a ‘covenant of kinship’",
+   "summary": "The bishops of the dioceses of the Amazon and Aotearoa have signed a ‘Covenant’ signifying kinship and solidarity, expressing a relationship grounded in the flourishing of Indigenous peoples.",
+   "url": "https://www.anglicannews.org/news/2026/12/dioceses-of-aotearoa-and-amazônia-sign-a-%e2%80%98covenant-of-kinship%e2%80%99.aspx",
+   "canonical": "https://anglicannews.org/news/2026/12/dioceses-of-aotearoa-and-amaz%C3%B4nia-sign-a-%e2%80%98covenant-of-kinship%e2%80%99.aspx",
+   "publisher": "Anglican Communion News Service",
+   "publisherHome": "https://www.anglicannews.org",
+   "sourceId": "acns",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T15:31:00.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "New Zealand",
+   "countries": [
+    "New Zealand"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -1298,6 +1764,64 @@
    "alsoReportedBy": []
   },
   {
+   "id": "60d9132da3",
+   "slug": "talarico-meets-pope-leo-following-controversial-comments-about-jesus-60d9132da3",
+   "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE",
+   "summary": "The newly elected senator from Texas sparked pushback recently when he said U. S. immigration agents would have detained Jesus and his parents.",
+   "url": "https://www.washingtonpost.com/politics/2026/12/17/talarico-meets-pope-leo-following-controversial-comments-about-jesus-ice/",
+   "canonical": "https://washingtonpost.com/politics/2026/12/17/talarico-meets-pope-leo-following-controversial-comments-about-jesus-ice",
+   "publisher": "The Washington Post",
+   "publisherHome": "https://washingtonpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-17T09:25:00.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ea4a0b2d71",
+   "slug": "pope-leo-xiv-urges-polish-bishops-to-build-bridges-amid-divisions-in-ea4a0b2d71",
+   "title": "Pope Leo XIV urges Polish bishops to ‘build bridges’ amid divisions in the country",
+   "summary": "The prelates spoke with the pontiff about Poland’s political and social situation and renewed their invitation for him to visit the country.",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-polish-bishops-to-build-bridges-amid-divisions-in-the-country",
+   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-urges-polish-bishops-to-build-bridges-amid-divisions-in-the-country",
+   "publisher": "EWTN News",
+   "publisherHome": "https://ewtnnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-17T09:13:00.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "Poland",
+   "countries": [
+    "Poland"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/f66fd66d-224d-4de7-b777-2b3551ccc9aa?f=auto",
+   "imageCredit": "EWTN",
+   "alsoReportedBy": []
+  },
+  {
    "id": "476792253f",
    "slug": "the-hidden-message-in-the-ancient-o-antiphons-of-advent-476792253f",
    "title": "The hidden message in the ancient ‘O Antiphons’ of Advent",
@@ -1923,6 +2447,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "97f42d1475",
+   "slug": "james-talarico-meets-pope-leo-xiv-invites-him-to-texas-97f42d1475",
+   "title": "James Talarico meets Pope Leo XIV, invites him to Texas",
+   "summary": "Texas U. S. Sen. -elect James Talarico met with Pope Leo XIV at the Vatican to discuss faith and moral leadership.",
+   "url": "https://www.detroitnews.com/story/news/state/texas/2026/12/17/texas-democrat-james-talarico-meets-pope-leo-xiv-at-vatican/93276239007/",
+   "canonical": "https://detroitnews.com/story/news/state/texas/2026/12/17/texas-democrat-james-talarico-meets-pope-leo-xiv-at-vatican/93276239007",
+   "publisher": "The Detroit News",
+   "publisherHome": "https://detroitnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-17T01:13:00.000Z",
+   "firstSeen": "2026-12-17T18:32:59.154Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Vatican City"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "e62de6e990",
    "slug": "synod-report-aims-to-avoid-bishop-burnout-e62de6e990",
    "title": "Synod report aims to avoid bishop ‘burnout’",
@@ -2180,7 +2734,14 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261216T1625-PATERSON-DIOCESE-ABUSE-SETTLEMENT-1832643-1024x574.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "National Catholic Reporter",
+     "url": "https://www.ncronline.org/news/diocese-paterson-nj-settle-abuse-claims-55m-avert-bankruptcy",
+     "canonical": "https://ncronline.org/news/diocese-paterson-nj-settle-abuse-claims-55m-avert-bankruptcy",
+     "date": "2026-12-17T18:10:46.000Z"
+    }
+   ]
   },
   {
    "id": "dcfd2c9473",
@@ -2640,6 +3201,12 @@
      "url": "https://catholicweekly.com.au/christians-jerusalem-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=christians-jerusalem-christmas",
      "canonical": "https://catholicweekly.com.au/christians-jerusalem-christmas",
      "date": "2026-12-16T23:25:24.000Z"
+    },
+    {
+     "publisher": "National Catholic Reporter",
+     "url": "https://www.ncronline.org/news/christian-leaders-jerusalem-warn-against-unbridled-power-call-peace-christmas-message",
+     "canonical": "https://ncronline.org/news/christian-leaders-jerusalem-warn-against-unbridled-power-call-peace-christmas-message",
+     "date": "2026-12-17T18:19:49.000Z"
     }
    ]
   },
@@ -5725,6 +6292,12 @@
      "url": "https://catholicweekly.com.au/equal-dignity-eastern-catholic-church/?utm_source=rss&utm_medium=rss&utm_campaign=equal-dignity-eastern-catholic-church",
      "canonical": "https://catholicweekly.com.au/equal-dignity-eastern-catholic-church",
      "date": "2026-12-16T22:59:19.000Z"
+    },
+    {
+     "publisher": "Catholic Review",
+     "url": "https://catholicreview.org/pope-stresses-equal-dignity-of-eastern-catholic-churches/",
+     "canonical": "https://catholicreview.org/pope-stresses-equal-dignity-of-eastern-catholic-churches",
+     "date": "2026-12-17T08:55:00.000Z"
     }
    ]
   },
@@ -45170,568 +45743,6 @@
    ],
    "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/SaintEzekielMorenoNovitiate-Recoletos-AntipoloCT.jpg",
    "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ff3a040f61",
-   "slug": "today-december-6-we-celebrate-st-nicholas-of-myra-ff3a040f61",
-   "title": "Today, December 6, We Celebrate St. Nicholas of Myra",
-   "summary": "On Dec. 6, the faithful commemorate a bishop in the early church who was known for generosity and love of children. Born in Lycia in Asia Minor around the late third or fourth century, St.",
-   "url": "https://www.aciafrica.org/news/4833/today-december-6-we-celebrate-st-nicholas-of-myra",
-   "canonical": "https://aciafrica.org/news/4833/today-december-6-we-celebrate-st-nicholas-of-myra",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-06T08:15:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Asia",
-   "countries": [],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/nicholas_6december_1638546194.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "45d0496357",
-   "slug": "light-amid-a-world-of-shadows-45d0496357",
-   "title": "‘Light amid a world of shadows’",
-   "summary": "The second week of Advent invites us to contemplate Our Lady’s maternal protection and the transformation of heart demanded by St John the Baptist",
-   "url": "https://thecatholicherald.com/article/light-amid-a-world-of-shadows",
-   "canonical": "https://thecatholicherald.com/article/light-amid-a-world-of-shadows",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Magnificat",
-   "date": "2026-12-06T08:00:21.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-03T110657.377.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a4a995450d",
-   "slug": "jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-a4a995450d",
-   "title": "Jennifer Hudson Serenades Pope Leo XIV, 8,000 Guests at Vatican Christmas Concert",
-   "summary": "Jennifer Hudson serenaded Pope Leo XIV and thousands of guests at the Vatican's annual Christmas concert for the poor, delivering a set built around songs popularized by Aretha Franklin alongside ...",
-   "url": "https://hoodline.com/2026/12/jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-christmas-concert/",
-   "canonical": "https://hoodline.com/2026/12/jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-christmas-concert",
-   "publisher": "Hoodline",
-   "publisherHome": "https://hoodline.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-06T07:58:00.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://img.hoodline.com/2026/12/jennifer-hudson-serenades-pope-leo-xiv-8-000-guests-at-vatican-christmas-concert.webp",
-   "imageCredit": "Hoodline",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "56685f4527",
-   "slug": "catholic-bishops-across-asia-oceania-strengthen-collaboration-to-56685f4527",
-   "title": "Catholic bishops across Asia, Oceania strengthen collaboration to support Indigenous communities",
-   "summary": "Catholic bishops across Asia and Oceania foster regional collaboration to support Indigenous communities confronting poverty and ecological degradation",
-   "url": "https://www.licas.news/2026/12/06/catholic-bishops-across-asia-oceania-strengthen-collaboration-to-support-indigenous-communities/",
-   "canonical": "https://licas.news/2026/12/06/catholic-bishops-across-asia-oceania-strengthen-collaboration-to-support-indigenous-communities",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "LiCAS.news",
-   "date": "2026-12-06T07:44:31.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "Oceania",
-   "countries": [],
-   "region": "oceania",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/20261206_FABC_IPs_BKK-mzs-91719-768x512.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2acdebec2a",
-   "slug": "jennifer-hudson-wows-vatican-at-christmas-concert-and-pope-leo-gets-2acdebec2a",
-   "title": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with 'Respect'",
-   "summary": "Jennifer Hudson has serenaded Pope Leo XIV with the songs \"Respect\" and \"(You Make Me Feel Like) A Natural Woman\" popularized by Aretha Franklin during a Christmas concert at the Vatican.",
-   "url": "https://www.newsday.com/entertainment/celebrities/jennifer-hudson-pope-chicago-aretha-franklin-r82693",
-   "canonical": "https://newsday.com/entertainment/celebrities/jennifer-hudson-pope-chicago-aretha-franklin-r82693",
-   "publisher": "Newsday",
-   "publisherHome": "https://newsday.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-06T05:38:00.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn.newsday.com/ace/c:Y2QwNDNhM2YtNDYyNC00:MDIxNWRiMjItZjAwZC00/landscape/1280",
-   "imageCredit": "Newsday",
-   "alsoReportedBy": [
-    {
-     "publisher": "Crux",
-     "url": "https://cruxnow.com/vatican/2026/12/jennifer-hudson-serenaded-pope-leo-xiv-at-the-vatican/",
-     "canonical": "https://cruxnow.com/vatican/2026/12/jennifer-hudson-serenaded-pope-leo-xiv-at-the-vatican",
-     "date": "2026-12-07T16:02:44.000Z"
-    },
-    {
-     "publisher": "Religion News Service",
-     "url": "https://religionnews.com/2026/12/07/jennifer-hudson-wows-vatican-at-christmas-concert-and-pope-leo-gets-into-the-act-with-respect/",
-     "canonical": "https://religionnews.com/2026/12/07/jennifer-hudson-wows-vatican-at-christmas-concert-and-pope-leo-gets-into-the-act-with-respect",
-     "date": "2026-12-07T20:10:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "8f53804ff1",
-   "slug": "travel-in-buena-park-a-family-friendly-christmas-8f53804ff1",
-   "title": "Travel: In Buena Park, a family-friendly Christmas",
-   "summary": "Think outside the box this Christmas and plan a family-friendly trip to Buena Park, where the holiday still feels old-fashioned.",
-   "url": "https://www.christianpost.com/news/in-buena-park-a-family-friendly-christmas.html",
-   "canonical": "https://christianpost.com/news/in-buena-park-a-family-friendly-christmas.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Dennis Lennox",
-   "date": "2026-12-06T05:06:12.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273010_w_550_367_669_493.jpg?v=20261206000019",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2d4f8cdd56",
-   "slug": "only-28-of-churchgoing-christians-confident-they-can-recount-biblical-2d4f8cdd56",
-   "title": "Only 28% of churchgoing Christians confident they can recount biblical story of Christmas accurately: Lifeway",
-   "summary": "Only 28% of churchgoing Christians say they are confident they can fully recount the story of Christmas as reflected in Luke 2:8-14, and the confidence is even lower among other groups of Americans according to a new study from Lifeway Research.",
-   "url": "https://www.christianpost.com/news/only-28-of-christians-say-they-can-tell-full-christmas-story.html",
-   "canonical": "https://christianpost.com/news/only-28-of-christians-say-they-can-tell-full-christmas-story.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leonardo Blair",
-   "date": "2026-12-06T05:05:00.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272998_w_550_367_580_364.jpg?v=20261205235805",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3de1d7469d",
-   "slug": "what-samsons-failures-reveal-about-the-christmas-story-3de1d7469d",
-   "title": "What Samson's failures reveal about the Christmas story",
-   "summary": "An angel appeared to a woman who couldn't have children and promised a son who would deliver Israel. It sounds like the Christmas story, but it's the story of Samson, a hero who didn't turn out the way anyone hoped.",
-   "url": "https://www.christianpost.com/voices/what-samsons-failures-reveal-about-the-christmas-story.html",
-   "canonical": "https://christianpost.com/voices/what-samsons-failures-reveal-about-the-christmas-story.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Brooks Waldron",
-   "date": "2026-12-06T05:03:00.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "Israel",
-   "countries": [
-    "Israel"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273003_w_550_396.jpg?v=20261205235517",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f86e3a82fa",
-   "slug": "why-many-christians-still-wait-too-long-to-see-a-counselor-f86e3a82fa",
-   "title": "Why many Christians still wait too long to see a counselor",
-   "summary": "Most people who walk into my office for the first time say some version of the same sentence: \"I should have come sooner.\"",
-   "url": "https://www.christianpost.com/voices/why-many-christians-still-wait-too-long-to-see-a-counselor.html",
-   "canonical": "https://christianpost.com/voices/why-many-christians-still-wait-too-long-to-see-a-counselor.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Dave Kemerer",
-   "date": "2026-12-06T05:01:18.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272997_w_550_366.jpg?v=20261205235351",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c37be16571",
-   "slug": "the-tradition-of-the-child-bishop-a-medieval-christmas-custom-revived-c37be16571",
-   "title": "The Tradition Of The Child Bishop: A Medieval Christmas Custom Revived",
-   "summary": "Norwich Cathedral has revived the medieval tradition of the Child Bishop, selecting a young chorister each year to deliver a sermon during St. Nicholas Day Evensong. The custom gives children a public voice, continuing a centuries-old Christmas tradition once celebrated in English cathedrals.",
-   "url": "https://religionunplugged.com/news/2026/12/6/the-tradition-of-the-child-bishop-a-medieval-christmas-custom-revived",
-   "canonical": "https://religionunplugged.com/news/2026/12/6/the-tradition-of-the-child-bishop-a-medieval-christmas-custom-revived",
-   "publisher": "Religion Unplugged",
-   "publisherHome": "https://religionunplugged.com",
-   "sourceId": "religionunplugged",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Angela Youngman",
-   "date": "2026-12-06T05:01:00.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796325863979-M0ISZFWO23KS5FXV201S/boybishop-m.png?format=1500w",
-   "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3ca76dd969",
-   "slug": "woke-bashing-of-the-week-the-rights-war-on-the-church-of-england-3ca76dd969",
-   "title": "Woke-Bashing of the Week: The Right’s war on the Church of England escalates, with not one but two legal threats",
-   "summary": "The Church of England has once again found itself in the firing line, this time over its willingness to challenge the politics of Restore Britain.",
-   "url": "https://leftfootforward.org/2026/12/woke-bashing-of-the-week-the-rights-war-on-the-church-of-england-escalates-with-not-one-but-two-legal-threats/",
-   "canonical": "https://leftfootforward.org/2026/12/woke-bashing-of-the-week-the-rights-war-on-the-church-of-england-escalates-with-not-one-but-two-legal-threats",
-   "publisher": "Left Foot Forward",
-   "publisherHome": "https://leftfootforward.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-06T05:01:00.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "500e2e0d05",
-   "slug": "3-ways-to-practice-the-incarnation-this-advent-500e2e0d05",
-   "title": "3 ways to practice the incarnation this Advent",
-   "summary": "A woman tried for weeks to get her Bible study to help clean up her neighborhood, and no one came. Then her neighbors waved her over to a birthday party.",
-   "url": "https://www.christianpost.com/voices/3-ways-to-practice-the-incarnation-this-advent.html",
-   "canonical": "https://christianpost.com/voices/3-ways-to-practice-the-incarnation-this-advent.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Brendan McClenahan",
-   "date": "2026-12-06T05:00:14.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272995_w_550_367_609_481.jpg?v=20261205235317",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "34b8446e7d",
-   "slug": "the-year-that-wrecked-the-catholic-church-in-germany-34b8446e7d",
-   "title": "The year that wrecked the Catholic Church in Germany",
-   "summary": "Many Catholics are familiar with the dissolution of the monasteries in the Reformation England of Henry VIII (1491-1547), an organized political initiative that disbanded centuries-long institutions across England, Wales, and Ireland.",
-   "url": "https://www.catholicworldreport.com/2026/12/05/the-year-that-wrecked-the-catholic-church-in-germany/",
-   "canonical": "https://catholicworldreport.com/2026/12/05/the-year-that-wrecked-the-catholic-church-in-germany",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Casey Chalk",
-   "date": "2026-12-06T03:56:41.000Z",
-   "firstSeen": "2026-12-06T13:30:14.096Z",
-   "country": "Germany",
-   "countries": [
-    "Germany",
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/Rebellious-peasants-surrounding-a-knight-wiki-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "619d2b8cc8",
-   "slug": "asian-catholic-leaders-urge-church-to-empower-indigenous-youth-amid-619d2b8cc8",
-   "title": "Asian Catholic leaders urge Church to empower Indigenous youth amid poverty, land dispossession",
-   "summary": "Catholic pastoral leaders urge the Asian Church to empower Indigenous youth facing land dispossession, economic hardship and discrimination",
-   "url": "https://www.licas.news/2026/12/06/asian-catholic-leaders-urge-church-to-empower-indigenous-youth-amid-poverty-land-dispossession/",
-   "canonical": "https://licas.news/2026/12/06/asian-catholic-leaders-urge-church-to-empower-indigenous-youth-amid-poverty-land-dispossession",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Mark Saludes",
-   "date": "2026-12-06T02:36:01.000Z",
-   "firstSeen": "2026-12-06T03:15:33.726Z",
-   "country": "Asia",
-   "countries": [],
-   "region": "asia",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/20261206_FABC_IPs_BKK-mzs-91743-768x512.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f299cdc38c",
-   "slug": "archbishop-of-canterburys-house-of-lords-debate-on-children-and-young-f299cdc38c",
-   "title": "Archbishop of Canterbury’s House of Lords debate on Children and Young People",
-   "summary": "December 4, 2026 My Lords, I am grateful to the usual channels and the parliamentary staff who have enabled this debate to happen today.",
-   "url": "https://anglican.ink/2026/12/05/archbishop-of-canterburys-house-of-lords-debate-on-children-and-young-people/",
-   "canonical": "https://anglican.ink/2026/12/05/archbishop-of-canterburys-house-of-lords-debate-on-children-and-young-people",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Sarah Mullally",
-   "date": "2026-12-06T02:01:05.000Z",
-   "firstSeen": "2026-12-06T03:15:33.726Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/06/Sarah-Mullally-in-Lords-2026.06.05-1024x510.png",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8894f47da9",
-   "slug": "statement-on-assisted-suicide-and-euthanasia-8894f47da9",
-   "title": "Statement on Assisted Suicide and Euthanasia",
-   "summary": "A Christian Ending to Our Life A Pastoral Letter of the Holy Synod of Bishops of the Orthodox Church in America on Assisted Suicide and Euthanasia To the Venerable Clergy, Monastics, and Faithful of the Orthodox Church in America: Beloved children in the Lord, At every Divine Liturgy we ask the Lord for “a Christian",
-   "url": "https://anglican.ink/2026/12/05/statement-on-assisted-suicide-and-euthanasia/",
-   "canonical": "https://anglican.ink/2026/12/05/statement-on-assisted-suicide-and-euthanasia",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Anon",
-   "date": "2026-12-06T01:57:08.000Z",
-   "firstSeen": "2026-12-06T03:15:33.726Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/12/OCA_holy-synod-logo.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b05a36640d",
-   "slug": "special-contribution-learning-from-german-churches-efforts-toward-b05a36640d",
-   "title": "[Special Contribution] Learning From German Churches' Efforts Toward Reunification",
-   "summary": "Fellow workers in the Gospel from the Korean church gathered here today, I understand this is a commemorative lecture hosted by the Christian fellowsh ...",
-   "url": "https://www.kmib.co.kr/en/article/20261206501373",
-   "canonical": "https://kmib.co.kr/en/article/20261206501373",
-   "publisher": "The Kukmin Daily",
-   "publisherHome": "https://kmib.co.kr",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-06T00:23:00.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "Germany",
-   "countries": [
-    "Germany"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/01/.cache/512/20261201502003.jpg",
-   "imageCredit": "KMIB",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7455b67828",
-   "slug": "complainants-say-board-of-inquiry-affidavits-never-reached-the-acna-7455b67828",
-   "title": "Complainants say Board of Inquiry affidavits never reached the ACNA court that tried Archbishop Wood",
-   "summary": "Several complainants in the disciplinary case against the Most Rev. Stephen Wood say the affidavits they prepared for the Board of Inquiry were never received in evidence at his trial.",
-   "url": "https://anglican.ink/2026/12/05/complainants-say-board-of-inquiry-affidavits-never-reached-the-acna-court-that-tried-archbishop-wood/",
-   "canonical": "https://anglican.ink/2026/12/05/complainants-say-board-of-inquiry-affidavits-never-reached-the-acna-court-that-tried-archbishop-wood",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "George Conger",
-   "date": "2026-12-05T23:36:34.000Z",
-   "firstSeen": "2026-12-06T03:15:33.726Z",
-   "country": "North America",
-   "countries": [],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/12/featured-crop-6.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "80aa131988",
-   "slug": "pope-leo-condemns-attacks-on-ukrainian-civilians-urges-gaza-flood-80aa131988",
-   "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief",
-   "summary": "Pope Leo on Sunday condemned recent attacks on civilians in Ukraine and renewed his call for an end to the war with Russia, while calling for an urgent humanitarian response to flooding in the Gaza ...",
-   "url": "https://www.miamiherald.com/news/nation-world/world/article318420787.html",
-   "canonical": "https://miamiherald.com/news/nation-world/world/article318420787.html",
-   "publisher": "Miami Herald",
-   "publisherHome": "https://miamiherald.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-05T23:11:00.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "Ukraine",
-   "countries": [
-    "Ukraine",
-    "Palestine"
-   ],
-   "region": "europe",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]
