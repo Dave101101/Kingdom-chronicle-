@@ -1,7 +1,92 @@
 {
- "updated": "2026-12-17T00:05:34.206Z",
+ "updated": "2026-12-17T01:53:33.577Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "e62de6e990",
+   "slug": "synod-report-aims-to-avoid-bishop-burnout-e62de6e990",
+   "title": "Synod report aims to avoid bishop ‘burnout’",
+   "summary": "A Synod on Synodality study group on the episcopal ministry issued its third and final report on Dec.",
+   "url": "https://www.pillarcatholic.com/p/synod-report-aims-to-avoid-bishop",
+   "canonical": "https://pillarcatholic.com/p/synod-report-aims-to-avoid-bishop",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Edgar Beltrán",
+   "date": "2026-12-17T01:00:02.000Z",
+   "firstSeen": "2026-12-17T01:53:33.577Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://images.unsplash.com/photo-1591501591647-128cc0a0fd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzMDAzMzh8MHwxfHNlYXJjaHw0fHxiaXNob3B8ZW58MHx8fHwxNzk3NDY5MTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1196d28d97",
+   "slug": "the-night-a-song-and-a-talk-brought-tomasz-home-1196d28d97",
+   "title": "The night a song and a talk brought Tomasz home",
+   "summary": "Youth minister Tomasz Juszczak says a Christopher West talk at World Youth Day 2008 – with Mike Mangione on stage beside him – set his heart on fire for God.",
+   "url": "https://catholicweekly.com.au/the-night-a-song-and-a-talk-brought-tomasz-home/?utm_source=rss&utm_medium=rss&utm_campaign=the-night-a-song-and-a-talk-brought-tomasz-home",
+   "canonical": "https://catholicweekly.com.au/the-night-a-song-and-a-talk-brought-tomasz-home",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Darren Ally",
+   "date": "2026-12-17T00:29:46.000Z",
+   "firstSeen": "2026-12-17T01:53:33.577Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Tomasz-in-action-for-Donum-Ministries-offering-talks-for-teens-and-adults.png",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bfc8f71eef",
+   "slug": "ambassadors-give-their-yes-for-eucharist28-bfc8f71eef",
+   "title": "Ambassadors give their ‘yes’ for Eucharist28",
+   "summary": "More than 100 people, including parish ambassadors and ten members of clergy, gathered on the Solemnity of the Immaculate Conception to pray for the International Eucharistic Congress, give thanks for the work done so far, and look ahead to 2027.",
+   "url": "https://catholicweekly.com.au/ambassadors-give-their-yes-for-eucharist28/?utm_source=rss&utm_medium=rss&utm_campaign=ambassadors-give-their-yes-for-eucharist28",
+   "canonical": "https://catholicweekly.com.au/ambassadors-give-their-yes-for-eucharist28",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Darren Ally",
+   "date": "2026-12-16T23:52:25.000Z",
+   "firstSeen": "2026-12-17T01:53:33.577Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Parish-Ambassadors-Commissioning-–every-Ambassador-with-Bishop-Richard-and-Clergy-gather-for-a-photo-1-scaled.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
   {
    "id": "bf9c67e1eb",
    "slug": "the-body-streaming-netflix-bf9c67e1eb",
@@ -139,7 +224,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/ewtn-news/en/bb94b293-9d00-46a1-b4da-5daba09a346b_tq4dh2?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/16/another-statue-vandalized-across-from-lourdes-grotto-in-france/",
+     "canonical": "https://catholicworldreport.com/2026/12/16/another-statue-vandalized-across-from-lourdes-grotto-in-france",
+     "date": "2026-12-16T22:11:00.000Z"
+    }
+   ]
   },
   {
    "id": "80d39ed000",
@@ -199,7 +291,14 @@
    ],
    "image": "https://cdn.ewtn.com/v1/a47cdcf1-e7df-4d38-b4ec-876d0635d2f6?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/16/dutch-sacristan-confessed-to-abusing-25-boys-in-1981-but-never-faced-trial-investigation-finds/",
+     "canonical": "https://catholicworldreport.com/2026/12/16/dutch-sacristan-confessed-to-abusing-25-boys-in-1981-but-never-faced-trial-investigation-finds",
+     "date": "2026-12-16T21:31:44.000Z"
+    }
+   ]
   },
   {
    "id": "c8a5d78bc4",
@@ -609,6 +708,18 @@
      "url": "https://www.ewtnnews.com/world/middle-east/jerusalem-church-leaders-call-for-justice-and-peace-in-christmas-message",
      "canonical": "https://ewtnnews.com/world/middle-east/jerusalem-church-leaders-call-for-justice-and-peace-in-christmas-message",
      "date": "2026-12-16T19:12:00.000Z"
+    },
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/16/jerusalem-church-leaders-call-for-justice-and-peace-in-christmas-message/",
+     "canonical": "https://catholicworldreport.com/2026/12/16/jerusalem-church-leaders-call-for-justice-and-peace-in-christmas-message",
+     "date": "2026-12-16T19:12:00.000Z"
+    },
+    {
+     "publisher": "The Catholic Weekly",
+     "url": "https://catholicweekly.com.au/christians-jerusalem-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=christians-jerusalem-christmas",
+     "canonical": "https://catholicweekly.com.au/christians-jerusalem-christmas",
+     "date": "2026-12-16T23:25:24.000Z"
     }
    ]
   },
@@ -1600,7 +1711,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/aad14fde-f0cf-4308-87a8-b832ed6cbcbb?f=auto",
    "imageCredit": "EWTN",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/16/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large/",
+     "canonical": "https://catholicworldreport.com/2026/12/16/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large",
+     "date": "2026-12-16T22:51:40.000Z"
+    }
+   ]
   },
   {
    "id": "d128d17b91",
@@ -2416,6 +2534,35 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2024/10/02/16/1727879057449.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "33cac8b76f",
+   "slug": "ffrf-blasts-sen-hawleys-christian-nationalist-hijacking-of-bill-of-33cac8b76f",
+   "title": "FFRF blasts Sen. Hawley’s Christian nationalist hijacking of Bill of Rights Day",
+   "summary": "On the 235th anniversary of the Bill of Rights's adoption yesterday, U. S. Sen. Josh Hawley violated its spirit by hosting a Christian nationalist prayer rally at the U.",
+   "url": "https://ffrf.org/news/releases/ffrf-blasts-sen-hawleys-christian-nationalist-hijacking-of-bill-of-rights-day/",
+   "canonical": "https://ffrf.org/news/releases/ffrf-blasts-sen-hawleys-christian-nationalist-hijacking-of-bill-of-rights-day",
+   "publisher": "ffrf.org",
+   "publisherHome": "https://ffrf.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-16T11:32:00.000Z",
+   "firstSeen": "2026-12-17T01:53:33.577Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -3373,6 +3520,12 @@
      "url": "https://www.americamagazine.org/news/2026/12/16/pope-equal-dignity-eastern-churches/",
      "canonical": "https://americamagazine.org/news/2026/12/16/pope-equal-dignity-eastern-churches",
      "date": "2026-12-16T12:55:00.000Z"
+    },
+    {
+     "publisher": "The Catholic Weekly",
+     "url": "https://catholicweekly.com.au/equal-dignity-eastern-catholic-church/?utm_source=rss&utm_medium=rss&utm_campaign=equal-dignity-eastern-catholic-church",
+     "canonical": "https://catholicweekly.com.au/equal-dignity-eastern-catholic-church",
+     "date": "2026-12-16T22:59:19.000Z"
     }
    ]
   },
@@ -45576,123 +45729,6 @@
    ],
    "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
    "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "bc29f2fa5a",
-   "slug": "orthodox-church-of-albania-celebrates-feast-of-saint-barbara-bc29f2fa5a",
-   "title": "Orthodox Church of Albania celebrates Feast of Saint Barbara",
-   "summary": "The Orthodox Church of Albania celebrated the feast of the Holy Great Martyr Barbara with deep religious devotion, as faithful filled the numerous churches and chapels dedicated to the Saint throughout the country.",
-   "url": "https://orthodoxtimes.com/orthodox-church-of-albania-celebrates-feast-of-saint-barbara/",
-   "canonical": "https://orthodoxtimes.com/orthodox-church-of-albania-celebrates-feast-of-saint-barbara",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-04T19:59:53.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "Albania",
-   "countries": [
-    "Albania"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/albania-varvara-3.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f2ab7f6d34",
-   "slug": "malawian-priest-found-dead-in-south-africa-mourned-by-community-bishop-f2ab7f6d34",
-   "title": "Malawian priest found dead in South Africa mourned by community, bishop",
-   "summary": "The death was announced Nov. 30 by Father Siyabonga Mbeje, the provincial superior of the priest's order, the Congregation of Missionaries of Mariannhill. The post Malawian priest found dead in South Africa mourned by community, bishop first appeared on OSV News .",
-   "url": "https://www.osvnews.com/malawian-priest-found-dead-in-south-africa-mourned-by-community-bishop/?utm_source=rss&utm_medium=rss&utm_campaign=malawian-priest-found-dead-in-south-africa-mourned-by-community-bishop",
-   "canonical": "https://osvnews.com/malawian-priest-found-dead-in-south-africa-mourned-by-community-bishop",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Ngala Killian Chimtom",
-   "date": "2026-12-04T19:49:05.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "South Africa",
-   "countries": [
-    "South Africa",
-    "Malawi"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261204T1413-MALAWI-PRIEST-KILLED-SOUTH-AFRICA-1831862.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b0158e05b2",
-   "slug": "most-americans-celebrate-christmas-believe-key-parts-of-jesus-birth-b0158e05b2",
-   "title": "Most Americans celebrate Christmas, believe key parts of Jesus’ birth story",
-   "summary": "(OSV News) — Most Americans celebrate Christmas, and most also say they believe in four key elements of Jesus’ infancy narrative, according to a new report from the Pew Research… The post Most Americans celebrate Christmas, believe key parts of Jesus’ birth story first appeared on OSV News .",
-   "url": "https://www.osvnews.com/most-americans-celebrate-christmas-believe-key-parts-of-jesus-birth-story/?utm_source=rss&utm_medium=rss&utm_campaign=most-americans-celebrate-christmas-believe-key-parts-of-jesus-birth-story",
-   "canonical": "https://osvnews.com/most-americans-celebrate-christmas-believe-key-parts-of-jesus-birth-story",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Gina Christian",
-   "date": "2026-12-04T19:46:01.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20251204T0745-NYC-CHRISTMAS-STORE-1808899-1024x682.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c9120bde05",
-   "slug": "jesus-as-lamb-carving-unveiled-ahead-of-museum-of-the-bibles-dawn-of-c9120bde05",
-   "title": "Jesus-as-lamb carving unveiled ahead of Museum of the Bible's 'Dawn of Christianity' exhibit",
-   "summary": "The Museum of the Bible has unveiled a sculpture depicting Jesus as a lamb that dates back more than 1,500 years as it prepares to open a larger exhibit on Jordan’s significance in the birth of Christianity.",
-   "url": "https://www.christianpost.com/news/museum-of-the-bible-unveils-ancient-jesus-as-lamb-carving.html",
-   "canonical": "https://christianpost.com/news/museum-of-the-bible-unveils-ancient-jesus-as-lamb-carving.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ryan Foley",
-   "date": "2026-12-04T19:39:00.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "Jordan",
-   "countries": [
-    "Jordan"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272983_w_550_409_786_180.jpg?v=20261204144352",
-   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   }
  ]
