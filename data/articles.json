@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:53:33.577Z",
+ "updated": "2026-12-17T03:41:30.317Z",
  "count": 1500,
  "articles": [
   {
@@ -3305,6 +3305,34 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/jerusalem-patriarch-theof-1140x570-1-1024x512-1.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "62bb444a5a",
+   "slug": "acna-college-of-bishops-to-meet-in-conclave-to-elect-fourth-archbishop-62bb444a5a",
+   "title": "ACNA College of Bishops to Meet in Conclave to Elect Fourth Archbishop",
+   "summary": "FOR IMMEDIATE RELEASE December 16, 2026 ACNA College of Bishops to Meet in Conclave to Elect Fourth Archbishop The Rt. Rev. Julian Dobbs, Dean of the ...",
+   "url": "https://anglicanchurch.net/acna-college-of-bishops-to-meet-in-conclave-to-elect-fourth-archbishop/",
+   "canonical": "https://anglicanchurch.net/acna-college-of-bishops-to-meet-in-conclave-to-elect-fourth-archbishop",
+   "publisher": "The Anglican Church in North America",
+   "publisherHome": "https://anglicanchurch.net",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-16T08:43:00.000Z",
+   "firstSeen": "2026-12-17T03:41:30.317Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events",
+    "education"
+   ],
+   "sections": [],
+   "image": "https://anglicanchurch.net/wp-content/uploads/2026/12/Conclave-Wordmark-copy.png",
+   "imageCredit": "anglicanchurch",
    "alsoReportedBy": []
   },
   {
@@ -45698,37 +45726,6 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/fort%20hood%20shooting.png",
    "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f841100a9c",
-   "slug": "world-council-of-churches-general-secretary-shares-christmas-message-f841100a9c",
-   "title": "World Council of Churches general secretary shares Christmas message for 2026",
-   "summary": "[Episcopal News Service] The Rev. Jerry Pillay, general secretary of the World Council of Churches, issued the following message for Christmas 2026. Let All the Earth Rejoice!",
-   "url": "https://episcopalnewsservice.org/2026/12/04/world-council-of-churches-general-secretary-shares-christmas-message-for-2026/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/04/world-council-of-churches-general-secretary-shares-christmas-message-for-2026",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "Shireen Korkzan",
-   "date": "2026-12-04T20:24:44.000Z",
-   "firstSeen": "2026-12-05T02:27:21.841Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
-   "imageCredit": "Episcopal News Service",
    "alsoReportedBy": []
   }
  ]
