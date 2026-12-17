@@ -1,33 +1,4 @@
 {
- "12-05": {
-  "fetched": "2026-12-05T21:56:33.019Z",
-  "events": [
-   {
-    "year": 633,
-    "text": "Fourth Council of Toledo opens, presided over by Isidore of Seville.",
-    "url": "https://en.wikipedia.org/wiki/Fourth_Council_of_Toledo",
-    "page": "Fourth Council of Toledo"
-   },
-   {
-    "year": 1484,
-    "text": "Pope Innocent VIII issues the Summis desiderantes affectibus, a papal bull that deputizes Heinrich Kramer and Jacob Sprenger as inquisitors to root out alleged witchcraft in Germany.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_VIII",
-    "page": "Pope Innocent VIII"
-   },
-   {
-    "year": 1935,
-    "text": "Mary McLeod Bethune founds the National Council of Negro Women in New York City.",
-    "url": "https://en.wikipedia.org/wiki/Mary_McLeod_Bethune",
-    "page": "Mary McLeod Bethune"
-   },
-   {
-    "year": 2005,
-    "text": "The 6.8 Mw Lake Tanganyika earthquake shakes the eastern provinces of the Democratic Republic of the Congo with a maximum Mercalli intensity of X (Extreme), killing six people.",
-    "url": "https://en.wikipedia.org/wiki/2005_Lake_Tanganyika_earthquake",
-    "page": "2005 Lake Tanganyika earthquake"
-   }
-  ]
- },
  "12-06": {
   "fetched": "2026-12-06T21:55:47.967Z",
   "events": [
@@ -300,7 +271,7 @@
   ]
  },
  "12-17": {
-  "fetched": "2026-12-15T00:01:03.969Z",
+  "fetched": "2026-12-17T00:07:22.130Z",
   "events": [
    {
     "year": 283,
@@ -354,6 +325,35 @@
     "text": "Vietnam War: President Richard Nixon announces that the United States will engage North Vietnam in Operation Linebacker II, a series of Christmas bombings, after peace talks collapsed with North Vietnam on the 13th.",
     "url": "https://en.wikipedia.org/wiki/North_Vietnam",
     "page": "North Vietnam"
+   }
+  ]
+ },
+ "12-19": {
+  "fetched": "2026-12-17T00:07:22.130Z",
+  "events": [
+   {
+    "year": 653,
+    "text": "Pope Martin I, having been abducted by Byzantine authorities from Rome for his opposition to Monothelitism, is tried in Constantinople.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Martin_I",
+    "page": "Pope Martin I"
+   },
+   {
+    "year": 1154,
+    "text": "Henry II of England is crowned at Westminster Abbey.",
+    "url": "https://en.wikipedia.org/wiki/Westminster_Abbey",
+    "page": "Westminster Abbey"
+   },
+   {
+    "year": 1187,
+    "text": "Pope Clement III is elected.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Clement_III",
+    "page": "Pope Clement III"
+   },
+   {
+    "year": 2016,
+    "text": "A vehicular attack in Berlin, Germany, kills 12 and injures 56 people at a Christmas market.",
+    "url": "https://en.wikipedia.org/wiki/2016_Berlin_truck_attack",
+    "page": "2016 Berlin truck attack"
    }
   ]
  }
