@@ -1,7 +1,244 @@
 {
- "updated": "2026-12-18T12:45:34.758Z",
+ "updated": "2026-12-18T14:34:19.245Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "74338827c0",
+   "slug": "letters-to-god-at-christmas-from-sat-7s-persian-viewers-74338827c0",
+   "title": "Letters to God at Christmas from SAT-7’s Persian viewers",
+   "summary": "",
+   "url": "https://sat7.org/letters-to-god-at-christmas-from-sat-7s-persian-viewers/",
+   "canonical": "https://sat7.org/letters-to-god-at-christmas-from-sat-7s-persian-viewers",
+   "publisher": "SAT-7",
+   "publisherHome": "https://sat7.org",
+   "sourceId": "sat7",
+   "kind": "official",
+   "tier": 3,
+   "author": "Philemonas Armenis",
+   "date": "2026-12-18T14:33:34.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "Iran",
+   "countries": [
+    "Iran"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://sat7.org/wp-content/uploads/2026/12/main_feature-5.jpg",
+   "imageCredit": "SAT-7",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "66ef270736",
+   "slug": "five-things-friday-roundup-christmas-longings-66ef270736",
+   "title": "Five things Friday roundup: Christmas longings",
+   "summary": "At this time of year, many people joyously long for family gatherings, that perfect present under the tree and snow to fall. (I know my daughter dreams of a white Christmas.)",
+   "url": "https://anabaptistworld.org/five-things-friday-roundup-christmas-longings/",
+   "canonical": "https://anabaptistworld.org/five-things-friday-roundup-christmas-longings",
+   "publisher": "Anabaptist World",
+   "publisherHome": "https://anabaptistworld.org",
+   "sourceId": "anabaptistworld",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Jennie Wintermote",
+   "date": "2026-12-18T14:00:09.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/laura-hope-ZEno6N9U08k-unsplash.jpg",
+   "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "63363862e0",
+   "slug": "alaska-missionaries-at-the-ends-of-the-earth-63363862e0",
+   "title": "Alaska: Missionaries at the ends of the Earth",
+   "summary": "Bishop Steven John Maekawa, whose US Diocese of Fairbanks covers approximately two-thirds of Alaska, tells Vatican News about the spiritual life of Catholics, where some people wait a year or more for a priest to arrive by snowmobile, boat, or plane to celebrate the Sacraments.",
+   "url": "https://www.vaticannews.va/en/church/news/2026-12/alaska-missionaries-at-the-ends-of-the-earth.html",
+   "canonical": "https://vaticannews.va/en/church/news/2026-12/alaska-missionaries-at-the-ends-of-the-earth.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T13:30:00.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/jira-04.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a7ddb651cd",
+   "slug": "wcc-thanks-outgoing-un-secretary-general-antonio-guterres-a7ddb651cd",
+   "title": "WCC thanks outgoing UN secretary general António Guterres",
+   "summary": "World Council of Churches general secretary Rev. Prof. Dr Jerry Pillay thanked outgoing UN secretary general Ant ó nio Guterres for a decade of dedicated and consequential service to the global community.",
+   "url": "https://www.oikoumene.org/news/wcc-thanks-outgoing-un-secretary-general-antonio-guterres",
+   "canonical": "https://oikoumene.org/news/wcc-thanks-outgoing-un-secretary-general-antonio-guterres",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T13:22:35.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/PhotoByAlbinHillert_20211111_AH2_6365.jpg?itok=E-l7gmcU",
+   "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "de3807a8ce",
+   "slug": "wcc-general-secretary-congratulatory-letter-to-outgoing-un-secretary-de3807a8ce",
+   "title": "WCC General Secretary congratulatory letter to outgoing UN Secretary General Antonio Guterres",
+   "summary": "His Excellency Mr.",
+   "url": "https://www.oikoumene.org/resources/documents/wcc-general-secretary-congratulatory-letter-to-outgoing-un-secretary-general-antonio-guterres",
+   "canonical": "https://oikoumene.org/resources/documents/wcc-general-secretary-congratulatory-letter-to-outgoing-un-secretary-general-antonio-guterres",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T13:18:48.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "global",
+   "categories": [
+    "global",
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ce72a24ac3",
+   "slug": "fife-church-receives-prestigious-kings-award-for-community-outreach-ce72a24ac3",
+   "title": "Fife church receives prestigious King's Award for community outreach supporting over 1,000 families",
+   "summary": "A Church of Scotland congregation in Fife has received one of the UK's highest honours for voluntary organisations in recognition of its extensive community outreach work, which has supported over 1,000 families and individuals experiencing hardship.",
+   "url": "https://www.christiantoday.com/news/fife-church-receives-prestigious-king-s-award-for-community-outreach-supporting-over-1-000-families",
+   "canonical": "https://christiantoday.com/news/fife-church-receives-prestigious-king-s-award-for-community-outreach-supporting-over-1-000-families",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-18T13:04:00.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146049.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "512f0c8b00",
+   "slug": "ep-289-the-leonine-cardinal-512f0c8b00",
+   "title": "Ep. 289: The Leonine cardinal",
+   "summary": "Pope Leo XIV named seven new cardinals over the weekend— including Archbishop Ronald Hicks of New York.",
+   "url": "https://www.pillarcatholic.com/p/ep-289-the-leonine-cardinal",
+   "canonical": "https://pillarcatholic.com/p/ep-289-the-leonine-cardinal",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "JD Flynn",
+   "date": "2026-12-18T13:02:26.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!u03t!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F229842111%2Fcf5c14a4-f381-4791-8098-dd22bbf1dd96%2Ftranscoded-1797567241.png",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "aa36b77c56",
+   "slug": "aimm-appoints-new-executive-coordination-team-aa36b77c56",
+   "title": "AIMM appoints new executive coordination team",
+   "summary": "Africa Inter-Mennonite Mission has appointed Gomes de Miranda of Angola and Tara Burch of the United States as its executive coordination team.",
+   "url": "https://anabaptistworld.org/aimm-appoints-new-executive-coordination-team/",
+   "canonical": "https://anabaptistworld.org/aimm-appoints-new-executive-coordination-team",
+   "publisher": "Anabaptist World",
+   "publisherHome": "https://anabaptistworld.org",
+   "sourceId": "anabaptistworld",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Africa Inter-Mennonite Mission",
+   "date": "2026-12-18T12:49:10.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/aimm-gomes-de-miranda-tara-burch.jpg",
+   "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
   {
    "id": "6fa6c14884",
    "slug": "the-patriarch-of-alexandria-consecrated-a-church-in-guinea-6fa6c14884",
@@ -30,6 +267,125 @@
    "sections": [],
    "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-149.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cb300444e1",
+   "slug": "indian-priest-draws-on-hindu-artistic-heritage-for-vatican-nativity-cb300444e1",
+   "title": "Indian priest draws on Hindu artistic heritage for Vatican Nativity painting",
+   "summary": "Fr Antony Francis used the traditional art form of Kerala to portray the Holy Family in the Vatican's annual Nativity exhibition",
+   "url": "https://thecatholicherald.com/article/indian-priest-draws-on-hindu-artistic-heritage-for-vatican-nativity-painting",
+   "canonical": "https://thecatholicherald.com/article/indian-priest-draws-on-hindu-artistic-heritage-for-vatican-nativity-painting",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-18T12:30:00.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "India"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/holy-family-indian-art.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "564ec1fbd1",
+   "slug": "pope-leo-praises-polish-martyr-of-the-confessional-564ec1fbd1",
+   "title": "Pope Leo praises Polish martyr of the confessional",
+   "summary": "During this week’s Wednesday audience, Pope Leo praised the example of a Polish martyr: I extend a warm greeting to the Polish people. Four and a half centuries ago, St.",
+   "url": "https://aleteia.org/2026/12/18/pope-leo-praises-polish-martyr-of-the-confessional/",
+   "canonical": "https://aleteia.org/2026/12/18/pope-leo-praises-polish-martyr-of-the-confessional",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Philip Kosloski",
+   "date": "2026-12-18T12:27:27.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "Poland",
+   "countries": [
+    "Poland"
+   ],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F18%2Fpope-leo-praises-polish-martyr-of-the-confessional",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0ef8c34e65",
+   "slug": "is-pope-leo-giving-dating-advice-the-internet-thinks-so-0ef8c34e65",
+   "title": "Is Pope Leo giving dating advice? The internet thinks so",
+   "summary": "Ever since Pope Leo XIV assumed the Chair of St. Peter in May 2025, the internet has had an absolute field day with, well, pretty much everything he does.",
+   "url": "https://aleteia.org/2026/12/18/is-pope-leo-giving-dating-advice-the-internet-thinks-so/",
+   "canonical": "https://aleteia.org/2026/12/18/is-pope-leo-giving-dating-advice-the-internet-thinks-so",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Theresa Civantos Barber",
+   "date": "2026-12-18T12:23:20.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "global"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F18%2Fis-pope-leo-giving-dating-advice-the-internet-thinks-so",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b86176c14c",
+   "slug": "red-giving-machines-let-you-shop-for-people-in-need-b86176c14c",
+   "title": "Red Giving Machines let you shop for people in need",
+   "summary": "Maybe you’ve seen those bright red “vending machines” — but they’re not like any other vending machine. At these machines, you don’t get; you give.",
+   "url": "https://aleteia.org/2026/12/18/red-giving-machines-let-you-shop-for-people-in-need/",
+   "canonical": "https://aleteia.org/2026/12/18/red-giving-machines-let-you-shop-for-people-in-need",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Theresa Civantos Barber",
+   "date": "2026-12-18T12:18:00.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F18%2Fred-giving-machines-let-you-shop-for-people-in-need",
+   "imageCredit": "Aleteia",
    "alsoReportedBy": []
   },
   {
@@ -289,6 +645,43 @@
    "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796933181723-ELJAGSZ5UZKV15TL2WLA/shutterstock_2544678847.jpg?format=1500w",
    "imageCredit": "Religion Unplugged",
    "alsoReportedBy": []
+  },
+  {
+   "id": "372381f64e",
+   "slug": "archbishop-hicks-to-join-these-cardinal-electors-from-the-u-s-and-372381f64e",
+   "title": "Archbishop Hicks to join these cardinal electors from the U.S. and Canada",
+   "summary": "Among the seven new cardinals appointed by Pope Leo XIV is Archbishop Ronald Hicks of New York, who joins 21 previously-named cardinals from the United States and Canada.",
+   "url": "https://www.ewtnnews.com/vatican/archbishop-hicks-to-join-these-cardinal-electors-from-the-u-s-and-canada",
+   "canonical": "https://ewtnnews.com/vatican/archbishop-hicks-to-join-these-cardinal-electors-from-the-u-s-and-canada",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Francesca Pollio Fenton",
+   "date": "2026-12-18T11:00:00.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/ewtn-news/en/_TOM9873_v7ztrr?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/18/archbishop-hicks-to-join-these-cardinal-electors-from-the-u-s-and-canada/",
+     "canonical": "https://catholicworldreport.com/2026/12/18/archbishop-hicks-to-join-these-cardinal-electors-from-the-u-s-and-canada",
+     "date": "2026-12-18T11:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "4b520bb2eb",
@@ -815,6 +1208,35 @@
    "sections": [],
    "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-Christian_Charity_by_Il_Guercino_Dayton_Art_Institute.jpg",
    "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3c0a595ce7",
+   "slug": "church-of-england-closed-eyes-and-ears-to-sexual-abuse-say-victims-of-3c0a595ce7",
+   "title": "Church of England ‘closed eyes and ears’ to sexual abuse, say victims of priest",
+   "summary": "Chris Brain, 69, has been jailed for raping and sexually abusing 11 of his female followers while head of the Nine O’Clock Service.",
+   "url": "https://www.irishnews.com/news/uk/church-of-england-closed-eyes-and-ears-to-sexual-abuse-say-victims-of-priest-ENDEEPP3IFL57DUKLOTMTWOYLY/",
+   "canonical": "https://irishnews.com/news/uk/church-of-england-closed-eyes-and-ears-to-sexual-abuse-say-victims-of-priest-ENDEEPP3IFL57DUKLOTMTWOYLY",
+   "publisher": "The Irish News",
+   "publisherHome": "https://irishnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-18T05:35:00.000Z",
+   "firstSeen": "2026-12-18T14:34:19.245Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.irishnews.com/resizer/v2/SDTT6M3RDJKMTKXZGTPHH3JZ7Y.jpg?smart=true&auth=81585d44aa759746586a1c1e226a2f1cbfcfafcd4293926d7ac8fda7a04d9d7e&width=1200&height=630",
+   "imageCredit": "The Irish News",
    "alsoReportedBy": []
   },
   {
@@ -7498,6 +7920,12 @@
      "url": "https://www.ewtnnews.com/world/africa/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution",
      "canonical": "https://ewtnnews.com/world/africa/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution",
      "date": "2026-12-18T04:00:00.000Z"
+    },
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/18/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution/",
+     "canonical": "https://catholicworldreport.com/2026/12/18/nigerian-priest-urges-christians-to-turn-to-the-rosary-amid-persecution",
+     "date": "2026-12-18T12:00:00.000Z"
     }
    ]
   },
@@ -11738,7 +12166,14 @@
    ],
    "image": "https://articleeighteen.com/wp-content/uploads/2026/12/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Article 18",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Zenit News Agency",
+     "url": "https://zenit.org/2026/12/14/vatican-reaffirms-religious-freedom-and-civilian-protection-in-call-with-irans-president/",
+     "canonical": "https://zenit.org/2026/12/14/vatican-reaffirms-religious-freedom-and-civilian-protection-in-call-with-irans-president",
+     "date": "2026-12-14T15:17:00.000Z"
+    }
+   ]
   },
   {
    "id": "d42393558b",
@@ -14613,7 +15048,14 @@
    "sections": [],
    "image": "https://s.yimg.com/lo/mysterio/api/8dccc79573acf107a8c0775aa6b2df6afa79bb56ab87a2cd3b1bb6a6ca10debc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2Ff1b4256b1c7c7d5c7b6edd069dda56ee.jpg",
    "imageCredit": "Yahoo",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Fox News",
+     "url": "https://www.foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom",
+     "canonical": "https://foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom",
+     "date": "2026-12-15T03:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "72cb154fa2",
@@ -45251,509 +45693,6 @@
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2Fwhy-the-augustinians-owe-much-to-st-ambrose",
    "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1ca775085e",
-   "slug": "more-than-35-000-people-take-part-in-will-graham-evangelistic-1ca775085e",
-   "title": "More than 35,000 people take part in Will Graham evangelistic campaign in Brazil",
-   "summary": "As evening fell on the first night of Will Graham's evangelistic campaign in Salvador, Bahia, Brazil, people began lining up outside the Salvador Convention Center, according to the Billy Graham Evangelistic Association (BGEA).",
-   "url": "https://www.christiandaily.com/news/35-000-take-part-in-will-graham-evangelistic-campaign-in-brazil",
-   "canonical": "https://christiandaily.com/news/35-000-take-part-in-will-graham-evangelistic-campaign-in-brazil",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-07T12:17:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "region": "south-america",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4500.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6f0e01e948",
-   "slug": "2027-papal-trip-announced-6f0e01e948",
-   "title": "2027 papal trip announced",
-   "summary": "On December 7, 2026, the Holy See Press Office announced that Pope Leo XIV will visit Slovenia and Croatia from May 15 to 17, 2027.",
-   "url": "https://aleteia.org/2026/12/07/2027-papal-trip-announced/",
-   "canonical": "https://aleteia.org/2026/12/07/2027-papal-trip-announced",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Kathleen N. Hattrup",
-   "date": "2026-12-07T12:14:16.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F07%2F2027-papal-trip-announced",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "755df85265",
-   "slug": "catholic-leaders-call-for-repeal-of-scotlands-abortion-buffer-zone-law-755df85265",
-   "title": "Catholic leaders call for repeal of Scotland's abortion buffer zone law",
-   "summary": "The Catholic Archdiocese of St Andrews and Edinburgh has called on the Scottish Government to consider repealing or substantially amending its abortion buffer zone law.",
-   "url": "https://www.christiantoday.com/news/catholic-leaders-call-for-repeal-of-scotland-s-abortion-buffer-zone-law",
-   "canonical": "https://christiantoday.com/news/catholic-leaders-call-for-repeal-of-scotland-s-abortion-buffer-zone-law",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-07T12:14:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government",
-    "religious-freedom"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145969.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4578c0afaa",
-   "slug": "new-bishops-appointed-by-leo-xiv-bring-fresh-impetus-to-the-life-of-4578c0afaa",
-   "title": "New Bishops appointed by Leo XIV bring fresh impetus to the life of local Catholic communities in China",
-   "summary": "by Marta Zhao Rome – On the feast of St Francis Xavier, Co-Patron of the Catholic missions, Bishop Paul Liu Honggang of Datong, in China's Shanxi Province, presided over the ordination Mass of two new deacons of the diocese.",
-   "url": "https://www.fides.org/en/news/78522-New_Bishops_appointed_by_Leo_XIV_bring_fresh_impetus_to_the_life_of_local_Catholic_communities_in_China",
-   "canonical": "https://fides.org/en/news/78522-New_Bishops_appointed_by_Leo_XIV_bring_fresh_impetus_to_the_life_of_local_Catholic_communities_in_China",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T12:07:39.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "China",
-   "countries": [
-    "China"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23105.jpg",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "93550bed63",
-   "slug": "pope-we-must-disarm-hearts-words-hands-so-peace-may-spread-93550bed63",
-   "title": "Pope: We must disarm hearts, words, hands so peace may spread",
-   "summary": "Pope Leo XIV meets with the Leaders for Peace Association, and calls for efforts to build bridges and disarm “hearts, words, and hands” in the face of polarization and technological upheaval.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-leaders-for-peace-association.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-leaders-for-peace-association.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T11:56:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-delegazione-di--leaders-pour-la-paix-/1796638616165.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": [
-    {
-     "publisher": "LiCAS.news",
-     "url": "https://www.licas.news/2026/12/08/pope-we-must-disarm-hearts-words-hands-so-peace-may-spread/",
-     "canonical": "https://licas.news/2026/12/08/pope-we-must-disarm-hearts-words-hands-so-peace-may-spread",
-     "date": "2026-12-07T18:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "37f3a1cda8",
-   "slug": "adoration-key-to-priestly-formation-leo-tells-british-and-irish-37f3a1cda8",
-   "title": "Adoration key to priestly formation, Leo tells British and Irish seminarians",
-   "summary": "Leo XIV met members of five different houses of priestly formation on Monday, presenting guidance on their spiritual and intellectual training",
-   "url": "https://thecatholicherald.com/article/adoration-key-to-priestly-formation-leo-tells-british-and-irish-seminarians",
-   "canonical": "https://thecatholicherald.com/article/adoration-key-to-priestly-formation-leo-tells-british-and-irish-seminarians",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Haynes",
-   "date": "2026-12-07T11:52:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom",
-    "Ireland"
-   ],
-   "region": "europe",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Pope%20Scots%20college.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4aae9de8bb",
-   "slug": "at-least-80-killed-in-three-days-of-attacks-in-nigerias-plateau-state-4aae9de8bb",
-   "title": "At least 80 killed in three days of attacks in Nigeria's Plateau State",
-   "summary": "At least 80 people have been killed and hundreds injured in three days of attacks on Christian-majority communities in Nigeria's Plateau State, according to Open Doors.",
-   "url": "https://www.christiantoday.com/news/at-least-80-killed-in-three-days-of-attacks-in-nigeria-s-plateau-state",
-   "canonical": "https://christiantoday.com/news/at-least-80-killed-in-three-days-of-attacks-in-nigeria-s-plateau-state",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-07T11:37:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145968.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2aac198e24",
-   "slug": "pope-nativity-scene-and-christmas-tree-convey-living-memory-of-faith-2aac198e24",
-   "title": "Pope: Nativity scene and Christmas tree convey living memory of faith",
-   "summary": "Pope Leo XIV meets with donors of the Christmas displays in St.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-nativity-scene-christmas-tree-vatican-audience-donors.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-nativity-scene-christmas-tree-vatican-audience-donors.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T11:32:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-delegazione-dei-donatori-dell-albero-di-natale-e-del-/1796642221182.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c64f8a665c",
-   "slug": "for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-c64f8a665c",
-   "title": "‘For such a time as this': Faith leaders revisit Nostra Aetate as religious tensions rise worldwide",
-   "summary": "U. S. Catholic, Jewish and Muslim leaders gathered in Houston to discuss the Second Vatican Council document’s enduring impact on interfaith relations.",
-   "url": "https://www.ewtnnews.com/world/us/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-tise-worldwide",
-   "canonical": "https://ewtnnews.com/world/us/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-tise-worldwide",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Amira Abuzeid",
-   "date": "2026-12-07T11:30:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn1.ewtn.com/image/upload/9dbe1b5a-a9c8-40e6-b018-320d73353978",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/07/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-rise-worldwide/",
-     "canonical": "https://catholicworldreport.com/2026/12/07/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-rise-worldwide",
-     "date": "2026-12-07T11:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "6d60a97765",
-   "slug": "bishop-emeritus-of-south-africas-kroonstad-diocese-dies-at-74-6d60a97765",
-   "title": "Bishop Emeritus of South Africa’s Kroonstad Diocese Dies at 74, Eulogized As “a devoted and faithful shepherd”",
-   "summary": "Bishop Peter John Holiday , the Bishop Emeritus of South Africa’s Catholic Diocese of Kroonstad has passed on after an illness. He was aged 74.",
-   "url": "https://www.aciafrica.org/news/25815/bishop-emeritus-of-south-africas-kroonstad-diocese-dies-at-74-eulogized-as-a-devoted-and-faithful-shepherd",
-   "canonical": "https://aciafrica.org/news/25815/bishop-emeritus-of-south-africas-kroonstad-diocese-dies-at-74-eulogized-as-a-devoted-and-faithful-shepherd",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T11:24:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "South Africa",
-   "countries": [
-    "South Africa"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-07t092928_1796642785.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1dd1d28e43",
-   "slug": "pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027-1dd1d28e43",
-   "title": "Pope Leo XIV to visit Croatia and Slovenia in May 2027",
-   "summary": "The pope is also expected to travel to Seoul, South Korea for World Youth Day 2027 next August.",
-   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
-   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Hannah Brockhaus",
-   "date": "2026-12-07T11:19:26.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Slovenia",
-   "countries": [
-    "Slovenia",
-    "Croatia",
-    "South Korea"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/_MAR1138_52.JPG_o8ybhs",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "OSV News",
-     "url": "https://www.osvnews.com/vatican-pope-leo-to-visit-croatia-slovenia-in-may-2027/?utm_source=rss&utm_medium=rss&utm_campaign=vatican-pope-leo-to-visit-croatia-slovenia-in-may-2027",
-     "canonical": "https://osvnews.com/vatican-pope-leo-to-visit-croatia-slovenia-in-may-2027",
-     "date": "2026-12-07T14:20:10.000Z"
-    },
-    {
-     "publisher": "Vatican News",
-     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html",
-     "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html",
-     "date": "2026-12-07T11:02:42.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/07/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027/",
-     "canonical": "https://catholicworldreport.com/2026/12/07/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
-     "date": "2026-12-07T11:19:26.000Z"
-    },
-    {
-     "publisher": "CBCP News",
-     "url": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027/",
-     "canonical": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
-     "date": "2026-12-07T14:15:04.000Z"
-    },
-    {
-     "publisher": "Yahoo News",
-     "url": "https://www.yahoo.com/news/articles/pope-leo-xiv-visit-croatia-122204946.html",
-     "canonical": "https://yahoo.com/news/articles/pope-leo-xiv-visit-croatia-122204946.html",
-     "date": "2026-12-07T05:25:00.000Z"
-    },
-    {
-     "publisher": "Crux",
-     "url": "https://cruxnow.com/vatican/2026/12/croatia-and-slovenia-to-see-pope-leo-xiv/",
-     "canonical": "https://cruxnow.com/vatican/2026/12/croatia-and-slovenia-to-see-pope-leo-xiv",
-     "date": "2026-12-07T17:11:42.000Z"
-    },
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25839/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
-     "canonical": "https://aciafrica.org/news/25839/pope-leo-xiv-to-visit-croatia-and-slovenia-in-may-2027",
-     "date": "2026-12-07T10:10:00.000Z"
-    },
-    {
-     "publisher": "The Mercury News",
-     "url": "https://www.mercurynews.com/2026/12/07/pope-leo-croatia-slovenia-trip/",
-     "canonical": "https://mercurynews.com/2026/12/07/pope-leo-croatia-slovenia-trip",
-     "date": "2026-12-07T08:29:00.000Z"
-    },
-    {
-     "publisher": "U.S. News & World Report",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-07/pope-leo-to-visit-croatia-slovenia-in-may-on-first-confirmed-2027-trip",
-     "canonical": "https://usnews.com/news/world/articles/2026-12-07/pope-leo-to-visit-croatia-slovenia-in-may-on-first-confirmed-2027-trip",
-     "date": "2026-12-06T22:50:00.000Z"
-    },
-    {
-     "publisher": "Associated Press News",
-     "url": "https://apnews.com/article/pope-vatican-travel-croatia-slovenia-04bd8e5446a3315fab733c4c4c496328",
-     "canonical": "https://apnews.com/article/pope-vatican-travel-croatia-slovenia-04bd8e5446a3315fab733c4c4c496328",
-     "date": "2026-12-07T03:45:00.000Z"
-    },
-    {
-     "publisher": "Religion News Service",
-     "url": "https://religionnews.com/2026/12/10/pope-leo-xiv-will-visit-croatia-and-slovenia-in-may-in-first-confirmed-trips-for-2027/",
-     "canonical": "https://religionnews.com/2026/12/10/pope-leo-xiv-will-visit-croatia-and-slovenia-in-may-in-first-confirmed-trips-for-2027",
-     "date": "2026-12-10T16:05:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "4388eb148b",
-   "slug": "christian-leaders-say-churches-must-adapt-to-a-world-shaped-by-ai-4388eb148b",
-   "title": "Christian leaders say churches must adapt to a world shaped by AI, social media and gaming",
-   "summary": "Speakers at the Digital Day Conference discussed what AI means for Christian identity, how churches can reach young people through gaming and why online evangelism needs to lead to personal relationships.",
-   "url": "https://www.christiantoday.com/news/christian-leaders-say-churches-must-adapt-to-a-world-shaped-by-ai-social-media-and-gaming",
-   "canonical": "https://christiantoday.com/news/christian-leaders-say-churches-must-adapt-to-a-world-shaped-by-ai-social-media-and-gaming",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-07T11:15:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145967.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ba944f230f",
-   "slug": "cardinal-ravasi-fraternity-means-building-harmony-amid-diversity-ba944f230f",
-   "title": "Cardinal Ravasi: Fraternity means building harmony amid diversity",
-   "summary": "Some 380 nominations from over 92 countries have been submitted for the 2027 Zayed Award for Human Fraternity. Meeting in Rome, the international jury includes Judge Mohamed Abdelsalam, who describes human fraternity as “the antidote to the problems and challenges facing humanity”, including wars and conflicts.",
-   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/zayed-award-cardinal-ravasi-fraternity-means-building-harmony.html",
-   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/zayed-award-cardinal-ravasi-fraternity-means-building-harmony.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T11:13:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Italy",
-   "countries": [
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-comitato-del-premio-zayed-per-la-fraternita--umana/1796468511899.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "946bb851f6",
-   "slug": "pope-protection-of-human-dignity-must-prevail-in-every-circumstance-946bb851f6",
-   "title": "Pope: Protection of human dignity must prevail in every circumstance",
-   "summary": "In a message to a conference on international humanitarian law, Pope Leo XIV says “it is imperative to uphold in all circumstances the inherent God-given dignity of every person.”",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-protection-of-human-dignity-must-prevail.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-protection-of-human-dignity-must-prevail.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T11:04:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/06/07/2026-06-07-viaggio-apostolico-in-spagna---santa-messa-in-plaza-d/1780821663482.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
    "alsoReportedBy": []
   }
  ]
