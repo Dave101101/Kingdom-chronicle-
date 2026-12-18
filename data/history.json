@@ -1,21 +1,4 @@
 {
- "12-06": {
-  "fetched": "2026-12-06T21:55:47.967Z",
-  "events": [
-   {
-    "year": 1060,
-    "text": "Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_II",
-    "page": "Pope Nicholas II"
-   },
-   {
-    "year": 1803,
-    "text": "Five French warships attempting to escape the Royal Naval blockade of Saint-Domingue are all seized by British warships, signifying the end of the Haitian Revolution.",
-    "url": "https://en.wikipedia.org/wiki/Blockade_of_Saint-Domingue",
-    "page": "Blockade of Saint-Domingue"
-   }
-  ]
- },
  "12-07": {
   "fetched": "2026-12-07T15:23:50.404Z",
   "events": [
@@ -312,7 +295,7 @@
   ]
  },
  "12-18": {
-  "fetched": "2026-12-16T00:11:26.108Z",
+  "fetched": "2026-12-18T01:29:03.147Z",
   "events": [
    {
     "year": 1352,
@@ -360,6 +343,41 @@
     "text": "A vehicular attack in Berlin, Germany, kills 12 and injures 56 people at a Christmas market.",
     "url": "https://en.wikipedia.org/wiki/2016_Berlin_truck_attack",
     "page": "2016 Berlin truck attack"
+   }
+  ]
+ },
+ "12-20": {
+  "fetched": "2026-12-18T01:29:03.147Z",
+  "events": [
+   {
+    "year": 944,
+    "text": "Byzantine Emperor Romanos I Lekapenos is arrested by two of his sons, forced to abdicate and to live as a monk for the rest of his life.",
+    "url": "https://en.wikipedia.org/wiki/List_of_Byzantine_emperors",
+    "page": "List of Byzantine emperors"
+   },
+   {
+    "year": 1192,
+    "text": "Richard I of England is captured and imprisoned by Leopold V of Austria on his way home to England after the Third Crusade.",
+    "url": "https://en.wikipedia.org/wiki/Leopold_V%2C_Duke_of_Austria",
+    "page": "Leopold V, Duke of Austria"
+   },
+   {
+    "year": 1334,
+    "text": "Election of pope Benedict XII, a Cistercian monk, following the death of pope John XXII earlier that month.",
+    "url": "https://en.wikipedia.org/wiki/1334_conclave",
+    "page": "1334 conclave"
+   },
+   {
+    "year": 1985,
+    "text": "Pope John Paul II announces the creation of World Youth Day.",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+    "page": "Pope John Paul II"
+   },
+   {
+    "year": 2024,
+    "text": "Six people are killed and over 200 are injured when an anti-Islam activist drives a car into a crowd at a Christmas market in Magdeburg, Germany.",
+    "url": "https://en.wikipedia.org/wiki/2024_Magdeburg_car_attack",
+    "page": "2024 Magdeburg car attack"
    }
   ]
  }

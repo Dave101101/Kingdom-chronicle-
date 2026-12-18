@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-17T23:38:38.995Z",
+ "updated": "2026-12-18T01:27:14.076Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "c397a3d9c9",
+   "slug": "former-missionary-who-sexually-abused-boys-in-haiti-sentenced-to-33-c397a3d9c9",
+   "title": "Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison",
+   "summary": "Judge Donald C. Nugent handed down the 33-year sentence to Jeriah Mast, 45, of Millersburg, Ohio, at a federal courthouse in Cleveland.",
+   "url": "https://religionnews.com/2026/12/17/former-missionary-who-sexually-abused-boys-in-haiti-sentenced-to-33-years-in-prison/",
+   "canonical": "https://religionnews.com/2026/12/17/former-missionary-who-sexually-abused-boys-in-haiti-sentenced-to-33-years-in-prison",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Peter Smith",
+   "date": "2026-12-18T00:11:11.000Z",
+   "firstSeen": "2026-12-18T01:27:14.076Z",
+   "country": "Haiti",
+   "countries": [
+    "Haiti"
+   ],
+   "region": "north-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
   {
    "id": "58ac14f36d",
    "slug": "pakistani-christian-acquitted-of-blasphemy-after-4-years-in-prison-58ac14f36d",
@@ -196,6 +225,42 @@
    "image": "https://media.religionnews.com/uploads/2026/12/webRNS-David-Lamberth1-277x369.jpg",
    "imageCredit": "Religion News Service",
    "alsoReportedBy": []
+  },
+  {
+   "id": "66ab42baab",
+   "slug": "texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-66ab42baab",
+   "title": "Texas Sen.-elect James Talarico meets with Pope Leo days after saying ICE would detain Holy Family",
+   "summary": "The Democratic politician invited the pontiff to visit Texas days after saying the Holy Family would be detained if they were in the United States today.",
+   "url": "https://www.ewtnnews.com/vatican/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy",
+   "canonical": "https://ewtnnews.com/vatican/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Ishmael Adibuah",
+   "date": "2026-12-17T21:49:29.000Z",
+   "firstSeen": "2026-12-18T01:27:14.076Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/8022c6ff-005c-48b9-af1d-a811b1e016c1?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/17/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy-family/",
+     "canonical": "https://catholicworldreport.com/2026/12/17/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy-family",
+     "date": "2026-12-17T21:49:29.000Z"
+    }
+   ]
   },
   {
    "id": "9c0561df62",
@@ -1392,7 +1457,14 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2024/04/The-Conversation-RED-logo.png?fit=512%2C512&ssl=1",
    "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Religion News Service",
+     "url": "https://religionnews.com/2026/12/17/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today/",
+     "canonical": "https://religionnews.com/2026/12/17/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today",
+     "date": "2026-12-18T00:17:11.000Z"
+    }
+   ]
   },
   {
    "id": "a878c2c0fe",
@@ -1450,6 +1522,35 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273151_w_550_308_648_166.jpg?v=20261217111712",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d32cab9ece",
+   "slug": "indias-anti-christian-violence-on-the-rise-says-human-rights-group-d32cab9ece",
+   "title": "India's anti-Christian violence on the rise says human rights group",
+   "summary": "Hindu vigilante groups in Indian states ruled by the Hindu nationalist Bharatiya Janata Party (BJP) have threatened Christian worshipers, vandalized churches, and disrupted prayer meetings and ...",
+   "url": "https://www.ecumenicalnews.com/article/indias-anti-christian-violence-on-the-rise-says-human-rights-group/61443.htm",
+   "canonical": "https://ecumenicalnews.com/article/indias-anti-christian-violence-on-the-rise-says-human-rights-group/61443.htm",
+   "publisher": "Ecumenical News",
+   "publisherHome": "https://ecumenicalnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-17T16:15:00.000Z",
+   "firstSeen": "2026-12-18T01:27:14.076Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://cdn.ecumenicalnews.com/full/23790/indian-christians.jpg",
+   "imageCredit": "Ecumenical News",
    "alsoReportedBy": []
   },
   {
@@ -1795,7 +1896,20 @@
    "sections": [],
    "image": "https://publisher-assets.ncregister.com/pb-ncregister/swp/hv9hms/media/2026121717120_24ba14fc2d41b903f73b10da505a8e220e006bd93bb350eb82523f7bd2ae3d92.jpg",
    "imageCredit": "National Catholic Register",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "EWTN News (Catholic News Agency)",
+     "url": "https://www.ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
+     "canonical": "https://ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
+     "date": "2026-12-17T22:29:00.000Z"
+    },
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/17/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134/",
+     "canonical": "https://catholicworldreport.com/2026/12/17/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
+     "date": "2026-12-17T22:29:00.000Z"
+    }
+   ]
   },
   {
    "id": "ecd186aaf1",
@@ -45672,93 +45786,6 @@
    ],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272986_w_550_367.jpg?v=20261206120839",
    "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "65f44ad8d7",
-   "slug": "duca-accused-priest-in-direct-disobedience-65f44ad8d7",
-   "title": "Duca: Accused priest in ‘direct disobedience’",
-   "summary": "Dec. 5 announcement did not address an ongoing “Vos estis” investigation.",
-   "url": "https://www.pillarcatholic.com/p/duca-accused-priest-in-direct-disobedience",
-   "canonical": "https://pillarcatholic.com/p/duca-accused-priest-in-direct-disobedience",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "The Pillar",
-   "date": "2026-12-06T17:00:59.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!paV-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf4111ca-ebd8-4e73-88b8-29770a5be4fd_1642x990.png",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b0ff17b3f6",
-   "slug": "pope-leo-at-rome-parish-walking-together-to-make-the-deserts-of-the-b0ff17b3f6",
-   "title": "Pope Leo at Rome Parish: Walking together to make the deserts of the city bloom",
-   "summary": "During his third pastoral visit to a parish in the Diocese of Rome this Advent, Pope Leo XIV meets the community of Sant’Eligio, in the east of the city, and urges the community to care for the most vulnerable and transform places of desolation into places of justice, solidarity, and fraternity.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-walking-together-to-make-the-deserts-of-the-city-bloom.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-06T17:00:00.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "Italy",
-   "countries": [
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/06/2026-12-06-visita-pastorale-alla-parrocchia-di-sant-eligio-a-ovi/1796575614619.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7748d9df26",
-   "slug": "us-army-carries-out-nidal-hasans-execution-at-fort-hood-7748d9df26",
-   "title": "US Army carries out Nidal Hasan’s execution at Fort Hood",
-   "summary": "The former Army major was sentenced to death for the 2009 Fort Hood shooting. Catholic leaders, including the Archbishop for the Military Services, had opposed the execution and urged Catholic personnel to seek exemption from participating",
-   "url": "https://thecatholicherald.com/article/us-army-carries-out-nidal-hasan-s-execution-at-fort-hood",
-   "canonical": "https://thecatholicherald.com/article/us-army-carries-out-nidal-hasan-s-execution-at-fort-hood",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Christine Rousselle",
-   "date": "2026-12-06T16:31:07.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/fort%20hood%20memorial.png",
-   "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
   }
  ]
