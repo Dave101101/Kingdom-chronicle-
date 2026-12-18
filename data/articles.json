@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-18T03:15:15.988Z",
+ "updated": "2026-12-18T05:03:22.827Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "533242649a",
+   "slug": "church-leaders-setting-ai-limits-and-prioritizing-human-connections-533242649a",
+   "title": "Church Leaders Setting AI Limits And Prioritizing Human Connections",
+   "summary": "(ANALYSIS) Church leaders are trying out AI in a way that conforms with biblical teachings while setting limits on its use.",
+   "url": "https://religionunplugged.com/news/2026/12/18/church-leaders-setting-limits-on-ai-use",
+   "canonical": "https://religionunplugged.com/news/2026/12/18/church-leaders-setting-limits-on-ai-use",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Pauline Hope Cheong",
+   "date": "2026-12-18T05:01:00.000Z",
+   "firstSeen": "2026-12-18T05:03:22.827Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797534005824-OHGWPJUDKV2CL72878HY/unsplash-image-eGGFZ5X2LnA.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "331773c84d",
+   "slug": "locals-finding-hope-in-the-land-of-christ-331773c84d",
+   "title": "Locals finding hope in the land of Christ",
+   "summary": "Being born and growing up in Beit Sahour, the Shepherds’ Field (where the shepherds first received the good news of the birth of Jesus Christ and shared it with the world), gave Shatha a special connection to the history of Christianity.",
+   "url": "https://www.christiandaily.com/news/locals-finding-hope-in-the-land-of-christ",
+   "canonical": "https://christiandaily.com/news/locals-finding-hope-in-the-land-of-christ",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-18T04:30:00.000Z",
+   "firstSeen": "2026-12-18T05:03:22.827Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4545.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c8f1d4dad6",
+   "slug": "a-rare-opportunity-for-mainline-christianity-c8f1d4dad6",
+   "title": "A rare opportunity for Mainline Christianity",
+   "summary": "For decades now, the predominant voice of religion in American has been Religious Right evangelicalism. It hasn’t been a pleasant voice. Instead, it’s been an angry, fearful, authoritarian, arrogant, judgmental, narrow-minded, intolerant, exclusive, cruel and highly partisan voice.",
+   "url": "https://baptistnews.com/article/a-rare-opportunity-for-mainline-christianity/",
+   "canonical": "https://baptistnews.com/article/a-rare-opportunity-for-mainline-christianity",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Martin Thielen",
+   "date": "2026-12-18T04:02:01.000Z",
+   "firstSeen": "2026-12-18T05:03:22.827Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/04/shutterstock_2711703331.jpg?fit=150%2C62&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
   {
    "id": "dc96ecb9b6",
    "slug": "does-your-church-website-meet-these-five-basic-tests-dc96ecb9b6",
@@ -60,6 +143,33 @@
    ],
    "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2025/12/CardinalDavid-1.jpg",
    "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7c4e38f7d1",
+   "slug": "biographer-to-understand-blessed-fulton-j-sheen-you-need-to-know-this-7c4e38f7d1",
+   "title": "Biographer: To understand Blessed Fulton J. Sheen, you need to know this one thing",
+   "summary": "Cheryl C. D. Hughes is the author of two recent biographies of Blessed Fulton J. Sheen: Archbishop Fulton J. Sheen: Convert Maker (2024) and Fulton J. Sheen: God’s Great Communicator (2026), both published by Ignatius",
+   "url": "https://www.catholicworldreport.com/2026/12/17/interview-with-cherly-hughes-about-bl-fulton-sheen/",
+   "canonical": "https://catholicworldreport.com/2026/12/17/interview-with-cherly-hughes-about-bl-fulton-sheen",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Carl E. Olson",
+   "date": "2026-12-18T02:02:08.000Z",
+   "firstSeen": "2026-12-18T05:03:22.827Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2017/03/anderson_3.6-150x150.jpg",
+   "imageCredit": "Catholic World Report",
    "alsoReportedBy": []
   },
   {
@@ -2592,7 +2702,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/17/2026-12-17-operatori-impegnati-nella-prevenzione-e-nel-recupero-/1797506833100.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "LiCAS.news",
+     "url": "https://www.licas.news/2026/12/18/pope-addiction-requires-accompaniment-not-repression/",
+     "canonical": "https://licas.news/2026/12/18/pope-addiction-requires-accompaniment-not-repression",
+     "date": "2026-12-18T04:34:48.000Z"
+    }
+   ]
   },
   {
    "id": "670b135e40",
@@ -45639,137 +45756,6 @@
      "url": "https://www.ncronline.org/news/usccb-message-after-fort-hood-execution-power-over-life-and-death-belongs-god-alone",
      "canonical": "https://ncronline.org/news/usccb-message-after-fort-hood-execution-power-over-life-and-death-belongs-god-alone",
      "date": "2026-12-07T17:46:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "ae6678f127",
-   "slug": "why-do-smaller-dioceses-perform-the-best-an-examination-and-analysis-ae6678f127",
-   "title": "Why do smaller dioceses perform the best? An examination and analysis",
-   "summary": "Recent quantitative research into U. S. Catholic diocesan performance reveals a striking, counter-intuitive reality: diocesan size inversely correlates with organizational, vocational, and missional vitality. Not a single diocese in the top quartile of performance between 2000",
-   "url": "https://www.catholicworldreport.com/2026/12/06/why-do-the-top-performing-dioceses-skew-small/",
-   "canonical": "https://catholicworldreport.com/2026/12/06/why-do-the-top-performing-dioceses-skew-small",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Fr. Daniel Brandenburg LC",
-   "date": "2026-12-07T00:34:58.000Z",
-   "firstSeen": "2026-12-07T03:30:56.106Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2023/07/stainedglass_light_unpslash-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2ef3763a33",
-   "slug": "gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-2ef3763a33",
-   "title": "Gunmen kill at least 80, mostly Christians, in house-to-house attacks in Nigeria's Plateau state",
-   "summary": "Local leaders say at least 80 people, most of them Christians, were killed in three days of attacks on Berom villages. Some report up to 100 deaths.",
-   "url": "https://www.ewtnnews.com/world/africa/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigeria-s-plateau-state",
-   "canonical": "https://ewtnnews.com/world/africa/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigeria-s-plateau-state",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "EWTN News Staff",
-   "date": "2026-12-07T00:01:04.000Z",
-   "firstSeen": "2026-12-07T03:30:56.106Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/en/NigeriaAttacks083126_vhdjuq",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/06/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigerias-plateau-state/",
-     "canonical": "https://catholicworldreport.com/2026/12/06/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigerias-plateau-state",
-     "date": "2026-12-07T00:01:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "0997f3422a",
-   "slug": "common-home-tv-releases-series-on-catholic-christian-influencer-0997f3422a",
-   "title": "Common Home TV releases series on Catholic, Christian influencer culture",
-   "summary": "What happens when a Christian influencer’s delivery undermines their message? A new Common Home TV podcast series explores faith and influencer culture, asking how Christians can share their beliefs online with charity and respect for human dignity.",
-   "url": "https://catholicweekly.com.au/common-home-tv-releases-series-on-catholic-christian-influencer-culture/?utm_source=rss&utm_medium=rss&utm_campaign=common-home-tv-releases-series-on-catholic-christian-influencer-culture",
-   "canonical": "https://catholicweekly.com.au/common-home-tv-releases-series-on-catholic-christian-influencer-culture",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Elizabeth Nunes",
-   "date": "2026-12-06T23:55:41.000Z",
-   "firstSeen": "2026-12-07T03:30:56.106Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Screenshot-257.png",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f01f3f8f85",
-   "slug": "political-conflict-mars-venezuelan-pilgrimage-f01f3f8f85",
-   "title": "Political conflict mars Venezuelan pilgrimage",
-   "summary": "The pilgrimage to Coromoto was affected by reports of attacks by pro-Chavista groups. Bishop Owaldo Araque called for a spiritual and political renewal.",
-   "url": "https://www.ewtnnews.com/world/americas/political-conflict-mars-venezuelan-pilgrimage",
-   "canonical": "https://ewtnnews.com/world/americas/political-conflict-mars-venezuelan-pilgrimage",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Andrés Henríquez",
-   "date": "2026-12-06T20:34:27.000Z",
-   "firstSeen": "2026-12-06T21:53:51.524Z",
-   "country": "Venezuela",
-   "countries": [
-    "Venezuela"
-   ],
-   "region": "south-america",
-   "category": "government",
-   "categories": [
-    "government",
-    "events"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/21bf655a-93b4-45ea-b90e-6c18e647af16",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/06/political-conflict-mars-venezuelan-pilgrimage/",
-     "canonical": "https://catholicworldreport.com/2026/12/06/political-conflict-mars-venezuelan-pilgrimage",
-     "date": "2026-12-06T20:34:27.000Z"
     }
    ]
   }
