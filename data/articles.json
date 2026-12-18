@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-18T07:12:18.804Z",
+ "updated": "2026-12-18T09:00:32.147Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "3d7db4f90d",
+   "slug": "cebu-archbishop-love-not-decorations-makes-christmas-3d7db4f90d",
+   "title": "Cebu archbishop: Love, not decorations, makes Christmas",
+   "summary": "The best Christmas decorations are not bought in stores or hung on walls but found in hearts filled with love",
+   "url": "https://cbcpnews.net/cbcpnews/cebu-archbishop-love-not-decorations-makes-christmas/",
+   "canonical": "https://cbcpnews.net/cbcpnews/cebu-archbishop-love-not-decorations-makes-christmas",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-18T08:55:23.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261218-AbpUy-MisaDeGallo-StGabrieltheArchangelParish-SantanderCebu-Cadcom-01.jpeg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9831e1665e",
+   "slug": "archbishop-of-america-to-young-carolers-your-voices-soared-to-the-9831e1665e",
+   "title": "Archbishop of America to young carolers: “Your voices soared to the Heavens”",
+   "summary": "The joyful sounds of Christmas carols in Greek and English filled St. Nicholas Greek Orthodox Church and National Shrine on Monday, Dec. 14, as more than 65 students from grades 3, 4, and 5 at St.",
+   "url": "https://orthodoxtimes.com/archbishop-of-america-to-young-carolers-your-voices-soared-to-the-heavens/",
+   "canonical": "https://orthodoxtimes.com/archbishop-of-america-to-young-carolers-your-voices-soared-to-the-heavens",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-18T08:36:20.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Greece"
+   ],
+   "region": "north-america",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/1-10.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6da64fc58c",
+   "slug": "memory-of-martyr-sebastian-saint-michael-and-martyr-zoe-6da64fc58c",
+   "title": "Memory of Martyr Sebastian, Saint Michael and Martyr Zoe",
+   "summary": "The Church commemorates Martyr Sebastian, Saint Michael the Confessor, and Martyr Zoe. Saint Sebastian was born in Mediolanum, now known as Milan, Italy. He was raised by devout parents and was introduced to the teachings of the Orthodox Church.",
+   "url": "https://orthodoxtimes.com/memory-of-martyr-sebastian-saint-michael-and-martyr-zoe-6/",
+   "canonical": "https://orthodoxtimes.com/memory-of-martyr-sebastian-saint-michael-and-martyr-zoe-6",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-18T08:14:55.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/sevastianos.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
   {
    "id": "8a7b739bf5",
    "slug": "cardinal-pizzaballa-arrives-in-gaza-ahead-of-christmas-mass-8a7b739bf5",
@@ -142,6 +232,35 @@
    ],
    "sections": [],
    "image": "https://www.licas.news/wp-content/uploads/2026/12/2-10-768x537.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b5b726fb57",
+   "slug": "five-decades-of-faith-and-service-define-indonesian-priests-b5b726fb57",
+   "title": "Five decades of faith and service define Indonesian priest’s missionary journey",
+   "summary": "An Indonesian priest’s golden jubilee recalls decades of friendship, religious formation and dedication to communities beyond familiar surroundings",
+   "url": "https://www.licas.news/2026/12/18/five-decades-of-faith-and-service-define-indonesian-priests-missionary-journey/",
+   "canonical": "https://licas.news/2026/12/18/five-decades-of-faith-and-service-define-indonesian-priests-missionary-journey",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mathias Hariyadi",
+   "date": "2026-12-18T05:05:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Indonesia",
+   "countries": [
+    "Indonesia"
+   ],
+   "region": "asia",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-1.13.28-PM-768x382.png",
    "imageCredit": "LiCAS.news",
    "alsoReportedBy": []
   },
@@ -715,6 +834,65 @@
    "sections": [],
    "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/17/110816/110816-parsons_source_file.jpg",
    "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f0db73397b",
+   "slug": "uganda-in-line-for-pope-leo-xivs-next-african-journey-apostolic-f0db73397b",
+   "title": "Uganda in Line for Pope Leo XIV’s Next African Journey, Apostolic Nuncio Says",
+   "summary": "Uganda will be among the countries considered for Pope Leo XIV’s next Apostolic Journey to Africa, the Apostolic Nuncio in the East African nation has told the country’s Prime Minister Robinah Nabbanja .",
+   "url": "https://www.aciafrica.org/news/26079/uganda-in-line-for-pope-leo-xivs-next-african-journey-apostolic-nuncio-says",
+   "canonical": "https://aciafrica.org/news/26079/uganda-in-line-for-pope-leo-xivs-next-african-journey-apostolic-nuncio-says",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T20:55:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Uganda",
+   "countries": [
+    "Uganda"
+   ],
+   "region": "africa",
+   "category": "events",
+   "categories": [
+    "events",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-18t091808_1797581961.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1d9709a068",
+   "slug": "catholic-other-religious-leaders-in-dr-congo-call-for-united-action-1d9709a068",
+   "title": "Catholic, Other Religious Leaders in DR Congo Call for United Action against Ebola, Denounce Misinformation",
+   "summary": "Catholic and other religious leaders in the Democratic Republic of the Congo (DRC) have called for urgent collective action to contain the country’s 17th Ebola Virus Disease epidemic, urging the public to reject misinformation, adhere to preventive measures, and support health workers.",
+   "url": "https://www.aciafrica.org/news/26081/catholic-other-religious-leaders-in-dr-congo-call-for-united-action-against-ebola-denounce-misinformation",
+   "canonical": "https://aciafrica.org/news/26081/catholic-other-religious-leaders-in-dr-congo-call-for-united-action-against-ebola-denounce-misinformation",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T20:50:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "region": "africa",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-18t091309_1797582030.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2472,8 +2650,43 @@
      "url": "https://www.catholicworldreport.com/2026/12/17/synod-group-proposes-more-support-for-bishops-amid-growth-in-burnout-and-depression/",
      "canonical": "https://catholicworldreport.com/2026/12/17/synod-group-proposes-more-support-for-bishops-amid-growth-in-burnout-and-depression",
      "date": "2026-12-17T14:33:26.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26083/synod-group-proposes-more-support-for-bishops-amid-growth-in-burnout-and-depression",
+     "canonical": "https://aciafrica.org/news/26083/synod-group-proposes-more-support-for-bishops-amid-growth-in-burnout-and-depression",
+     "date": "2026-12-17T20:33:00.000Z"
     }
    ]
+  },
+  {
+   "id": "70122e2c92",
+   "slug": "nigerian-bishop-urges-catholic-politicians-to-put-integrity-service-70122e2c92",
+   "title": "Nigerian Bishop Urges Catholic Politicians to Put Integrity, Service First ahead of 2027 Polls",
+   "summary": "Ahead of Nigeria’s 2027 general elections, the Apostolic Administrator of the country’s Catholic Diocese of Abakaliki has challenged Catholic politicians to uphold integrity, accountability, and transparency, and to place the common good above personal and partisan interests.",
+   "url": "https://www.aciafrica.org/news/26093/nigerian-bishop-urges-catholic-politicians-to-put-integrity-service-first-ahead-of-2027-polls",
+   "canonical": "https://aciafrica.org/news/26093/nigerian-bishop-urges-catholic-politicians-to-put-integrity-service-first-ahead-of-2027-polls",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T14:31:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-18t091705_1797582739.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
   },
   {
    "id": "ff6365254d",
@@ -2500,6 +2713,35 @@
    "sections": [],
    "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/image1-1.png",
    "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "fcb75a185e",
+   "slug": "someone-elses-success-does-not-constitute-your-failure-catholic-fcb75a185e",
+   "title": "“Someone else’s success does not constitute your failure”: Catholic University President in Cameroon to Graduates",
+   "summary": "The President of the Catholic University Institute of Buea (CUIB) in Cameroon has challenged graduates to shun unhealthy competition in their professional lives, encouraging them to cultivate cooperation, diligence, and mutual encouragement.",
+   "url": "https://www.aciafrica.org/news/26085/someone-elses-success-does-not-constitute-your-failure-catholic-university-president-in-cameroon-to-graduates",
+   "canonical": "https://aciafrica.org/news/26085/someone-elses-success-does-not-constitute-your-failure-catholic-university-president-in-cameroon-to-graduates",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T14:25:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Cameroon",
+   "countries": [
+    "Cameroon"
+   ],
+   "region": "africa",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-18t090917_1797582371.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2531,6 +2773,64 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/tu-scendi-dalle-stelle-concerto-foggia.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "24b72c9fb1",
+   "slug": "let-us-all-arrive-safely-kenyan-catholic-bishop-warns-against-24b72c9fb1",
+   "title": "“Let us all arrive safely”: Kenyan Catholic Bishop Warns Against Reckless Driving During Christmas, New Year Festivities",
+   "summary": "The Local Ordinary of Kenya’s Military Ordinariate , Bishop Wallace Ng’ang’a Gachihi , has appealed to motorists to avoid speeding, driving under the influence of alcohol, and driving while fatigued during the Christmas and New Year festivities.",
+   "url": "https://www.aciafrica.org/news/26091/let-us-all-arrive-safely-kenyan-catholic-bishop-warns-against-reckless-driving-during-christmas-new-year-festivities",
+   "canonical": "https://aciafrica.org/news/26091/let-us-all-arrive-safely-kenyan-catholic-bishop-warns-against-reckless-driving-during-christmas-new-year-festivities",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T13:30:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-18t091130_1797582666.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1b560eb298",
+   "slug": "catholic-network-turns-to-small-christian-communities-to-combat-human-1b560eb298",
+   "title": "Catholic Network Turns to Small Christian Communities to Combat Human Trafficking in Mozambique",
+   "summary": "The Catholic anti-human trafficking network Talitha Kum Mozambique (TAKUMO) is intensifying awareness campaigns in Small Christian Communities (SCCs) in the Southern African nation to protect people displaced by armed conflict from exploitation.",
+   "url": "https://www.aciafrica.org/news/26087/catholic-network-turns-to-small-christian-communities-to-combat-human-trafficking-in-mozambique",
+   "canonical": "https://aciafrica.org/news/26087/catholic-network-turns-to-small-christian-communities-to-combat-human-trafficking-in-mozambique",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T13:26:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-18t090731_1797582548.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -3697,6 +3997,36 @@
    "sections": [],
    "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146030.jpg",
    "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a59d907fa5",
+   "slug": "tanzanias-dar-es-salaam-archdiocese-to-mark-end-of-franciscan-jubilee-a59d907fa5",
+   "title": "Tanzania’s Dar-es-Salaam Archdiocese to Mark End of Franciscan Jubilee Year with Pilgrimage Honoring Pugu Martyrs",
+   "summary": "The Catholic Archdiocese of Dar-es-Salaam in Tanzania is to mark the conclusion of the Franciscan Jubilee Year with a special pilgrimage honoring the Pugu Martyrs on 9 January 2027.",
+   "url": "https://www.aciafrica.org/news/26089/tanzanias-dar-es-salaam-archdiocese-to-mark-end-of-franciscan-jubilee-year-with-pilgrimage-honoring-pugu-martyrs",
+   "canonical": "https://aciafrica.org/news/26089/tanzanias-dar-es-salaam-archdiocese-to-mark-end-of-franciscan-jubilee-year-with-pilgrimage-honoring-pugu-martyrs",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-17T08:29:00.000Z",
+   "firstSeen": "2026-12-18T09:00:32.147Z",
+   "country": "Tanzania",
+   "countries": [
+    "Tanzania"
+   ],
+   "region": "africa",
+   "category": "events",
+   "categories": [
+    "events",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-18t091201_1797582611.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -45434,333 +45764,6 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/lavreontiki-metropolitan-and-elpidophoros-in-usa.jpg",
    "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4ba0bc58ba",
-   "slug": "new-resource-pack-details-the-lives-of-8-northern-saints-4ba0bc58ba",
-   "title": "New resource pack details the lives of 8 northern saints",
-   "summary": "The Venerable Bede is a key source of information about Dark Age England.",
-   "url": "https://www.christiantoday.com/news/new-resource-pack-details-the-lives-of-8-northern-saints",
-   "canonical": "https://christiantoday.com/news/new-resource-pack-details-the-lives-of-8-northern-saints",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-07T07:01:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145939.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4c15e617de",
-   "slug": "metropolitan-epifaniy-to-ecumenical-patriarch-continue-to-defend-the-4c15e617de",
-   "title": "Metropolitan Epifaniy to Ecumenical Patriarch: Continue to defend the Unity of the Church against false teachings",
-   "summary": "Metropolitan Epifaniy of Kyiv and All Ukraine highlighted the deep and enduring spiritual bonds between the Orthodox Church of Ukraine and the Ecumenical Patriarchate in his address following the consecration of the church at the Ukrainian Embassy in Ankara on Sunday, December 6, 2026.",
-   "url": "https://orthodoxtimes.com/metropolitan-epifaniy-to-ecumenical-patriarch-continue-to-defend-the-unity-of-the-church-against-false-teachings/",
-   "canonical": "https://orthodoxtimes.com/metropolitan-epifaniy-to-ecumenical-patriarch-continue-to-defend-the-unity-of-the-church-against-false-teachings",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-07T07:00:06.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Ukraine",
-   "countries": [
-    "Ukraine"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders",
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/kyiv-epifaniy.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2448c14c97",
-   "slug": "6-archaeological-finds-of-2026-that-illuminate-biblical-history-early-2448c14c97",
-   "title": "6 archaeological finds of 2026 that illuminate biblical history, early Christianity",
-   "summary": "From charred wood near Mount Ararat to a 1,500-year-old Nile Delta monastery, here are six archaeological finds CP reported in 2026 that shed light on the Bible and early Christianity.",
-   "url": "https://www.christianpost.com/news/6-archaeological-finds-that-illuminate-biblical-history-in-2026.html",
-   "canonical": "https://christianpost.com/news/6-archaeological-finds-that-illuminate-biblical-history-in-2026.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Anugrah Kumar",
-   "date": "2026-12-07T06:28:43.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273012_w_550_367.jpg?v=20261207085323",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": [
-    {
-     "publisher": "Baptist News Global",
-     "url": "https://baptistnews.com/article/6-archaeological-finds-of-2026-that-illuminate-biblical-history-early-christianity/",
-     "canonical": "https://baptistnews.com/article/6-archaeological-finds-of-2026-that-illuminate-biblical-history-early-christianity",
-     "date": "2026-12-07T18:05:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "2b5867e2e5",
-   "slug": "william-wolfe-urges-us-churches-to-speak-english-2b5867e2e5",
-   "title": "William Wolfe urges US churches to speak English",
-   "summary": "“American churches should advertise their services and have their websites in English. The spiritual gospel mission is not license to undermine the most foundational civil & national ties like a shared language.",
-   "url": "https://baptistnews.com/article/william-wolfe-urges-us-churches-to-speak-english/",
-   "canonical": "https://baptistnews.com/article/william-wolfe-urges-us-churches-to-speak-english",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Mark Wingfield",
-   "date": "2026-12-07T06:26:01.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/04/wwolfe.jpg?fit=150%2C63&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d64be2afc8",
-   "slug": "does-catholic-dogma-teach-a-different-gospel-d64be2afc8",
-   "title": "Does Catholic dogma teach a different gospel?",
-   "summary": "Catholics and Protestants share important beliefs. The question is whether doctrines such as Purgatory, papal infallibility and the Marian dogmas belong in the Gospel itself.",
-   "url": "https://www.christianpost.com/voices/does-catholic-dogma-teach-a-different-gospel.html",
-   "canonical": "https://christianpost.com/voices/does-catholic-dogma-teach-a-different-gospel.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Dan Delzell",
-   "date": "2026-12-07T05:24:06.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273009_w_550_367.jpg?v=20261207010946",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4ba50641e7",
-   "slug": "the-grinch-descends-on-cape-cod-school-to-ban-christmas-4ba50641e7",
-   "title": "The Grinch descends on Cape Cod school to ban Christmas",
-   "summary": "Harwich, Mass. , was once best known for cranberries. Now it may be remembered as the town that tried to cancel Christmas.",
-   "url": "https://www.christianpost.com/voices/the-grinch-descends-on-cape-cod-school-to-ban-christmas.html",
-   "canonical": "https://christianpost.com/voices/the-grinch-descends-on-cape-cod-school-to-ban-christmas.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Joshua Arnold",
-   "date": "2026-12-07T05:18:16.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273005_w_550_383.jpg?v=20261207010857",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cd869f7ddc",
-   "slug": "a-romantics-use-of-ai-cd869f7ddc",
-   "title": "A Romantic’s Use of AI",
-   "summary": "If we reserve creative tasks, including writing, for humans, there must be certain tasks for which we can rightly use AI, even in ministry.",
-   "url": "https://livingchurch.org/covenant/a-romantic-use-of-ai/",
-   "canonical": "https://livingchurch.org/covenant/a-romantic-use-of-ai",
-   "publisher": "The Living Church",
-   "publisherHome": "https://livingchurch.org",
-   "sourceId": "livingchurch",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Steve Rice",
-   "date": "2026-12-07T05:13:03.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-Fountain_pen_writing_literacy.jpg",
-   "imageCredit": "The Living Church",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3ec2921bd1",
-   "slug": "sharing-a-platform-is-not-an-endorsement-sbc-president-says-3ec2921bd1",
-   "title": "Sharing a platform is not an endorsement, SBC president says",
-   "summary": "“Appearing at a conference does not imply endorsement of others who may be speaking,” Willy Rice told a conservative Christian news outlet while defending his planned platform sharing with Christian nationalist Doug Wilson.",
-   "url": "https://baptistnews.com/article/sharing-a-platform-is-not-an-endorsement-sbc-president-says/",
-   "canonical": "https://baptistnews.com/article/sharing-a-platform-is-not-an-endorsement-sbc-president-says",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Mark Wingfield",
-   "date": "2026-12-07T05:03:13.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/06/RNS-Willy-Rice-SBC-2026-2048x1360-1.jpg?fit=150%2C63&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c0ff656def",
-   "slug": "never-underestimate-the-destructive-power-of-the-collectively-stupid-c0ff656def",
-   "title": "Never underestimate the destructive power of the collectively stupid",
-   "summary": "On the 10th anniversary of Hitler's rise to power, Dietrich Bonhoeffer warned his fellow conspirators of a danger greater than malice: mass stupidity. More than 80 years later, his warning describes our own moment with unsettling accuracy.",
-   "url": "https://www.christianpost.com/voices/never-underestimate-the-destructive-power-of-stupid-people.html",
-   "canonical": "https://christianpost.com/voices/never-underestimate-the-destructive-power-of-stupid-people.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Robin Schumacher",
-   "date": "2026-12-07T05:01:13.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272993_w_550_413_565_414.jpg?v=20261207010640",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9a53bad731",
-   "slug": "zimbabwes-preachers-wield-power-beyond-the-pulpit-9a53bad731",
-   "title": "Zimbabwe’s Preachers Wield Power Beyond The Pulpit",
-   "summary": "A long list of celebrity preachers — many from the U. S. — are often welcomed like prominent diplomats by the country’s top government leaders, hosting massive, concert-like gatherings to preach the Gospel and to perform before thousands.",
-   "url": "https://religionunplugged.com/news/zimbabwe-prophets-gatekeepers-to-global-pentecostal-celebrity",
-   "canonical": "https://religionunplugged.com/news/zimbabwe-prophets-gatekeepers-to-global-pentecostal-celebrity",
-   "publisher": "Religion Unplugged",
-   "publisherHome": "https://religionunplugged.com",
-   "sourceId": "religionunplugged",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Calvin Manika",
-   "date": "2026-12-07T05:01:00.000Z",
-   "firstSeen": "2026-12-07T03:30:56.106Z",
-   "country": "Zimbabwe",
-   "countries": [
-    "Zimbabwe"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1789139657581-H00NZ2CGCRXSWUJZFG0R/pentecostal-zimbabwe.jpg?format=1500w",
-   "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "55dc81fb06",
-   "slug": "nigeria-attacks-kill-80-most-of-them-christians-sources-say-worthy-55dc81fb06",
-   "title": "Nigeria Attacks Kill 80, Most Of Them Christians, Sources Say (Worthy News Investigation)",
-   "summary": "Nigeria attacks kill 80 people, mostly Christians, according to local sources, as gunmen destroy churches and homes and displace thousands in Plateau State.",
-   "url": "https://www.worthynews.com/119633-nigeria-attacks-kill-80-mostly-christians",
-   "canonical": "https://worthynews.com/119633-nigeria-attacks-kill-80-mostly-christians",
-   "publisher": "Worthy Christian News",
-   "publisherHome": "https://worthynews.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-07T04:54:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [
-    "special-reports"
-   ],
-   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=111904&type=gif&hash=44f4f83d1569aa8ff279ede2bdc3664e",
-   "imageCredit": "Worthy Christian News",
    "alsoReportedBy": []
   }
  ]
