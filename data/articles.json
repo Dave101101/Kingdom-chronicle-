@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-18T12:38:34.057Z",
+ "updated": "2026-12-18T12:45:34.758Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "6fa6c14884",
+   "slug": "the-patriarch-of-alexandria-consecrated-a-church-in-guinea-6fa6c14884",
+   "title": "The Patriarch of Alexandria consecrated a Church in Guinea",
+   "summary": "On Thursday, December 17, 2026, the feast day of Saint Dionysios of Zakynthos, Archbishop of Aegina, Pope and Patriarch Theodore II of Alexandria and All Africa, travelled to the city of Kindia, Guinea, where he consecrated the newly built Holy Church of the Most Holy Theotokos Gorgoepikoos.",
+   "url": "https://orthodoxtimes.com/the-patriarch-of-alexandria-consecrated-a-church-in-guinea/",
+   "canonical": "https://orthodoxtimes.com/the-patriarch-of-alexandria-consecrated-a-church-in-guinea",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-18T12:43:23.000Z",
+   "firstSeen": "2026-12-18T12:45:34.758Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt",
+    "Guinea"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-149.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
   {
    "id": "707898458b",
    "slug": "patriarch-of-romania-on-his-name-day-prophet-daniel-remained-faithful-707898458b",
@@ -29,6 +59,91 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/romania-1.png",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "394b943c7c",
+   "slug": "how-the-three-holy-youths-in-the-bible-are-connected-to-christmas-394b943c7c",
+   "title": "How the Three Holy Youths in the Bible are connected to Christmas",
+   "summary": "Technically there does not exist a season of Advent in the Byzantine calendar observed by Eastern Catholics and Eastern Orthodox. Advent is the liturgical season celebrated by the Roman Rite of the Catholic Church and is not shared by Catholics in the Eastern Church.",
+   "url": "https://aleteia.org/2026/12/18/how-the-three-holy-youths-in-the-bible-are-connected-to-christmas/",
+   "canonical": "https://aleteia.org/2026/12/18/how-the-three-holy-youths-in-the-bible-are-connected-to-christmas",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Philip Kosloski",
+   "date": "2026-12-18T12:04:23.000Z",
+   "firstSeen": "2026-12-18T12:45:34.758Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F18%2Fhow-the-three-holy-youths-in-the-bible-are-connected-to-christmas",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "22162b58b8",
+   "slug": "5-bible-verses-that-might-surprise-you-this-christmas-22162b58b8",
+   "title": "5 Bible verses that might surprise you this Christmas",
+   "summary": "By now, most of us could probably arrange a Nativity scene with our eyes closed. Mary and Joseph beside the manger, shepherds with their sheep, and three Wise Men carrying gifts.",
+   "url": "https://aleteia.org/2026/12/18/5-bible-verses-that-might-surprise-you-this-christmas/",
+   "canonical": "https://aleteia.org/2026/12/18/5-bible-verses-that-might-surprise-you-this-christmas",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Cerith Gardiner",
+   "date": "2026-12-18T12:02:40.000Z",
+   "firstSeen": "2026-12-18T12:45:34.758Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F18%2F5-bible-verses-that-might-surprise-you-this-christmas",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e58d230cbf",
+   "slug": "pope-to-children-be-artists-of-peace-and-friendship-e58d230cbf",
+   "title": "Pope to children: Be artists of peace and friendship",
+   "summary": "Meeting with young people of Italian Catholic Action ahead of Christmas, Pope Leo XIV encourages them never to lose their sense of wonder at God's love and to use their unique gifts to draw a more just and fraternal world.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-children-be-artists-of-peace-and-friendship.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-to-children-be-artists-of-peace-and-friendship.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T12:00:00.000Z",
+   "firstSeen": "2026-12-18T12:45:34.758Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/18/2026-12-18-ragazzi-dell-azione-cattolica-italiana/1797594712023.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
    "alsoReportedBy": []
   },
   {
@@ -521,9 +636,9 @@
     "France"
    ],
    "region": "europe",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/dec_1639427980.jpg/640",
@@ -11352,35 +11467,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "d1db0c3ff5",
-   "slug": "fewer-than-half-of-church-of-england-headquarters-staff-are-christian-d1db0c3ff5",
-   "title": "Fewer than half of Church of England headquarters staff are Christian",
-   "summary": "Fewer than half of the staff at the Church of England’s national headquarters are Christian, this Substack can reveal. Just 48 per cent of employees of the National Church Institutions, the bodies ...",
-   "url": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian/",
-   "canonical": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T16:00:00.000Z",
-   "firstSeen": "2026-12-16T13:12:50.616Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "022b14ef83",
    "slug": "pope-heads-to-egypt-with-christians-in-retreat-across-middle-east-022b14ef83",
    "title": "Pope heads to Egypt with Christians in retreat across Middle East",
@@ -11407,6 +11493,35 @@
    "sections": [],
    "image": "https://www.the-star.co.ke/assets/img/logo.webp",
    "imageCredit": "The Star",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d1db0c3ff5",
+   "slug": "fewer-than-half-of-church-of-england-headquarters-staff-are-christian-d1db0c3ff5",
+   "title": "Fewer than half of Church of England headquarters staff are Christian",
+   "summary": "Fewer than half of the staff at the Church of England’s national headquarters are Christian, this Substack can reveal. Just 48 per cent of employees of the National Church Institutions, the bodies ...",
+   "url": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian/",
+   "canonical": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T16:00:00.000Z",
+   "firstSeen": "2026-12-16T13:12:50.616Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45638,131 +45753,6 @@
     "global-church"
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/06/07/2026-06-07-viaggio-apostolico-in-spagna---santa-messa-in-plaza-d/1780821663482.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1cf8ff7b17",
-   "slug": "an-ai-generated-tim-keller-voice-will-deliver-his-sermons-in-30-1cf8ff7b17",
-   "title": "An AI-Generated Tim Keller Voice Will Deliver His Sermons in 30 Languages",
-   "summary": "While Victor Cruz was studying at Reformed Theological Seminary in Orlando, Florida, in the mid-1990s, one of his professors shared some advice: Before starting a new congregation, you should have at least a year’s worth of sermons prepared in advance so that you can focus on spending time with people and getting to know the",
-   "url": "https://www.christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global/",
-   "canonical": "https://christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global",
-   "publisher": "Christianity Today",
-   "publisherHome": "https://www.christianitytoday.com",
-   "sourceId": "ct",
-   "kind": "christian",
-   "tier": 1,
-   "author": "James Thompson",
-   "date": "2026-12-07T11:00:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/tim-keller-preaching.jpeg?resize=1200,628",
-   "imageCredit": "Christianity Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f7c9648536",
-   "slug": "archbishop-sherrington-shocked-as-one-in-three-viable-pregnancies-in-f7c9648536",
-   "title": "Archbishop Sherrington ‘shocked’ as one in three viable pregnancies in England and Wales end in abortion",
-   "summary": "Official figures show that 292,015 abortions took place in England and Wales in 2024, the highest annual total since the Abortion Act was introduced",
-   "url": "https://thecatholicherald.com/article/archbishop-sherrington-shocked-as-one-in-three-viable-pregnancies-in-england-and-wales-end-in-abortion",
-   "canonical": "https://thecatholicherald.com/article/archbishop-sherrington-shocked-as-one-in-three-viable-pregnancies-in-england-and-wales-end-in-abortion",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "The Catholic Herald",
-   "date": "2026-12-07T11:00:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/archbishop-sherrington-2.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6f8c516823",
-   "slug": "bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-6f8c516823",
-   "title": "Bishops in Nigeria plan to monitor over 60% of polling stations to help ensure ethical elections",
-   "summary": "The president of the country’s bishops conference, Archbishop Matthew Man-Oso Ndagoso, said the Church is committed to supporting the government to ensure just and fair elections.",
-   "url": "https://www.ewtnnews.com/world/africa/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections",
-   "canonical": "https://ewtnnews.com/world/africa/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Sabrine Amboka",
-   "date": "2026-12-07T10:58:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/ewtn-news/af/images/nigeria_1632524872",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/07/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections/",
-     "canonical": "https://catholicworldreport.com/2026/12/07/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections",
-     "date": "2026-12-07T10:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "806c17cff4",
-   "slug": "pope-to-seminarians-make-time-for-christ-in-prayer-806c17cff4",
-   "title": "Pope to seminarians: Make time for Christ in prayer",
-   "summary": "Pope Leo XIV meets with three English-speaking Pontifical Colleges and urges seminarians and lay students to make time for prayer, persevere in their studies, and draw on their own experience to share the joy of knowing Christ.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-students-and-seminarians-make-time-for-christ-in-prayer.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-to-students-and-seminarians-make-time-for-christ-in-prayer.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T10:28:00.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/07/2026-12-07-comunita--dei-pontifici-collegi-irlandese--scozzese-e/1796639813446.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
    "alsoReportedBy": []
   }
