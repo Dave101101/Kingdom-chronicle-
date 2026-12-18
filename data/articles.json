@@ -1,7 +1,121 @@
 {
- "updated": "2026-12-18T05:23:54.684Z",
+ "updated": "2026-12-18T07:12:18.804Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "8a7b739bf5",
+   "slug": "cardinal-pizzaballa-arrives-in-gaza-ahead-of-christmas-mass-8a7b739bf5",
+   "title": "Cardinal Pizzaballa arrives in Gaza ahead of Christmas Mass",
+   "summary": "The Latin Patriarch of Jerusalem will celebrate Christmas Mass at the Holy Family Church, as Gaza's displaced population faces flooding, cold weather and deteriorating living conditions",
+   "url": "https://thecatholicherald.com/article/cardinal-pizzaballa-arrives-in-gaza-ahead-of-christmas-mass",
+   "canonical": "https://thecatholicherald.com/article/cardinal-pizzaballa-arrives-in-gaza-ahead-of-christmas-mass",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-18T07:00:00.000Z",
+   "firstSeen": "2026-12-18T07:12:18.804Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/pizzaballa-gaza.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f263ec9150",
+   "slug": "in-photos-catholics-in-vietnam-urged-to-make-advent-confession-a-path-f263ec9150",
+   "title": "IN PHOTOS: Catholics in Vietnam urged to make Advent confession a path to genuine conversion",
+   "summary": "Faithful are reminded that receiving God's mercy requires acknowledging personal shortcomings, correcting mistakes and embracing the Gospel's teachings",
+   "url": "https://www.licas.news/2026/12/18/in-photos-catholics-in-vietnam-urged-to-make-advent-confession-a-path-to-genuine-conversion/",
+   "canonical": "https://licas.news/2026/12/18/in-photos-catholics-in-vietnam-urged-to-make-advent-confession-a-path-to-genuine-conversion",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "LiCAS.news",
+   "date": "2026-12-18T06:40:08.000Z",
+   "firstSeen": "2026-12-18T07:12:18.804Z",
+   "country": "Vietnam",
+   "countries": [
+    "Vietnam"
+   ],
+   "region": "asia",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/972154183_1232233029129702_3033220377110820684_n-768x512.jpeg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2dc57ef916",
+   "slug": "philippine-bishops-urge-restraint-justice-and-national-healing-after-2dc57ef916",
+   "title": "Philippine bishops urge restraint, justice, and national healing after Sara Duterte ouster",
+   "summary": "Church leaders urge Filipinos to reject partisan divisions, protect the integrity of public service and strengthen democratic institutions",
+   "url": "https://www.licas.news/2026/12/18/philippine-bishops-urge-restraint-justice-and-national-healing-after-sara-duterte-ouster/",
+   "canonical": "https://licas.news/2026/12/18/philippine-bishops-urge-restraint-justice-and-national-healing-after-sara-duterte-ouster",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mark Saludes",
+   "date": "2026-12-18T06:21:18.000Z",
+   "firstSeen": "2026-12-18T07:12:18.804Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20261217__E2R67B4__v1__HighRes__PhilippinesPoliticsDuterteImpeachment-768x512.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d7926565e1",
+   "slug": "the-spiritual-discipline-of-motherhood-d7926565e1",
+   "title": "The Spiritual Discipline of Motherhood",
+   "summary": "Gestating and nursing mothers give of their bodies, like Christ, so that another might live. There is a particular spirituality to motherhood.",
+   "url": "https://livingchurch.org/covenant/the-spiritual-discipline-of-motherhood/",
+   "canonical": "https://livingchurch.org/covenant/the-spiritual-discipline-of-motherhood",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Emily Hylden",
+   "date": "2026-12-18T05:41:36.000Z",
+   "firstSeen": "2026-12-18T07:12:18.804Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-Christian_Charity_by_Il_Guercino_Dayton_Art_Institute.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
   {
    "id": "71b85cdecd",
    "slug": "thai-catechists-urged-to-live-faith-not-just-teach-it-71b85cdecd",
@@ -660,7 +774,14 @@
    "sections": [],
    "image": "https://media.religionnews.com/uploads/2026/12/religion-hub-AP-4290513-0O9sW1-scaled.jpg",
    "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "America Magazine",
+     "url": "https://www.americamagazine.org/news/2026/12/17/marko-rupnik-abuse-artist-slovenia-pope-leo-visit/",
+     "canonical": "https://americamagazine.org/news/2026/12/17/marko-rupnik-abuse-artist-slovenia-pope-leo-visit",
+     "date": "2026-12-17T13:29:00.000Z"
+    }
+   ]
   },
   {
    "id": "0782b6be96",
@@ -5616,35 +5737,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "746ebe7b0a",
-   "slug": "in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration-746ebe7b0a",
-   "title": "In Pakistan, Christmas fairs turn faith into a shared celebration",
-   "summary": "Church compounds and homes are decorated, and rooftops across Christian neighborhoods glow with colorful lights all night as families in cities and villages alike look forward to an older tradition: ...",
-   "url": "https://www.heraldmalaysia.com/news/in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration/93862/2",
-   "canonical": "https://heraldmalaysia.com/news/in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration/93862/2",
-   "publisher": "Herald Malaysia",
-   "publisherHome": "https://heraldmalaysia.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-16T16:00:00.000Z",
-   "firstSeen": "2026-12-17T07:40:07.535Z",
-   "country": "Pakistan",
-   "countries": [
-    "Pakistan"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "eb3cd6c9ee",
    "slug": "talarico-meets-pope-leo-xiv-as-dispute-over-his-holy-family-eb3cd6c9ee",
    "title": "Talarico Meets Pope Leo XIV as Dispute Over His Holy Family Immigration Analogy Continues",
@@ -5671,6 +5763,35 @@
    "sections": [],
    "image": "https://img.hoodline.com/2026/12/talarico-meets-pope-leo-xiv-as-dispute-over-his-holy-family-immigration-analogy-continues.webp",
    "imageCredit": "Hoodline",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "746ebe7b0a",
+   "slug": "in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration-746ebe7b0a",
+   "title": "In Pakistan, Christmas fairs turn faith into a shared celebration",
+   "summary": "Church compounds and homes are decorated, and rooftops across Christian neighborhoods glow with colorful lights all night as families in cities and villages alike look forward to an older tradition: ...",
+   "url": "https://www.heraldmalaysia.com/news/in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration/93862/2",
+   "canonical": "https://heraldmalaysia.com/news/in-pakistan-christmas-fairs-turn-faith-into-a-shared-celebration/93862/2",
+   "publisher": "Herald Malaysia",
+   "publisherHome": "https://heraldmalaysia.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-16T16:00:00.000Z",
+   "firstSeen": "2026-12-17T07:40:07.535Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45640,118 +45761,6 @@
    ],
    "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=111904&type=gif&hash=44f4f83d1569aa8ff279ede2bdc3664e",
    "imageCredit": "Worthy Christian News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "25927fbcb9",
-   "slug": "church-disengagement-hurts-giving-to-secular-charities-study-finds-25927fbcb9",
-   "title": "Church disengagement hurts giving to secular charities, study finds",
-   "summary": "When people leave a church, their money usually leaves with them, decreasing donations to churches. But a new study says disengagement from church typically leads to declines in charitable giving to both religious and secular causes.",
-   "url": "https://baptistnews.com/article/church-disengagement-hurts-giving-to-secular-charities-study-finds/",
-   "canonical": "https://baptistnews.com/article/church-disengagement-hurts-giving-to-secular-charities-study-finds",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Steve Rabey",
-   "date": "2026-12-07T04:32:43.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2018/02/Offering-Plate.jpg?fit=150%2C150&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b939419739",
-   "slug": "if-jesus-walked-the-earth-this-christmas-b939419739",
-   "title": "If Jesus walked the earth this Christmas",
-   "summary": "He would serve meals at the homeless shelter, and he would wash the feet of the patrons. He would visit Christian leaders, and most would not enjoy the visit.",
-   "url": "https://baptistnews.com/article/if-jesus-walked-the-earth-this-christmas/",
-   "canonical": "https://baptistnews.com/article/if-jesus-walked-the-earth-this-christmas",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Tommy McDearis",
-   "date": "2026-12-07T03:55:16.000Z",
-   "firstSeen": "2026-12-07T15:21:57.303Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2025/12/shutterstock_1850533870.jpg?fit=150%2C150&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d54773487b",
-   "slug": "maronite-prayer-breakfast-brings-nsw-leaders-together-for-peace-d54773487b",
-   "title": "Maronite prayer breakfast brings NSW leaders together for peace",
-   "summary": "Bishop Antoine-Charbel Tarabay has called on Australians to challenge prejudice before it becomes accepted.",
-   "url": "https://catholicweekly.com.au/maronite-prayer-breakfast-for-peace-strathfield/?utm_source=rss&utm_medium=rss&utm_campaign=maronite-prayer-breakfast-for-peace-strathfield",
-   "canonical": "https://catholicweekly.com.au/maronite-prayer-breakfast-for-peace-strathfield",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Staff Writers",
-   "date": "2026-12-07T03:25:37.000Z",
-   "firstSeen": "2026-12-07T03:30:56.106Z",
-   "country": "Lebanon",
-   "countries": [
-    "Lebanon"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Bishop-Tarabay-scaled.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "37767c6501",
-   "slug": "sacred-heart-parishioner-catherine-turns-102-with-faith-and-family-at-37767c6501",
-   "title": "Sacred Heart parishioner Catherine turns 102 with faith and family at her side",
-   "summary": "Through more than a century of change, Catherine’s Catholic faith has remained a constant. As she turns 102, she still lives independently, tends her garden and keeps up with the world.",
-   "url": "https://catholicweekly.com.au/cabramatta-parishioner-catherine-turns-102/?utm_source=rss&utm_medium=rss&utm_campaign=cabramatta-parishioner-catherine-turns-102",
-   "canonical": "https://catholicweekly.com.au/cabramatta-parishioner-catherine-turns-102",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Staff Writers",
-   "date": "2026-12-07T03:03:25.000Z",
-   "firstSeen": "2026-12-07T03:30:56.106Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Catherine.jpg",
-   "imageCredit": "The Catholic Weekly",
    "alsoReportedBy": []
   }
  ]
