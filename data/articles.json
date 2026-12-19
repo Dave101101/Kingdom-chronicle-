@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-19T07:01:21.392Z",
+ "updated": "2026-12-19T08:49:08.588Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "b3edb56fb5",
+   "slug": "memory-of-martyr-boniface-of-tarsus-and-righteous-aglaia-b3edb56fb5",
+   "title": "Memory of Martyr Boniface of Tarsus and Righteous Aglaia",
+   "summary": "The Church commemorates Martyr Boniface of Tarsus and Righteous Aglaia, who lived in the 3rd century AD in Rome during the period of severe persecution. Though she came from a noble Roman family, Saint Aglaia was distinguished for her justice and her benevolent feelings towards the humble.",
+   "url": "https://orthodoxtimes.com/memory-of-martyr-boniface-of-tarsus-and-righteous-aglaia-3/",
+   "canonical": "https://orthodoxtimes.com/memory-of-martyr-boniface-of-tarsus-and-righteous-aglaia-3",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-19T08:34:37.000Z",
+   "firstSeen": "2026-12-19T08:49:08.588Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2020/12/Agioi_Vonifatios-Aglaia.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
   {
    "id": "0f486f3257",
    "slug": "the-week-in-review-steubenville-saved-a-statue-beheaded-pizzaballa-0f486f3257",
@@ -29,6 +58,33 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/pizzaballa-taybeh.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "021bd002af",
+   "slug": "european-christians-must-not-be-overlooked-as-calls-grow-for-eu-021bd002af",
+   "title": "European Christians ‘must not be overlooked’ as calls grow for EU action against anti-Christian hatred",
+   "summary": "A Christian legal advocacy organisation has warned that the hostility faced by Christians in Europe should not be overlooked, as efforts to secure greater protection for believers gain momentum within the European Parliament.",
+   "url": "https://www.christiantoday.com/news/european-christians-must-not-be-overlooked-as-calls-grow-for-eu-action-against-anti-christian-hatred",
+   "canonical": "https://christiantoday.com/news/european-christians-must-not-be-overlooked-as-calls-grow-for-eu-action-against-anti-christian-hatred",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-19T07:00:00.000Z",
+   "firstSeen": "2026-12-19T08:49:08.588Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146052.jpg",
+   "imageCredit": "Christian Today",
    "alsoReportedBy": []
   },
   {
@@ -337,6 +393,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "5f83930a4d",
+   "slug": "christmas-painful-reminder-of-lost-homes-broken-family-ties-for-5f83930a4d",
+   "title": "Christmas Painful Reminder of “lost homes, broken family ties” for Nigeria’s Displaced Communities: Catholic Bishop",
+   "summary": "In most communities in Nigeria today, the Christmas story carries a painful message for millions struggling to find shelter, security, and a place to call home, a Catholic Bishop in the West African country where attacks against Christians have been on the rise has said.",
+   "url": "https://www.aciafrica.org/news/26101/christmas-painful-reminder-of-lost-homes-broken-family-ties-for-nigerias-displaced-communities-catholic-bishop",
+   "canonical": "https://aciafrica.org/news/26101/christmas-painful-reminder-of-lost-homes-broken-family-ties-for-nigerias-displaced-communities-catholic-bishop",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T20:45:00.000Z",
+   "firstSeen": "2026-12-19T08:49:08.588Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-19t084414_1797666279.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "5460cd32ad",
    "slug": "ever-ancient-ever-new-is-theme-of-focuss-seek-2027-in-columbus-san-5460cd32ad",
    "title": "‘Ever Ancient, Ever New’ is theme of FOCUS’s SEEK 2027 in Columbus, San Antonio",
@@ -460,6 +546,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/18/how-do-pope-leos-picks-change-the-college-of-cardinals/",
      "canonical": "https://catholicworldreport.com/2026/12/18/how-do-pope-leos-picks-change-the-college-of-cardinals",
      "date": "2026-12-18T20:07:00.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26107/how-do-pope-leo-xivs-picks-change-the-college-of-cardinals",
+     "canonical": "https://aciafrica.org/news/26107/how-do-pope-leo-xivs-picks-change-the-college-of-cardinals",
+     "date": "2026-12-18T11:07:00.000Z"
     }
    ]
   },
@@ -712,6 +804,35 @@
    ]
   },
   {
+   "id": "73b2898e6d",
+   "slug": "caritas-freetown-feted-for-prompt-response-to-disasters-in-sierra-73b2898e6d",
+   "title": "Caritas Freetown Feted for Prompt Response to Disasters in Sierra Leone",
+   "summary": "Sierra Leone's National Disaster Management Agency (NDMA) has awarded Caritas Freetown a certificate of appreciation in recognition of the Church entity's outstanding commitment to disaster risk management, emergency preparedness, response and building resilient communities in the West African country.",
+   "url": "https://www.aciafrica.org/news/26097/caritas-freetown-feted-for-prompt-response-to-disasters-in-sierra-leone",
+   "canonical": "https://aciafrica.org/news/26097/caritas-freetown-feted-for-prompt-response-to-disasters-in-sierra-leone",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T18:35:00.000Z",
+   "firstSeen": "2026-12-19T08:49:08.588Z",
+   "country": "Sierra Leone",
+   "countries": [
+    "Sierra Leone"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-19t082846_1797665722.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "4b4d28f153",
    "slug": "reckoning-with-owensboros-past-as-site-of-last-public-hanging-and-its-4b4d28f153",
    "title": "Reckoning with Owensboro’s past as site of last public hanging — and its Catholic connection",
@@ -892,6 +1013,35 @@
    ],
    "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261218-SaraDuterte-DavaoCathedral-DavaoCatholicHerald-01.jpeg",
    "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a6f2cb1fa8",
+   "slug": "pauline-sister-from-india-who-spent-childhood-in-africa-remembered-a6f2cb1fa8",
+   "title": "Pauline Sister from India Who Spent Childhood in Africa Remembered for “quiet, faithful” Witness to Mission",
+   "summary": "Sr. Julie Barreto, a member of the Congregation of the Daughters of St.",
+   "url": "https://www.aciafrica.org/news/26103/pauline-sister-from-india-who-spent-childhood-in-africa-remembered-for-quiet-faithful-witness-to-mission",
+   "canonical": "https://aciafrica.org/news/26103/pauline-sister-from-india-who-spent-childhood-in-africa-remembered-for-quiet-faithful-witness-to-mission",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T17:44:00.000Z",
+   "firstSeen": "2026-12-19T08:49:08.588Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-19t084656_1797666501.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -1293,6 +1443,12 @@
      "url": "https://www.ncregister.com/cna/pope-leo-xiv-encourages-children-to-draw-a-more-peaceful-world",
      "canonical": "https://ncregister.com/cna/pope-leo-xiv-encourages-children-to-draw-a-more-peaceful-world",
      "date": "2026-12-18T12:20:00.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26105/pope-leo-xiv-encourages-children-to-draw-a-more-peaceful-world",
+     "canonical": "https://aciafrica.org/news/26105/pope-leo-xiv-encourages-children-to-draw-a-more-peaceful-world",
+     "date": "2026-12-18T16:07:00.000Z"
     }
    ]
   },
@@ -1879,6 +2035,65 @@
    ],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273166_w_550_367.jpg?v=20261218095944",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "59eb5a412b",
+   "slug": "catholic-archbishop-in-kenya-bemoans-financial-strain-in-church-59eb5a412b",
+   "title": "Catholic Archbishop in Kenya Bemoans Financial Strain in Church Hospitals, Appeals for Boost in Government Payments",
+   "summary": "Archbishop Philip Subira Anyolo of Kenya’s Catholic Archdiocese of Nairobi has appealed on the country’s health insurer to increase reimbursements to Church-run hospitals, warning that inadequate payments are placing pressure on faith-based healthcare facilities and threatening their capacity to sustain services for vulnerable patients.",
+   "url": "https://www.aciafrica.org/news/26099/catholic-archbishop-in-kenya-bemoans-financial-strain-in-church-hospitals-appeals-for-boost-in-government-payments",
+   "canonical": "https://aciafrica.org/news/26099/catholic-archbishop-in-kenya-bemoans-financial-strain-in-church-hospitals-appeals-for-boost-in-government-payments",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T13:35:00.000Z",
+   "firstSeen": "2026-12-19T08:49:08.588Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-19t083851_1797666053.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "73c62a8dd9",
+   "slug": "ghanaian-catholic-diocesan-priests-told-to-deepen-priestly-fraternity-73c62a8dd9",
+   "title": "Ghanaian Catholic Diocesan Priests Told to Deepen Priestly Fraternity Ahead of Golden Jubilee",
+   "summary": "Members of the National Union of Ghana Catholic Diocesan Priests Association (NUGCDPA) have been challenged to prioritise authentic bonds of fraternity and mutual support as they prepare to mark the association’s 50th anniversary.",
+   "url": "https://www.aciafrica.org/news/26095/ghanaian-catholic-diocesan-priests-told-to-deepen-priestly-fraternity-ahead-of-golden-jubilee",
+   "canonical": "https://aciafrica.org/news/26095/ghanaian-catholic-diocesan-priests-told-to-deepen-priestly-fraternity-ahead-of-golden-jubilee",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-18T13:32:00.000Z",
+   "firstSeen": "2026-12-19T08:49:08.588Z",
+   "country": "Ghana",
+   "countries": [
+    "Ghana"
+   ],
+   "region": "africa",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-19t083229_1797665623.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -45484,247 +45699,6 @@
      "url": "https://www.catholicworldreport.com/2026/12/07/new-focus-president-takes-on-current-evangelistic-challenge/",
      "canonical": "https://catholicworldreport.com/2026/12/07/new-focus-president-takes-on-current-evangelistic-challenge",
      "date": "2026-12-07T23:02:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "d4845725bd",
-   "slug": "some-gifts-can-never-be-engineered-d4845725bd",
-   "title": "Some gifts can never be engineered",
-   "summary": "Mary’s life suggests another possibility: the emptiness we dread may be the exact spot where God plans to arrive",
-   "url": "https://www.licas.news/2026/12/08/some-gifts-can-never-be-engineered/",
-   "canonical": "https://licas.news/2026/12/08/some-gifts-can-never-be-engineered",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "John Singarayar SVD",
-   "date": "2026-12-07T23:00:00.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2025/12/AFP__20190101__1BX16F__v2__HighRes__ItalyRomeFeature-768x512.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5fd161b8c8",
-   "slug": "child-cancer-patients-light-christmas-tree-to-begin-holiday-season-at-5fd161b8c8",
-   "title": "Child cancer patients light Christmas tree to begin holiday season at the Vatican",
-   "summary": "Pope Leo XIV met with the event organizers on Monday, ahead of the lighting and blessing of the Nativity scene the same day.",
-   "url": "https://www.ewtnnews.com/vatican/christmas-season-begins-with-child-cancer-patients-at-the-vatican",
-   "canonical": "https://ewtnnews.com/vatican/christmas-season-begins-with-child-cancer-patients-at-the-vatican",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Ishmael Adibuah",
-   "date": "2026-12-07T22:22:00.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn1.ewtn.com/image/upload/2735cff2-f105-4094-baa1-1cd9478b392c",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/07/child-cancer-patients-light-christmas-tree-to-begin-holiday-season-at-the-vatican/",
-     "canonical": "https://catholicworldreport.com/2026/12/07/child-cancer-patients-light-christmas-tree-to-begin-holiday-season-at-the-vatican",
-     "date": "2026-12-07T22:22:00.000Z"
-    },
-    {
-     "publisher": "National Catholic Register",
-     "url": "https://www.ncregister.com/cna/child-cancer-patients-light-christmas-tree-to-begin-holiday-season-at-the-vatican",
-     "canonical": "https://ncregister.com/cna/child-cancer-patients-light-christmas-tree-to-begin-holiday-season-at-the-vatican",
-     "date": "2026-12-07T20:40:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "9408f92e31",
-   "slug": "gratitude-is-core-to-disciple-making-9408f92e31",
-   "title": "Gratitude is core to disciple making",
-   "summary": "A mother's Christmas stocking tradition shows that gratitude is taught. It’s a feeling; but it’s also a skill. It isn’t about what you have, but the posture of your heart toward the Lord and the gifts he has given to you, even during hardship.",
-   "url": "https://www.christiandaily.com/news/gratitude-is-core-to-disciple-making",
-   "canonical": "https://christiandaily.com/news/gratitude-is-core-to-disciple-making",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-07T22:20:00.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4503.jpg",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a1eb8dbc6f",
-   "slug": "at-the-vatican-pope-leos-nativity-makes-a-quiet-case-for-giving-a1eb8dbc6f",
-   "title": "At the Vatican, Pope Leo’s Nativity makes a quiet case for giving inmates a second chance",
-   "summary": "Inmates at an Italian prison helped build this year’s Nativity scene in St. Peter’s Square, where a black sheep stands beside the Holy Family.",
-   "url": "https://religionnews.com/2026/12/07/at-the-vatican-pope-leos-nativity-makes-a-quiet-case-for-giving-inmates-a-second-chance/",
-   "canonical": "https://religionnews.com/2026/12/07/at-the-vatican-pope-leos-nativity-makes-a-quiet-case-for-giving-inmates-a-second-chance",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Claire Giangravè",
-   "date": "2026-12-07T22:18:37.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://religionnews.com/wp-content/uploads/2026/12/webRNS-Vatican-Creche07-277x369.jpg",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "fcdf4887e7",
-   "slug": "asia-nepal-elevation-of-the-apostolic-vicariate-of-nepal-to-the-fcdf4887e7",
-   "title": "ASIA/NEPAL - Elevation of the apostolic vicariate of Nepal to the diocese of Kathmandu, Nepal, and appointment of first bishop",
-   "summary": "Vatican City - The Holy Father has elevated the apostolic vicariate of Nepal to a diocese, naming it the diocese of Kathmandu, Nepal, leaving its territorial configuration unchanged and making it directly subject to the Holy See.",
-   "url": "https://www.fides.org/en/news/78525-ASIA_NEPAL_Elevation_of_the_apostolic_vicariate_of_Nepal_to_the_diocese_of_Kathmandu_Nepal_and_appointment_of_first_bishop",
-   "canonical": "https://fides.org/en/news/78525-ASIA_NEPAL_Elevation_of_the_apostolic_vicariate_of_Nepal_to_the_diocese_of_Kathmandu_Nepal_and_appointment_of_first_bishop",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T22:11:22.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "Nepal",
-   "countries": [
-    "Nepal"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5b05a23e80",
-   "slug": "africa-mozambique-appointment-of-archbishop-of-beira-5b05a23e80",
-   "title": "AFRICA/MOZAMBIQUE - Appointment of archbishop of Beira",
-   "summary": "Vatican City – The Holy Father has appointed Bishop António Juliasse Ferreira Sandramo as metropolitan archbishop of Beira, Mozambique, transferring him from the diocese of Pemba. Bishop António Juliasse Ferreira Sandramo was born on 20 March 1968 in Soalpo, in the diocese of Chimoio.",
-   "url": "https://www.fides.org/en/news/78524-AFRICA_MOZAMBIQUE_Appointment_of_archbishop_of_Beira",
-   "canonical": "https://fides.org/en/news/78524-AFRICA_MOZAMBIQUE_Appointment_of_archbishop_of_Beira",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-07T22:09:25.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "98473ff4d7",
-   "slug": "vatican-releases-pope-leo-xivs-late-december-2026-early-january-2027-98473ff4d7",
-   "title": "Vatican releases Pope Leo XIV’s late December 2026, early January 2027 liturgical calendar",
-   "summary": "The liturgical celebrations include Christmas; the solemnity of Mary, Mother of God; and Epiphany.",
-   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-s-december-2026-january-2027-liturgical-calendar",
-   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-s-december-2026-january-2027-liturgical-calendar",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Almudena Martínez-Bordiú",
-   "date": "2026-12-07T21:42:39.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn1.ewtn.com/image/upload/images/christmas-night-2025-2",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25835/vatican-releases-pope-leo-xivs-late-december-2026-early-january-2027-liturgical-calendar",
-     "canonical": "https://aciafrica.org/news/25835/vatican-releases-pope-leo-xivs-late-december-2026-early-january-2027-liturgical-calendar",
-     "date": "2026-12-07T10:40:00.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/07/pope-leo-xivs-late-december-2026-early-january-2027-liturgical-calendar/",
-     "canonical": "https://catholicworldreport.com/2026/12/07/pope-leo-xivs-late-december-2026-early-january-2027-liturgical-calendar",
-     "date": "2026-12-07T21:42:39.000Z"
-    },
-    {
-     "publisher": "National Catholic Register",
-     "url": "https://www.ncregister.com/cna/pope-leo-xiv-s-late-december-2026-early-january-2027-liturgical-calendar",
-     "canonical": "https://ncregister.com/cna/pope-leo-xiv-s-late-december-2026-early-january-2027-liturgical-calendar",
-     "date": "2026-12-08T04:00:00.000Z"
     }
    ]
   }
