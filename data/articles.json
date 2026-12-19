@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-19T12:07:52.413Z",
+ "updated": "2026-12-19T13:56:22.224Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "f74ba626d2",
+   "slug": "pope-authorizes-beatification-of-two-martyrs-in-brazil-and-one-victim-f74ba626d2",
+   "title": "Pope authorizes beatification of two martyrs in Brazil and one victim of Nazism",
+   "summary": "Salesian priest Fr Rudolf Lunkenbein and layman Simão Bororo—killed in hatred of the faith and for defending the rights and lands of the Bororo people in Mato Grosso, Brazil—along with Fr Alfonsas Lipniūnas, imprisoned under the Nazi regime, will soon be raised to the honours of the altars as martyrs.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-authorizes-beatification-of-three-martyrs.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-authorizes-beatification-of-three-martyrs.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-19T13:18:00.000Z",
+   "firstSeen": "2026-12-19T13:56:22.224Z",
+   "country": "Brazil",
+   "countries": [
+    "Brazil"
+   ],
+   "region": "south-america",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "events",
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/19/don-rodolfo-lunkenbein-e-simao-bororo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f22e8346c6",
+   "slug": "cardinal-zuppi-appeals-for-safe-migration-routes-in-wake-of-lampedusa-f22e8346c6",
+   "title": "Cardinal Zuppi appeals for safe migration routes in wake of Lampedusa tragedy",
+   "summary": "In the wake of the latest migrant boat tragedy in the Mediterranean, in which at least 17 people died after their boat struck rocks off the Sicilian island of Lampedusa, the president of the Italian Bishops’ Conference says it is a moral duty to save migrants and calls…",
+   "url": "https://www.vaticannews.va/en/church/news/2026-12/lampedusa-migrant-boat-sinking-cardinal-zuppi-appeal.html",
+   "canonical": "https://vaticannews.va/en/church/news/2026-12/lampedusa-migrant-boat-sinking-cardinal-zuppi-appeal.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-19T12:23:00.000Z",
+   "firstSeen": "2026-12-19T13:56:22.224Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/11/1797589013434.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
   {
    "id": "ed8428fbc1",
    "slug": "the-origins-of-urbi-et-orbi-the-popes-christmas-and-easter-blessing-ed8428fbc1",
@@ -29,6 +93,38 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261216T1230-URBI-ET-ORBI-EXPLAINER-1832559.jpg",
    "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "350f75b384",
+   "slug": "pope-highlights-theologys-mission-to-point-to-christ-and-serve-350f75b384",
+   "title": "Pope highlights theology's mission to point to Christ and serve humanity",
+   "summary": "Presenting the 2026 Ratzinger Prize to American theologian John Cavadini, Pope Leo XIV encourages theologians to pursue research rooted in ecclesial communion and dialogue with reality.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-ratzinger-prize-theologian-john-cavadini.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-ratzinger-prize-theologian-john-cavadini.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-19T11:29:00.000Z",
+   "firstSeen": "2026-12-19T13:56:22.224Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "missions"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/19/2026-12-19-conferimento-del-premio-ratzinger/1797681122412.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
    "alsoReportedBy": []
   },
   {
@@ -80,9 +176,9 @@
     "Philippines"
    ],
    "region": "asia",
-   "category": "humanitarian",
+   "category": "leaders",
    "categories": [
-    "humanitarian"
+    "leaders"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F19%2Fmanuel-tagle-a-compelling-example-of-catholic-manhood",
@@ -166,8 +262,7 @@
    "firstSeen": "2026-12-19T12:07:52.413Z",
    "country": "Serbia",
    "countries": [
-    "Serbia",
-    "United States"
+    "Serbia"
    ],
    "region": "europe",
    "category": "leaders",
@@ -228,9 +323,9 @@
     "Spain"
    ],
    "region": "europe",
-   "category": "education",
+   "category": "events",
    "categories": [
-    "education"
+    "events"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F19%2Fshes-the-postulator-of-her-own-sisters-cause",
@@ -285,8 +380,7 @@
    "firstSeen": "2026-12-19T12:07:52.413Z",
    "country": "Vatican City",
    "countries": [
-    "Vatican City",
-    "Italy"
+    "Vatican City"
    ],
    "region": "europe",
    "category": "church-news",
@@ -392,6 +486,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "65f260eef8",
+   "slug": "cardinal-pizzaballa-visits-gaza-meets-with-displaced-families-65f260eef8",
+   "title": "Cardinal Pizzaballa visits Gaza, meets with displaced families",
+   "summary": "The Latin Patriarch of Jerusalem visits the Gaza Strip for his traditional pastoral visit in preparation for Christmas. He meets with displaced families living in tent camps flooded by the rains: “They need everything, without exception.”",
+   "url": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-pizzaballa-visits-gaza-meets-with-displaced-families.html",
+   "canonical": "https://vaticannews.va/en/church/news/2026-12/cardinal-pizzaballa-visits-gaza-meets-with-displaced-families.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-19T09:07:00.000Z",
+   "firstSeen": "2026-12-19T13:56:22.224Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/16/1797520626732.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
    "id": "d4ad001c34",
    "slug": "southwell-minster-will-not-close-dean-reassures-supporters-d4ad001c34",
    "title": "Southwell Minster will not close, Dean reassures supporters",
@@ -445,7 +570,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/massacre-of-the-innocents?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/19/a-pro-life-novena-to-the-holy-innocents-who-died-for-baby-jesus-2/",
+     "canonical": "https://catholicworldreport.com/2026/12/19/a-pro-life-novena-to-the-holy-innocents-who-died-for-baby-jesus-2",
+     "date": "2026-12-19T09:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "e9df99fd96",
@@ -671,7 +803,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/381f553a-1071-45d3-be56-86167a948ee6?f=auto",
    "imageCredit": "EWTN",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/19/momentum-the-ministry-offering-single-mothers-the-support-of-the-church/",
+     "canonical": "https://catholicworldreport.com/2026/12/19/momentum-the-ministry-offering-single-mothers-the-support-of-the-church",
+     "date": "2026-12-19T11:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "040318321c",
@@ -18579,7 +18718,14 @@
    "sections": [],
    "image": "https://ianslive.in/assets/img/logo.png",
    "imageCredit": "Ianslive",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "ap7am.com",
+     "url": "https://www.ap7am.com/en/141479/china-sentences-christian-pastor-to-over-six-years-in-prison-in-christmas-trial",
+     "canonical": "https://ap7am.com/en/141479/china-sentences-christian-pastor-to-over-six-years-in-prison-in-christmas-trial",
+     "date": "2026-12-15T10:46:00.000Z"
+    }
+   ]
   },
   {
    "id": "91017b94d8",
@@ -45557,132 +45703,6 @@
    "sections": [],
    "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145973.jpg",
    "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9f8b9f3359",
-   "slug": "north-korean-christians-face-persecution-from-childhood-new-report-9f8b9f3359",
-   "title": "North Korean Christians face persecution from childhood, new report reveals",
-   "summary": "Christians in North Korea face a deeply entrenched system of persecution that extends far beyond imprisonment and torture, with religious repression embedded in schools, workplaces and neighbourhood communities, according to a new report.",
-   "url": "https://www.christiantoday.com/news/north-korean-christians-face-persecution-from-childhood-new-report-reveals",
-   "canonical": "https://christiantoday.com/news/north-korean-christians-face-persecution-from-childhood-new-report-reveals",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-08T07:32:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "North Korea",
-   "countries": [
-    "North Korea"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [
-    "special-reports"
-   ],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145976.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cd50d33e92",
-   "slug": "archbishop-of-america-to-parochial-students-christmas-is-designed-for-cd50d33e92",
-   "title": "Archbishop of America to parochial students: ‘Christmas is designed for you’",
-   "summary": "The spirit of Christmas filled the Greek Orthodox Archdiocese of America on Dec. 7, 2026 as students, teachers, and clergy, from six Greek Orthodox parochial schools gathered for the annual Parochial School Tree Lighting celebration.",
-   "url": "https://orthodoxtimes.com/archbishop-of-america-to-parochial-students-christmas-is-designed-for-you/",
-   "canonical": "https://orthodoxtimes.com/archbishop-of-america-to-parochial-students-christmas-is-designed-for-you",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-08T07:24:06.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United States",
-   "countries": [
-    "United States",
-    "Greece"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/archbishop-of-america-to-parochial-students-christmas-is-designed-for-you-2.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "be520bf3fc",
-   "slug": "there-is-life-yet-in-the-church-of-england-be520bf3fc",
-   "title": "There is life yet in the Church of England",
-   "summary": "The Bishop of Sheffield's quiet dignity as he faces terminal cancer offers a fuller picture of the Church of England than the viral 'Happy Canons' video would suggest.",
-   "url": "https://www.christiantoday.com/news/there-is-life-yet-in-the-church-of-england",
-   "canonical": "https://christiantoday.com/news/there-is-life-yet-in-the-church-of-england",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-08T07:10:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145970.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": [
-    {
-     "publisher": "Anglican Mainstream",
-     "url": "https://anglicanmainstream.org/article/there-is-life-yet-in-the-church-of-england/",
-     "canonical": "https://anglicanmainstream.org/article/there-is-life-yet-in-the-church-of-england",
-     "date": "2026-12-07T16:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "624933f88d",
-   "slug": "diocese-of-raska-warns-against-attempts-to-appropriate-or-repurpose-624933f88d",
-   "title": "Diocese of Raška warns against attempts to appropriate or repurpose its Holy Sites in Kosovo",
-   "summary": "The Diocese of Raška and Prizren has issued a strongly worded statement expressing concern over renewed attempts to appropriate or repurpose Serbian Orthodox holy sites in Kosovo, particularly the Church of Christ the Saviour in Pristina.",
-   "url": "https://orthodoxtimes.com/diocese-of-raska-warns-against-attempts-to-appropriate-or-repurpose-its-holy-sites-in-kosovo/",
-   "canonical": "https://orthodoxtimes.com/diocese-of-raska-warns-against-attempts-to-appropriate-or-repurpose-its-holy-sites-in-kosovo",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-08T06:56:18.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Kosovo",
-   "countries": [
-    "Kosovo"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/hram_hrista_spasa.jpg",
-   "imageCredit": "Orthodox Times",
    "alsoReportedBy": []
   }
  ]
