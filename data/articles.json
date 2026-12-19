@@ -1,7 +1,136 @@
 {
- "updated": "2026-12-19T15:44:47.787Z",
+ "updated": "2026-12-19T17:06:01.525Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "019fa4e26f",
+   "slug": "peggy-flanagan-plans-to-hang-icon-depicting-holy-family-as-immigrants-019fa4e26f",
+   "title": "Peggy Flanagan plans to hang icon depicting Holy family as immigrants in her Senate office",
+   "summary": "(RNS) — 'I agree with James Talarico,' Flanagan told Religion News Service, referring to a controversial comment from the Texas Sen-elect that the Holy Family would be detained by ICE agents if they lived in the modern-day U.",
+   "url": "https://religionnews.com/2026/12/19/sen-elect-peggy-flanagan-plans-to-hang-icon-depicting-holy-family-as-immigrants-in-her-senate-office/",
+   "canonical": "https://religionnews.com/2026/12/19/sen-elect-peggy-flanagan-plans-to-hang-icon-depicting-holy-family-as-immigrants-in-her-senate-office",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Jack Jenkins",
+   "date": "2026-12-19T16:28:32.000Z",
+   "firstSeen": "2026-12-19T17:06:01.525Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2026/12/RNS-Congress-New-Senators1-807x538.jpg",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "fb4d57db99",
+   "slug": "detroit-archbishop-apologizes-to-abuse-victims-as-attorney-general-fb4d57db99",
+   "title": "Detroit archbishop apologizes to abuse victims, as attorney general releases final report on clergy abuse in archdiocese",
+   "summary": "Archbishop Edward J. Weisenburger of Detroit apologized to the faithful of his archdiocese following the release of the last of seven reports on clergy sexual abuse in Michigan's seven Catholic dioceses issued by the Michigan Department of Attorney General Dec.",
+   "url": "https://www.osvnews.com/detroit-archbishop-apologizes-to-abuse-victims-as-attorney-general-releases-final-report-on-clergy-abuse-in-archdiocese/?utm_source=rss&utm_medium=rss&utm_campaign=detroit-archbishop-apologizes-to-abuse-victims-as-attorney-general-releases-final-report-on-clergy-abuse-in-archdiocese",
+   "canonical": "https://osvnews.com/detroit-archbishop-apologizes-to-abuse-victims-as-attorney-general-releases-final-report-on-clergy-abuse-in-archdiocese",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Michael Stechschulte",
+   "date": "2026-12-19T15:57:08.000Z",
+   "firstSeen": "2026-12-19T17:06:01.525Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261219T1025-DETROIT-AG-REPORT-1832719-1024x682.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "af1c17a3c4",
+   "slug": "ukraine-cuba-and-venezuela-prisoner-releases-bring-hope-at-christmas-af1c17a3c4",
+   "title": "Ukraine, Cuba and Venezuela: Prisoner releases bring hope at Christmas",
+   "summary": "The release of dozens of prisoners of war and detainees is opening up new possibilities for peace and reconciliation. Russia and Ukraine have exchanged more than 3,000 prisoners, while Cuba and Venezuela have announced the release of more than 1,700 inmates.",
+   "url": "https://www.vaticannews.va/en/world/news/2026-12/ukraine-cuba-venezuela-prisoner-releases-christmas.html",
+   "canonical": "https://vaticannews.va/en/world/news/2026-12/ukraine-cuba-venezuela-prisoner-releases-christmas.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-19T15:56:00.000Z",
+   "firstSeen": "2026-12-19T17:06:01.525Z",
+   "country": "Venezuela",
+   "countries": [
+    "Venezuela",
+    "Ukraine",
+    "Cuba"
+   ],
+   "region": "south-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/09/1797497571054.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f4acd7d1fa",
+   "slug": "what-does-it-mean-to-be-free-new-ewtn-documentary-explores-the-f4acd7d1fa",
+   "title": "‘What does it mean to be free?’: New EWTN documentary explores the Church’s role in American freedom",
+   "summary": "EWTN News reporter Mark Irons traveled the country to explore the story of Catholicism in a nation that seeks life, liberty, and the pursuit of happiness.",
+   "url": "https://www.ewtnnews.com/world/us/what-does-it-mean-to-be-free-new-ewtn-documentary-explores-the-church-s-role-in-american-freedom",
+   "canonical": "https://ewtnnews.com/world/us/what-does-it-mean-to-be-free-new-ewtn-documentary-explores-the-church-s-role-in-american-freedom",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "EWTN News Staff",
+   "date": "2026-12-19T15:00:00.000Z",
+   "firstSeen": "2026-12-19T17:06:01.525Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "special-reports"
+   ],
+   "image": "https://cdn.ewtn.com/v1/071d6577-b2a3-42e6-83a4-2301e2ed83e7?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/19/what-does-it-mean-to-be-free-new-ewtn-documentary-explores-the-churchs-role-in-american-freedom/",
+     "canonical": "https://catholicworldreport.com/2026/12/19/what-does-it-mean-to-be-free-new-ewtn-documentary-explores-the-churchs-role-in-american-freedom",
+     "date": "2026-12-19T15:00:00.000Z"
+    }
+   ]
+  },
   {
    "id": "e242435320",
    "slug": "vatican-dispatch-leo-xivs-first-red-hats-restore-tradition-e242435320",
@@ -699,6 +828,35 @@
    "sections": [],
    "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146058.jpg",
    "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c6a4bd1ad9",
+   "slug": "pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-c6a4bd1ad9",
+   "title": "Pope Leo XIV awards 2026 Ratzinger Prize to Notre Dame theologian John Cavadini",
+   "summary": "The pontiff highlighted the importance of theology as a way of life, encouraging theologians to build up the Church and serve society as witnesses to wisdom.",
+   "url": "https://www.ewtnnews.com/vatican/john-cavadini-receives-ratzinger-prize-from-pope-leo-xiv",
+   "canonical": "https://ewtnnews.com/vatican/john-cavadini-receives-ratzinger-prize-from-pope-leo-xiv",
+   "publisher": "EWTN News",
+   "publisherHome": "https://ewtnnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-19T09:01:00.000Z",
+   "firstSeen": "2026-12-19T17:06:01.525Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/9ccfad6b-372d-4591-bb09-b89160129e7f?f=auto",
+   "imageCredit": "EWTN",
    "alsoReportedBy": []
   },
   {
@@ -45586,153 +45744,6 @@
    "sections": [],
    "image": "https://www.aciafrica.org/images/conception_8december_1638721975.jpg/640",
    "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1ae840d8d8",
-   "slug": "marys-immaculate-conception-explained-by-the-saints-1ae840d8d8",
-   "title": "Mary’s Immaculate Conception, explained by the Saints",
-   "summary": "The world was shocked when Pope Pius IX defined the dogma of the Immaculate Conception in 1854. While Protestants rejected the teaching outright, even many Catholics objected to the pope’s decision.",
-   "url": "https://www.catholicworldreport.com/2026/12/08/marys-immaculate-conception-explained-by-the-saints/",
-   "canonical": "https://catholicworldreport.com/2026/12/08/marys-immaculate-conception-explained-by-the-saints",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Dawn Beutner",
-   "date": "2026-12-08T09:00:01.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "special-reports"
-   ],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2019/07/immaculateconception_lh-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8b8db42122",
-   "slug": "americas-mother-a-young-republic-and-the-immaculate-conception-8b8db42122",
-   "title": "America’s Mother: A young Republic and the Immaculate Conception",
-   "summary": "Each year on December 8, the Church comes together under the Blessed Virgin Mary’s mantle to celebrate her Immaculate Conception. Under the Code of Canon Law, this solemnity is one of three Marian solemnities designated",
-   "url": "https://www.catholicworldreport.com/2026/12/08/americas-mother/",
-   "canonical": "https://catholicworldreport.com/2026/12/08/americas-mother",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Grady J. Connolly",
-   "date": "2026-12-08T09:00:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2018/12/immaculateconception_rs-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e1f57a242b",
-   "slug": "california-catholic-leaders-side-with-buddhist-monastery-in-employee-e1f57a242b",
-   "title": "California Catholic leaders side with Buddhist monastery in employee wage case",
-   "summary": "Catholic leaders in California are paying close attention to a case before that state's supreme court that involves the San Francisco Zen Center and a former employee who is seeking almost $150,000 in unpaid wages.",
-   "url": "https://www.ncronline.org/news/california-catholic-leaders-side-buddhist-monastery-employee-wage-case",
-   "canonical": "https://ncronline.org/news/california-catholic-leaders-side-buddhist-monastery-employee-wage-case",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Brian Fraga",
-   "date": "2026-12-08T09:00:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/dreamstime_m_370686111%20San%20Francisco%20Zen%20Center%20RESIZE.jpg?h=82f92a78&itok=wnvrpPCG",
-   "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9346868c0c",
-   "slug": "who-are-todays-catholic-heroes-history-will-remember-well-9346868c0c",
-   "title": "Who are today's Catholic heroes history will remember well?",
-   "summary": "Advent is a reflective season. NCR's Michael J. O'Loughlin finds himself asking, \"Who are the Sister Carols of today?\" Who are the Catholics living out the Gospel in profound ways, but quietly, away from the spotlight?",
-   "url": "https://www.ncronline.org/opinion/ncr-voices/who-are-todays-catholic-heroes-history-will-remember-well",
-   "canonical": "https://ncronline.org/opinion/ncr-voices/who-are-todays-catholic-heroes-history-will-remember-well",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael J. O'Loughlin",
-   "date": "2026-12-08T09:00:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/CarolBaltosiewich1964.jpg?h=8b9c984c&itok=7oIQ5z7n",
-   "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3fb169fbd4",
-   "slug": "editorial-us-bishops-must-raise-their-collective-voice-on-national-3fb169fbd4",
-   "title": "Editorial: US bishops must raise their collective voice on national challenges",
-   "summary": "Our leaders, collectively, are doing very little leading. There are glimmers of hope, but most of the issues facing the country are urgent and can't wait for a newly energized U.",
-   "url": "https://www.ncronline.org/opinion/editorial-us-bishops-must-raise-their-collective-voice-national-challenges",
-   "canonical": "https://ncronline.org/opinion/editorial-us-bishops-must-raise-their-collective-voice-national-challenges",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NCR Editorial Staff",
-   "date": "2026-12-08T09:00:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/20261116T1635-USCCB-FALL26-OPENING-MASS-1831135%20resize.jpg?h=520a578a&itok=NgcU2PoE",
-   "imageCredit": "National Catholic Reporter",
    "alsoReportedBy": []
   }
  ]
