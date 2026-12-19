@@ -1,7 +1,125 @@
 {
- "updated": "2026-12-19T21:18:44.794Z",
+ "updated": "2026-12-19T23:06:39.421Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "989d6684d8",
+   "slug": "in-the-amazon-waiting-for-the-savior-under-a-palm-leaf-roof-989d6684d8",
+   "title": "In the Amazon, waiting for the Savior under a palm-leaf roof",
+   "summary": "by Carmen Balguerías* For Christmas 2026, Fides News Agency asked missionaries from around the world to share a memory that had a particularly profound impact on them.",
+   "url": "https://www.fides.org/en/news/78561-In_the_Amazon_waiting_for_the_Savior_under_a_palm_leaf_roof",
+   "canonical": "https://fides.org/en/news/78561-In_the_Amazon_waiting_for_the_Savior_under_a_palm_leaf_roof",
+   "publisher": "Agenzia Fides",
+   "publisherHome": "https://www.fides.org",
+   "sourceId": "fides",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-19T22:40:19.000Z",
+   "firstSeen": "2026-12-19T23:06:39.421Z",
+   "country": "Brazil",
+   "countries": [
+    "Brazil"
+   ],
+   "region": "south-america",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23149.jpg",
+   "imageCredit": "Agenzia Fides",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9af8490df0",
+   "slug": "church-under-construction-vandalized-in-nepal-9af8490df0",
+   "title": "Church Under Construction Vandalized in Nepal",
+   "summary": "Midway through its construction, an unknown group of people vandalized Golgotha Community Church in Western Nepal on Dec. 3. Pastor Jas Bahadur Pun confirmed the damage and estimated the total financial loss at roughly $900.",
+   "url": "https://persecution.org/2026/12/19/church-under-construction-vandalized-in-nepal/",
+   "canonical": "https://persecution.org/2026/12/19/church-under-construction-vandalized-in-nepal",
+   "publisher": "International Christian Concern",
+   "publisherHome": "https://www.persecution.org",
+   "sourceId": "icc",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "commsmanager",
+   "date": "2026-12-19T22:15:23.000Z",
+   "firstSeen": "2026-12-19T23:06:39.421Z",
+   "country": "Nepal",
+   "countries": [
+    "Nepal"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://persecution.org/wp-content/uploads/2026/06/Nepal-Report-Covers-232x300.png",
+   "imageCredit": "International Christian Concern",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1e0a69aacc",
+   "slug": "hebdas-full-circle-1e0a69aacc",
+   "title": "Hebda’s full circle",
+   "summary": "The Church’s Winston Wolf gets a nod",
+   "url": "https://www.pillarcatholic.com/p/hebdas-full-circle",
+   "canonical": "https://pillarcatholic.com/p/hebdas-full-circle",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "JD Flynn",
+   "date": "2026-12-19T22:10:46.000Z",
+   "firstSeen": "2026-12-19T23:06:39.421Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!y5DT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3763681f-bc3d-488c-9807-c3eb14c157d9_1024x683.png",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1fb79c396b",
+   "slug": "after-197-years-a-british-catholic-pm-can-finally-do-his-job-1fb79c396b",
+   "title": "After 197 years, a British Catholic PM can finally do his job",
+   "summary": "If there’s one thing Britain does well, it’s holding on to its traditions. Between the royal ceremonies, the centuries-old institutions, and an impressive collection of laws, you do sometimes wonder whether anyone has checked which century we’re living in.",
+   "url": "https://aleteia.org/2026/12/19/after-197-years-a-british-catholic-pm-can-finally-do-his-job/",
+   "canonical": "https://aleteia.org/2026/12/19/after-197-years-a-british-catholic-pm-can-finally-do-his-job",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Cerith Gardiner",
+   "date": "2026-12-19T21:41:21.000Z",
+   "firstSeen": "2026-12-19T23:06:39.421Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F19%2Fafter-197-years-a-british-catholic-pm-can-finally-do-his-job",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
   {
    "id": "65c9e8bcbf",
    "slug": "a-year-of-telling-the-churchs-story-in-sydney-65c9e8bcbf",
@@ -113,6 +231,33 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/ieros-naos-tou-agiou-athanasiou-areopolis.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e2b737a187",
+   "slug": "the-light-shines-in-the-darkness-the-surprising-story-of-christmas-e2b737a187",
+   "title": "'The light shines in the darkness': The surprising story of Christmas lights",
+   "summary": "In December, town centres across the land are lit up with Christmas lights. For many, Christmas lights announce the coming of Christmas, and for Christians, light carries a deep symbolism.",
+   "url": "https://www.christianpost.com/news/the-surprising-story-of-christmas-lights.html",
+   "canonical": "https://christianpost.com/news/the-surprising-story-of-christmas-lights.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christian Today",
+   "date": "2026-12-19T18:37:54.000Z",
+   "firstSeen": "2026-12-19T23:06:39.421Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273027_w_550_367_574_284.jpg?v=20261219164007",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -18264,6 +18409,35 @@
      "date": "2026-12-14T16:00:00.000Z"
     }
    ]
+  },
+  {
+   "id": "a7585bf9ac",
+   "slug": "government-agrees-to-revised-christian-brothers-scheme-a7585bf9ac",
+   "title": "Government agrees to revised Christian Brothers scheme",
+   "summary": "Major creditors had no objection to a revised scheme in which the former Christian Brothers schools will assume the religious order’s legal debts, a court has heard.",
+   "url": "https://www.afr.com/politics/federal/government-agrees-to-revised-christian-brothers-scheme-20261215-p61moa",
+   "canonical": "https://afr.com/politics/federal/government-agrees-to-revised-christian-brothers-scheme-20261215-p61moa",
+   "publisher": "Australian Financial Review",
+   "publisherHome": "https://afr.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-15T09:06:00.000Z",
+   "firstSeen": "2026-12-19T23:06:39.421Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://static.ffx.io/images/$zoom_0.2163%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_50/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/f60386c7ad3958da16b5abc36888f4c1d1cc195d",
+   "imageCredit": "Australian Financial Review",
+   "alsoReportedBy": []
   },
   {
    "id": "3031db324b",
@@ -45568,200 +45742,6 @@
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F08%2Fjonathan-roumies-question-could-change-your-christmas",
    "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "460c2e9f89",
-   "slug": "the-welcome-is-widening-460c2e9f89",
-   "title": "The welcome is widening",
-   "summary": "The notion started when someone suggested ministers could go to bars on Christmas Eve and offer communion. That’s beyond my comprehension, but the idea persisted: People need connection at Christmas.",
-   "url": "https://anabaptistworld.org/the-welcome-is-widening/",
-   "canonical": "https://anabaptistworld.org/the-welcome-is-widening",
-   "publisher": "Anabaptist World",
-   "publisherHome": "https://anabaptistworld.org",
-   "sourceId": "anabaptistworld",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Tim Huber",
-   "date": "2026-12-08T12:13:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/potluck-spread.jpg",
-   "imageCredit": "Anabaptist World",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "065b18c7b2",
-   "slug": "pope-marys-beauty-is-that-of-a-magnifica-humanitas-065b18c7b2",
-   "title": "Pope: Mary’s beauty is that of a ‘magnifica humanitas’",
-   "summary": "On this special feast day of the Immaculate Conception, Pope Leo led the midday Angelus for the faithful in St. Peter’s Square.",
-   "url": "https://aleteia.org/2026/12/08/pope-marys-beauty-is-that-of-a-magnifica-humanitas/",
-   "canonical": "https://aleteia.org/2026/12/08/pope-marys-beauty-is-that-of-a-magnifica-humanitas",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Kathleen N. Hattrup",
-   "date": "2026-12-08T12:05:24.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F08%2Fpope-marys-beauty-is-that-of-a-magnifica-humanitas",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": [
-    {
-     "publisher": "EWTN News (Catholic News Agency)",
-     "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-mary-s-beauty-is-that-of-a-magnifica-humanitas",
-     "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-mary-s-beauty-is-that-of-a-magnifica-humanitas",
-     "date": "2026-12-08T12:18:00.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/08/pope-leo-xiv-marys-beauty-is-that-of-a-magnifica-humanitas/",
-     "canonical": "https://catholicworldreport.com/2026/12/08/pope-leo-xiv-marys-beauty-is-that-of-a-magnifica-humanitas",
-     "date": "2026-12-08T12:18:00.000Z"
-    },
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25871/pope-leo-xiv-marys-beauty-is-that-of-a-magnifica-humanitas",
-     "canonical": "https://aciafrica.org/news/25871/pope-leo-xiv-marys-beauty-is-that-of-a-magnifica-humanitas",
-     "date": "2026-12-08T10:41:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "dd01ed8a93",
-   "slug": "sa-law-reforms-could-threaten-christian-schools-dd01ed8a93",
-   "title": "SA Law Reforms Could Threaten Christian Schools",
-   "summary": "Australian Christian Lobby Pressures SA Labor Government to Honour Promise To Protect Christian Schools In Review Of Anti-Discrimination Laws.",
-   "url": "https://vision.org.au/read/news/sa-law-reforms-could-threaten-christian-schools/",
-   "canonical": "https://vision.org.au/read/news/sa-law-reforms-could-threaten-christian-schools",
-   "publisher": "vision",
-   "publisherHome": "https://vision.org.au",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-08T12:00:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "government",
-   "categories": [
-    "government",
-    "education"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b9bb9676fa",
-   "slug": "japanese-a-bomb-survivor-asks-what-is-the-path-to-peace-b9bb9676fa",
-   "title": "Japanese A-bomb survivor asks “What is the path to peace?”",
-   "summary": "Looking at the closed lips and empty eyes of Nagasaki’s “A-bomb Mary” leaves one speechless. For more than eight decades, the statue’s remains have been a stark reminder of one of the darkest moments in humanity’s history.",
-   "url": "https://aleteia.org/2026/12/08/japanese-a-bomb-survivor-asks-what-is-the-path-to-peace/",
-   "canonical": "https://aleteia.org/2026/12/08/japanese-a-bomb-survivor-asks-what-is-the-path-to-peace",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Jenny Lark Snarski",
-   "date": "2026-12-08T11:55:01.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F08%2Fjapanese-a-bomb-survivor-asks-what-is-the-path-to-peace",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c60ec110f9",
-   "slug": "could-notre-dames-new-windows-survive-the-next-election-c60ec110f9",
-   "title": "Could Notre-Dame’s new windows survive the next election?",
-   "summary": "You might think that, after surviving more than 850 years of French history, a revolution, two world wars, and a devastating fire, Notre-Dame Cathedral would be entitled to a little peace and quiet.",
-   "url": "https://aleteia.org/2026/12/08/could-notre-dames-new-windows-survive-the-next-election/",
-   "canonical": "https://aleteia.org/2026/12/08/could-notre-dames-new-windows-survive-the-next-election",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Cerith Gardiner",
-   "date": "2026-12-08T11:25:37.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "France",
-   "countries": [
-    "France"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F08%2Fcould-notre-dames-new-windows-survive-the-next-election",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "723a39bf81",
-   "slug": "pope-at-angelus-god-frees-us-from-what-dehumanizes-us-723a39bf81",
-   "title": "Pope at Angelus: God frees us from what dehumanizes us",
-   "summary": "In his Angelus message on the Solemnity of the Immaculate Conception, Pope Leo XIV highlights how the Virgin Mary’s “beauty” is that of a \"magnificent humanity\" and says this feast urges us to trust God’s plan for our life.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-immaculate-conception-virgin-mary-solemnity.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T11:15:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/08/2026-12-08-angelus/1796728314008.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
    "alsoReportedBy": []
   }
  ]
