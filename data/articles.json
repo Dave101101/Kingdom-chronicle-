@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-19T03:20:22.698Z",
+ "updated": "2026-12-19T05:08:49.957Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "5549e6f21c",
+   "slug": "churches-of-christ-unite-to-raise-money-for-humanitarian-relief-in-5549e6f21c",
+   "title": "Churches Of Christ Unite To Raise Money For Humanitarian Relief In Cuba",
+   "summary": "As Cuba faces worsening shortages of food and fuel, Churches of Christ congregations and Christian ministries are joining forces to raise $400,000 for humanitarian relief. The coalition will send food, supplies and transportation to the island while supporting the growing Christian community.",
+   "url": "https://religionunplugged.com/news/2026/12/19/churches-of-christ-unite-to-raise-funds-for-humanitarian-relief-in-cuba",
+   "canonical": "https://religionunplugged.com/news/2026/12/19/churches-of-christ-unite-to-raise-funds-for-humanitarian-relief-in-cuba",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Erik Tryggestad",
+   "date": "2026-12-19T05:01:00.000Z",
+   "firstSeen": "2026-12-19T05:08:49.957Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797079992314-OOSG8K95QQ5XKUL46GFT/unsplash-image-0sHcgp79nQE.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
   {
    "id": "040318321c",
    "slug": "ten-days-before-christmas-040318321c",
@@ -1915,6 +1944,38 @@
    "alsoReportedBy": []
   },
   {
+   "id": "ba23576014",
+   "slug": "did-pope-leo-bless-tennessee-football-season-one-fan-took-request-to-ba23576014",
+   "title": "Did Pope Leo bless Tennessee football season? One fan took request to Vatican",
+   "summary": "There's no indication Pope Leo XIV saw the message, but with No. 6 seed Tennessee taking on No. 11 Iowa at Neyland Stadium on Dec. 19 (noon ET, ABC/ESPN), Vols fans might be hoping the attempted ...",
+   "url": "https://www.usatoday.com/story/sports/college/university-of-tennessee/football/2026/12/18/pope-leo-bless-tennessee-football-season-fan-vatican/93298413007/",
+   "canonical": "https://usatoday.com/story/sports/college/university-of-tennessee/football/2026/12/18/pope-leo-bless-tennessee-football-season-fan-vatican/93298413007",
+   "publisher": "USA TODAY",
+   "publisherHome": "https://usatoday.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-18T13:05:00.000Z",
+   "firstSeen": "2026-12-19T05:08:49.957Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Vatican City"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "ce72a24ac3",
    "slug": "fife-church-receives-prestigious-kings-award-for-community-outreach-ce72a24ac3",
    "title": "Fife church receives prestigious King's Award for community outreach supporting over 1,000 families",
@@ -2378,6 +2439,37 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/serbia.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8388dfd0ee",
+   "slug": "pope-leo-xiv-meets-great-grandson-of-benito-mussolini-at-vatican-8388dfd0ee",
+   "title": "Pope Leo XIV Meets Great-Grandson of Benito Mussolini at Vatican Sports Gathering",
+   "summary": "Pope Leo XIV welcomed approximately one hundred twenty players, coaches, and officials from Italian Serie A rivals Lazio and AS Roma to the Vatican on ...",
+   "url": "https://www.fanatik.com.tr/en/pope-leo-xiv-meets-great-grandson-of-benito-mussolini-at-vatican-sports-gathering-2648665",
+   "canonical": "https://fanatik.com.tr/en/pope-leo-xiv-meets-great-grandson-of-benito-mussolini-at-vatican-sports-gathering-2648665",
+   "publisher": "Fanatik",
+   "publisherHome": "https://fanatik.com.tr",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-18T11:14:00.000Z",
+   "firstSeen": "2026-12-19T05:08:49.957Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://image.fanatik.com.tr/i/fanatik/75/1200x675/6b255bc32c38996673103494.jpg",
+   "imageCredit": "Fanatik",
    "alsoReportedBy": []
   },
   {
@@ -33156,6 +33248,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "77f356d57e",
+   "slug": "christmas-carols-in-parliament-celebrating-faith-freedom-and-77f356d57e",
+   "title": "Christmas Carols in Parliament: Celebrating Faith, Freedom and Pakistani Christian Heritage. By Juliet Chowdhry and Hannah Chowdhry",
+   "summary": "London: Shaheen Zar, Chairman of Ilford Asian Church; Juliet Chowdhry, Trustee of the British Asian Christian Association (BACA); and Dr David Peter, a respected figure within the Pakistani Christian ...",
+   "url": "https://www.pakistanchristianpost.com/regional-news-details/1750",
+   "canonical": "https://pakistanchristianpost.com/regional-news-details/1750",
+   "publisher": "Pakistan Christian Post",
+   "publisherHome": "https://pakistanchristianpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-10T16:00:00.000Z",
+   "firstSeen": "2026-12-19T03:20:22.698Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan",
+    "United Kingdom"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://pakistanchristianpost.com/assets/uploads/images/articles/newsimage1796939457.jpg",
+   "imageCredit": "Pakistan Christian Post",
+   "alsoReportedBy": []
+  },
+  {
    "id": "41a728277e",
    "slug": "christian-persecution-in-nigeria-who-is-killing-christians-and-how-41a728277e",
    "title": "Christian Persecution in Nigeria: Who Is Killing Christians and How Many Have Died",
@@ -33210,36 +33332,6 @@
    ],
    "sections": [],
    "image": "https://pakistanchristianpost.com/assets/uploads/images/headlineNews/newsimage1796939073.jpg",
-   "imageCredit": "Pakistan Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "77f356d57e",
-   "slug": "christmas-carols-in-parliament-celebrating-faith-freedom-and-77f356d57e",
-   "title": "Christmas Carols in Parliament: Celebrating Faith, Freedom and Pakistani Christian Heritage. By Juliet Chowdhry and Hannah Chowdhry",
-   "summary": "London: Shaheen Zar, Chairman of Ilford Asian Church; Juliet Chowdhry, Trustee of the British Asian Christian Association (BACA); and Dr David Peter, a respected figure within the Pakistani Christian ...",
-   "url": "https://www.pakistanchristianpost.com/regional-news-details/1750",
-   "canonical": "https://pakistanchristianpost.com/regional-news-details/1750",
-   "publisher": "Pakistan Christian Post",
-   "publisherHome": "https://pakistanchristianpost.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-10T16:00:00.000Z",
-   "firstSeen": "2026-12-19T03:20:22.698Z",
-   "country": "Pakistan",
-   "countries": [
-    "Pakistan",
-    "United Kingdom"
-   ],
-   "region": "asia",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://pakistanchristianpost.com/assets/uploads/images/articles/newsimage1796939457.jpg",
    "imageCredit": "Pakistan Christian Post",
    "alsoReportedBy": []
   },
@@ -45632,100 +45724,6 @@
    "sections": [],
    "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Shane-Winnings1.jpg/",
    "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5da118c0ad",
-   "slug": "a-catholic-parish-should-not-be-a-lifeless-institution-but-the-living-5da118c0ad",
-   "title": "A Catholic parish should not be a ‘lifeless institution,’ but the ‘living presence of Jesus,’ Pope Leo says",
-   "summary": "\"The mission of a parish,\" Pope Leo underlined in his homily, is \"to ensure that every person may encounter the one who is stronger than any evil and any sin -- the Lord Jesus.\"",
-   "url": "https://www.osvnews.com/a-catholic-parish-should-not-be-a-lifeless-institution-but-the-living-presence-of-jesus-pope-leo-says/?utm_source=rss&utm_medium=rss&utm_campaign=a-catholic-parish-should-not-be-a-lifeless-institution-but-the-living-presence-of-jesus-pope-leo-says",
-   "canonical": "https://osvnews.com/a-catholic-parish-should-not-be-a-lifeless-institution-but-the-living-presence-of-jesus-pope-leo-says",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Courtney Mares",
-   "date": "2026-12-07T21:26:24.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261207T1510-POPE-ADVENT-PARISH-MASS-1831952-1024x694.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f987ab2095",
-   "slug": "pope-leo-war-civilian-harm-can-never-be-normalized-f987ab2095",
-   "title": "Pope Leo: War, civilian harm can never be normalized",
-   "summary": "War and civilian harms in conflict can never be normalized, while commonly held moral values and the rules governing conflict must be honored, said Pope Leo XIV. The post Pope Leo: War, civilian harm can never be normalized first appeared on OSV News .",
-   "url": "https://www.osvnews.com/pope-leo-war-civilian-harm-can-never-be-normalized/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-war-civilian-harm-can-never-be-normalized",
-   "canonical": "https://osvnews.com/pope-leo-war-civilian-harm-can-never-be-normalized",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Gina Christian",
-   "date": "2026-12-07T21:21:38.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261207T1600-POPE-LEO-UKRAINE-APPEAL-1831994-1024x683.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Weekly",
-     "url": "https://catholicweekly.com.au/dont-normalise-war-civilian-harm/?utm_source=rss&utm_medium=rss&utm_campaign=dont-normalise-war-civilian-harm",
-     "canonical": "https://catholicweekly.com.au/dont-normalise-war-civilian-harm",
-     "date": "2026-12-07T23:37:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "cdb91191b4",
-   "slug": "hindu-mob-threatens-to-mutilate-christian-family-cdb91191b4",
-   "title": "Hindu Mob Threatens to Mutilate Christian Family",
-   "summary": "On Dec. 1, a mob of Hindu nationalists confronted a Christian family, threatening to chop off their limbs and demolish their home if they did not halt prayer meetings and leave their village in India’s West Bengal state.",
-   "url": "https://persecution.org/2026/12/07/hindu-mob-threatens-to-mutilate-christian-family/",
-   "canonical": "https://persecution.org/2026/12/07/hindu-mob-threatens-to-mutilate-christian-family",
-   "publisher": "International Christian Concern",
-   "publisherHome": "https://www.persecution.org",
-   "sourceId": "icc",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "commsmanager",
-   "date": "2026-12-07T21:02:08.000Z",
-   "firstSeen": "2026-12-08T05:01:47.210Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://persecution.org/wp-content/uploads/2026/03/India-Persecution-101-232x300.png",
-   "imageCredit": "International Christian Concern",
    "alsoReportedBy": []
   }
  ]
