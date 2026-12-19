@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-19T13:56:22.224Z",
+ "updated": "2026-12-19T15:44:47.787Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "e242435320",
+   "slug": "vatican-dispatch-leo-xivs-first-red-hats-restore-tradition-e242435320",
+   "title": "VATICAN DISPATCH: Leo XIV’s first red hats restore tradition",
+   "summary": "The Pope’s choice of seven new cardinals marks a quiet but significant departure from the practices of his predecessor",
+   "url": "https://thecatholicherald.com/article/vatican-dispatch-leo-xiv-s-first-red-hats-restore-tradition",
+   "canonical": "https://thecatholicherald.com/article/vatican-dispatch-leo-xiv-s-first-red-hats-restore-tradition",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Haynes",
+   "date": "2026-12-19T14:00:21.000Z",
+   "firstSeen": "2026-12-19T15:44:47.787Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-19T130758.993.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3c563898e3",
+   "slug": "sen-josh-hawley-says-young-men-need-hope-amid-rising-spiritual-3c563898e3",
+   "title": "Sen. Josh Hawley says young men need hope amid rising spiritual warfare: 'We need to help them'",
+   "summary": "Sen. Josh Hawley, R-Mo. , urged young American men to maintain hope amid what he described as intensifying spiritual warfare, and called on lawmakers to support them in fulfilling their God-given roles.",
+   "url": "https://www.christianpost.com/news/josh-hawley-urges-young-men-to-hope-amid-rising-spiritual-warfare.html",
+   "canonical": "https://christianpost.com/news/josh-hawley-urges-young-men-to-hope-amid-rising-spiritual-warfare.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jon Brown",
+   "date": "2026-12-19T13:58:17.000Z",
+   "firstSeen": "2026-12-19T15:44:47.787Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273178_w_550_367.jpg?v=20261219100817",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "f74ba626d2",
    "slug": "pope-authorizes-beatification-of-two-martyrs-in-brazil-and-one-victim-f74ba626d2",
@@ -33,6 +93,102 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/19/don-rodolfo-lunkenbein-e-simao-bororo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b41e677b04",
+   "slug": "a-flame-lit-in-bethlehem-travels-the-world-to-bring-the-light-of-b41e677b04",
+   "title": "A flame lit in Bethlehem travels the world to bring the light of Christ",
+   "summary": "The “Light of Peace from Bethlehem” travels from the Holy Land to different cities in Europe thanks to the efforts of Catholic scouts from Austria.",
+   "url": "https://www.ewtnnews.com/world/europe/a-flame-lit-in-bethlehem-will-travel-the-world-to-bring-the-light-of-christ-this-christmas",
+   "canonical": "https://ewtnnews.com/world/europe/a-flame-lit-in-bethlehem-will-travel-the-world-to-bring-the-light-of-christ-this-christmas",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Almudena Martínez-Bordiú",
+   "date": "2026-12-19T13:00:00.000Z",
+   "firstSeen": "2026-12-19T15:44:47.787Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/tierra-santa-nota?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/19/a-flame-lit-in-bethlehem-travels-the-world-to-bring-the-light-of-christ/",
+     "canonical": "https://catholicworldreport.com/2026/12/19/a-flame-lit-in-bethlehem-travels-the-world-to-bring-the-light-of-christ",
+     "date": "2026-12-19T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "5a01a090df",
+   "slug": "florida-got-cair-to-suspend-operations-why-christians-should-care-5a01a090df",
+   "title": "Florida got CAIR to suspend operations. Why Christians should care",
+   "summary": "When a federal judge blocked Florida's first attempt to designate CAIR, the state didn't give up. It passed new laws, followed a formal process and saw CAIR suspend its Florida operations.",
+   "url": "https://www.christianpost.com/voices/how-florida-got-cair-to-suspend-operations-after-a-court-loss.html",
+   "canonical": "https://christianpost.com/voices/how-florida-got-cair-to-suspend-operations-after-a-court-loss.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Hedieh Mirahmadi",
+   "date": "2026-12-19T12:30:50.000Z",
+   "firstSeen": "2026-12-19T15:44:47.787Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273181_w_550_367.jpg?v=20261219085714",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "81271c4998",
+   "slug": "forget-the-war-on-christmas-this-is-the-real-threat-81271c4998",
+   "title": "Forget the war on Christmas. This is the real threat.",
+   "summary": "We worry about nativity scenes disappearing and \"Merry Christmas\" giving way to \"Happy Holidays.\" But Christians face a harder question this year: How much is the Church to blame for forgetting the Christmas story?",
+   "url": "https://www.christianpost.com/voices/forget-the-war-on-christmas-this-is-the-real-threat.html",
+   "canonical": "https://christianpost.com/voices/forget-the-war-on-christmas-this-is-the-real-threat.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Dillon Burroughs",
+   "date": "2026-12-19T12:29:24.000Z",
+   "firstSeen": "2026-12-19T15:44:47.787Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273173_w_550_367_578_358.jpg?v=20261219085759",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -893,7 +1049,14 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261218T1815-FARM-BILL-2026-1832716-1024x739.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "National Catholic Reporter",
+     "url": "https://www.ncronline.org/news/catholic-service-agencies-laud-farm-bill-passage-raise-some-concerns-snap",
+     "canonical": "https://ncronline.org/news/catholic-service-agencies-laud-farm-bill-passage-raise-some-concerns-snap",
+     "date": "2026-12-19T14:55:38.000Z"
+    }
+   ]
   },
   {
    "id": "6a430da4c6",
@@ -4110,6 +4273,12 @@
      "url": "https://www.osvnews.com/cardinal-pizzaballa-visits-gaza-ahead-of-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=cardinal-pizzaballa-visits-gaza-ahead-of-christmas",
      "canonical": "https://osvnews.com/cardinal-pizzaballa-visits-gaza-ahead-of-christmas",
      "date": "2026-12-18T15:31:10.000Z"
+    },
+    {
+     "publisher": "National Catholic Reporter",
+     "url": "https://www.ncronline.org/news/cardinal-pizzaballa-visits-gaza-ahead-christmas",
+     "canonical": "https://ncronline.org/news/cardinal-pizzaballa-visits-gaza-ahead-christmas",
+     "date": "2026-12-19T15:24:35.000Z"
     }
    ]
   },
@@ -5120,6 +5289,12 @@
      "url": "https://www.ncronline.org/vatican/rupnik-accusers-seek-justice-ahead-pope-leo-xivs-visit-slovenia",
      "canonical": "https://ncronline.org/vatican/rupnik-accusers-seek-justice-ahead-pope-leo-xivs-visit-slovenia",
      "date": "2026-12-18T18:32:38.000Z"
+    },
+    {
+     "publisher": "bishop-accountability",
+     "url": "https://www.bishop-accountability.org/2026/12/rupnik-accusers-seek-justice-ahead-of-pope-leo-xivs-visit-to-slovenia/",
+     "canonical": "https://bishop-accountability.org/2026/12/rupnik-accusers-seek-justice-ahead-of-pope-leo-xivs-visit-to-slovenia",
+     "date": "2026-12-16T16:00:00.000Z"
     }
    ]
   },
@@ -45558,151 +45733,6 @@
    ],
    "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/20261116T1635-USCCB-FALL26-OPENING-MASS-1831135%20resize.jpg?h=520a578a&itok=NgcU2PoE",
    "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3f8e7c57a0",
-   "slug": "from-bach-to-the-future-pipe-organs-in-todays-catholic-church-3f8e7c57a0",
-   "title": "From Bach to the future: Pipe organs in today's Catholic Church",
-   "summary": "As one organist puts it, \"The organ offers color, so many different sounds and mixtures, that you can paint the liturgical year with it — solemn and sad, triumphant and joyful.\"",
-   "url": "https://www.ncronline.org/news/bach-future-pipe-organs-todays-catholic-church",
-   "canonical": "https://ncronline.org/news/bach-future-pipe-organs-todays-catholic-church",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Mike Nelson",
-   "date": "2026-12-08T09:00:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.ncronline.org/files/styles/facebook_ratio/public/2026-12/20221205T1415-STUDENTS-ART-SENSE-OF-BEAUTY-1752556%20crop.jpg?h=bb7d07fa&itok=QA_kAhFM",
-   "imageCredit": "National Catholic Reporter",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "624ffd41d3",
-   "slug": "patriarch-of-serbia-attends-reception-for-representatives-of-624ffd41d3",
-   "title": "Patriarch of Serbia attends reception for representatives of Religious Communities",
-   "summary": "On December 7, 2026, Patriarch Porfirije of Serbia attended a reception for representatives of traditional Churches and religious communities hosted by Acting President of Serbia and President of the National Assembly Aleksandar Čupić.",
-   "url": "https://orthodoxtimes.com/patriarch-of-serbia-attends-reception-for-representatives-of-religious-communities/",
-   "canonical": "https://orthodoxtimes.com/patriarch-of-serbia-attends-reception-for-representatives-of-religious-communities",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-08T08:38:53.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/patriarch-of-serbia-attends-reception-for-representatives-of-religious-communities-2.jpeg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ef96beb6f8",
-   "slug": "st-turibius-of-mogrovejo-a-shepherd-with-vision-ef96beb6f8",
-   "title": "St. Turibius of Mogrovejo: A shepherd with vision",
-   "summary": "St. Turibius of Mogrovejo defended the rights of Indigenous peoples, recognized how the technology of his day could serve evangelization, and combined rigour in canon law with pastoral prudence.",
-   "url": "https://www.vaticannews.va/en/church/news/2026-12/saint-turibius-mogrovejo-gregorian-university-conference.html",
-   "canonical": "https://vaticannews.va/en/church/news/2026-12/saint-turibius-mogrovejo-gregorian-university-conference.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T08:17:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Peru",
-   "countries": [
-    "Peru"
-   ],
-   "region": "south-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/04/toribio-de-mogrovejo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "10f6d4198a",
-   "slug": "open-doors-urges-christians-to-invite-mps-to-launch-of-2027-world-10f6d4198a",
-   "title": "Open Doors urges Christians to invite MPs to launch of 2027 World Watch List",
-   "summary": "Christians across the UK are being encouraged to contact their local MPs ahead of the parliamentary launch of a major annual report documenting the persecution of believers worldwide.",
-   "url": "https://www.christiantoday.com/news/open-doors-urges-christians-to-invite-mps-to-launch-of-2027-world-watch-list",
-   "canonical": "https://christiantoday.com/news/open-doors-urges-christians-to-invite-mps-to-launch-of-2027-world-watch-list",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-08T07:49:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145977.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ad72a926ff",
-   "slug": "christians-defend-tradwives-from-extremist-label-ad72a926ff",
-   "title": "Christians defend 'tradwives' from 'extremist' label",
-   "summary": "Or as we used to say, a housewife.",
-   "url": "https://www.christiantoday.com/news/christians-defend-tradwives-from-extremist-label",
-   "canonical": "https://christiantoday.com/news/christians-defend-tradwives-from-extremist-label",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-08T07:49:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145973.jpg",
-   "imageCredit": "Christian Today",
    "alsoReportedBy": []
   }
  ]
