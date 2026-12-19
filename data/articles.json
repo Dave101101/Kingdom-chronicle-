@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-19T18:54:35.960Z",
+ "updated": "2026-12-19T20:43:06.416Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "b6de004b9c",
+   "slug": "hail-mary-tabernacle-of-god-and-the-word-b6de004b9c",
+   "title": "Hail, Mary! Tabernacle of God and the Word!",
+   "summary": "On the Readings for Sunday, December 24, 2017, the Fourth Sunday of Advent",
+   "url": "https://www.catholicworldreport.com/2026/12/19/hail-mary-tabernacle-of-god-and-the-word/",
+   "canonical": "https://catholicworldreport.com/2026/12/19/hail-mary-tabernacle-of-god-and-the-word",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Carl E. Olson",
+   "date": "2026-12-19T20:00:12.000Z",
+   "firstSeen": "2026-12-19T20:43:06.416Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2017/12/detail_annunciation-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ab8de567d1",
+   "slug": "patriarch-of-alexandria-concludes-his-first-pastoral-visit-to-guinea-ab8de567d1",
+   "title": "Patriarch of Alexandria concludes his first pastoral visit to Guinea",
+   "summary": "Patriarch Theodoros II of Alexandria and All Africa met with Guinea’s Minister of Foreign Affairs, Morissanda Kouyaté, on Friday, December 18, 2026. The Foreign Minister welcomed the Patriarch to Guinea and thanked him for his visit and the work of the Patriarchate in the country.",
+   "url": "https://orthodoxtimes.com/patriarch-of-alexandria-concludes-his-first-pastoral-visit-to-guinea/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-alexandria-concludes-his-first-pastoral-visit-to-guinea",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-19T19:40:54.000Z",
+   "firstSeen": "2026-12-19T20:43:06.416Z",
+   "country": "Guinea",
+   "countries": [
+    "Guinea",
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/oloklirothike-i-proti-poimantiki-episkepsi-tou-patriarchi-alexandreias-sti-gouinea-13.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8dd36b9ed2",
+   "slug": "church-of-saint-athanasios-in-areopoli-8dd36b9ed2",
+   "title": "Church of Saint Athanasios in Areopoli",
+   "summary": "",
+   "url": "https://orthodoxtimes.com/church-of-saint-athanasios-in-areopoli/",
+   "canonical": "https://orthodoxtimes.com/church-of-saint-athanasios-in-areopoli",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-19T19:34:07.000Z",
+   "firstSeen": "2026-12-19T20:43:06.416Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/ieros-naos-tou-agiou-athanasiou-areopolis.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
   {
    "id": "bbb7aca2a7",
    "slug": "ecumenical-patriarch-agreed-in-principle-to-extend-patriarchal-bbb7aca2a7",
@@ -22,10 +106,10 @@
     "United Kingdom"
    ],
    "region": "europe",
-   "category": "leaders",
+   "category": "education",
    "categories": [
-    "leaders",
     "education",
+    "leaders",
     "global"
    ],
    "sections": [
@@ -84,11 +168,9 @@
     "Italy"
    ],
    "region": "europe",
-   "category": "missions",
+   "category": "leaders",
    "categories": [
-    "missions",
-    "leaders",
-    "humanitarian"
+    "leaders"
    ],
    "sections": [
     "global-church"
@@ -182,7 +264,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/47641922-8628-4f9b-b004-a2c44b8f61f7?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/19/wisconsin-catholic-school-manager-charged-with-multiple-felonies-in-alleged-six-figure-theft/",
+     "canonical": "https://catholicworldreport.com/2026/12/19/wisconsin-catholic-school-manager-charged-with-multiple-felonies-in-alleged-six-figure-theft",
+     "date": "2026-12-19T16:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "fb4d57db99",
@@ -211,7 +300,14 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261219T1025-DETROIT-AG-REPORT-1832719-1024x682.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "National Catholic Reporter",
+     "url": "https://www.ncronline.org/news/detroit-archbishop-apologizes-abuse-victims-ag-releases-final-report-clergy-abuse",
+     "canonical": "https://ncronline.org/news/detroit-archbishop-apologizes-abuse-victims-ag-releases-final-report-clergy-abuse",
+     "date": "2026-12-19T19:56:56.000Z"
+    }
+   ]
   },
   {
    "id": "af1c17a3c4",
@@ -1010,7 +1106,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/9ccfad6b-372d-4591-bb09-b89160129e7f?f=auto",
    "imageCredit": "EWTN",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/19/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini/",
+     "canonical": "https://catholicworldreport.com/2026/12/19/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini",
+     "date": "2026-12-19T17:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "8b3c7c8e82",
@@ -20054,7 +20157,14 @@
    ],
    "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
    "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Anglican Communion News Service",
+     "url": "https://www.anglicannews.org/news/2026/12/inter-anglican-standing-commission-on-unity,-faith-and-order-meets-in-london.aspx",
+     "canonical": "https://anglicannews.org/news/2026/12/inter-anglican-standing-commission-on-unity,-faith-and-order-meets-in-london.aspx",
+     "date": "2026-12-11T11:06:00.000Z"
+    }
+   ]
   },
   {
    "id": "8d8ca49828",
@@ -45654,95 +45764,6 @@
    "sections": [],
    "image": "https://www.christianitytoday.com/wp-content/uploads/2026/11/energy-drinks.png?resize=1200,628",
    "imageCredit": "Christianity Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "505e62d8f3",
-   "slug": "fighting-crime-in-kenya-with-christian-radio-505e62d8f3",
-   "title": "Fighting Crime in Kenya with Christian Radio",
-   "summary": "At a weekly church prayer meeting in western Kenya’s Kakamega County, a young mother named Evelyne comes to seek prayers for her sick baby. A group of pastors and Christians form a circle, allowing her to stand in the middle, as they raise their hands to pray.",
-   "url": "https://www.christianitytoday.com/2026/12/fighting-crime-in-kenya-with-christian-radio/",
-   "canonical": "https://christianitytoday.com/2026/12/fighting-crime-in-kenya-with-christian-radio",
-   "publisher": "Christianity Today",
-   "publisherHome": "https://www.christianitytoday.com",
-   "sourceId": "ct",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Pius Sawa",
-   "date": "2026-12-08T11:00:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/officer-christian-radio_a3e8aa.png?resize=1200,628",
-   "imageCredit": "Christianity Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1b6d3a7a3b",
-   "slug": "pope-names-new-bishop-for-ilagan-auxiliary-for-cebu-1b6d3a7a3b",
-   "title": "Pope names new bishop for Ilagan, auxiliary for Cebu",
-   "summary": "Pope Leo XIV on Tuesday appointed two Filipino priests as bishops, naming one to lead a vacant diocese in northern Philippines and the other as an auxiliary bishop in Cebu.",
-   "url": "https://cbcpnews.net/cbcpnews/pope-names-new-bishop-for-ilagan-auxiliary-for-cebu/",
-   "canonical": "https://cbcpnews.net/cbcpnews/pope-names-new-bishop-for-ilagan-auxiliary-for-cebu",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-08T10:59:18.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/2-priests-scaled.jpg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f659610c3a",
-   "slug": "solemn-celebration-of-st-nicholas-at-ground-zero-metropolitan-of-f659610c3a",
-   "title": "Solemn celebration of St. Nicholas at Ground Zero – Metropolitan of Mesogaia celebrated his name day (PHOTOS+VIDEO)",
-   "summary": "By Fotios Kaliampakos Faithful filled St. Nicholas Greek Orthodox Church and National Shrine at Ground Zero to standing-room-only capacity for the feast-day Divine Liturgy on Sunday, Dec. 6. Metropolitan Nikolaos of Mesogaia and Lavreotiki, who traveled from Greece to celebrate his name day at the historic church, presided.",
-   "url": "https://orthodoxtimes.com/solemn-celebration-of-st-nicholas-feast-at-ground-zero-metropolitan-of-mesogaia-celebrated-his-name-day-photosvideo/",
-   "canonical": "https://orthodoxtimes.com/solemn-celebration-of-st-nicholas-feast-at-ground-zero-metropolitan-of-mesogaia-celebrated-his-name-day-photosvideo",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-08T10:53:15.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Greece",
-   "countries": [
-    "Greece"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/chiliades-pistoi-ston-nao-tou-agiou-nikolaou-sto-simeio-miden-fotovinteo-1.jpg",
-   "imageCredit": "Orthodox Times",
    "alsoReportedBy": []
   }
  ]
