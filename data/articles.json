@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-20T06:22:04.886Z",
+ "updated": "2026-12-20T08:10:52.737Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "dbdb8f763c",
+   "slug": "o-come-o-come-emmanuel-dbdb8f763c",
+   "title": "‘O come, O come, Emmanuel’",
+   "summary": "The final days of Advent give way to the joy of Christmas and the quiet celebration of the Holy Family",
+   "url": "https://thecatholicherald.com/article/o-come-o-come-emmanuel",
+   "canonical": "https://thecatholicherald.com/article/o-come-o-come-emmanuel",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Magnificat",
+   "date": "2026-12-20T08:00:21.000Z",
+   "firstSeen": "2026-12-20T08:10:52.737Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-20T002517.949.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
   {
    "id": "79fa9ff3a4",
    "slug": "world-vision-brings-christmas-joy-to-venezuelan-children-displaced-by-79fa9ff3a4",
@@ -45717,36 +45746,6 @@
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-08t150815_1796794155.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "09f6287adc",
-   "slug": "catholic-educators-in-ivory-coast-challenged-to-renew-hope-in-their-09f6287adc",
-   "title": "Catholic Educators in Ivory Coast Challenged to Renew Hope in their Mission",
-   "summary": "Archbishop Jacques Assanvo Ahiwa of the Archdiocese of Bouaké in Ivory Coast has challenged Catholic education stakeholders to make prayer the foundation of their mission and to work with Christ to renew hope in the schools where they serve.",
-   "url": "https://www.aciafrica.org/news/25847/catholic-educators-in-ivory-coast-challenged-to-renew-hope-in-their-mission",
-   "canonical": "https://aciafrica.org/news/25847/catholic-educators-in-ivory-coast-challenged-to-renew-hope-in-their-mission",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T13:22:00.000Z",
-   "firstSeen": "2026-12-09T20:59:15.932Z",
-   "country": "Côte d'Ivoire",
-   "countries": [
-    "Côte d'Ivoire"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions",
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-08t145514_1796793813.jpg/640",
    "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   }
