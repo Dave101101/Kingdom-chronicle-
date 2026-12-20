@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:53:48.224Z",
+ "updated": "2026-12-20T23:34:22.976Z",
  "count": 1500,
  "articles": [
   {
@@ -30,6 +30,35 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/mitropolitis-afstrias-sti-fatni-tis-vithleem-apokta-prosopo-i-elpida-tis-anthropotitos-1-1024x577.jpeg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e6f2b049c3",
+   "slug": "grand-theft-auto-can-wait-my-family-is-playing-500-this-christmas-e6f2b049c3",
+   "title": "Grand Theft Auto can wait. My family is playing 500 this Christmas",
+   "summary": "While others were talking about the long-awaited Grand Theft Auto VI, I had only one game on my mind – the annual Woolnough Christmas showdown over a hand of 500.",
+   "url": "https://catholicweekly.com.au/?p=405059&utm_source=rss&utm_medium=rss&utm_campaign=grand-theft-auto-can-wait-my-family-is-playing-500-this-christmas",
+   "canonical": "https://catholicweekly.com.au?p=405059",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Alex Woolnough",
+   "date": "2026-12-20T21:00:43.000Z",
+   "firstSeen": "2026-12-20T23:34:22.976Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/pexels-kampus-6838598-scaled.jpg",
+   "imageCredit": "The Catholic Weekly",
    "alsoReportedBy": []
   },
   {
@@ -297,7 +326,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/d447a797-6026-42bd-86c1-d370a9115973?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/20/pope-leo-xiv-calls-for-intelligent-and-dynamic-charity/",
+     "canonical": "https://catholicworldreport.com/2026/12/20/pope-leo-xiv-calls-for-intelligent-and-dynamic-charity",
+     "date": "2026-12-20T16:33:07.000Z"
+    }
+   ]
   },
   {
    "id": "69b9238ac4",
@@ -703,6 +739,35 @@
    "sections": [],
    "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/Leo-XIV-Angelus-2026-12-20-VM.jpeg?fit=800%2C533&ssl=1",
    "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1a5b3c28f3",
+   "slug": "eu-political-leaders-demand-stronger-action-to-protect-persecuted-1a5b3c28f3",
+   "title": "EU political leaders demand stronger action to protect persecuted Christians worldwide",
+   "summary": "The European People's Party has called for sanctions, restrictions on development funding and new measures against anti-Christian hatred as evidence of religious persecution raises concerns across ...",
+   "url": "https://www.indcatholicnews.com/news/56561",
+   "canonical": "https://indcatholicnews.com/news/56561",
+   "publisher": "Independent Catholic News",
+   "publisherHome": "https://indcatholicnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-20T13:20:00.000Z",
+   "firstSeen": "2026-12-20T23:34:22.976Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "government",
+    "global"
+   ],
+   "sections": [],
+   "image": "https://cdn.indcatholicnews.com/articles/1797801715XaOrQKPvgunMF7CGsx2SzpY3bkD9e4.png",
+   "imageCredit": "Independent Catholic News",
    "alsoReportedBy": []
   },
   {
@@ -1388,6 +1453,12 @@
      "url": "https://ianslive.in/christian-man-suffers-in-pakistan-after-courts-reject-bail-pleas-after-blasphemy-accusations-report--20261220174617",
      "canonical": "https://ianslive.in/christian-man-suffers-in-pakistan-after-courts-reject-bail-pleas-after-blasphemy-accusations-report--20261220174617",
      "date": "2026-12-20T13:01:00.000Z"
+    },
+    {
+     "publisher": "MENAFN",
+     "url": "https://menafn.com/1112143886/Christian-Man-Suffers-In-Pakistan-After-Courts-Reject-Bail-Pleas-After-Blasphemy-Accusations-Report",
+     "canonical": "https://menafn.com/1112143886/Christian-Man-Suffers-In-Pakistan-After-Courts-Reject-Bail-Pleas-After-Blasphemy-Accusations-Report",
+     "date": "2026-12-20T02:47:00.000Z"
     }
    ]
   },
@@ -1617,6 +1688,35 @@
    ],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273191_w_550_318_129_82.jpg?v=20261219214013",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0027e0c679",
+   "slug": "activist-priest-survives-cartel-assassination-claims-catholic-church-0027e0c679",
+   "title": "Activist priest survives cartel assassination, claims Catholic Church has abandoned him",
+   "summary": "An activist priest who survived a cartel assassination attempt says he’s willing to die defending his flock in Mexico — but claims the Catholic Church has abandoned him in his fight against evil.",
+   "url": "https://www.yahoo.com/news/videos/activist-priest-survives-cartel-assassination-092500673.html",
+   "canonical": "https://yahoo.com/news/videos/activist-priest-survives-cartel-assassination-092500673.html",
+   "publisher": "Yahoo News",
+   "publisherHome": "https://yahoo.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-20T01:24:00.000Z",
+   "firstSeen": "2026-12-20T23:34:22.976Z",
+   "country": "Mexico",
+   "countries": [
+    "Mexico"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/f6c4e4bb2ae462d03e443e7e3a71bef7ad95ba215c5515918f313348b0125bfd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_videos_491%2Ffdaf372c081abc1efc4c036479101309.jpg",
+   "imageCredit": "Yahoo",
    "alsoReportedBy": []
   },
   {
@@ -4969,35 +5069,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "ced45363a3",
-   "slug": "christian-today-india-ced45363a3",
-   "title": "Christian Today India",
-   "summary": "India's Karnataka state has approved a new law aimed at curbing hate speech and hate crimes, a move welcomed by church leaders and human rights advocates who say it offers stronger protection for ...",
-   "url": "https://www.christianpost.com/by/christian-today-india",
-   "canonical": "https://christianpost.com/by/christian-today-india",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://christianpost.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-18T16:00:00.000Z",
-   "firstSeen": "2026-12-20T14:33:04.281Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "6761234875",
    "slug": "new-zealand-bishop-defends-decision-to-celebrate-sunday-advent-masses-6761234875",
    "title": "New Zealand bishop defends decision to celebrate Sunday Advent Masses ad orientem",
@@ -5024,6 +5095,35 @@
    "sections": [],
    "image": "https://www.catholicculture.org/images/social/fb/News.png",
    "imageCredit": "Catholic Culture",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ced45363a3",
+   "slug": "christian-today-india-ced45363a3",
+   "title": "Christian Today India",
+   "summary": "India's Karnataka state has approved a new law aimed at curbing hate speech and hate crimes, a move welcomed by church leaders and human rights advocates who say it offers stronger protection for ...",
+   "url": "https://www.christianpost.com/by/christian-today-india",
+   "canonical": "https://christianpost.com/by/christian-today-india",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://christianpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-18T16:00:00.000Z",
+   "firstSeen": "2026-12-20T14:33:04.281Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45680,93 +45780,6 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front.png",
    "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "af05e4a20c",
-   "slug": "how-should-christians-respond-to-declining-american-pride-af05e4a20c",
-   "title": "How Should Christians Respond to Declining American Pride?",
-   "summary": "As American pride reaches a record low, the story of two Vietnam-era veterans receiving a long-overdue welcome home offers a reminder of what can still bring Americans together. Scripture challenges Christians to honor sacrifice, examine their own hearts, and pursue unity even when political disagreements remain.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/christian-patriotism-american-pride-unity.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/christian-patriotism-american-pride-unity.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-08T19:00:00.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/2023/10/20/33129/33129-untitled-design-20_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "43bb847452",
-   "slug": "five-faith-facts-about-aoc-who-is-vying-to-be-new-yorks-next-us-43bb847452",
-   "title": "Five faith facts about AOC, who is vying to be New York’s next US Senator",
-   "summary": "(RNS) — Congresswoman Alexandria Ocasio-Cortez cites a spiritual experience at Standing Rock as inspiring her initial entry into electoral politics.",
-   "url": "https://religionnews.com/2026/12/08/five-faith-facts-about-aoc-who-is-vying-to-be-the-new-yorks-next-u-s-senator/",
-   "canonical": "https://religionnews.com/2026/12/08/five-faith-facts-about-aoc-who-is-vying-to-be-the-new-yorks-next-u-s-senator",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Amanda Koehn",
-   "date": "2026-12-08T18:54:55.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c2ccd81806",
-   "slug": "on-religious-freedom-anniversary-evangelical-leader-urges-mexican-c2ccd81806",
-   "title": "On religious freedom anniversary, evangelical leader urges Mexican churches to be accountable",
-   "summary": "Juan Cruz Cellammare, president of the Latin Evangelical Alliance, urged evangelical churches in Mexico on Friday to audit their finances, be accountable and stay independent of political parties.",
-   "url": "https://www.christiandaily.com/news/on-religious-freedom-anniversary-evangelical-leader-urges-mexican-churches-to-be-accountable",
-   "canonical": "https://christiandaily.com/news/on-religious-freedom-anniversary-evangelical-leader-urges-mexican-churches-to-be-accountable",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-08T18:33:00.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "Mexico",
-   "countries": [
-    "Mexico"
-   ],
-   "region": "north-america",
-   "category": "religious-freedom",
-   "categories": [
-    "religious-freedom"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4508.png",
-   "imageCredit": "Christian Daily International",
    "alsoReportedBy": []
   }
  ]
