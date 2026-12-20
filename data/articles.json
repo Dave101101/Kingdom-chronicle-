@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:57:49.586Z",
+ "updated": "2026-12-20T02:45:45.202Z",
  "count": 1500,
  "articles": [
   {
@@ -614,6 +614,35 @@
    ],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-19T130758.993.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e2e2cc15ea",
+   "slug": "beckenham-baptist-church-wins-high-court-fight-over-3m-properties-e2e2cc15ea",
+   "title": "Beckenham Baptist Church wins High Court fight over $3m properties",
+   "summary": "A congregation of Baptists are fighting their national body in court over $3 million in property and have won the first round. The Baptist Union of New Zealand holds two Christchurch properties on ...",
+   "url": "https://www.nzherald.co.nz/nz/beckenham-baptist-church-wins-high-court-fight-over-3m-properties/WGZPRVZNWFGHFJAARFMBRUY2UA/",
+   "canonical": "https://nzherald.co.nz/nz/beckenham-baptist-church-wins-high-court-fight-over-3m-properties/WGZPRVZNWFGHFJAARFMBRUY2UA",
+   "publisher": "NZ Herald",
+   "publisherHome": "https://nzherald.co.nz",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-19T14:00:00.000Z",
+   "firstSeen": "2026-12-20T02:45:45.202Z",
+   "country": "New Zealand",
+   "countries": [
+    "New Zealand"
+   ],
+   "region": "oceania",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.nzherald.co.nz/resizer/v2/Z4WIFG4MURGUBHOL25QN7ZTTUU.jpg?auth=ee6cc483c5bb8359c26c0fdd75c4d710f759467f0df986ed26e64675661a42bb&width=1200&height=675&quality=70&focal=253%2C577&smart=false",
+   "imageCredit": "NZ Herald",
    "alsoReportedBy": []
   },
   {
@@ -45721,37 +45750,6 @@
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F08%2Fafter-a-joke-pope-leo-has-advice-for-europes-christian-identity",
    "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "60c4559b6a",
-   "slug": "christmas-in-the-middle-east-hope-in-lebanon-fear-in-syria-and-60c4559b6a",
-   "title": "Christmas in the Middle East: hope in Lebanon, fear in Syria and mourning in Jordan",
-   "summary": "Lebanon lights Christmas trees despite ongoing conflict with Israel and political turmoil; Syrian Christians fear sectarian violence two years after Assad’s fall, while Jordan has canceled Christmas f ...",
-   "url": "https://www.ynetnews.com/article/hjfliibx7e",
-   "canonical": "https://ynetnews.com/article/hjfliibx7e",
-   "publisher": "ynetglobal",
-   "publisherHome": "https://ynetnews.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-08T12:17:00.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "Lebanon",
-   "countries": [
-    "Lebanon",
-    "Jordan",
-    "Syria"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SyXahgOrgQg/SyXahgOrgQg_64_5_2833_1595_0_large.jpg",
-   "imageCredit": "ynetnews",
    "alsoReportedBy": []
   }
  ]
