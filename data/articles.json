@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-20T04:33:48.119Z",
+ "updated": "2026-12-20T06:22:04.886Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "79fa9ff3a4",
+   "slug": "world-vision-brings-christmas-joy-to-venezuelan-children-displaced-by-79fa9ff3a4",
+   "title": "World Vision brings Christmas joy to Venezuelan children displaced by earthquakes",
+   "summary": "Months after twin earthquakes devastated parts of Venezuela, depriving children and families of their homes and loved ones, World Vision is working to restore hope and provide a little Christmas joy in a time of darkness and grief.",
+   "url": "https://www.christianpost.com/news/world-vision-brings-christmas-joy-to-venezuelan-children.html",
+   "canonical": "https://christianpost.com/news/world-vision-brings-christmas-joy-to-venezuelan-children.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Samantha Kamman",
+   "date": "2026-12-20T05:02:00.000Z",
+   "firstSeen": "2026-12-20T06:22:04.886Z",
+   "country": "Venezuela",
+   "countries": [
+    "Venezuela"
+   ],
+   "region": "south-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273185_w_550_309.jpg?v=20261220000006",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "909323ec83",
+   "slug": "ukraines-christmas-truce-isnt-peace-russia-knows-it-909323ec83",
+   "title": "Ukraine's Christmas truce isn't peace. Russia knows it",
+   "summary": "Nearly five years into the full-scale war, Ukrainians are still holding on to their faith. On Christmas Eve, many will gather in churches damaged by Russian strikes to pray for an end to the sirens, blackouts and bombardments.",
+   "url": "https://www.christianpost.com/voices/ukraines-christmas-truce-isnt-peace-russia-knows-it.html",
+   "canonical": "https://christianpost.com/voices/ukraines-christmas-truce-isnt-peace-russia-knows-it.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Steven Moore and Colby Barrett",
+   "date": "2026-12-20T05:01:16.000Z",
+   "firstSeen": "2026-12-20T06:22:04.886Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273184_w_550_397_594_228.jpg?v=20261219235911",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e14a4f6293",
+   "slug": "why-do-we-sing-at-christmas-e14a4f6293",
+   "title": "Why do we sing at Christmas?",
+   "summary": "Even people who rarely sing find their voices at Christmas. Familiarity draws us in, and the songs we learn in church stay with us for life. That's why carols remain one of the most powerful ways the church teaches and remembers the faith.",
+   "url": "https://www.christianpost.com/voices/why-do-we-sing-at-christmas.html",
+   "canonical": "https://christianpost.com/voices/why-do-we-sing-at-christmas.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Terry Yount",
+   "date": "2026-12-20T05:00:00.000Z",
+   "firstSeen": "2026-12-20T06:22:04.886Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273182_w_550_366.jpg?v=20261219235828",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "6af23db13f",
    "slug": "they-dont-share-our-faith-turning-points-amfest-speakers-take-aim-at-6af23db13f",
@@ -567,6 +657,64 @@
    ]
   },
   {
+   "id": "ad98640885",
+   "slug": "apostle-akinyemi-the-church-must-rise-and-nigeria-will-rise-with-her-ad98640885",
+   "title": "Apostle Akinyemi: The Church Must Rise, And Nigeria Will Rise With Her",
+   "summary": "Apostle Dr Bolaji O. Akinyemi, President, Voice of His Word Ministries is Convener, Apostolic Round Table (ART), and Apostolic Lead, EASE Nigeria 2027 and Beyond. He wrote in this piece for SUNDAY ...",
+   "url": "https://independent.ng/apostle-akinyemi-the-church-must-rise-and-nigeria-will-rise-with-her/",
+   "canonical": "https://independent.ng/apostle-akinyemi-the-church-must-rise-and-nigeria-will-rise-with-her",
+   "publisher": "Independent Newspaper Nigeria",
+   "publisherHome": "https://independent.ng",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-19T16:00:00.000Z",
+   "firstSeen": "2026-12-20T06:22:04.886Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://independent.ng/wp-content/uploads/2026/05/Akinyemi.jpg",
+   "imageCredit": "Independent Newspaper Nigeria",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "32a15bb22b",
+   "slug": "clerics-christians-weigh-in-as-pastor-idowu-controversy-over-32a15bb22b",
+   "title": "Clerics, Christians weigh-in as Pastor Idowu controversy over homosexuality in the Church deepens",
+   "summary": "He also challenged what he considered hypocrisy among Christians who condemn homosexuals while engaging in other sexual misconduct.",
+   "url": "https://www.vanguardngr.com/2026/12/clerics-christians-weigh-in-as-pastor-idowu-controversy-over-homosexuality-in-the-church-deepens/",
+   "canonical": "https://vanguardngr.com/2026/12/clerics-christians-weigh-in-as-pastor-idowu-controversy-over-homosexuality-in-the-church-deepens",
+   "publisher": "Vanguard",
+   "publisherHome": "https://vanguardngr.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-19T16:00:00.000Z",
+   "firstSeen": "2026-12-20T06:22:04.886Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "fb4d57db99",
    "slug": "detroit-archbishop-apologizes-to-abuse-victims-as-attorney-general-fb4d57db99",
    "title": "Detroit archbishop apologizes to abuse victims, as attorney general releases final report on clergy abuse in archdiocese",
@@ -633,6 +781,39 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/09/1797497571054.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4ce87e9247",
+   "slug": "pope-leo-xiv-appoints-kenyan-archbishop-bishop-serving-in-egypt-to-4ce87e9247",
+   "title": "Pope Leo XIV Appoints Kenyan Archbishop, Bishop Serving in Egypt to Vatican’s Dicastery for Legislative Texts",
+   "summary": "Pope Leo XIV has appointed two Catholic Church leaders serving in Africa, both holders of Doctorates in Canon Law, as members of the Vatican’s Dicastery for Legislative Texts , the Roman Curia institution responsible for interpreting Church laws and promoting their correct application.",
+   "url": "https://www.aciafrica.org/news/26111/pope-leo-xiv-appoints-kenyan-archbishop-bishop-serving-in-egypt-to-vaticans-dicastery-for-legislative-texts",
+   "canonical": "https://aciafrica.org/news/26111/pope-leo-xiv-appoints-kenyan-archbishop-bishop-serving-in-egypt-to-vaticans-dicastery-for-legislative-texts",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-19T15:25:00.000Z",
+   "firstSeen": "2026-12-20T06:22:04.886Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "Kenya",
+    "Egypt"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-20t062449_1797744426.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -45567,191 +45748,6 @@
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-08t145514_1796793813.jpg/640",
    "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "77d7539f69",
-   "slug": "gottfried-brakemeier-a-life-dedicated-to-christian-unity-dialogue-and-77d7539f69",
-   "title": "Gottfried Brakemeier: A life dedicated to Christian unity, dialogue, and the global ecumenical movement",
-   "summary": "The World Council of Churches (WCC) laments the passing of Rev. Dr Gottfried Brakemeier, a distinguished Brazilian Lutheran theologian and ecumenical leader who dedicated his life to strengthening Christian unity, fostering dialogue among churches and affirming the contribution of Latin American Christianity to the global ecumenical movement.",
-   "url": "https://www.oikoumene.org/news/gottfried-brakemeier-a-life-dedicated-to-christian-unity-dialogue-and-the-global-ecumenical-movement",
-   "canonical": "https://oikoumene.org/news/gottfried-brakemeier-a-life-dedicated-to-christian-unity-dialogue-and-the-global-ecumenical-movement",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T13:21:47.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "region": "south-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Screenshot%202026-12-05%20at%2012.57.08.jpg?itok=Vc99O9qd",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c1f237b022",
-   "slug": "joy-as-south-african-archdiocese-prepares-to-receive-st-carlo-acutis-c1f237b022",
-   "title": "Joy as South African Archdiocese Prepares to Receive St. Carlo Acutis Relics",
-   "summary": "Plans are underway at South Africa’s Catholic Archdiocese of Durban to host the first-class relics of St. Carlo Acutis, adding to the list of African Dioceses that will have hosted relics of the first millennial saint of the Catholic Church since his canonization on 7 September 2025.",
-   "url": "https://www.aciafrica.org/news/25843/joy-as-south-african-archdiocese-prepares-to-receive-st-carlo-acutis-relics",
-   "canonical": "https://aciafrica.org/news/25843/joy-as-south-african-archdiocese-prepares-to-receive-st-carlo-acutis-relics",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T13:16:00.000Z",
-   "firstSeen": "2026-12-09T20:59:15.932Z",
-   "country": "South Africa",
-   "countries": [
-    "South Africa"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-09t061907_1796793661.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "bf44920354",
-   "slug": "people-of-the-jubilee-light-and-darkness-bf44920354",
-   "title": "People of the jubilee, light and darkness",
-   "summary": "Third Sunday of Advent, Year B",
-   "url": "https://www.pillarcatholic.com/p/people-of-the-jubilee-light-and-darkness",
-   "canonical": "https://pillarcatholic.com/p/people-of-the-jubilee-light-and-darkness",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "JD Flynn",
-   "date": "2026-12-08T13:02:27.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!z-OA!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228301980%2F378e17e8-364b-4c12-9ce7-35dd5bb41cab%2Ftranscoded-1796673080.png",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "12b5b83a9c",
-   "slug": "8-things-to-know-about-the-new-movie-zero-a-d-the-birth-of-christ-12b5b83a9c",
-   "title": "8 things to know about the new movie ‘Zero A.D.: The Birth of Christ’",
-   "summary": "The new film from Angel Studios explores the dramatic events surrounding Jesus’ birth and King Herod’s attempt to eliminate him.",
-   "url": "https://www.ewtnnews.com/world/us/8-things-to-know-about-the-new-movie-zero-a-d-the-birth-of-christ",
-   "canonical": "https://ewtnnews.com/world/us/8-things-to-know-about-the-new-movie-zero-a-d-the-birth-of-christ",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Francesca Pollio Fenton",
-   "date": "2026-12-08T13:00:00.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn1.ewtn.com/image/upload/53136de3-ec87-4304-a96d-a2c17382eeb7",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/08/8-things-to-know-about-the-new-movie-zero-a-d-the-birth-of-christ/",
-     "canonical": "https://catholicworldreport.com/2026/12/08/8-things-to-know-about-the-new-movie-zero-a-d-the-birth-of-christ",
-     "date": "2026-12-08T13:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "0af21e68aa",
-   "slug": "conservatives-pledge-45-4m-to-restore-historic-churches-grant-scheme-0af21e68aa",
-   "title": "Conservatives pledge £45.4m to restore historic churches grant scheme",
-   "summary": "The party says it would reinstate the Listed Places of Worship Grant Scheme, simplify applications for smaller repairs and provide longer-term funding for historic churches",
-   "url": "https://thecatholicherald.com/article/conservatives-pledge-45-4m-to-restore-historic-churches-grant-scheme",
-   "canonical": "https://thecatholicherald.com/article/conservatives-pledge-45-4m-to-restore-historic-churches-grant-scheme",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Corrie Douglas-Young",
-   "date": "2026-12-08T13:00:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/kemi-badenoch.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7211e786d5",
-   "slug": "asia-kazakhstan-mary-mother-of-the-great-steppe-the-virgin-who-7211e786d5",
-   "title": "ASIA/KAZAKHSTAN - Mary, Mother of the Great Steppe: The Virgin who embraces the Kazakh people",
-   "summary": "by Paolo Affatato Astana – Across the vast steppes of Kazakhstan, devotion to the Virgin Mary is an important part of the life of the country's small but active Catholic Church.",
-   "url": "https://www.fides.org/en/news/78518-ASIA_KAZAKHSTAN_Mary_Mother_of_the_Great_Steppe_The_Virgin_who_embraces_the_Kazakh_people",
-   "canonical": "https://fides.org/en/news/78518-ASIA_KAZAKHSTAN_Mary_Mother_of_the_Great_Steppe_The_Virgin_who_embraces_the_Kazakh_people",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T12:42:23.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Kazakhstan",
-   "countries": [
-    "Kazakhstan"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/230/primopiano_23098.JPG",
-   "imageCredit": "Agenzia Fides",
    "alsoReportedBy": []
   }
  ]
