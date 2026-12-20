@@ -1,7 +1,92 @@
 {
- "updated": "2026-12-20T08:10:52.737Z",
+ "updated": "2026-12-20T09:59:14.395Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "32247fdf21",
+   "slug": "the-evangelists-symbols-and-the-message-of-christmas-32247fdf21",
+   "title": "The Evangelists' symbols and the message of Christmas",
+   "summary": "The four gospels are distinct witnesses - with their own emphases that reflect God working through human authorship - but they proclaim one Christ and one message of Good News.",
+   "url": "https://www.christiantoday.com/news/the-evangelists-symbols-and-the-message-of-christmas",
+   "canonical": "https://christiantoday.com/news/the-evangelists-symbols-and-the-message-of-christmas",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-20T09:59:14.395Z",
+   "firstSeen": "2026-12-20T09:59:14.395Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146007.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c6b989ebb6",
+   "slug": "franciscan-friars-christmas-party-brings-hope-and-dignity-to-c6b989ebb6",
+   "title": "Franciscan friars' Christmas party brings hope and dignity to Philadelphia's poor and homeless",
+   "summary": "\"We see every single guest who comes in as a child of God,\" one staffer said. The party \"brings them a sense of normalcy, respect and dignity that otherwise maybe they wouldn't be getting.\"",
+   "url": "https://www.ncronline.org/news/franciscan-friars-christmas-party-brings-hope-and-dignity-philadelphias-poor-and-homeless",
+   "canonical": "https://ncronline.org/news/franciscan-friars-christmas-party-brings-hope-and-dignity-philadelphias-poor-and-homeless",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Luis Andres Henao, Associated Press",
+   "date": "2026-12-20T09:00:00.000Z",
+   "firstSeen": "2026-12-20T09:59:14.395Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "942a8a9df6",
+   "slug": "memory-of-saint-ignatius-theophorus-bishop-of-antioch-942a8a9df6",
+   "title": "Memory of Saint Ignatius Theophorus, Bishop of Antioch",
+   "summary": "Today, the Holy Church commemorates all the holy persons of the Old Testament, from Adam to Righteous Joseph, who through the centuries followed the path determined by the Lord with his commands.",
+   "url": "https://orthodoxtimes.com/memory-of-saint-ignatius-theophorus-bishop-of-antioch-7/",
+   "canonical": "https://orthodoxtimes.com/memory-of-saint-ignatius-theophorus-bishop-of-antioch-7",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-20T08:38:07.000Z",
+   "firstSeen": "2026-12-20T09:59:14.395Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2023/12/ignatius.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
   {
    "id": "dbdb8f763c",
    "slug": "o-come-o-come-emmanuel-dbdb8f763c",
@@ -24830,6 +24915,36 @@
    ]
   },
   {
+   "id": "d4a9d5bdf1",
+   "slug": "pakistans-blasphemy-laws-cast-a-daily-shadow-over-believers-d4a9d5bdf1",
+   "title": "Pakistan’s blasphemy laws cast a daily shadow over believers",
+   "summary": "Believers in Pakistan wake up each day expecting persecution for their faith, as recent legislation in Punjab Province reminds us of.",
+   "url": "https://www.mnnonline.org/news/pakistans-blasphemy-laws-cast-a-daily-shadow-over-believers/",
+   "canonical": "https://mnnonline.org/news/pakistans-blasphemy-laws-cast-a-daily-shadow-over-believers",
+   "publisher": "Mission Network News",
+   "publisherHome": "https://mnnonline.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-13T21:01:00.000Z",
+   "firstSeen": "2026-12-20T09:59:14.395Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://www.mnnonline.org/wp-content/uploads/2026/04/muhammad-taha-khan-CCTIwsKSgo-unsplash-1-e1776479685552.jpg",
+   "imageCredit": "Mission Network News",
+   "alsoReportedBy": []
+  },
+  {
    "id": "88db4aec00",
    "slug": "secam-lauds-pope-leo-xivs-naming-of-two-african-archbishops-to-the-88db4aec00",
    "title": "SECAM Lauds Pope Leo XIV’s Naming of Two African Archbishops to the College of Cardinals",
@@ -45629,124 +45744,6 @@
    "sections": [],
    "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/886726174_1120987514173806_783440747604082263_n-copy.jpg",
    "imageCredit": "The Living Church",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "fead3a84d6",
-   "slug": "caracas-forum-looks-at-churches-role-in-protecting-children-fead3a84d6",
-   "title": "Caracas forum looks at churches' role in protecting children",
-   "summary": "World Vision Venezuela and the Evangelical Council of Venezuela (CEV) held the first Active Tenderness Pastoral Forum on Dec. 3 at Emanuel Baptist Church of La Castellana in Caracas.",
-   "url": "https://www.christiandaily.com/news/caracas-forum-looks-at-churches-role-in-protecting-children",
-   "canonical": "https://christiandaily.com/news/caracas-forum-looks-at-churches-role-in-protecting-children",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-08T13:44:00.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "Venezuela",
-   "countries": [
-    "Venezuela"
-   ],
-   "region": "south-america",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4507.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a98fdb1bf2",
-   "slug": "apostolic-nuncio-in-eswatini-challenges-priests-to-share-burdens-in-a98fdb1bf2",
-   "title": "Apostolic Nuncio in Eswatini Challenges Priests to Share “burdens” in Mission, Make Time for One Another",
-   "summary": "The Holy Father’s Representative in Eswatini has encouraged Catholic Priests in the Kingdom of Eswatini to make time for one another, emphasizing the importance of fraternity, mutual support and shared responsibility in their priestly ministry.",
-   "url": "https://www.aciafrica.org/news/25857/apostolic-nuncio-in-eswatini-challenges-priests-to-share-burdens-in-mission-make-time-for-one-another",
-   "canonical": "https://aciafrica.org/news/25857/apostolic-nuncio-in-eswatini-challenges-priests-to-share-burdens-in-mission-make-time-for-one-another",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T13:35:00.000Z",
-   "firstSeen": "2026-12-09T20:59:15.932Z",
-   "country": "Eswatini",
-   "countries": [
-    "Eswatini"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-08t053549_1796794565.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3752a2bc41",
-   "slug": "indian-police-investigate-threat-to-burn-west-bengal-church-as-3752a2bc41",
-   "title": "Indian Police Investigate Threat To Burn West Bengal Church As Christians Seek Christmas Protection (Worthy News Investigation)",
-   "summary": "Indian police investigate a West Bengal church threat after alleged Hindu nationalists disrupted worship, as Christians seek protection ahead of Christmas.",
-   "url": "https://www.worthynews.com/119669-west-bengal-church-threat-investigation",
-   "canonical": "https://worthynews.com/119669-west-bengal-church-threat-investigation",
-   "publisher": "Worthy Christian News",
-   "publisherHome": "https://worthynews.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-08T13:30:00.000Z",
-   "firstSeen": "2026-12-15T01:48:04.291Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "special-reports"
-   ],
-   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=112918&type=gif&hash=a7c5915b81cf16e43dd5a51a59edfe2f",
-   "imageCredit": "Worthy Christian News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "516029ef00",
-   "slug": "newly-ordained-priest-deacons-in-angola-urged-to-reject-comfort-516029ef00",
-   "title": "Newly Ordained Priest, Deacons in Angola Urged to Reject Comfort, Embrace Self-Giving",
-   "summary": "Archbishop Gabriel Mbilingi of the Archdiocese of Lubango in Angola has urged 20 Deacons and one Priest he ordained to reject comfort, personal interests and the pursuit of privileges, and to embrace their ministry as a mission of service, self-giving and commitment to the neediest.",
-   "url": "https://www.aciafrica.org/news/25855/newly-ordained-priest-deacons-in-angola-urged-to-reject-comfort-embrace-self-giving",
-   "canonical": "https://aciafrica.org/news/25855/newly-ordained-priest-deacons-in-angola-urged-to-reject-comfort-embrace-self-giving",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-08T13:28:00.000Z",
-   "firstSeen": "2026-12-09T20:59:15.932Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-08t150815_1796794155.jpg/640",
-   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   }
  ]
