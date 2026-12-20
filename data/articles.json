@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:59:31.559Z",
+ "updated": "2026-12-20T20:05:26.882Z",
  "count": 1500,
  "articles": [
   {
@@ -24,9 +24,7 @@
    "region": "africa",
    "category": "leaders",
    "categories": [
-    "leaders",
-    "missions",
-    "events"
+    "leaders"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-20t195317_1797792938.jpg/640",
@@ -116,9 +114,9 @@
     "Uganda"
    ],
    "region": "africa",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-20t194151_1797793767.jpg/640",
@@ -1408,6 +1406,12 @@
      "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
      "canonical": "https://foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
      "date": "2026-12-20T08:11:00.000Z"
+    },
+    {
+     "publisher": "The Baltimore Sun",
+     "url": "https://www.baltimoresun.com/2026/12/20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine/",
+     "canonical": "https://baltimoresun.com/2026/12/20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine",
+     "date": "2026-12-20T11:37:00.000Z"
     }
    ]
   },
@@ -34998,6 +35002,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "92113df2fa",
+   "slug": "christian-girls-killing-highlights-vulnerability-faced-by-minorities-92113df2fa",
+   "title": "Christian girl's killing highlights vulnerability faced by minorities in Pakistan",
+   "summary": "The killing of a Christian girl in Rahim Yar Khan highlights growing insecurity and lack of justice for Pakistan's religious minorities.",
+   "url": "https://www.thehawk.in/news/world/south-asia/christian-girls-killing-highlights-vulnerability-faced-by-minorities-in-pakistan",
+   "canonical": "https://thehawk.in/news/world/south-asia/christian-girls-killing-highlights-vulnerability-faced-by-minorities-in-pakistan",
+   "publisher": "thehawk",
+   "publisherHome": "https://thehawk.in",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-11T05:12:00.000Z",
+   "firstSeen": "2026-12-20T20:05:26.882Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "9dfd3210d9",
    "slug": "trappist-monastery-enters-new-chapter-under-new-superior-9dfd3210d9",
    "title": "Trappist monastery enters new chapter under new superior",
@@ -45703,33 +45736,6 @@
    ],
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273032_w_550_312.jpg?v=20261208124843",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f50896d873",
-   "slug": "jim-caviezel-rails-against-progressive-christianity-i-didnt-play-f50896d873",
-   "title": "Jim Caviezel rails against progressive Christianity: ‘I didn't play Jesus as a transgender’",
-   "summary": "More than two decades after portraying Jesus in Mel Gibson's “The Passion of the Christ,” actor Jim Caviezel is returning to the big screen as the man who sought to kill the infant Messiah and drawing parallels between King Herod's slaughter of the innocents and abortion, progressive Christianity and the Church's willingness to confront cultural issues.",
-   "url": "https://www.christianpost.com/news/culture-wars-loom-large-for-passion-star-portraying-king-herod.html",
-   "canonical": "https://christianpost.com/news/culture-wars-loom-large-for-passion-star-portraying-king-herod.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leah MarieAnn Klett",
-   "date": "2026-12-08T17:31:36.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273033_w_550_313.jpg?v=20261208123202",
    "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   }
