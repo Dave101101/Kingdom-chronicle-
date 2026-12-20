@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:06:39.421Z",
+ "updated": "2026-12-20T00:54:49.538Z",
  "count": 1500,
  "articles": [
   {
@@ -22,9 +22,9 @@
     "Brazil"
    ],
    "region": "south-america",
-   "category": "global",
+   "category": "church-news",
    "categories": [
-    "global"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -60,6 +60,37 @@
    "sections": [],
    "image": "https://persecution.org/wp-content/uploads/2026/06/Nepal-Report-Covers-232x300.png",
    "imageCredit": "International Christian Concern",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e14dfc9906",
+   "slug": "evangelization-is-what-im-all-about-an-interview-with-bishop-david-e14dfc9906",
+   "title": "“Evangelization is what I’m all about”: An interview with Bishop David Ricken",
+   "summary": "Bishop David Ricken, 74, has led the Diocese of Green Bay, Wisconsin, since 2008. He was originally from Dodge City, Kansas, where he attended Catholic schools before entering the high school seminary as a teen.",
+   "url": "https://www.catholicworldreport.com/2026/12/19/interview-with-bishop-david-ricken/",
+   "canonical": "https://catholicworldreport.com/2026/12/19/interview-with-bishop-david-ricken",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jim Graves",
+   "date": "2026-12-19T22:11:21.000Z",
+   "firstSeen": "2026-12-20T00:54:49.538Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "education",
+   "categories": [
+    "education",
+    "missions",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/BpRicken_cathedral_hd-150x150.jpg",
+   "imageCredit": "Catholic World Report",
    "alsoReportedBy": []
   },
   {
@@ -109,9 +140,9 @@
     "United Kingdom"
    ],
    "region": "europe",
-   "category": "government",
+   "category": "church-news",
    "categories": [
-    "government"
+    "church-news"
    ],
    "sections": [
     "history"
@@ -1285,6 +1316,12 @@
      "publisher": "Catholic World Report",
      "url": "https://www.catholicworldreport.com/2026/12/19/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini/",
      "canonical": "https://catholicworldreport.com/2026/12/19/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini",
+     "date": "2026-12-19T17:00:00.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26109/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini",
+     "canonical": "https://aciafrica.org/news/26109/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini",
      "date": "2026-12-19T17:00:00.000Z"
     }
    ]
@@ -45715,33 +45752,6 @@
    "sections": [],
    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/SyXahgOrgQg/SyXahgOrgQg_64_5_2833_1595_0_large.jpg",
    "imageCredit": "ynetnews",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c49cc4af4d",
-   "slug": "jonathan-roumies-question-could-change-your-christmas-c49cc4af4d",
-   "title": "Jonathan Roumie’s question could change your Christmas",
-   "summary": "“What would you do differently if you knew this was your last Christmas?”",
-   "url": "https://aleteia.org/2026/12/08/jonathan-roumies-question-could-change-your-christmas/",
-   "canonical": "https://aleteia.org/2026/12/08/jonathan-roumies-question-could-change-your-christmas",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Cerith Gardiner",
-   "date": "2026-12-08T12:13:15.000Z",
-   "firstSeen": "2026-12-08T18:26:58.684Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F08%2Fjonathan-roumies-question-could-change-your-christmas",
-   "imageCredit": "Aleteia",
    "alsoReportedBy": []
   }
  ]

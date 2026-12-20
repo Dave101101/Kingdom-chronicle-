@@ -1,39 +1,4 @@
 {
- "12-08": {
-  "fetched": "2026-12-08T18:28:46.105Z",
-  "events": [
-   {
-    "year": 1854,
-    "text": "In his Apostolic constitution Ineffabilis Deus, Pope Pius IX proclaims the dogmatic definition of Immaculate Conception, which holds that the Blessed Virgin Mary was conceived free of Original Sin.",
-    "url": "https://en.wikipedia.org/wiki/Apostolic_constitution",
-    "page": "Apostolic constitution"
-   },
-   {
-    "year": 1863,
-    "text": "Between two and three thousand churchgoers die in the Church of the Company Fire, possibly the largest single building fire by number of victims in modern history.",
-    "url": "https://en.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_Fire",
-    "page": "Iglesia de la Compañía Fire"
-   },
-   {
-    "year": 1864,
-    "text": "Pope Pius IX promulgates the encyclical Quanta cura and its appendix, the Syllabus of Errors, outlining the authority of the Catholic Church and condemning various liberal ideas.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Pius_IX",
-    "page": "Pope Pius IX"
-   },
-   {
-    "year": 1943,
-    "text": "World War II: The German 117th Jäger Division destroys the monastery of Mega Spilaio in Greece and executes 22 monks and visitors as part of reprisals that culminated a few days later with the Massacre of Kalavryta.",
-    "url": "https://en.wikipedia.org/wiki/Mega_Spilaio",
-    "page": "Mega Spilaio"
-   },
-   {
-    "year": 1955,
-    "text": "The Flag of Europe is adopted by Council of Europe.",
-    "url": "https://en.wikipedia.org/wiki/Flag_of_Europe",
-    "page": "Flag of Europe"
-   }
-  ]
- },
  "12-09": {
   "fetched": "2026-12-09T21:01:05.670Z",
   "events": [
@@ -318,7 +283,7 @@
   ]
  },
  "12-20": {
-  "fetched": "2026-12-18T01:29:03.147Z",
+  "fetched": "2026-12-20T00:56:43.056Z",
   "events": [
    {
     "year": 944,
@@ -372,6 +337,53 @@
     "text": "Lancaster House Agreement: An independence agreement for Rhodesia is signed in London by Lord Carrington, Sir Ian Gilmour, Robert Mugabe, Joshua Nkomo, Bishop Abel Muzorewa and S.C. Mundawarara.",
     "url": "https://en.wikipedia.org/wiki/Abel_Muzorewa",
     "page": "Abel Muzorewa"
+   }
+  ]
+ },
+ "12-22": {
+  "fetched": "2026-12-20T00:56:43.056Z",
+  "events": [
+   {
+    "year": 401,
+    "text": "Election of Pope Innocent I following the death of pope Anastasius I a couple of days earlier.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_I",
+    "page": "Pope Innocent I"
+   },
+   {
+    "year": 880,
+    "text": "Luoyang, eastern capital of the Tang dynasty, is captured by rebel leader Huang Chao during the reign of Emperor Xizong.",
+    "url": "https://en.wikipedia.org/wiki/Luoyang",
+    "page": "Luoyang"
+   },
+   {
+    "year": 1216,
+    "text": "Pope Honorius III approves the Dominican Order through the papal bull of confirmation Religiosam vitam.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Honorius_III",
+    "page": "Pope Honorius III"
+   },
+   {
+    "year": 1489,
+    "text": "The forces of the Catholic Monarchs, Ferdinand and Isabella, take control of Almería from the Nasrid ruler of Granada, Muhammad XI.",
+    "url": "https://en.wikipedia.org/wiki/Catholic_Monarchs_of_Spain",
+    "page": "Catholic Monarchs of Spain"
+   },
+   {
+    "year": 1864,
+    "text": "American Civil War: Savannah, Georgia, falls to the Union's Army of the Tennessee, and General Sherman tells President Abraham Lincoln: \"I beg to present you as a Christmas gift the city of Savannah\".",
+    "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+    "page": "American Civil War"
+   },
+   {
+    "year": 1888,
+    "text": "The Christmas Meeting of 1888, considered to be the official start of the Faroese independence movement.",
+    "url": "https://en.wikipedia.org/wiki/Christmas_Meeting_of_1888",
+    "page": "Christmas Meeting of 1888"
+   },
+   {
+    "year": 1997,
+    "text": "Acteal massacre: Attendees at a prayer meeting of Roman Catholic activists for indigenous causes in the small village of Acteal in the Mexican state of Chiapas are massacred by paramilitary forces.",
+    "url": "https://en.wikipedia.org/wiki/Acteal_massacre",
+    "page": "Acteal massacre"
    }
   ]
  }
