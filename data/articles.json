@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:22:23.727Z",
+ "updated": "2026-12-21T03:10:33.561Z",
  "count": 1500,
  "articles": [
   {
@@ -391,6 +391,36 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_167198399.jpg?fit=150%2C62&ssl=1",
    "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6498ab251b",
+   "slug": "pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires-6498ab251b",
+   "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+   "summary": "Russia and Ukraine agreed to a similar ceasefire over Orthodox Easter in April 2026. However, Ukraine's General Staff reported 10,721 Russian violations during the 32-hour truce.",
+   "url": "https://www.yahoo.com/news/world/articles/pope-leo-xiv-urges-russia-022542969.html",
+   "canonical": "https://yahoo.com/news/world/articles/pope-leo-xiv-urges-russia-022542969.html",
+   "publisher": "Yahoo News",
+   "publisherHome": "https://yahoo.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-20T16:00:00.000Z",
+   "firstSeen": "2026-12-21T03:10:33.561Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/3504ce41e305f0c87fb9b1f1cab88e9e1827bca343f184ef354d95f56f62885c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkyiv_independent_articles_496%2F177246addd2629c462abbbbf061731fc.jpg_up.jpg",
+   "imageCredit": "Yahoo",
    "alsoReportedBy": []
   },
   {
@@ -1582,6 +1612,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "f5a967a33d",
+   "slug": "christmas-in-keralam-how-portugal-tried-to-govern-a-church-with-deep-f5a967a33d",
+   "title": "Christmas In Keralam: How Portugal Tried To Govern A Church With Deep Roots In India",
+   "summary": "How Portugal Tried To Govern A Church With Deep Roots In India. At Christmas in Keralam (formerly Kerala), on India's southwestern coast, ...",
+   "url": "https://menafn.com/1112144059/Christmas-In-Keralam-How-Portugal-Tried-To-Govern-A-Church-With-Deep-Roots-In-India",
+   "canonical": "https://menafn.com/1112144059/Christmas-In-Keralam-How-Portugal-Tried-To-Govern-A-Church-With-Deep-Roots-In-India",
+   "publisher": "MENAFN",
+   "publisherHome": "https://menafn.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-20T04:32:00.000Z",
+   "firstSeen": "2026-12-21T03:10:33.561Z",
+   "country": "India",
+   "countries": [
+    "India",
+    "Portugal"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://menafn.com/updates/pr/2026-12/20/TC_2f203image_story.jpg",
+   "imageCredit": "MENAFN",
+   "alsoReportedBy": []
+  },
+  {
    "id": "30dbd4a2dc",
    "slug": "pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-30dbd4a2dc",
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
@@ -1864,6 +1924,35 @@
    "sections": [],
    "image": "https://substackcdn.com/image/fetch/$s_!y5DT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3763681f-bc3d-488c-9807-c3eb14c157d9_1024x683.png",
    "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0cc582ad15",
+   "slug": "info-minister-lauds-christian-communitys-role-in-diverse-fields-0cc582ad15",
+   "title": "Info Minister lauds Christian community’s role in diverse fields",
+   "summary": "Minister for Information and Broadcasting Attaullah Tarar today visited his constituency in Lahore, where he spent the day with members of the Christian community, extending Christmas and New Year ...",
+   "url": "https://www.radio.gov.pk/20-12-2026/info-minister-lauds-christian-communitys-role-in-diverse-fields",
+   "canonical": "https://radio.gov.pk/20-12-2026/info-minister-lauds-christian-communitys-role-in-diverse-fields",
+   "publisher": "Radio Pakistan",
+   "publisherHome": "https://radio.gov.pk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-19T22:08:00.000Z",
+   "firstSeen": "2026-12-21T03:10:33.561Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://newsimage.radio.gov.pk/20261220/1083198491797775337.jpg",
+   "imageCredit": "Radio Pakistan",
    "alsoReportedBy": []
   },
   {
@@ -45684,101 +45773,6 @@
    ],
    "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2025/11/ens_112525_Topeka-Federal-Courthouse.jpg?resize=700%2C467&ssl=1",
    "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c8b24b7e16",
-   "slug": "sarah-jakes-roberts-on-delayed-conference-we-finished-processing-all-c8b24b7e16",
-   "title": "Sarah Jakes Roberts on delayed conference: ‘We finished processing all of the refunds’",
-   "summary": "(RNS) — In announcing that refund requests have been processed for the canceled Woman Evolve conference, Pastor Sarah Jakes Roberts wrote on Substack: ‘for the first time in a long time I don’t feel like there’s a boulder of death, debt, or paralysis hanging over my head.’",
-   "url": "https://religionnews.com/2026/12/08/sarah-jakes-roberts-on-delayed-conference-we-finished-processing-all-of-the-refunds/",
-   "canonical": "https://religionnews.com/2026/12/08/sarah-jakes-roberts-on-delayed-conference-we-finished-processing-all-of-the-refunds",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Adelle M. Banks",
-   "date": "2026-12-08T19:44:32.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c462165833",
-   "slug": "pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-in-c462165833",
-   "title": "Pope Leo celebrates Immaculate Conception feast near Spanish Steps in Rome",
-   "summary": "Pope Leo XIV celebrated the solemnity of the Immaculate Conception of the Blessed Virgin Mary Dec. 8 with one of Rome's most cherished religious traditions, an act of veneration at the Column of the Immaculate Conception near the Spanish Steps.",
-   "url": "https://www.osvnews.com/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-in-rome/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-in-rome",
-   "canonical": "https://osvnews.com/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-in-rome",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Courtney Mares",
-   "date": "2026-12-08T19:27:45.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "Spain",
-   "countries": [
-    "Spain",
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/GMZ_120826_FirefightersFlowers-9-1024x683.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "National Catholic Reporter",
-     "url": "https://www.ncronline.org/vatican/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-rome",
-     "canonical": "https://ncronline.org/vatican/pope-leo-celebrates-immaculate-conception-feast-near-spanish-steps-rome",
-     "date": "2026-12-08T18:30:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "60cbfea2aa",
-   "slug": "american-choirs-rendition-of-500-year-old-indian-song-in-swiss-church-60cbfea2aa",
-   "title": "American choir’s rendition of 500-year-old Indian song in Swiss church racks up 4M views on YouTube",
-   "summary": "Given the transcendence of this setting and the music, some viewers wondered if it was all the work of artificial intelligence. Well, it most certainly was not.",
-   "url": "https://religionnews.com/2026/12/08/american-choirs-rendition-of-500-year-old-indian-song-in-swiss-church-racks-up-4m-views-on-youtube/",
-   "canonical": "https://religionnews.com/2026/12/08/american-choirs-rendition-of-500-year-old-indian-song-in-swiss-church-racks-up-4m-views-on-youtube",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Deepa Bharath",
-   "date": "2026-12-08T19:20:58.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "United States",
-   "countries": [
-    "United States",
-    "India",
-    "Switzerland"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]
