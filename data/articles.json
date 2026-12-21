@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-20T23:34:22.976Z",
+ "updated": "2026-12-21T01:22:23.727Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "32f239b674",
+   "slug": "letter-to-the-editor-lets-share-food-and-conversation-32f239b674",
+   "title": "Letter to the Editor: Let’s share food and conversation",
+   "summary": "Dear Editor: Your report “High Court Hears Case of Ohio Man Denied Right to Hold Home Prayer Meeting” described an Orthodox Jewish man whose city told him that a small group of neighbors praying in his living room needed a...",
+   "url": "https://baptistnews.com/article/letter-to-the-editor-lets-share-food-and-conversation/",
+   "canonical": "https://baptistnews.com/article/letter-to-the-editor-lets-share-food-and-conversation",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Farrukh Awan",
+   "date": "2026-12-21T00:59:22.000Z",
+   "firstSeen": "2026-12-21T01:22:23.727Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2022/04/100709443_m.jpg?fit=150%2C150&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
   {
    "id": "eed213602a",
    "slug": "metropolitan-of-austria-in-the-manger-of-bethlehem-humanitys-hope-eed213602a",
@@ -45750,36 +45779,6 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "06f487e7af",
-   "slug": "art-curator-pavlos-trokhopoulos-visited-the-patriarchate-of-romania-06f487e7af",
-   "title": "Art curator Pavlos Trokhopoulos visited the Patriarchate of Romania",
-   "summary": "Greek art curator Pavlos Trokhopoulos, President of the Greek cultural organisation “Experimental Workshop of Vergina”, was received on Tuesday by Bishop Varlaam of Ploiești, Auxiliary Bishop of the Romanian Patriarchate, at the Patriarchal Palace.",
-   "url": "https://orthodoxtimes.com/art-curator-pavlos-trokhopoulos-visited-the-patriarchate-of-romania/",
-   "canonical": "https://orthodoxtimes.com/art-curator-pavlos-trokhopoulos-visited-the-patriarchate-of-romania",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-08T19:08:48.000Z",
-   "firstSeen": "2026-12-09T04:48:20.859Z",
-   "country": "Romania",
-   "countries": [
-    "Romania",
-    "Greece"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front.png",
-   "imageCredit": "Orthodox Times",
    "alsoReportedBy": []
   }
  ]
