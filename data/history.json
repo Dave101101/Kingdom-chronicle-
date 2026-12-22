@@ -1,33 +1,4 @@
 {
- "12-10": {
-  "fetched": "2026-12-10T10:27:10.185Z",
-  "events": [
-   {
-    "year": 1123,
-    "text": "Bishop Raymond of Barbastro consecrates the church of Sant Climent de Taull. The paintings of the apse of the church are considered a masterpiece of European Romanesque.",
-    "url": "https://en.wikipedia.org/wiki/Raymond_of_Barbastro",
-    "page": "Raymond of Barbastro"
-   },
-   {
-    "year": 1508,
-    "text": "The League of Cambrai is formed by Pope Julius II, Louis XII of France, Maximilian I, Holy Roman Emperor and Ferdinand II of Aragon as an alliance against Venice.",
-    "url": "https://en.wikipedia.org/wiki/War_of_the_League_of_Cambrai",
-    "page": "War of the League of Cambrai"
-   },
-   {
-    "year": 1520,
-    "text": "Martin Luther burns his copy of the papal bull Exsurge Domine outside Wittenberg's Elster Gate.",
-    "url": "https://en.wikipedia.org/wiki/Martin_Luther",
-    "page": "Martin Luther"
-   },
-   {
-    "year": 1953,
-    "text": "British Prime Minister Winston Churchill receives the Nobel Prize in Literature.",
-    "url": "https://en.wikipedia.org/wiki/United_Kingdom",
-    "page": "United Kingdom"
-   }
-  ]
- },
  "12-11": {
   "fetched": "2026-12-11T23:32:24.480Z",
   "events": [
@@ -324,7 +295,7 @@
   ]
  },
  "12-22": {
-  "fetched": "2026-12-20T00:56:43.056Z",
+  "fetched": "2026-12-22T00:51:30.000Z",
   "events": [
    {
     "year": 401,
@@ -396,6 +367,71 @@
     "text": "Spanish Civil War: The Spanish Republic legalizes the Regional Defence Council of Aragon.",
     "url": "https://en.wikipedia.org/wiki/Regional_Defence_Council_of_Aragon",
     "page": "Regional Defence Council of Aragon"
+   }
+  ]
+ },
+ "12-24": {
+  "fetched": "2026-12-22T00:51:30.000Z",
+  "events": [
+   {
+    "year": 640,
+    "text": "Consecration of Pope John IV following the approval of his election several months after his predecessor's death.",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_IV",
+    "page": "Pope John IV"
+   },
+   {
+    "year": 1144,
+    "text": "The capital of the crusader County of Edessa falls to Imad ad-Din Zengi, the atabeg of Mosul and Aleppo.",
+    "url": "https://en.wikipedia.org/wiki/Crusades",
+    "page": "Crusades"
+   },
+   {
+    "year": 1294,
+    "text": "Election of Pope Boniface VIII following the resignation of his predecessor Pope Celestine V.",
+    "url": "https://en.wikipedia.org/wiki/1294_conclave",
+    "page": "1294 conclave"
+   },
+   {
+    "year": 1500,
+    "text": "A joint Venetian–Spanish fleet captures the Castle of St. George on the island of Cephalonia.",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Venice",
+    "page": "Republic of Venice"
+   },
+   {
+    "year": 1777,
+    "text": "Kiritimati, also called Christmas Island, is discovered by James Cook.",
+    "url": "https://en.wikipedia.org/wiki/Kiritimati",
+    "page": "Kiritimati"
+   },
+   {
+    "year": 1800,
+    "text": "The Plot of the rue Saint-Nicaise fails to kill Napoleon Bonaparte.",
+    "url": "https://en.wikipedia.org/wiki/Plot_of_the_rue_Saint-Nicaise",
+    "page": "Plot of the rue Saint-Nicaise"
+   },
+   {
+    "year": 1865,
+    "text": "Former Confederate officers Frank McCord, Richard Reed, John Lester, John Kennedy, J. Calvin Jones, and James Crowe form the Ku Klux Klan.",
+    "url": "https://en.wikipedia.org/wiki/Ku_Klux_Klan",
+    "page": "Ku Klux Klan"
+   },
+   {
+    "year": 1913,
+    "text": "The Italian Hall disaster in Calumet, Michigan results in the deaths of 73 striking workers families at a Christmas party participants (including 59 children) when someone falsely yells \"fire\".",
+    "url": "https://en.wikipedia.org/wiki/Italian_Hall_disaster",
+    "page": "Italian Hall disaster"
+   },
+   {
+    "year": 1914,
+    "text": "World War I: The \"Christmas truce\" begins.",
+    "url": "https://en.wikipedia.org/wiki/Christmas_truce",
+    "page": "Christmas truce"
+   },
+   {
+    "year": 1939,
+    "text": "World War II: Pope Pius XII makes a Christmas Eve appeal for peace.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
+    "page": "Pope Pius XII"
    }
   ]
  }
