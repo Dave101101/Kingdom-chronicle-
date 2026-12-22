@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:48:23.724Z",
+ "updated": "2026-12-22T15:53:02.699Z",
  "count": 1500,
  "articles": [
   {
@@ -441,35 +441,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "fbb49070b2",
-   "slug": "jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health-fbb49070b2",
-   "title": "Jimmy Lai reportedly hospitalised as concerns grow over his health",
-   "summary": "The 79-year-old British Catholic, serving a 20-year prison sentence in Hong Kong, is reportedly receiving hospital treatment. Campaigners have repeatedly raised concerns about his deteriorating health and conditions of detention",
-   "url": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
-   "canonical": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Corrie Douglas-Young",
-   "date": "2026-12-22T13:00:00.000Z",
-   "firstSeen": "2026-12-22T13:59:09.415Z",
-   "country": "Hong Kong",
-   "countries": [
-    "Hong Kong"
-   ],
-   "region": "asia",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/jimmy-lai-hospital.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
    "id": "471dc27715",
    "slug": "far-from-home-filipino-migrants-keep-simbang-gabi-in-singapore-471dc27715",
    "title": "Far from home, Filipino migrants keep Simbang Gabi in Singapore",
@@ -527,6 +498,35 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/dicembre/09/039.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "fbb49070b2",
+   "slug": "jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health-fbb49070b2",
+   "title": "Jimmy Lai reportedly hospitalised as concerns grow over his health",
+   "summary": "The 79-year-old British Catholic, serving a 20-year prison sentence in Hong Kong, is reportedly receiving hospital treatment. Campaigners have repeatedly raised concerns about his deteriorating health and conditions of detention",
+   "url": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
+   "canonical": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-22T13:00:00.000Z",
+   "firstSeen": "2026-12-22T13:59:09.415Z",
+   "country": "Hong Kong",
+   "countries": [
+    "Hong Kong"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/jimmy-lai-hospital.png",
+   "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
   },
   {
@@ -1862,6 +1862,35 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4608405b6e",
+   "slug": "in-the-footsteps-of-john-the-baptist-an-ancient-religion-keeps-the-4608405b6e",
+   "title": "In the Footsteps of John the Baptist, an Ancient Religion Keeps the Faith",
+   "summary": "For centuries, a religious community devoted to John the Baptist has sustained its practices along the rivers of ancient Mesopotamia. Now, amid pressure to abandon their homeland, the last of the ...",
+   "url": "https://www.nationalgeographic.com/culture/article/mandaeans-gnostic-john-the-baptist",
+   "canonical": "https://nationalgeographic.com/culture/article/mandaeans-gnostic-john-the-baptist",
+   "publisher": "National Geographic",
+   "publisherHome": "https://nationalgeographic.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T04:00:00.000Z",
+   "firstSeen": "2026-12-22T15:53:02.699Z",
+   "country": "Africa",
+   "countries": [],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://i.natgeofe.com/n/9660315d-b254-40e5-a79d-d1e05bd4fc2b/NGS-99074S-23_03172025_000013335_16x9.jpg?w=1200",
+   "imageCredit": "National Geographic",
    "alsoReportedBy": []
   },
   {
@@ -4154,9 +4183,9 @@
     "United States"
    ],
    "region": "north-america",
-   "category": "education",
+   "category": "church-news",
    "categories": [
-    "education"
+    "church-news"
    ],
    "sections": [],
    "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/Girl-Without-a-Country-The-Untold-Story-of-a-Landmark-Fight-for-U.S.-Citizenship-by-Rick-Ramseyer-Purdue-University-Press-2026.jpg",
@@ -45676,35 +45705,6 @@
      "date": "2026-12-10T13:45:00.000Z"
     }
    ]
-  },
-  {
-   "id": "773cae9247",
-   "slug": "christian-prisoners-retrial-request-denied-amid-health-concerns-773cae9247",
-   "title": "Christian prisoner’s retrial request denied amid health concerns",
-   "summary": "There are growing concerns over the health of an Iranian-Armenian pastor serving his second long prison sentence on charges related to his Christian activities.",
-   "url": "https://articleeighteen.com/news/24909/",
-   "canonical": "https://articleeighteen.com/news/24909",
-   "publisher": "Article 18",
-   "publisherHome": "https://articleeighteen.com",
-   "sourceId": "article18",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "Steve Dew-Jones",
-   "date": "2026-12-10T13:42:52.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Iran",
-   "countries": [
-    "Iran"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://articleeighteen.com/wp-content/uploads/2022/08/Joseph-A18-2022.jpg",
-   "imageCredit": "Article 18",
-   "alsoReportedBy": []
   }
  ]
 }
