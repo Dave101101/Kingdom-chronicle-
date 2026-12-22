@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:21:13.400Z",
+ "updated": "2026-12-22T21:28:43.815Z",
  "count": 1500,
  "articles": [
   {
@@ -22,9 +22,9 @@
     "United States"
    ],
    "region": "north-america",
-   "category": "humanitarian",
+   "category": "church-news",
    "categories": [
-    "humanitarian"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -367,9 +367,9 @@
    "country": "International",
    "countries": [],
    "region": "global",
-   "category": "humanitarian",
+   "category": "church-news",
    "categories": [
-    "humanitarian"
+    "church-news"
    ],
    "sections": [],
    "image": "https://anglican.ink/wp-content/uploads/2026/02/stephen-Cottrell-face-shot.webp",
@@ -512,9 +512,9 @@
     "Holy Land"
    ],
    "region": "asia",
-   "category": "global",
+   "category": "church-news",
    "categories": [
-    "global"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -543,9 +543,9 @@
     "Holy Land"
    ],
    "region": "asia",
-   "category": "global",
+   "category": "church-news",
    "categories": [
-    "global"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -794,33 +794,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "c8573d1f1e",
-   "slug": "why-do-some-people-only-feel-drawn-to-church-on-christmas-and-easter-c8573d1f1e",
-   "title": "Why Do Some People Only Feel Drawn to Church on Christmas and Easter?",
-   "summary": "Every Christmas and Easter, churches welcome people who may not attend regularly. While tradition, family, and curiosity can draw them through the doors, Scripture reminds us that God can use ordinary invitations to open hearts to extraordinary truth.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/why-people-go-to-church-christmas-easter.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/why-people-go-to-church-christmas-easter.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-22T18:47:00.000Z",
-   "firstSeen": "2026-12-22T19:31:30.363Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/2022/12/05/28632/28632-gettyimages-1078583478-lsophoto_source_file.jpeg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
    "id": "34e64af8a0",
    "slug": "pope-leo-xiv-meets-youngest-ever-formula-1-champion-34e64af8a0",
    "title": "Pope Leo XIV meets youngest-ever Formula 1 champion",
@@ -847,6 +820,33 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/78008b14-2538-4dea-be98-8f4efd07cf44?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c8573d1f1e",
+   "slug": "why-do-some-people-only-feel-drawn-to-church-on-christmas-and-easter-c8573d1f1e",
+   "title": "Why Do Some People Only Feel Drawn to Church on Christmas and Easter?",
+   "summary": "Every Christmas and Easter, churches welcome people who may not attend regularly. While tradition, family, and curiosity can draw them through the doors, Scripture reminds us that God can use ordinary invitations to open hearts to extraordinary truth.",
+   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/why-people-go-to-church-christmas-easter.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/why-people-go-to-church-christmas-easter.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T18:47:00.000Z",
+   "firstSeen": "2026-12-22T19:31:30.363Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/2022/12/05/28632/28632-gettyimages-1078583478-lsophoto_source_file.jpeg",
+   "imageCredit": "Crosswalk Headlines",
    "alsoReportedBy": []
   },
   {
@@ -2387,6 +2387,64 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/07/daniel-romania.jpeg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0854c1ae4d",
+   "slug": "uk-plan-may-give-govt-power-to-remove-pastors-from-church-leadership-0854c1ae4d",
+   "title": "UK plan may give gov't power to remove pastors from church leadership over sermons, Christian groups warn",
+   "summary": "Christian groups in the U. K. are warning that proposed new government powers could allow regulators to remove pastors and church elders from leadership over sermons on marriage and other biblical teachings, even if they have committed no crime.",
+   "url": "https://www.christianpost.com/news/uk-plan-could-bar-pastors-from-church-leadership-groups-say.html",
+   "canonical": "https://christianpost.com/news/uk-plan-could-bar-pastors-from-church-leadership-groups-say.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christian Today",
+   "date": "2026-12-22T13:38:37.000Z",
+   "firstSeen": "2026-12-22T21:28:43.815Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273216_w_550_367_556_317.jpg?v=20261222155433",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "12e2bb2ea4",
+   "slug": "christmas-is-a-time-of-apprehension-for-the-persecuted-12e2bb2ea4",
+   "title": "Christmas Is a Time of Apprehension for the Persecuted",
+   "summary": "Earlier this month, as much of the world was preparing for the Christmas season, Christians in central Nigeria experienced horror.",
+   "url": "https://www.dailysignal.com/2026/12/22/christmas-nigeria-persecuted/",
+   "canonical": "https://dailysignal.com/2026/12/22/christmas-nigeria-persecuted",
+   "publisher": "The Daily Signal",
+   "publisherHome": "https://dailysignal.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T13:21:00.000Z",
+   "firstSeen": "2026-12-22T21:28:43.815Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -4057,6 +4115,65 @@
    "sections": [],
    "image": "https://www.catholicworldreport.com/wp-content/uploads/2018/04/christsaintthomas_caravaggio-150x150.jpg",
    "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3637f9b60c",
+   "slug": "beyond-religious-boundaries-pakistans-religious-leaders-unite-to-3637f9b60c",
+   "title": "Beyond religious boundaries: Pakistan’s religious leaders unite to celebrate the birth of Jesus Christ. By bishop Farhad S Bhatti",
+   "summary": "The distinguished gathering was organised by Tanzeem Mashaikh-e-Azam Pakistan, under the spiritual patronage of Astana-e-Aalia Lasani Sarkar, as part of the Annual Peace Convention of the ...",
+   "url": "https://www.pakistanchristianpost.com/head-line-news-details/8745",
+   "canonical": "https://pakistanchristianpost.com/head-line-news-details/8745",
+   "publisher": "Pakistan Christian Post",
+   "publisherHome": "https://pakistanchristianpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T01:59:00.000Z",
+   "firstSeen": "2026-12-22T21:28:43.815Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "events",
+   "categories": [
+    "events",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://pakistanchristianpost.com/assets/uploads/images/headlineNews/newsimage1797973672.jpg",
+   "imageCredit": "Pakistan Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3ec23c2f12",
+   "slug": "christian-youth-allegedly-tortured-ahead-of-christmas-family-demands-3ec23c2f12",
+   "title": "Christian Youth Allegedly Tortured Ahead of Christmas; Family Demands Justice. By Sardar Mushtaq Gill",
+   "summary": "LEAD Ministries strongly condemns the alleged brutal torture of a young Christian man in Changowali, Narowal, reportedly leaving him with fractures in both arms and legs. The organisation calls on ...",
+   "url": "https://www.pakistanchristianpost.com/head-line-news-details/8746",
+   "canonical": "https://pakistanchristianpost.com/head-line-news-details/8746",
+   "publisher": "Pakistan Christian Post",
+   "publisherHome": "https://pakistanchristianpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T01:59:00.000Z",
+   "firstSeen": "2026-12-22T21:28:43.815Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://pakistanchristianpost.com/assets/uploads/images/headlineNews/newsimage1797973783.jpg",
+   "imageCredit": "Pakistan Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -45562,116 +45679,6 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-10T161454.514.png",
    "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5b844773bd",
-   "slug": "russell-moore-leaves-christianity-today-for-belmont-university-5b844773bd",
-   "title": "Russell Moore leaves Christianity Today for Belmont University, Dispatch gigs",
-   "summary": "(RNS) — Moore, an author and theologian, has been one of the most prominent evangelical critics of President Donald Trump.",
-   "url": "https://religionnews.com/2026/12/10/russell-moore-former-ct-editor-named-professor-at-belmont-joins-the-dispatch/",
-   "canonical": "https://religionnews.com/2026/12/10/russell-moore-former-ct-editor-named-professor-at-belmont-joins-the-dispatch",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Bob Smietana",
-   "date": "2026-12-10T20:53:26.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://religionnews.com/wp-content/uploads/2023/07/webRNS-Russell-Moore1-263x369.jpg",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e2e125c023",
-   "slug": "at-long-last-mohler-questions-trumps-morals-e2e125c023",
-   "title": "At long last, Mohler questions Trump’s morals",
-   "summary": "Al Mohler, president of Southern Baptist Theological Seminary, in an interview with Tony Perkins on his Washington Watch program, takes issue with excusing sexual misconduct by using the example of David.",
-   "url": "https://baptistnews.com/article/at-long-last-mohler-questions-trumps-morals/",
-   "canonical": "https://baptistnews.com/article/at-long-last-mohler-questions-trumps-morals",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Rodney Kennedy",
-   "date": "2026-12-10T20:47:48.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/DP800564.jpg?fit=150%2C63&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b851a3f265",
-   "slug": "bishops-concerned-about-budget-cuts-b851a3f265",
-   "title": "Bishops Concerned About Budget Cuts",
-   "summary": "The second churchwide hearing on the triennial budget drew impassioned testimonies concerning financial cuts for aided dioceses.",
-   "url": "https://livingchurch.org/news/news-episcopal-church/bishops-concerned-about-budget-cuts/",
-   "canonical": "https://livingchurch.org/news/news-episcopal-church/bishops-concerned-about-budget-cuts",
-   "publisher": "The Living Church",
-   "publisherHome": "https://livingchurch.org",
-   "sourceId": "livingchurch",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Caleb Maglaya Galaraga",
-   "date": "2026-12-10T20:39:33.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/THE-EPISCOPAL-CHURCH-DRAFT-TRIENNIUM-BUDGET-3.png",
-   "imageCredit": "The Living Church",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e9ade1d86f",
-   "slug": "jason-kelce-gets-emotional-as-he-reflects-on-jesus-and-childhood-e9ade1d86f",
-   "title": "Jason Kelce Gets Emotional as He Reflects on Jesus and Childhood Christmas Memories",
-   "summary": "NFL legend Jason Kelce delivered an emotionally moving narration of the Christmas story at Walt Disney World, reflecting on his faith, family and childhood memories.",
-   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/jason-kelce-gets-emotional-as-he-reflects-on-jesus-and-childhood-christmas-memories.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/jason-kelce-gets-emotional-as-he-reflects-on-jesus-and-childhood-christmas-memories.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-10T20:32:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/10/106626/106626-jason_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
    "alsoReportedBy": []
   }
  ]
