@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-22T02:38:09.838Z",
+ "updated": "2026-12-22T04:26:33.890Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "6d9d241d04",
+   "slug": "arirang-in-advent-what-a-k-pop-week-teaches-singapores-church-about-6d9d241d04",
+   "title": "Arirang in Advent: What a K-pop week teaches Singapore’s Church about drawing a crowd",
+   "summary": "The devotion of K-pop fans challenges Catholic parishes to consider whether young people feel understood, valued and welcomed",
+   "url": "https://www.licas.news/2026/12/22/arirang-in-advent-what-a-k-pop-week-teaches-singapores-church-about-drawing-a-crowd/",
+   "canonical": "https://licas.news/2026/12/22/arirang-in-advent-what-a-k-pop-week-teaches-singapores-church-about-drawing-a-crowd",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Benedict Tang",
+   "date": "2026-12-22T03:33:55.000Z",
+   "firstSeen": "2026-12-22T04:26:33.890Z",
+   "country": "Singapore",
+   "countries": [
+    "Singapore"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/BTS_Arirang_NationalStadium_Dec20_7-768x432.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4330b3a14c",
+   "slug": "to-know-the-lord-jesus-the-conversion-we-cannot-presume-4330b3a14c",
+   "title": "To know the Lord Jesus: The conversion we cannot presume",
+   "summary": "Why did Catholic belief and practice suffer such severe losses in the West in the years following Vatican II? The phenomenon is undisputed and well-documented. Its early stages are especially revealing.",
+   "url": "https://www.catholicworldreport.com/2026/12/21/to-know-the-lord-jesus-the-conversion-we-cannot-presume/",
+   "canonical": "https://catholicworldreport.com/2026/12/21/to-know-the-lord-jesus-the-conversion-we-cannot-presume",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Deacon David H. Delaney, Ph.D.",
+   "date": "2026-12-22T02:00:59.000Z",
+   "firstSeen": "2026-12-22T04:26:33.890Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2018/04/christsaintthomas_caravaggio-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
   {
    "id": "31cb791da3",
    "slug": "do-you-have-to-say-yes-to-everything-at-church-this-christmas-31cb791da3",
@@ -85,7 +143,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/gettyimages-1244025541?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/21/156-clergy-accused-of-sexual-abuse-in-detroit-since-1950s-archbishop-apologizes/",
+     "canonical": "https://catholicworldreport.com/2026/12/21/156-clergy-accused-of-sexual-abuse-in-detroit-since-1950s-archbishop-apologizes",
+     "date": "2026-12-22T00:06:00.000Z"
+    }
+   ]
   },
   {
    "id": "deb2b993fa",
@@ -3266,7 +3331,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-della-curia-romana/1797843423824.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "LiCAS.news",
+     "url": "https://www.licas.news/2026/12/22/pope-to-roman-curia-may-church-grow-in-unity-for-good-of-humanity/",
+     "canonical": "https://licas.news/2026/12/22/pope-to-roman-curia-may-church-grow-in-unity-for-good-of-humanity",
+     "date": "2026-12-22T02:58:54.000Z"
+    }
+   ]
   },
   {
    "id": "eae49349a7",
@@ -5038,6 +5110,38 @@
    "alsoReportedBy": []
   },
   {
+   "id": "48b49f0ace",
+   "slug": "the-book-rights-identity-and-equality-questions-the-increasing-48b49f0ace",
+   "title": "The book \"Rights, Identity and Equality\" questions the increasing interference of Vatican in the lives of Indian Christians. By R.L. Francis",
+   "summary": "",
+   "url": "https://www.pakistanchristianpost.com/opinion-details/5041",
+   "canonical": "https://pakistanchristianpost.com/opinion-details/5041",
+   "publisher": "Pakistan Christian Post",
+   "publisherHome": "https://pakistanchristianpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-20T16:00:00.000Z",
+   "firstSeen": "2026-12-22T04:26:33.890Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "India"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://pakistanchristianpost.com/assets/uploads/images/articles/newsimage1797875885.jpg",
+   "imageCredit": "Pakistan Christian Post",
+   "alsoReportedBy": []
+  },
+  {
    "id": "2531cf6bd5",
    "slug": "la-salette-shrine-brings-light-of-christmas-to-generations-2531cf6bd5",
    "title": "La Salette shrine brings light of Christmas to generations",
@@ -6433,6 +6537,35 @@
      "date": "2026-12-21T18:38:00.000Z"
     }
    ]
+  },
+  {
+   "id": "8d531dd89e",
+   "slug": "christianity-is-in-decline-in-canada-as-cultural-christians-are-on-8d531dd89e",
+   "title": "Christianity is in decline in Canada as ‘cultural Christians’ are on the march",
+   "summary": "Census takers occupy a special place in the Christmas story. In the gospels, they spur the action, sending the Nazareth carpenter Joseph by Roman law to Bethlehem, the city of his ancestors in the… ...",
+   "url": "https://nationalpost.com/news/christianity-is-in-decline-in-canada-as-cultural-christians-are-on-the-march/",
+   "canonical": "https://nationalpost.com/news/christianity-is-in-decline-in-canada-as-cultural-christians-are-on-the-march",
+   "publisher": "National Post",
+   "publisherHome": "https://nationalpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-20T04:01:00.000Z",
+   "firstSeen": "2026-12-22T04:26:33.890Z",
+   "country": "Canada",
+   "countries": [
+    "Canada"
+   ],
+   "region": "north-america",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://nationalpost.com/wp-content/uploads/sites/2/2018/03/church-1-e1797649001269.png?resize=1200,800",
+   "imageCredit": "National Post",
+   "alsoReportedBy": []
   },
   {
    "id": "6af23db13f",
@@ -45583,122 +45716,6 @@
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-10t231132_1796941655.jpg/640",
    "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "53b8d7f9bd",
-   "slug": "drone-attack-claims-more-than-30-lives-in-west-kordofan-53b8d7f9bd",
-   "title": "Drone Attack Claims More Than 30 Lives in West Kordofan",
-   "summary": "A drone attack recently killed more than 30 people — 20 of whom were Christians — as they traveled in the Dabab area of West Kordofan, Sudan.",
-   "url": "https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan/",
-   "canonical": "https://persecution.org/2026/12/09/drone-attack-claims-more-than-30-lives-in-west-kordofan",
-   "publisher": "International Christian Concern",
-   "publisherHome": "https://www.persecution.org",
-   "sourceId": "icc",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "commsmanager",
-   "date": "2026-12-09T22:24:48.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "Sudan",
-   "countries": [
-    "Sudan"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "02f2a50a03",
-   "slug": "virginia-church-disaster-relief-group-to-give-away-1-000-christmas-02f2a50a03",
-   "title": "Virginia church, disaster relief group to give away 1,000 Christmas food boxes",
-   "summary": "A Virginia church and a disaster relief organization are teaming up to help distribute 1,000 boxes of food to families in need ahead of Christmas.",
-   "url": "https://www.christianpost.com/news/gods-pit-crew-va-church-give-away-1000-christmas-food-boxes.html",
-   "canonical": "https://christianpost.com/news/gods-pit-crew-va-church-give-away-1000-christmas-food-boxes.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Gryboski",
-   "date": "2026-12-09T22:20:52.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273048_w_550_366_448_218.jpg?v=20261209172350",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b22a45b62d",
-   "slug": "the-eucharistic-paradox-of-christmas-b22a45b62d",
-   "title": "The Eucharistic Paradox of Christmas",
-   "summary": "Sebastian Condon reflects on the quiet miracle of the Incarnation and the Eucharist and how meeting the transcendent can happen right in the middle of everyday, imperfect life.",
-   "url": "https://catholicweekly.com.au/eucharistic-paradox-of-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=eucharistic-paradox-of-christmas",
-   "canonical": "https://catholicweekly.com.au/eucharistic-paradox-of-christmas",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Sebastian Condon",
-   "date": "2026-12-09T22:00:20.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Nativity-2025.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2c33a77579",
-   "slug": "alabama-student-pastor-ethan-blackwell-dies-of-rare-bacterial-2c33a77579",
-   "title": "Alabama student pastor Ethan Blackwell dies of rare bacterial infection after struggle",
-   "summary": "Ethan Blackwell, a beloved student pastor at Shiloh Baptist Church in Saraland, Alabama, died from a rare bacterial infection Monday after a monthslong struggle to beat it. He was 24.",
-   "url": "https://www.christianpost.com/news/alabama-student-pastor-ethan-blackwell-dies-of-rare-infection.html",
-   "canonical": "https://christianpost.com/news/alabama-student-pastor-ethan-blackwell-dies-of-rare-infection.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leonardo Blair",
-   "date": "2026-12-09T21:45:00.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273054_w_550_347.jpg?v=20261209165230",
-   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   }
  ]
