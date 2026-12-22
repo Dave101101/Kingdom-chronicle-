@@ -1,7 +1,678 @@
 {
- "updated": "2026-12-22T15:53:02.699Z",
+ "updated": "2026-12-22T17:41:17.431Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "a07b384516",
+   "slug": "at-least-three-christians-murdered-and-dozens-kidnapped-in-mozambique-a07b384516",
+   "title": "At least three Christians murdered and dozens kidnapped in Mozambique",
+   "summary": "Jihadists have attacked three communities in the past weeks. The fate of up to 50 Christians who were kidnapped remains unknown.",
+   "url": "https://www.churchinneed.org/at-least-three-christians-murdered-and-dozens-kidnapped-in-mozambique/",
+   "canonical": "https://churchinneed.org/at-least-three-christians-murdered-and-dozens-kidnapped-in-mozambique",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-22T17:38:02.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-72.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "77179fb73f",
+   "slug": "south-sudan-church-leaders-decry-violence-demand-political-commitment-77179fb73f",
+   "title": "South Sudan Church Leaders Decry Violence, Demand Political Commitment to National Unity",
+   "summary": "The South Sudan Council of Churches (SSCC) has condemned protracted violence in the country, calling on political leaders to prioritise national interests over personal and partisan considerations and demonstrate genuine commitment to peace, dialogue and national unity.",
+   "url": "https://www.aciafrica.org/news/26169/south-sudan-church-leaders-decry-violence-demand-political-commitment-to-national-unity",
+   "canonical": "https://aciafrica.org/news/26169/south-sudan-church-leaders-decry-violence-demand-political-commitment-to-national-unity",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T17:37:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "South Sudan",
+   "countries": [
+    "South Sudan"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "government",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t180927_1797961128.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "650b97d3c1",
+   "slug": "sudans-cardinal-zubeir-calls-for-servant-leadership-and-respect-for-650b97d3c1",
+   "title": "Sudan’s Cardinal Zubeir Calls for Servant Leadership and Respect for Diversity in South Sudan",
+   "summary": "Sudan’s Gabriel Cardinal Zubeir Wako has called for servant leadership, accountability in the exercise of power and respect for diversity as essential foundations for peace and sustainability in South Sudan.",
+   "url": "https://www.aciafrica.org/news/26167/sudans-cardinal-zubeir-calls-for-servant-leadership-and-respect-for-diversity-in-south-sudan",
+   "canonical": "https://aciafrica.org/news/26167/sudans-cardinal-zubeir-calls-for-servant-leadership-and-respect-for-diversity-in-south-sudan",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T17:35:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "South Sudan",
+   "countries": [
+    "South Sudan",
+    "Sudan"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government",
+    "leaders",
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t182551_1797961021.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "82c1dc7098",
+   "slug": "kenyan-bishop-celebrates-opening-of-46th-parish-ordination-of-six-new-82c1dc7098",
+   "title": "Kenyan Bishop Celebrates Opening of 46th Parish, Ordination of Six New Priests",
+   "summary": "The Local Ordinary of Kenya’s Catholic Diocese of Kisii has described the inauguration of a new parish and the ordination of six priests as a double blessing for the Diocese, noting that the two milestones demonstrate the continued growth of the local Church.",
+   "url": "https://www.aciafrica.org/news/26165/kenyan-bishop-celebrates-opening-of-46th-parish-ordination-of-six-new-priests",
+   "canonical": "https://aciafrica.org/news/26165/kenyan-bishop-celebrates-opening-of-46th-parish-ordination-of-six-new-priests",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T17:33:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t182600_1797960906.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0e95d6bee4",
+   "slug": "christ-comes-to-heal-all-our-wounds-and-brokenness-catholic-bishop-in-0e95d6bee4",
+   "title": "“Christ comes to heal all our wounds and brokenness”: Catholic Bishop in Cameroon",
+   "summary": "Bishop Michael Miabesue Bibi of Cameroon’s Catholic Diocese of Buea has assured the faithful that Christ comes to heal their wounds and brokenness and to renew them with the gift of His grace, as he acknowledged the challenges of living out the Christian life.",
+   "url": "https://www.aciafrica.org/news/26163/christ-comes-to-heal-all-our-wounds-and-brokenness-catholic-bishop-in-cameroon",
+   "canonical": "https://aciafrica.org/news/26163/christ-comes-to-heal-all-our-wounds-and-brokenness-catholic-bishop-in-cameroon",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T17:32:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Cameroon",
+   "countries": [
+    "Cameroon"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t183335_1797960831.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7ad8c16f45",
+   "slug": "formula-1-champion-kimi-antonelli-presents-pope-leo-xiv-with-racing-7ad8c16f45",
+   "title": "Formula 1 champion Kimi Antonelli presents Pope Leo XIV with racing helmet",
+   "summary": "The pope encouraged the young driver to visit his hometown of Chicago, which Pope Leo called \"the most beautiful city in the world.\" The post Formula 1 champion Kimi Antonelli presents Pope Leo XIV with racing helmet first appeared on OSV News .",
+   "url": "https://www.osvnews.com/formula-1-champion-kimi-antonelli-presents-pope-leo-xiv-with-racing-helmet/?utm_source=rss&utm_medium=rss&utm_campaign=formula-1-champion-kimi-antonelli-presents-pope-leo-xiv-with-racing-helmet",
+   "canonical": "https://osvnews.com/formula-1-champion-kimi-antonelli-presents-pope-leo-xiv-with-racing-helmet",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Courtney Mares",
+   "date": "2026-12-22T17:24:19.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261222T1131-POPE-F1-KIMI-ANTONELLI-1832781.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d8b2c72160",
+   "slug": "catholic-bishop-in-uganda-urges-christians-to-share-christmas-joy-d8b2c72160",
+   "title": "Catholic Bishop in Uganda Urges Christians to Share Christmas Joy with the Vulnerable",
+   "summary": "The Local Ordinary of Kabale Diocese in Uganda has urged Christians and all people of goodwill to celebrate Christmas with renewed hope, stronger faith, and a spirit of compassion, calling on communities to remember and support the vulnerable.",
+   "url": "https://www.aciafrica.org/news/26161/catholic-bishop-in-uganda-urges-christians-to-share-christmas-joy-with-the-vulnerable",
+   "canonical": "https://aciafrica.org/news/26161/catholic-bishop-in-uganda-urges-christians-to-share-christmas-joy-with-the-vulnerable",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T17:24:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Uganda",
+   "countries": [
+    "Uganda"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t183026_1797960721.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b74978bf78",
+   "slug": "pope-leo-combines-two-pontifical-academies-to-create-scientific-b74978bf78",
+   "title": "Pope Leo combines two pontifical academies to create ‘scientific senate of the Roman Pontiff’",
+   "summary": "The new institution will have a single chancellor and a shared secretariat responsible for administrative, managerial and operational matters. The post Pope Leo combines two pontifical academies to create ‘scientific senate of the Roman Pontiff’ first appeared on OSV News .",
+   "url": "https://www.osvnews.com/pope-leo-combines-two-pontifical-academies-to-create-scientific-senate-of-the-roman-pontiff/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-combines-two-pontifical-academies-to-create-scientific-senate-of-the-roman-pontiff",
+   "canonical": "https://osvnews.com/pope-leo-combines-two-pontifical-academies-to-create-scientific-senate-of-the-roman-pontiff",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Courtney Mares",
+   "date": "2026-12-22T17:18:54.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261222T1002-POPE-DECREE-PONTIFICAL-ACADEMIES-1832774.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c24c66f244",
+   "slug": "presiding-bishop-sean-rowe-releases-christmas-message-nothing-is-c24c66f244",
+   "title": "Presiding Bishop Sean Rowe releases Christmas message: ‘Nothing is impossible with God’",
+   "summary": "[Episcopal News Service] Episcopalians churchwide have been preparing for this Christmas by following Jesus’ call to service during “turbulent times,” Presiding Bishop Sean Rowe said in his Christmas message, released Dec.",
+   "url": "https://episcopalnewsservice.org/2026/12/22/presiding-bishop-sean-rowe-releases-christmas-message-nothing-is-impossible-with-god/",
+   "canonical": "https://episcopalnewsservice.org/2026/12/22/presiding-bishop-sean-rowe-releases-christmas-message-nothing-is-impossible-with-god",
+   "publisher": "Episcopal News Service",
+   "publisherHome": "https://www.episcopalnewsservice.org",
+   "sourceId": "episcopal",
+   "kind": "official",
+   "tier": 2,
+   "author": "David Paulsen",
+   "date": "2026-12-22T17:09:22.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/07/Sean-Rowe.jpg?fit=1200%2C800&ssl=1",
+   "imageCredit": "Episcopal News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3e50937f1e",
+   "slug": "l-i-bishop-condemns-doctor-who-used-patients-as-guinea-pigs-3e50937f1e",
+   "title": "L.I. Bishop Condemns Doctor Who ‘Used Patients as Guinea Pigs’",
+   "summary": "The OB-GYN served at St. John’s Episcopal Hospital in Queens and allegedly prescribed risky medications to 46 pregnant women.",
+   "url": "https://livingchurch.org/news/news-episcopal-church/l-i-bishop-condemns-doctor-who-used-patients-as-guinea-pigs/",
+   "canonical": "https://livingchurch.org/news/news-episcopal-church/l-i-bishop-condemns-doctor-who-used-patients-as-guinea-pigs",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Caleb Maglaya Galaraga",
+   "date": "2026-12-22T17:05:58.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Guinea",
+   "countries": [
+    "Guinea"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/04/haggagi-002-300x200.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "945c2c1fe3",
+   "slug": "fairytales-and-faith-how-stories-can-guide-our-souls-945c2c1fe3",
+   "title": "Fairytales And Faith: How Stories Can Guide Our Souls",
+   "summary": "The tales we tell — whether fictional, historical or a mix of the two — have a remarkable ability to make us better people. Our guest this week believes we can use this ability of stories as a way to daily challenge our faith.",
+   "url": "https://religionunplugged.com/news/2026/12/16/fairytales-and-faith-how-stories-can-guide-our-souls",
+   "canonical": "https://religionunplugged.com/news/2026/12/16/fairytales-and-faith-how-stories-can-guide-our-souls",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Matthew Peterson",
+   "date": "2026-12-22T17:00:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797461839872-ISIUPKYJUK7L7DD8CNWU/It%27s_A_Wonderful_Life.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f02f813411",
+   "slug": "kevin-hart-was-about-to-lose-his-apartment-his-mom-told-him-to-read-f02f813411",
+   "title": "Kevin Hart Was About to Lose His Apartment. His Mom Told Him to Read His Bible.",
+   "summary": "Comedian Kevin Hart recently shared a touching story on television about how a creative financial lesson from his late mother during a desperate time of need forever changed his perspective on life and faith.",
+   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/kevin-hart-was-about-to-lose-his-apartment-his-mom-told-him-to-read-his-bible.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/kevin-hart-was-about-to-lose-his-apartment-his-mom-told-him-to-read-his-bible.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T16:56:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/22/113760/113760-hart_source_file.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "45cf5b41df",
+   "slug": "prayer-palace-loses-charitable-status-after-audit-finds-40k-birthday-45cf5b41df",
+   "title": "Prayer Palace loses charitable status after audit finds $40K birthday payouts",
+   "summary": "The Prayer Palace, a Toronto megachurch that advertises itself as Canada's \"first established multicultural, non-denominational and independent church,\" has had its charitable registration revoked for \"multiple serious and repeated breaches\" of Canada's Income Tax Act, according to the Canada Revenue Agency.",
+   "url": "https://www.christianpost.com/news/prayer-palace-megachurch-loses-charity-status-over-staff-bonuses.html",
+   "canonical": "https://christianpost.com/news/prayer-palace-megachurch-loses-charity-status-over-staff-bonuses.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leonardo Blair",
+   "date": "2026-12-22T16:30:33.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Canada",
+   "countries": [
+    "Canada"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273204_w_550_268_600_162.jpg?v=20261222114618",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "55af6aa95f",
+   "slug": "jesus-film-reaches-2-300-languages-with-indigenous-translation-in-55af6aa95f",
+   "title": "'JESUS' film reaches 2,300 languages with Indigenous translation in Argentina",
+   "summary": "A film on the life of Jesus first released in 1979 is now available in 2,300 languages, following its translation into Toba Qomle'ec, an Indigenous language of northern Argentina, Jesus Film Project has announced.",
+   "url": "https://www.christiandaily.com/news/jesus-film-reaches-2-300-languages-with-indigenous-translation",
+   "canonical": "https://christiandaily.com/news/jesus-film-reaches-2-300-languages-with-indigenous-translation",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-22T16:30:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Argentina",
+   "countries": [
+    "Argentina"
+   ],
+   "region": "south-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4557.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0a1391d173",
+   "slug": "st-louis-archdiocese-says-priests-will-be-given-access-to-detainees-0a1391d173",
+   "title": "St. Louis Archdiocese says priests will be given access to detainees at federal immigration center",
+   "summary": "Priests will be allowed to celebrate Mass, distribute Communion, and hear confessions at the Ste. Genevieve County detention center.",
+   "url": "https://www.ewtnnews.com/world/us/st-louis-archdiocese-says-priests-will-be-given-access-to-detainees-at-federal-immigration",
+   "canonical": "https://ewtnnews.com/world/us/st-louis-archdiocese-says-priests-will-be-given-access-to-detainees-at-federal-immigration",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Daniel Payne",
+   "date": "2026-12-22T16:27:55.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/images/shutterstock-1171610221?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3ca30c9d57",
+   "slug": "doctor-fired-from-episcopal-affiliated-hospital-for-allegedly-3ca30c9d57",
+   "title": "Doctor fired from Episcopal-affiliated hospital for allegedly prescribing drugs without consent",
+   "summary": "[Episcopal News Service] An OB-GYN was fired this week from a hospital affiliated with the Diocese of Long Island after at least 46 pregnant women were allegedly given drugs without prior knowledge or consent as part of an unauthorized research study over a period of two years.",
+   "url": "https://episcopalnewsservice.org/2026/12/22/doctor-fired-from-episcopal-affiliated-hospital-for-allegedly-prescribing-drugs-without-consent/",
+   "canonical": "https://episcopalnewsservice.org/2026/12/22/doctor-fired-from-episcopal-affiliated-hospital-for-allegedly-prescribing-drugs-without-consent",
+   "publisher": "Episcopal News Service",
+   "publisherHome": "https://www.episcopalnewsservice.org",
+   "sourceId": "episcopal",
+   "kind": "official",
+   "tier": 2,
+   "author": "Shireen Korkzan",
+   "date": "2026-12-22T16:24:07.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
+   "imageCredit": "Episcopal News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7fb5b06ab4",
+   "slug": "patriarch-of-alexandria-the-patriarchate-of-alexandria-safeguards-its-7fb5b06ab4",
+   "title": "Patriarch of Alexandria: “The Patriarchate of Alexandria safeguards its apostolic responsibility”",
+   "summary": "In his Christmas message for 2026, Patriarch Theodore II of Alexandria and All Africa reflects on the essence of the mystery of the Divine Incarnation, the mission of the Church, and the contemporary challenges facing the African continent.",
+   "url": "https://orthodoxtimes.com/patriarch-of-alexandria-the-patriarchate-of-alexandria-safeguards-its-apostolic-responsibility/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-alexandria-the-patriarchate-of-alexandria-safeguards-its-apostolic-responsibility",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-22T16:21:30.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/alexandrias.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "08baf9eb31",
+   "slug": "evangelical-groups-join-in-prayer-for-migrants-and-disaster-victims-08baf9eb31",
+   "title": "Evangelical groups join in prayer for migrants and disaster victims across Latin America",
+   "summary": "Millions of people have been forced to leave their home countries, while communities across Latin America continue to deal with the aftermath of natural disasters.",
+   "url": "https://www.christiandaily.com/news/evangelical-groups-join-in-prayer-for-migrants-and-disaster-victims-across-latin-america",
+   "canonical": "https://christiandaily.com/news/evangelical-groups-join-in-prayer-for-migrants-and-disaster-victims-across-latin-america",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-22T16:12:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "South America",
+   "countries": [],
+   "region": "south-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4556.png",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8b68d67457",
+   "slug": "olympic-medalist-aubree-munro-watson-reveals-how-the-chosen-changed-8b68d67457",
+   "title": "Olympic Medalist Aubree Munro Watson Reveals How 'The Chosen' Changed the Way She Reads the Bible",
+   "summary": "Olympic medalist Aubree Munro Watson reveals how the hit series \"The Chosen\" transformed her Bible reading by bringing a relatable, human element to the daily lives of Jesus and his disciples.",
+   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/olympic-medalist-aubree-munro-watson-reveals-how-the-chosen-changed-the-way-she-reads-the-bible.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/olympic-medalist-aubree-munro-watson-reveals-how-the-chosen-changed-the-way-she-reads-the-bible.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T16:11:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/22/113740/113740-watson_source_file.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ff5ae328e5",
+   "slug": "the-feast-of-saint-ignatius-the-god-bearer-was-celebrated-in-brussels-ff5ae328e5",
+   "title": "The Feast of Saint Ignatius the God-bearer was celebrated in Brussels",
+   "summary": "On Sunday, 20 December 2026, Metropolitan Athenagoras of Belgium, Exarch of the Netherlands and Luxembourg, celebrated the Divine Liturgy at the Arabic-speaking Parish of Saint Ignatius in Brussels, assisted by priests and deacons of the Holy Metropolis, on the occasion of the parish’s patronal feast.",
+   "url": "https://orthodoxtimes.com/the-feast-of-saint-ignatius-the-god-bearer-was-celebrated-in-brussels/",
+   "canonical": "https://orthodoxtimes.com/the-feast-of-saint-ignatius-the-god-bearer-was-celebrated-in-brussels",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-22T16:07:37.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Belgium",
+   "countries": [
+    "Belgium"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front-24.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "42f7b487b1",
+   "slug": "sex-abuse-victims-ask-pope-not-to-make-french-archbishop-a-cardinal-42f7b487b1",
+   "title": "Sex abuse victims ask pope not to make French archbishop a cardinal",
+   "summary": "A group of victims of sexual abuse have written to Pope Leo XIV to ask him not to make a French archbishop a cardinal because of his handling of a priest convicted of child rape.",
+   "url": "https://cruxnow.com/church-in-europe/2026/12/sex-abuse-victims-ask-pope-not-to-make-french-archbishop-a-cardinal/",
+   "canonical": "https://cruxnow.com/church-in-europe/2026/12/sex-abuse-victims-ask-pope-not-to-make-french-archbishop-a-cardinal",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Crux Now Staff",
+   "date": "2026-12-22T16:05:55.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2022/04/20220426T1100-POPE-PARIS-ULRICH-1526539-1.JPG?fit=1024%2C946&ssl=1",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "df783094d9",
+   "slug": "senate-panel-in-pakistan-recommends-legal-marriage-age-change-df783094d9",
+   "title": "Senate panel in Pakistan recommends legal marriage age change",
+   "summary": "A Senate panel in Pakistan on Monday (Dec. 21) unanimously recommended the passage of legislation raising the minimum marriage age to 18 for both sexes in Khyber Pakhtunkhwa Province, aiming to protect girls from religious minorities from abduction and forced conversion/marriage.",
+   "url": "https://www.christiandaily.com/news/senate-panel-in-pakistan-recommends-legal-marriage-age-change",
+   "canonical": "https://christiandaily.com/news/senate-panel-in-pakistan-recommends-legal-marriage-age-change",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-22T16:04:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government",
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4555.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "25ab788808",
+   "slug": "michigan-church-sends-hope-cash-to-immigrants-held-hundreds-of-miles-25ab788808",
+   "title": "Michigan church sends hope, cash to immigrants held hundreds of miles away in detention facility",
+   "summary": "[Diocese of Michigan] When Cynthia Tobias deposits commissary account money for people detained at North Lake Processing Center, she usually brings a single sheet of names and a few hundred dollars.",
+   "url": "https://episcopalnewsservice.org/2026/12/22/michigan-church-sends-hope-cash-to-immigrants-held-hundreds-of-miles-away-in-detention-facility/",
+   "canonical": "https://episcopalnewsservice.org/2026/12/22/michigan-church-sends-hope-cash-to-immigrants-held-hundreds-of-miles-away-in-detention-facility",
+   "publisher": "Episcopal News Service",
+   "publisherHome": "https://www.episcopalnewsservice.org",
+   "sourceId": "episcopal",
+   "kind": "official",
+   "tier": 2,
+   "author": "David Paulsen",
+   "date": "2026-12-22T15:54:14.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2026/12/ENS_122226_Michigan.jpeg?resize=700%2C467&ssl=1",
+   "imageCredit": "Episcopal News Service",
+   "alsoReportedBy": []
+  },
   {
    "id": "b8aa913f84",
    "slug": "archbishop-of-america-the-glory-of-christmas-is-revealed-in-humility-b8aa913f84",
@@ -61,6 +732,35 @@
    ],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/spadaro.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "441906bca5",
+   "slug": "father-regoli-the-ratzinger-prize-rewards-the-best-catholic-thought-441906bca5",
+   "title": "Father Regoli: The Ratzinger Prize rewards ‘the best Catholic thought in the world’",
+   "summary": "The president of the Vatican’s Ratzinger Foundation also praised Professor John Cavadini, the 2026 award winner.",
+   "url": "https://www.ewtnnews.com/vatican/father-regoli-the-ratzinger-prize-supports-the-best-catholic-thought-in-the-world",
+   "canonical": "https://ewtnnews.com/vatican/father-regoli-the-ratzinger-prize-supports-the-best-catholic-thought-in-the-world",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Ishmael Adibuah",
+   "date": "2026-12-22T15:20:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/FatherRobertoRegoli012826_bl7z6a?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -209,6 +909,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "391b3c3b6e",
+   "slug": "ethiopian-cardinal-elect-pray-for-peace-and-reconciliation-391b3c3b6e",
+   "title": "Ethiopian Cardinal-elect: 'Pray for peace and reconciliation'",
+   "summary": "One of the seven Cardinal-elects announced by Pope Leo for the upcoming Consistory is Archbishop Tesfaye Tadesse Gebresilasie. Speaking to Vatican News, he shares his concerns about the “difficult and complex situations facing our people,” and emphasizes “no one serves alone.”",
+   "url": "https://www.vaticannews.va/en/church/news/2026-12/ethiopia-cardinal-designate-gebresilasie-pray-peace.html",
+   "canonical": "https://vaticannews.va/en/church/news/2026-12/ethiopia-cardinal-designate-gebresilasie-pray-peace.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T14:13:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Ethiopia",
+   "countries": [
+    "Ethiopia"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/ottobre/28/papa-leone-e-abune-tesfaye-tadesse-gebresilasie-m-c-c-j-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
    "id": "f324c1127a",
    "slug": "this-advent-clergy-say-apocalypse-is-call-for-action-not-stockpiling-f324c1127a",
    "title": "This Advent, clergy say apocalypse is call for action, not stockpiling",
@@ -235,6 +966,37 @@
    "sections": [],
    "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/kalisa-veer-XURNr0q38x4-unsplash-2.jpg",
    "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0ac20de13d",
+   "slug": "iom-chief-fewer-migrants-reach-europe-but-routes-are-becoming-deadlier-0ac20de13d",
+   "title": "IOM chief: Fewer migrants reach Europe but routes are becoming deadlier",
+   "summary": "In an interview with Vatican Radio/ Vatican News, Amy Pope warns that growing pressures from conflict, poverty and climate change are forcing people to leave their homes, while shrinking opportunities for safe migration are exposing them to greater risks.",
+   "url": "https://www.vaticannews.va/en/world/news/2026-12/iom-director-general-interview-migration-pope-church-governments.html",
+   "canonical": "https://vaticannews.va/en/world/news/2026-12/iom-director-general-interview-migration-pope-church-governments.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T14:11:00.000Z",
+   "firstSeen": "2026-12-22T17:41:17.431Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/15/09/1797322069194.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
    "alsoReportedBy": []
   },
   {
@@ -44901,808 +45663,6 @@
      "url": "https://www.catholicworldreport.com/2026/12/10/catholic-school-for-deaf-closes-in-bethlehem-amid-legal-dispute-over-uniforms/",
      "canonical": "https://catholicworldreport.com/2026/12/10/catholic-school-for-deaf-closes-in-bethlehem-amid-legal-dispute-over-uniforms",
      "date": "2026-12-10T15:47:29.000Z"
-    }
-   ]
-  },
-  {
-   "id": "2105e56e8f",
-   "slug": "idaho-mayor-consecrates-his-city-to-the-immaculate-heart-of-mary-2105e56e8f",
-   "title": "Idaho mayor consecrates his city to the Immaculate Heart of Mary",
-   "summary": "Randy Westlund dedicated his public office and the citizens of Post Falls to the Virgin Mary on the Feast of the Immaculate Conception, calling on other leaders to return to God",
-   "url": "https://thecatholicherald.com/article/idaho-mayor-consecrates-his-city-to-the-immaculate-heart-of-mary",
-   "canonical": "https://thecatholicherald.com/article/idaho-mayor-consecrates-his-city-to-the-immaculate-heart-of-mary",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Christine Rousselle",
-   "date": "2026-12-10T15:45:35.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/randy%20westlund.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9197390cd2",
-   "slug": "dr-russell-moore-steps-down-as-editor-at-large-to-join-belmont-9197390cd2",
-   "title": "Dr. Russell Moore Steps Down As Editor-at-Large to Join Belmont University",
-   "summary": "WHEATON, Ill. , December 10, 2026— Christianity Today has announced that Dr. Russell Moore will step down from his position as Editor-at-Large to accept a new role with Belmont University as Professor of Theology and Culture.",
-   "url": "https://www.christianitytoday.com/news-releases/dr-russell-moore-steps-down-as-editor-at-large-to-join-belmont-university/",
-   "canonical": "https://christianitytoday.com/news-releases/dr-russell-moore-steps-down-as-editor-at-large-to-join-belmont-university",
-   "publisher": "Christianity Today",
-   "publisherHome": "https://www.christianitytoday.com",
-   "sourceId": "ct",
-   "kind": "christian",
-   "tier": 1,
-   "author": "CT Staff",
-   "date": "2026-12-10T15:45:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.christianitytoday.com/wp-content/uploads/2024/08/ogimage.png?resize=1200,628",
-   "imageCredit": "Christianity Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "62805ec756",
-   "slug": "christmas-concerts-reach-1-800-migrants-and-refugees-in-europe-with-62805ec756",
-   "title": "Christmas concerts reach 1,800 migrants and refugees in Europe with the gospel",
-   "summary": "About 1,800 migrants and refugees, many of them Muslim, heard the gospel at a series of Christmas concerts in four European countries organized by Quest Academy, a partner ministry of Serving in Mission (SIM).",
-   "url": "https://www.christiandaily.com/news/christmas-concerts-reach-1-800-migrants-and-refugees-in-europe-with-the-gospel",
-   "canonical": "https://christiandaily.com/news/christmas-concerts-reach-1-800-migrants-and-refugees-in-europe-with-the-gospel",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-10T15:45:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Europe",
-   "countries": [],
-   "region": "europe",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4515.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "aa17fd55a2",
-   "slug": "bulgarian-orthodox-church-announces-candidates-for-election-of-new-aa17fd55a2",
-   "title": "Bulgarian Orthodox Church announces candidates for Election of new Metropolitan of Lovech",
-   "summary": "The Holy Synod of the Bulgarian Orthodox Church, during its regular session on December 10, 2026, approved the list of eligible bishops for the upcoming election of the new Metropolitan of Lovech.",
-   "url": "https://orthodoxtimes.com/bulgarian-orthodox-church-announces-candidates-for-election-of-new-metropolitan-of-lovech/",
-   "canonical": "https://orthodoxtimes.com/bulgarian-orthodox-church-announces-candidates-for-election-of-new-metropolitan-of-lovech",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-10T15:37:09.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Bulgaria",
-   "countries": [
-    "Bulgaria"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/11/bulgaria-photo.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d589227868",
-   "slug": "hundreds-of-tim-kellers-sermons-set-to-be-translated-into-30-d589227868",
-   "title": "Hundreds of Tim Keller's Sermons Set to Be Translated into 30 Languages Through AI Initiative",
-   "summary": "Gospel in Life is leveraging advanced AI voice technology to translate 500 sermons by the late pastor Dr. Timothy Keller into 30 different languages.",
-   "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/tim-kellers-sermons-to-be-translated-into-30-languages-using-ai-in-new-global-initiative.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/milton-quintanilla/tim-kellers-sermons-to-be-translated-into-30-languages-using-ai-in-new-global-initiative.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-10T15:32:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/12194-37717-timkeller-googleimage1200wtn.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2339aea36c",
-   "slug": "grace-hee-urges-asian-churches-to-bring-domestic-abuse-into-the-light-2339aea36c",
-   "title": "Grace Hee urges Asian churches to bring domestic abuse into the light",
-   "summary": "For Grace Hee, executive director of the Asia Evangelical Alliance (AEA) Women's Commission, recognizing domestic abuse within Christian families was itself a process of discovery.",
-   "url": "https://www.christiandaily.com/news/grace-hee-urges-asian-churches-to-bring-domestic-abuse-into-the-light",
-   "canonical": "https://christiandaily.com/news/grace-hee-urges-asian-churches-to-bring-domestic-abuse-into-the-light",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-10T15:27:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Asia",
-   "countries": [],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4516.jpeg",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "307d8e6d18",
-   "slug": "pope-leo-doubles-down-on-vatican-control-as-sspx-declares-group-united-307d8e6d18",
-   "title": "Pope Leo Doubles Down on Vatican Control as SSPX Declares Group ‘United’",
-   "summary": "Pope Leo XIV offered praise for Pope Francis' text on family, Amoris Laetitia, which drew criticism from traditionalist groups.",
-   "url": "https://www.newsweek.com/pope-leo-doubles-down-on-vatican-control-as-sspx-declares-group-united-12814622",
-   "canonical": "https://newsweek.com/pope-leo-doubles-down-on-vatican-control-as-sspx-declares-group-united-12814622",
-   "publisher": "Newsweek",
-   "publisherHome": "https://newsweek.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-10T15:18:00.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2308414815.jpg?w=1200&crop=1",
-   "imageCredit": "Newsweek",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "14bba59152",
-   "slug": "irish-catholic-priest-who-taught-generations-of-missionaries-kikamba-14bba59152",
-   "title": "Irish Catholic Priest Who Taught Generations of Missionaries Kikamba in Kenya Dies at 90",
-   "summary": "Fr. Frank Minogue, an Irish Catholic Priest who spent more than 50 years in Kenya’s Kitui Diocese , where he taught younger missionaries Kikamba and wrote a prayer book in the language, died on Sunday, December 6, three days after celebrating his 90th birthday with his family.",
-   "url": "https://www.aciafrica.org/news/25903/irish-catholic-priest-who-taught-generations-of-missionaries-kikamba-in-kenya-dies-at-90",
-   "canonical": "https://aciafrica.org/news/25903/irish-catholic-priest-who-taught-generations-of-missionaries-kikamba-in-kenya-dies-at-90",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-10T15:10:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya",
-    "Ireland"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions",
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-10t232021_1796941314.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": [
-    {
-     "publisher": "EWTN News (Catholic News Agency)",
-     "url": "https://www.ewtnnews.com/world/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90",
-     "canonical": "https://ewtnnews.com/world/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90",
-     "date": "2026-12-11T22:12:50.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/11/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90/",
-     "canonical": "https://catholicworldreport.com/2026/12/11/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90",
-     "date": "2026-12-11T22:12:50.000Z"
-    }
-   ]
-  },
-  {
-   "id": "e2853abadd",
-   "slug": "mark-wahlbergs-unusual-solution-to-missing-sunday-mass-e2853abadd",
-   "title": "Mark Wahlberg’s unusual solution to missing Sunday Mass",
-   "summary": "Most Catholics have probably faced the occasional challenge of finding a Sunday Mass while traveling. Perhaps the nearest church is miles away, the service is in an unfamiliar language, or the only available Mass starts at an hour when the kids are hopefully still asleep.",
-   "url": "https://aleteia.org/2026/12/10/mark-wahlbergs-unusual-solution-to-missing-sunday-mass/",
-   "canonical": "https://aleteia.org/2026/12/10/mark-wahlbergs-unusual-solution-to-missing-sunday-mass",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Cerith Gardiner",
-   "date": "2026-12-10T14:59:39.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Saudi Arabia",
-   "countries": [
-    "Saudi Arabia"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F10%2Fmark-wahlbergs-unusual-solution-to-missing-sunday-mass",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "fdc35bb59b",
-   "slug": "oregon-homeschool-mom-sues-after-being-denied-reimbursement-for-fdc35bb59b",
-   "title": "Oregon homeschool mom sues after being denied reimbursement for Christian curriculum",
-   "summary": "A Christian mother in Oregon is suing her school district after it refused to reimburse her for homeschool materials because of their Christian content.",
-   "url": "https://www.christianpost.com/news/christian-homeschool-mom-sues-after-being-denied-reimbursement.html",
-   "canonical": "https://christianpost.com/news/christian-homeschool-mom-sues-after-being-denied-reimbursement.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Jon Brown",
-   "date": "2026-12-10T14:59:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273062_w_550_367_607_367.jpg?v=20261210100637",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "084f995db2",
-   "slug": "vatican-serves-dinner-for-those-in-need-under-colonnade-of-st-peters-084f995db2",
-   "title": "Vatican serves dinner for those in need under Colonnade of St. Peter's",
-   "summary": "Around 120 people enduring economic hardship take part in a dinner under the Colonnade of St. Peter’s Square, organized by the Dicastery for the Service of Charity, St. Peter’s Basilica, and the Vatican Governorate.",
-   "url": "https://www.vaticannews.va/en/church/news/2026-12/vatican-poverty-homelessness-dinner-st-peters-square-charity.html",
-   "canonical": "https://vaticannews.va/en/church/news/2026-12/vatican-poverty-homelessness-dinner-st-peters-square-charity.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-10T14:54:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/09/6-12-09-at-18-38-41-3.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e025269da5",
-   "slug": "paul-washer-to-take-year-long-sabbatical-due-to-health-concerns-e025269da5",
-   "title": "Paul Washer to Take Year-Long Sabbatical Due to Health Concerns, HeartCry Announces New Leadership",
-   "summary": "HeartCry Missionary Society founder Paul Washer is stepping away from daily operations for a one-year health sabbatical following years of demanding leadership and significant medical challenges.",
-   "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/paul-washer-to-take-year-long-sabbatical-due-to-health-concerns-heartcry-announces-new-leadership.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/milton-quintanilla/paul-washer-to-take-year-long-sabbatical-due-to-health-concerns-heartcry-announces-new-leadership.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-10T14:53:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/10/106472/106472-washer_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b6333aaf75",
-   "slug": "south-korea-approves-first-abortion-pill-drawing-catholic-criticism-b6333aaf75",
-   "title": "South Korea approves first abortion pill, drawing Catholic criticism",
-   "summary": "For the first two years, doctors will dispense the drug only in trained medical facilities. Lawmakers missed a 2020 deadline to replace the abortion ban the court ruled unconstitutional in 2019.",
-   "url": "https://www.ewtnnews.com/world/asia-pacific/south-korea-approves-first-abortion-pill-drawing-catholic-criticism",
-   "canonical": "https://ewtnnews.com/world/asia-pacific/south-korea-approves-first-abortion-pill-drawing-catholic-criticism",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "EWTN News Staff",
-   "date": "2026-12-10T14:45:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "South Korea",
-   "countries": [
-    "South Korea"
-   ],
-   "region": "asia",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/d7b1e738-e8fe-4992-88e8-9e56e0ef9edc?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/10/south-korea-approves-first-abortion-pill-drawing-catholic-criticism/",
-     "canonical": "https://catholicworldreport.com/2026/12/10/south-korea-approves-first-abortion-pill-drawing-catholic-criticism",
-     "date": "2026-12-10T14:45:00.000Z"
-    },
-    {
-     "publisher": "INFOVATICANA",
-     "url": "https://infovaticana.com/en/2026/12/14/south-korea-approves-its-first-abortion-pill-despite-opposition-from-the-catholic-church/",
-     "canonical": "https://infovaticana.com/en/2026/12/14/south-korea-approves-its-first-abortion-pill-despite-opposition-from-the-catholic-church",
-     "date": "2026-12-13T16:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "a103487a77",
-   "slug": "archbishop-of-canterbury-young-people-are-a-gift-a103487a77",
-   "title": "Archbishop of Canterbury: Young people are a 'gift'",
-   "summary": "Mullally was opening a debate in the House of Lords on how best to serve the next generation.",
-   "url": "https://www.christiantoday.com/news/archbishop-of-canterbury-young-people-are-a-gift",
-   "canonical": "https://christiantoday.com/news/archbishop-of-canterbury-young-people-are-a-gift",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-10T14:37:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145972.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "825e0d1301",
-   "slug": "asia-myanmar-advent-of-prayer-and-solidarity-catholic-communities-825e0d1301",
-   "title": "ASIA/MYANMAR - Advent of prayer and solidarity: Catholic communities stand alongside displaced people",
-   "summary": "by Paolo Affatato Yangon – Donations for families in need, assistance for sick children, liturgical celebrations in displacement camps, pastoral visits and prayer initiatives shared by Christian communities.",
-   "url": "https://www.fides.org/en/news/78532-ASIA_MYANMAR_Advent_of_prayer_and_solidarity_Catholic_communities_stand_alongside_displaced_people",
-   "canonical": "https://fides.org/en/news/78532-ASIA_MYANMAR_Advent_of_prayer_and_solidarity_Catholic_communities_stand_alongside_displaced_people",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-10T14:35:46.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Myanmar",
-   "countries": [
-    "Myanmar"
-   ],
-   "region": "asia",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23110.JPG",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5726c65f71",
-   "slug": "rooted-in-waiting-winter-gardening-and-the-incarnation-of-advent-5726c65f71",
-   "title": "Rooted in waiting: Winter gardening and the incarnation of Advent",
-   "summary": "Advent invites us to step away from the rush of the season and pay attention to how God works quietly beneath the surface.",
-   "url": "https://anabaptistworld.org/rooted-in-waiting-winter-gardening-and-the-incarnation-of-advent/",
-   "canonical": "https://anabaptistworld.org/rooted-in-waiting-winter-gardening-and-the-incarnation-of-advent",
-   "publisher": "Anabaptist World",
-   "publisherHome": "https://anabaptistworld.org",
-   "sourceId": "anabaptistworld",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Andrew Hudson",
-   "date": "2026-12-10T14:30:31.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/Kale-medium.jpg",
-   "imageCredit": "Anabaptist World",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6d023fd98d",
-   "slug": "dont-let-pastoral-work-crowd-out-prayer-catholic-bishop-tells-south-6d023fd98d",
-   "title": "Don’t Let Pastoral Work Crowd Out Prayer, Catholic Bishop Tells South Sudanese Priests",
-   "summary": "Bishop Eduardo Hiiboro Kussala of South Sudan’s Catholic Diocese of Tombura-Yambio has urged Priests to guard their time for prayer amid the demands of pastoral ministry, saying their ability to serve depends on staying close to the person of Jesus Christ.",
-   "url": "https://www.aciafrica.org/news/25911/dont-let-pastoral-work-crowd-out-prayer-catholic-bishop-tells-south-sudanese-priests",
-   "canonical": "https://aciafrica.org/news/25911/dont-let-pastoral-work-crowd-out-prayer-catholic-bishop-tells-south-sudanese-priests",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-10T14:29:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "South Sudan",
-   "countries": [
-    "South Sudan"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-10t231541_1796941834.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d7d41182c3",
-   "slug": "only-half-of-young-adults-confident-they-could-name-silent-night-d7d41182c3",
-   "title": "Only half of young adults confident they could name Silent Night",
-   "summary": "A survey has found a generational divide in how well Britons know traditional carols and Christmas pop classics.",
-   "url": "https://www.christiantoday.com/news/only-half-of-young-adults-confident-they-could-name-silent-night",
-   "canonical": "https://christiantoday.com/news/only-half-of-young-adults-confident-they-could-name-silent-night",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-10T14:23:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145994.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cabc2b0063",
-   "slug": "biblical-scholar-venard-reading-the-bible-through-the-richness-of-its-cabc2b0063",
-   "title": "Biblical scholar Venard: Reading the Bible through the richness of its traditions protects us from new forms of idolatry",
-   "summary": "by Marie-Lucile Kubacki Jerusalem – Father Olivier-Thomas Venard, a Dominican friar and biblical scholar at the École biblique et archéologique française in Jerusalem, discusses the recent attacks on Christian sites in the Holy Land, which took place during the night of 30 November and 1 December.",
-   "url": "https://www.fides.org/en/news/78531-Biblical_scholar_Venard_Reading_the_Bible_through_the_richness_of_its_traditions_protects_us_from_new_forms_of_idolatry",
-   "canonical": "https://fides.org/en/news/78531-Biblical_scholar_Venard_Reading_the_Bible_through_the_richness_of_its_traditions_protects_us_from_new_forms_of_idolatry",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-10T14:07:57.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Holy Land",
-   "countries": [
-    "Holy Land"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23111.jpg",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "db33a4bac6",
-   "slug": "whither-christian-nationalism-in-the-trump-administration-db33a4bac6",
-   "title": "Whither Christian nationalism in the Trump administration?",
-   "summary": "(RNS) — Christian nationalism has been seeping into the federal government, even if evangelical scholars downplay its impact on the country. But the watershed 2026 election could tamp it down.",
-   "url": "https://religionnews.com/2026/12/10/whither-christian-nationalism-in-the-trump-administration/",
-   "canonical": "https://religionnews.com/2026/12/10/whither-christian-nationalism-in-the-trump-administration",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kathryn Post",
-   "date": "2026-12-10T13:59:09.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://religionnews.com/wp-content/uploads/2026/05/webRNS-Rollins-Easter-Email1-256x369.jpg",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "034c09fff4",
-   "slug": "operation-christmas-child-light-up-the-amazon-034c09fff4",
-   "title": "Operation Christmas Child – Light Up the Amazon",
-   "summary": "Light Up the Amazon Build a Shoebox Online Donation - 013950 Shoeboxes ↑ ↓ Total Amount Donate a Box Single Gift Monthly Gift <!",
-   "url": "https://www.samaritanspurse.org/operation-christmas-child/light-up-the-amazon/",
-   "canonical": "https://samaritanspurse.org/operation-christmas-child/light-up-the-amazon",
-   "publisher": "Samaritan's Purse",
-   "publisherHome": "https://www.samaritanspurse.org",
-   "sourceId": "samaritanspurse",
-   "kind": "official",
-   "tier": 3,
-   "author": "Jonathan Hall",
-   "date": "2026-12-10T13:58:54.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "region": "south-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://spweb-uploads.s3.theark.cloud/2026/12/2672PE-B3-989__light-up-the-amazon__corrected__XS-360x240.jpg",
-   "imageCredit": "Samaritan's Purse",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3a9eb94933",
-   "slug": "cec-to-hold-its-2028-general-assembly-in-athens-3a9eb94933",
-   "title": "CEC to hold its 2028 General Assembly in Athens",
-   "summary": "The Conference of European Churches (CEC) will hold its General Assembly from 5–9 May 2028 at the Ionian Conference Centre in Athens, Greece. The theme is “One in Christ, overcoming division in Europe”.",
-   "url": "https://orthodoxtimes.com/cec-to-hold-its-2028-general-assembly-in-athens/",
-   "canonical": "https://orthodoxtimes.com/cec-to-hold-its-2028-general-assembly-in-athens",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-10T13:54:47.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Greece",
-   "countries": [
-    "Greece"
-   ],
-   "region": "europe",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/cce-photo.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4305e074c0",
-   "slug": "faith-leaders-at-fowls-ask-for-decent-work-in-food-systems-4305e074c0",
-   "title": "Faith leaders at FOWLS ask for decent work in food systems",
-   "summary": "Faith leaders and young people joined workers and food system actors in Abidjan, Côte d'Ivoire, from 24 to 27 November 2026. They came with a shared question: how can the people who feed communities have dignified work and fair livelihoods?",
-   "url": "https://www.oikoumene.org/news/faith-leaders-at-fowls-ask-for-decent-work-in-food-systems",
-   "canonical": "https://oikoumene.org/news/faith-leaders-at-fowls-ask-for-decent-work-in-food-systems",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-10T13:52:14.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Côte d'Ivoire",
-   "countries": [
-    "Côte d'Ivoire"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/IMG_8504-2.jpg?itok=5WqqEyCG",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "df07327955",
-   "slug": "none-of-amoris-laetitia-should-be-abandoned-says-pope-leo-df07327955",
-   "title": "None of Amoris Laetitia ‘should be abandoned’ says Pope Leo",
-   "summary": "The Pontiff published the summary report of October's Amoris Laetitia conference, along with his personal letter of recommendation to the global episcopate",
-   "url": "https://thecatholicherald.com/article/none-of-amoris-laetitia-should-be-abandoned-says-pope-leo",
-   "canonical": "https://thecatholicherald.com/article/none-of-amoris-laetitia-should-be-abandoned-says-pope-leo",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Haynes",
-   "date": "2026-12-10T13:47:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Leo%20rosary%20consistory.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": [
-    {
-     "publisher": "America Magazine",
-     "url": "https://www.americamagazine.org/vatican-dispatch/2026/12/10/pope-leo-amoris-laetitia-letter/",
-     "canonical": "https://americamagazine.org/vatican-dispatch/2026/12/10/pope-leo-amoris-laetitia-letter",
-     "date": "2026-12-10T12:22:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "2a8e9fabc8",
-   "slug": "king-abdullah-ii-receives-citizens-who-confronted-terrorists-of-karak-2a8e9fabc8",
-   "title": "King Abdullah II receives citizens who confronted terrorists of Karak church attack",
-   "summary": "King Abdullah II, accompanied by His Royal Highness Crown Prince Al Hussein, received at Al Husseiniya Palace on Wednesday three citizens who demonstrated bravery during the October terrorist attack on the St.",
-   "url": "https://orthodoxtimes.com/king-abdullah-ii-receives-citizens-who-confronted-terrorists-of-karak-church-attack/",
-   "canonical": "https://orthodoxtimes.com/king-abdullah-ii-receives-citizens-who-confronted-terrorists-of-karak-church-attack",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-10T13:45:18.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Greece",
-   "countries": [
-    "Greece"
-   ],
-   "region": "europe",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/king-abdullah.png",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "46aee80c64",
-   "slug": "pope-leo-xiv-to-athletes-win-without-humiliating-lose-without-giving-46aee80c64",
-   "title": "Pope Leo XIV to athletes: ‘Win without humiliating, lose without giving up’",
-   "summary": "The pope met with two Rome-based soccer teams on Thursday before their Sunday derby.",
-   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-competition-should-make-us-friends-not-enemies",
-   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-competition-should-make-us-friends-not-enemies",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Ishmael Adibuah",
-   "date": "2026-12-10T13:45:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/73ee69c2-7040-40ca-9e90-6d6ff9767a6d?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25923/pope-leo-xiv-to-athletes-win-without-humiliating-lose-without-giving-up",
-     "canonical": "https://aciafrica.org/news/25923/pope-leo-xiv-to-athletes-win-without-humiliating-lose-without-giving-up",
-     "date": "2026-12-10T10:45:00.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/10/pope-leo-xiv-to-athletes-win-without-humiliating-lose-without-giving-up/",
-     "canonical": "https://catholicworldreport.com/2026/12/10/pope-leo-xiv-to-athletes-win-without-humiliating-lose-without-giving-up",
-     "date": "2026-12-10T13:45:00.000Z"
     }
    ]
   }
