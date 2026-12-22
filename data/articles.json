@@ -1,7 +1,182 @@
 {
- "updated": "2026-12-22T06:44:15.201Z",
+ "updated": "2026-12-22T08:32:59.168Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "ef13d29444",
+   "slug": "pancit-prayers-a-bit-of-tagalog-how-filipino-americans-keep-a-ef13d29444",
+   "title": "Pancit, prayers, a bit of Tagalog: How Filipino Americans keep a Christmas tradition alive",
+   "summary": "(RNS) — In a Maryland church, Filipino-born Catholics mark Simbang Gabi, nine nights of Advent Masses before Christmas, and pass on the tradition to their US-born relatives.",
+   "url": "https://religionnews.com/2026/12/22/pancit-prayers-a-bit-of-tagalog-how-filipino-americans-keep-a-christmas-tradition-alive/",
+   "canonical": "https://religionnews.com/2026/12/22/pancit-prayers-a-bit-of-tagalog-how-filipino-americans-keep-a-christmas-tradition-alive",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Aleja Hertzler-McCain",
+   "date": "2026-12-22T08:00:52.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Philippines"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Simbang-Gabi08.jpg",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "16e7768070",
+   "slug": "clergy-brought-christmas-gifts-to-louisianas-ice-family-facility-then-16e7768070",
+   "title": "Clergy brought Christmas gifts to Louisiana’s ICE family facility. Then a sheriff’s deputy showed up.",
+   "summary": "The pre-Christmas vigil at the newly opened Alexandria facility for children and families was one of several held by faith groups, which say holding children and families is immoral.",
+   "url": "https://religionnews.com/2026/12/22/clergy-brought-christmas-gifts-to-louisianas-ice-family-facility-then-a-sheriffs-deputy-showed-up/",
+   "canonical": "https://religionnews.com/2026/12/22/clergy-brought-christmas-gifts-to-louisianas-ice-family-facility-then-a-sheriffs-deputy-showed-up",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Robert Stewart",
+   "date": "2026-12-22T08:00:37.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Alexandria-Protests2.jpg",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a4f64cd108",
+   "slug": "sacred-music-brings-catholics-of-different-nationalities-together-in-a4f64cd108",
+   "title": "Sacred music brings Catholics of different nationalities together in Thailand",
+   "summary": "The annual celebration invites the faithful to prepare for Christmas through acts of care, generosity, and personal sacrifice",
+   "url": "https://www.licas.news/2026/12/22/sacred-music-brings-catholics-of-different-nationalities-together-in-thailand/",
+   "canonical": "https://licas.news/2026/12/22/sacred-music-brings-catholics-of-different-nationalities-together-in-thailand",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Chainarong Monthienvichienchai",
+   "date": "2026-12-22T07:07:03.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "Thailand",
+   "countries": [
+    "Thailand"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/1-10-768x538.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8a1d4ce16e",
+   "slug": "european-peoples-party-calls-for-eu-sanctions-against-those-8a1d4ce16e",
+   "title": "European People’s Party calls for EU sanctions against those persecuting Christians",
+   "summary": "The European People's Party has adopted a resolution calling for sanctions, financial restrictions and stronger protections for Christians facing persecution worldwide in Europe",
+   "url": "https://thecatholicherald.com/article/european-people-s-party-calls-for-eu-sanctions-against-those-persecuting-christians",
+   "canonical": "https://thecatholicherald.com/article/european-people-s-party-calls-for-eu-sanctions-against-those-persecuting-christians",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-22T07:00:00.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/manfred-weber.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ce2ad75a39",
+   "slug": "baguio-bishop-urges-families-to-resist-online-gambling-in-christmas-ce2ad75a39",
+   "title": "Baguio bishop urges families to resist online gambling in Christmas message",
+   "summary": "A Catholic bishop urged Filipinos to protect their families from online",
+   "url": "https://cbcpnews.net/cbcpnews/baguio-bishop-urges-families-to-resist-online-gambling-in-christmas-message/",
+   "canonical": "https://cbcpnews.net/cbcpnews/baguio-bishop-urges-families-to-resist-online-gambling-in-christmas-message",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-22T06:55:51.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/BpRafaelCruz.jpg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "30efd03d9a",
+   "slug": "four-indonesian-jesuits-mark-50-years-of-priesthood-and-service-30efd03d9a",
+   "title": "Four Indonesian Jesuits mark 50 years of priesthood and service",
+   "summary": "From classrooms to communities facing humanitarian crises, the priests have devoted their lives to faith formation and service.",
+   "url": "https://www.licas.news/2026/12/22/four-indonesian-jesuits-mark-50-years-of-priesthood-and-service/",
+   "canonical": "https://licas.news/2026/12/22/four-indonesian-jesuits-mark-50-years-of-priesthood-and-service",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mathias Hariyadi",
+   "date": "2026-12-22T06:46:02.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "Indonesia",
+   "countries": [
+    "Indonesia"
+   ],
+   "region": "asia",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/new-book-launching-to-mark-50-years-priesthood-of-Father-Prof-BS-Mardiaatmadja-SJ-supplied-2-768x691.jpeg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
   {
    "id": "571c7443dd",
    "slug": "god-puts-his-name-on-you-571c7443dd",
@@ -771,6 +946,35 @@
    "sections": [],
    "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/21/113256/113256-baptize_source_file.jpg",
    "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "52480ed4b4",
+   "slug": "religious-leaders-in-mauritius-call-for-peace-solidarity-and-52480ed4b4",
+   "title": "Religious Leaders in Mauritius Call for Peace, Solidarity and Responsible Citizenship in 2027",
+   "summary": "Members of the Council of Religions (CoR) in Mauritius have called on citizens to promote peace, social cohesion and responsible citizenship aheafbofnthe new year, emphasizing the importance of interreligious dialogue, solidarity and respect for human dignity.",
+   "url": "https://www.aciafrica.org/news/26155/religious-leaders-in-mauritius-call-for-peace-solidarity-and-responsible-citizenship-in-2027",
+   "canonical": "https://aciafrica.org/news/26155/religious-leaders-in-mauritius-call-for-peace-solidarity-and-responsible-citizenship-in-2027",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-21T20:55:00.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "Mauritius",
+   "countries": [
+    "Mauritius"
+   ],
+   "region": "africa",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t074744_1797922176.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -2409,6 +2613,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "be4116ee79",
+   "slug": "we-want-2027-to-truly-be-a-year-of-brotherhood-catholic-bishop-in-be4116ee79",
+   "title": "“We want 2027 to truly be a year of brotherhood”: Catholic Bishop in Guinea-Bissau Calls for Reconciliation",
+   "summary": "Bishop Victor Luís Quematcha of Guinea-Bissau’s Catholic Diocese of Bissau has called for fraternity, unity, and reconciliation among citizens, saying the country needs understanding at this time.",
+   "url": "https://www.aciafrica.org/news/26159/we-want-2027-to-truly-be-a-year-of-brotherhood-catholic-bishop-in-guinea-bissau-calls-for-reconciliation",
+   "canonical": "https://aciafrica.org/news/26159/we-want-2027-to-truly-be-a-year-of-brotherhood-catholic-bishop-in-guinea-bissau-calls-for-reconciliation",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-21T14:51:00.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "Guinea-Bissau",
+   "countries": [
+    "Guinea-Bissau"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders",
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t075558_1797922618.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "1deb755c33",
    "slug": "pope-leo-xiv-stresses-role-of-roman-curia-in-building-church-unity-1deb755c33",
    "title": "Pope Leo XIV stresses role of Roman Curia in building Church unity",
@@ -2707,6 +2941,37 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1be8727c35",
+   "slug": "apostolic-nuncio-in-nigeria-calls-for-solidarity-with-displaced-1be8727c35",
+   "title": "Apostolic Nuncio in Nigeria Calls for Solidarity with Displaced Communities, Other Victims of Insecurity During Christma",
+   "summary": "The representative of the Holy Father in Nigeria has called on citizens in the West African nation to become beacons of hope and builders of peace for millions of people displaced by insecurity, killings, and violence across the country, particularly those spending the Christmas season in Internally Displaced Persons (IDP) camps and temporary shelters.",
+   "url": "https://www.aciafrica.org/news/26157/apostolic-nuncio-in-nigeria-calls-for-solidarity-with-displaced-communities-other-victims-of-insecurity-during-christma",
+   "canonical": "https://aciafrica.org/news/26157/apostolic-nuncio-in-nigeria-calls-for-solidarity-with-displaced-communities-other-victims-of-insecurity-during-christma",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-21T13:49:00.000Z",
+   "firstSeen": "2026-12-22T08:32:59.168Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "government",
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t075135_1797922313.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -45493,261 +45758,6 @@
    "sections": [],
    "image": "https://www.licas.news/wp-content/uploads/2026/12/1-4-768x535.jpg",
    "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "167747ae45",
-   "slug": "have-your-say-help-shape-the-future-of-studies-of-religion-in-nsw-167747ae45",
-   "title": "Have your say: Help shape the future of Studies of Religion in NSW school",
-   "summary": "NESA has opened public consultation on the draft NSW Studies of Religion 11–12 syllabus. Learn what’s proposed for Christianity and how to have your say.",
-   "url": "https://catholicweekly.com.au/have-your-say-studies-of-religion-nsw/?utm_source=rss&utm_medium=rss&utm_campaign=have-your-say-studies-of-religion-nsw",
-   "canonical": "https://catholicweekly.com.au/have-your-say-studies-of-religion-nsw",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Guest Contributor",
-   "date": "2026-12-10T03:00:53.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2023/07/school-book-desk-education-concept.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3ba5b324c4",
-   "slug": "bishop-of-sheffield-announces-he-has-inoperable-cancer-and-will-step-3ba5b324c4",
-   "title": "Bishop of Sheffield announces he has inoperable cancer and will step back from ministry",
-   "summary": "December 3, 2026 My dear friends in the Lord Jesus, You will recognise these wonderful words from the 2nd Letter of St Paul to the Corinthians, chapter 4. 16-18.",
-   "url": "https://anglican.ink/2026/12/09/bishop-of-sheffield-announces-he-has-inoperable-cancer-and-will-step-back-from-ministry/",
-   "canonical": "https://anglican.ink/2026/12/09/bishop-of-sheffield-announces-he-has-inoperable-cancer-and-will-step-back-from-ministry",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Pete Wilcox",
-   "date": "2026-12-10T02:55:53.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.sheffield.anglican.org/wp-content/uploads/2026/12/signature-pete.png",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6454b84373",
-   "slug": "the-right-of-peoples-to-a-homeland-6454b84373",
-   "title": "The Right of Peoples to a Homeland",
-   "summary": "I have been reflecting on the controversy surrounding a public letter I signed defending a priest’s right to express his views concerning Jewish remigration and the historical relationship between Christianity, Judaism, and the Jewish homeland.",
-   "url": "https://anglican.ink/2026/12/09/the-right-of-peoples-to-a-homeland/",
-   "canonical": "https://anglican.ink/2026/12/09/the-right-of-peoples-to-a-homeland",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Jayden Hagood",
-   "date": "2026-12-10T02:49:41.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2023/08/Calvin-Robinson-on-GB-news.png",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "315f6983c1",
-   "slug": "au-applauds-removal-of-chaplaincy-changes-from-2027-defense-act-315f6983c1",
-   "title": "AU applauds removal of chaplaincy changes from 2027 defense act",
-   "summary": "The “Military Chaplains Modernization Act” was removed from the proposed fiscal year 2027 National Defense Authorization Act in the Senate, drawing praise from church-state separationists. It was proposed by Rep.",
-   "url": "https://baptistnews.com/article/au-applauds-removal-of-chaplaincy-changes-from-2027-defense-act/",
-   "canonical": "https://baptistnews.com/article/au-applauds-removal-of-chaplaincy-changes-from-2027-defense-act",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Mark Wingfield",
-   "date": "2026-12-10T02:48:04.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2023/05/164056956_l_normal_none.jpg?fit=150%2C150&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5c88b44ce8",
-   "slug": "archdeacon-of-exeter-announced-as-new-bishop-of-dunwich-5c88b44ce8",
-   "title": "Archdeacon of Exeter Announced as New Bishop of Dunwich",
-   "summary": "The Archdeacon of Exeter, the Venerable Andrew Beane, is to be the next Suffragan Bishop of Dunwich in the Diocese of St Edmundsbury & Ipswich, Downing Street has announced.",
-   "url": "https://anglican.ink/2026/12/09/archdeacon-of-exeter-announced-as-new-bishop-of-dunwich/",
-   "canonical": "https://anglican.ink/2026/12/09/archdeacon-of-exeter-announced-as-new-bishop-of-dunwich",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Press Release",
-   "date": "2026-12-10T02:45:43.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/12/Andrew-Beane.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "bec5c012fb",
-   "slug": "court-bars-awka-archbishops-arrest-bec5c012fb",
-   "title": "Court bars Awka archbishop’s arrest",
-   "summary": "An Anambra State High Court has barred Nigeria’s Economic and Financial Crimes Commission (EFCC) from inviting, arresting, detaining or prosecuting the Most Rev. Alexander Chibuzo Ibezim, the suspended Archbishop of the Province of the Niger and Bishop of Awka, until it rules on his fundamental rights suit.",
-   "url": "https://anglican.ink/2026/12/09/court-bars-awka-archbishops-arrest/",
-   "canonical": "https://anglican.ink/2026/12/09/court-bars-awka-archbishops-arrest",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "George Conger",
-   "date": "2026-12-10T02:38:32.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2026/10/Alexander-Ibezim.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6b7117b8d6",
-   "slug": "religious-liberty-commission-extended-for-another-year-chair-says-6b7117b8d6",
-   "title": "Religious Liberty Commission extended for another year, chair says",
-   "summary": "President Donald Trump extended the Department of Justice's Religious Liberty Commission for another year, its chairman, Texas Lt. Gov. Dan Patrick, said at a Dec. 9 public meeting at the Museum of the Bible.",
-   "url": "https://www.osvnews.com/religious-liberty-commission-extended-for-another-year-chair-says/?utm_source=rss&utm_medium=rss&utm_campaign=religious-liberty-commission-extended-for-another-year-chair-says",
-   "canonical": "https://osvnews.com/religious-liberty-commission-extended-for-another-year-chair-says",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kate Scanlon",
-   "date": "2026-12-10T02:33:33.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "religious-freedom",
-   "categories": [
-    "religious-freedom"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261209T2120-RELIGIOUS-LIBERTY-COMMISSION-MEETING-FINALIZE-REPO-1832229-1024x682.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "31c5d3c202",
-   "slug": "cebu-archbishop-to-govt-deliver-results-on-graft-not-promises-31c5d3c202",
-   "title": "Cebu archbishop to gov’t: Deliver results on graft, not promises",
-   "summary": "A Catholic archbishop has urged government agencies to speed up",
-   "url": "https://cbcpnews.net/cbcpnews/cebu-archbishop-to-govt-deliver-results-on-graft-not-promises/",
-   "canonical": "https://cbcpnews.net/cbcpnews/cebu-archbishop-to-govt-deliver-results-on-graft-not-promises",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-10T02:04:32.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261209-AbpUy-IntlAntiCorruptionDay-SN-01.jpeg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b1a5014773",
-   "slug": "on-the-resignation-of-archbishop-steve-wood-phil-ashey-b1a5014773",
-   "title": "On the Resignation of Archbishop Steve Wood: Phil Ashey",
-   "summary": "Dear Beloved in Christ, I write to you with a heavy heart on the resignation of our Archbishop, the Most Rev. Steven Wood. Over 40 bishops—active Diocesans, assisting and retired– gathered on Zoom yesterday afternoon to meet with Dean Julian Dobbs, our interim ecclesiastical authority.",
-   "url": "https://anglican.ink/2026/12/09/on-the-resignation-of-archbishop-steve-wood-phil-ashey/",
-   "canonical": "https://anglican.ink/2026/12/09/on-the-resignation-of-archbishop-steve-wood-phil-ashey",
-   "publisher": "Anglican Ink",
-   "publisherHome": "https://anglican.ink",
-   "sourceId": "anglican-ink",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Phil Ashey",
-   "date": "2026-12-10T02:02:36.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://anglican.ink/wp-content/uploads/2025/09/philashey.jpg",
-   "imageCredit": "Anglican Ink",
    "alsoReportedBy": []
   }
  ]
