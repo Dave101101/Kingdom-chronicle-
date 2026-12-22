@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:49:39.066Z",
+ "updated": "2026-12-22T02:38:09.838Z",
  "count": 1500,
  "articles": [
   {
@@ -27,6 +27,35 @@
    "sections": [],
    "image": "https://media.swncdn.com/via/images/2022/12/13/28738/28738-christmas-church-gettyimages-winyuu_source_file.jpg",
    "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2e5236111f",
+   "slug": "2-christians-beheaded-by-islamists-as-attacks-displace-33-000-in-2e5236111f",
+   "title": "2 Christians beheaded by Islamists as attacks displace 33,000 in Mozambique",
+   "summary": "Two Christians were reportedly beheaded by Islamist insurgents in northern Mozambique after telling their captors they were followers of Jesus Christ, according to the Bishop of Pemba, António Juliasse.",
+   "url": "https://www.christianpost.com/news/2-christians-beheaded-by-radical-islamists-in-mozambique.html",
+   "canonical": "https://christianpost.com/news/2-christians-beheaded-by-radical-islamists-in-mozambique.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christian Daily International",
+   "date": "2026-12-22T00:28:28.000Z",
+   "firstSeen": "2026-12-22T02:38:09.838Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273209_w_550_367.jpg?v=20261221193508",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -114,7 +143,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/bishop-mykola-bychok-c.ss.r-ukraine-?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/21/culture-of-vocation-australias-only-cardinal-appeals-for-more-priests/",
+     "canonical": "https://catholicworldreport.com/2026/12/21/culture-of-vocation-australias-only-cardinal-appeals-for-more-priests",
+     "date": "2026-12-21T23:36:00.000Z"
+    }
+   ]
   },
   {
    "id": "1575492930",
@@ -263,7 +299,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/ewtn-news/en/CMN_Justice_Reimagined_2026_MF-8694_z8rato?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/21/u-s-bishops-conference-urges-peace-dialogue-with-cuba-humanitarian-aid/",
+     "canonical": "https://catholicworldreport.com/2026/12/21/u-s-bishops-conference-urges-peace-dialogue-with-cuba-humanitarian-aid",
+     "date": "2026-12-21T22:16:04.000Z"
+    }
+   ]
   },
   {
    "id": "670a0c3ae2",
@@ -646,7 +689,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/6247ca40-9f89-4eef-bfee-cf5538929304?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/21/cuban-bishop-cant-forget-seeing-a-mother-searching-for-food-in-the-garbage/",
+     "canonical": "https://catholicworldreport.com/2026/12/21/cuban-bishop-cant-forget-seeing-a-mother-searching-for-food-in-the-garbage",
+     "date": "2026-12-21T19:58:13.000Z"
+    }
+   ]
   },
   {
    "id": "45b44fc75c",
@@ -45649,33 +45699,6 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273054_w_550_347.jpg?v=20261209165230",
    "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3a5d3e2b29",
-   "slug": "erie-priest-charged-with-rigging-corvette-raffle-3a5d3e2b29",
-   "title": "Erie priest charged with rigging Corvette raffle",
-   "summary": "According to court documents, Miceli told a parish employee that he had announced a fake name as the grand prize winner.",
-   "url": "https://www.pillarcatholic.com/p/erie-priest-charged-with-rigging",
-   "canonical": "https://pillarcatholic.com/p/erie-priest-charged-with-rigging",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michelle La Rosa",
-   "date": "2026-12-09T21:11:44.000Z",
-   "firstSeen": "2026-12-10T10:25:19.442Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!nS7g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffffaccd3-32c7-4241-9c1a-823fe75965f8_2048x1366.png",
-   "imageCredit": "The Pillar",
    "alsoReportedBy": []
   }
  ]
