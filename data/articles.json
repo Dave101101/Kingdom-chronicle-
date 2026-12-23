@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-23T05:57:18.690Z",
+ "updated": "2026-12-23T07:45:17.157Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "2b522582a9",
+   "slug": "a-new-cornerstone-for-faith-based-education-in-australia-2b522582a9",
+   "title": "A New Cornerstone For Faith-Based Education In Australia",
+   "summary": "Four decades ago, Australian Christians had a dream: Private, Christ-centered education for the children in their churches.",
+   "url": "https://religionunplugged.com/news/2026/12/23/new-cornerstone-for-faith-based-education-in-australia",
+   "canonical": "https://religionunplugged.com/news/2026/12/23/new-cornerstone-for-faith-based-education-in-australia",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Audrey Jackson",
+   "date": "2026-12-23T07:00:00.000Z",
+   "firstSeen": "2026-12-23T07:45:17.157Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797858555062-9KMCDZ6H985I4LPJ32Y3/931366809_1759584272838015_1237140784896169917_n-2000x1333.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
   {
    "id": "3ed4d2c308",
    "slug": "no-sharia-is-not-just-like-catholic-canon-law-3ed4d2c308",
@@ -378,6 +407,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "37a2e433fa",
+   "slug": "holy-land-christians-mark-a-muted-christmas-with-hope-defiance-37a2e433fa",
+   "title": "Holy Land Christians mark a muted Christmas with hope, defiance",
+   "summary": "Amid Gaza's devastation and guarded hope for Israel's new government, the Church sustains Holy Land Christians with Christmas events and a message of hope.",
+   "url": "https://www.ucanews.com/news/holy-land-christians-mark-a-muted-christmas-with-hope-defiance/116838",
+   "canonical": "https://ucanews.com/news/holy-land-christians-mark-a-muted-christmas-with-hope-defiance/116838",
+   "publisher": "UCA News",
+   "publisherHome": "https://ucanews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T22:08:00.000Z",
+   "firstSeen": "2026-12-23T07:45:17.157Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "fc3b11b5a4",
    "slug": "peace-in-the-manger-fc3b11b5a4",
    "title": "Peace in the manger",
@@ -404,6 +462,35 @@
    "sections": [],
    "image": "https://catholicweekly.com.au/wp-content/uploads/2026/11/20261028T1300-2026-ADVENT-CRECHE-EVOLUTION-1829020-1-scaled.jpg",
    "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "604d396b07",
+   "slug": "bomb-kills-a-marine-and-wounds-a-second-outside-a-southern-604d396b07",
+   "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
+   "summary": "An improvised bomb has exploded outside a Catholic church in a southern Philippine city. The blast Tuesday night killed one marine and wounded another who were helping secure a pre-Christmas Mass.",
+   "url": "https://apnews.com/article/philippines-cotabato-bombing-marine-catholic-church-6b8c151e558806473cc3717b4a22bf68",
+   "canonical": "https://apnews.com/article/philippines-cotabato-bombing-marine-catholic-church-6b8c151e558806473cc3717b4a22bf68",
+   "publisher": "Associated Press News",
+   "publisherHome": "https://apnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T21:45:00.000Z",
+   "firstSeen": "2026-12-23T07:45:17.157Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -1015,7 +1102,14 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Herald Malaysia",
+     "url": "https://www.heraldmalaysia.com/news/christmas-hope-for-pakistans-poor-christian-families/93988/2",
+     "canonical": "https://heraldmalaysia.com/news/christmas-hope-for-pakistans-poor-christian-families/93988/2",
+     "date": "2026-12-22T16:01:00.000Z"
+    }
+   ]
   },
   {
    "id": "bb2318faaa",
@@ -1379,6 +1473,36 @@
    "sections": [],
    "image": "https://media.swncdn.com/via/images/2022/12/05/28632/28632-gettyimages-1078583478-lsophoto_source_file.jpeg",
    "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "eb834f8ea8",
+   "slug": "from-hindi-carols-to-lebanese-drums-how-multicultural-australia-eb834f8ea8",
+   "title": "From Hindi carols to Lebanese drums: How multicultural Australia celebrates Christmas",
+   "summary": "Australia's diverse Christian communities are sharing their cultural traditions and bringing people together this Christmas.",
+   "url": "https://www.sbs.com.au/news/article/from-hindi-carols-to-lebanese-drums-how-multicultural-australia-celebrates-christmas/om16ptqft",
+   "canonical": "https://sbs.com.au/news/article/from-hindi-carols-to-lebanese-drums-how-multicultural-australia-celebrates-christmas/om16ptqft",
+   "publisher": "SBS News",
+   "publisherHome": "https://sbs.com.au",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T18:21:00.000Z",
+   "firstSeen": "2026-12-23T07:45:17.157Z",
+   "country": "Australia",
+   "countries": [
+    "Australia",
+    "Lebanon"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://assets.sbs.com.au/dims4/default/f2ea24b/2147483647/strip/true/crop/1920x1080+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2F79%2Ff3dc60ee40da833b2981a43b3062%2Fxmas.png",
+   "imageCredit": "SBS",
    "alsoReportedBy": []
   },
   {
@@ -2844,6 +2968,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "2fabac99a5",
+   "slug": "us-based-charitable-foundation-backs-formation-of-religious-women-in-2fabac99a5",
+   "title": "US-Based Charitable Foundation Backs Formation of Religious Women in Southern Africa with Three-Year Grant",
+   "summary": "The Conrad N. Hilton Foundation has awarded a three-year grant to the Leadership Conference of Consecrated Life – Southern Africa (LCCLSA) to strengthen the regional conference’s structures and support the establishment of formation programmes for women religious in South Africa.",
+   "url": "https://www.aciafrica.org/news/26175/us-based-charitable-foundation-backs-formation-of-religious-women-in-southern-africa-with-three-year-grant",
+   "canonical": "https://aciafrica.org/news/26175/us-based-charitable-foundation-backs-formation-of-religious-women-in-southern-africa-with-three-year-grant",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T13:58:00.000Z",
+   "firstSeen": "2026-12-23T07:45:17.157Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "South Africa"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-23t075443_1798009371.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "a2178d6a2b",
    "slug": "cardinal-sturla-people-are-returning-to-church-after-popes-visit-to-a2178d6a2b",
    "title": "Cardinal Sturla: People are returning to church after Pope’s visit to Uruguay",
@@ -3452,6 +3607,12 @@
      "url": "https://zenit.org/2026/12/22/another-reform-by-leo-xiv-pope-merges-the-pontifical-academy-of-social-sciences-and-the-pontifical-academy-of-sciences/",
      "canonical": "https://zenit.org/2026/12/22/another-reform-by-leo-xiv-pope-merges-the-pontifical-academy-of-social-sciences-and-the-pontifical-academy-of-sciences",
      "date": "2026-12-22T16:13:00.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26177/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences",
+     "canonical": "https://aciafrica.org/news/26177/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences",
+     "date": "2026-12-22T11:02:00.000Z"
     }
    ]
   },
@@ -3835,6 +3996,35 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4c6bb70acc",
+   "slug": "today-december-22-we-celebrate-st-chaeromon-4c6bb70acc",
+   "title": "Today, December 22, We Celebrate St. Chaeromon",
+   "summary": "Not much is known about the life of St. Chaeromon except that he was a bishop of Nilopolis in Egypt who was already advanced in age when Emperor Trajanus Decius began the intense persecution of Christians.",
+   "url": "https://www.aciafrica.org/news/4954/today-december-22-we-celebrate-st-chaeromon",
+   "canonical": "https://aciafrica.org/news/4954/today-december-22-we-celebrate-st-chaeromon",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-22T09:15:00.000Z",
+   "firstSeen": "2026-12-23T07:45:17.157Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/dec_1640101408.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -10579,7 +10769,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Catholic Herald",
+     "url": "https://thecatholicherald.com/article/cardinal-pizzaballa-tells-gaza-catholics-you-have-not-been-abandoned",
+     "canonical": "https://thecatholicherald.com/article/cardinal-pizzaballa-tells-gaza-catholics-you-have-not-been-abandoned",
+     "date": "2026-12-23T07:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "2212fff6a6",
@@ -45542,182 +45739,6 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/patriarchis-ierosolymon-sto-epikentro-i-enotita-ton-ekklision-kai-i-diafylaxi-ton-panagion-proskynimaton-2.jpeg",
    "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "bbea495757",
-   "slug": "venerable-daniel-the-stylite-of-constantinople-11-december-bbea495757",
-   "title": "Venerable Daniel the Stylite of Constantinople (11 December)",
-   "summary": "Saint Daniel the Stylite was born in the village of Bethara, near the city of Samosata in Mesopotamia. His mother Martha was childless for a long while and in her prayers she vowed that if she had a child, she would dedicate him to the Lord.",
-   "url": "https://orthodoxtimes.com/venerable-daniel-the-stylite-of-constantinople-11-december/",
-   "canonical": "https://orthodoxtimes.com/venerable-daniel-the-stylite-of-constantinople-11-december",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-11T06:54:28.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Turkey",
-   "countries": [
-    "Turkey"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/daniil-stylitis.png",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d4a86bf04a",
-   "slug": "christmas-carols-fill-the-greek-orthodox-archdiocese-of-canada-with-d4a86bf04a",
-   "title": "Christmas carols fill the Greek Orthodox Archdiocese of Canada with festive joy",
-   "summary": "Children’s voices, smiles, and Christmas melodies filled the headquarters of the Greek Orthodox Archdiocese of Canada on Thursday, December 10, 2026.",
-   "url": "https://orthodoxtimes.com/christmas-carols-fill-the-greek-orthodox-archdiocese-of-canada-with-festive-joy/",
-   "canonical": "https://orthodoxtimes.com/christmas-carols-fill-the-greek-orthodox-archdiocese-of-canada-with-festive-joy",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-11T06:51:37.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Canada",
-   "countries": [
-    "Canada",
-    "Greece"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/o-archiepiskopos-kanada-ypodechthike-tous-mathites-kai-mathitries-tou-scholeiou-metamorfosis-2.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "11818abc4e",
-   "slug": "greek-parliament-approves-bill-establishing-600-clergy-positions-for-11818abc4e",
-   "title": "Greek Parliament approves bill establishing 600 clergy positions for the Greek Diaspora",
-   "summary": "The Greek Parliament approved by majority vote an education bill providing for the establishment of 600 permanent clergy positions for the Greek diaspora and the integration of the School of Pedagogical and Technological Education (ASPETE) into the National and Kapodistrian University of Athens.",
-   "url": "https://orthodoxtimes.com/greek-parliament-approves-bill-establishing-600-clergy-positions-for-the-greek-diaspora/",
-   "canonical": "https://orthodoxtimes.com/greek-parliament-approves-bill-establishing-600-clergy-positions-for-the-greek-diaspora",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-11T06:28:20.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Greece",
-   "countries": [
-    "Greece"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government",
-    "education"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/vouli-2-scaled.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3c5163a9b2",
-   "slug": "african-christian-leaders-issue-urgent-appeal-to-trump-as-persecution-3c5163a9b2",
-   "title": "African Christian leaders issue urgent appeal to Trump as persecution exposes deeper threats",
-   "summary": "African religious leaders urge sustained Trump administration pressure as Nigeria seeks U. S. help against Islamist militants targeting Christians.",
-   "url": "https://www.yahoo.com/news/us/articles/african-christian-leaders-issue-urgent-141727641.html",
-   "canonical": "https://yahoo.com/news/us/articles/african-christian-leaders-issue-urgent-141727641.html",
-   "publisher": "Yahoo News",
-   "publisherHome": "https://yahoo.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-11T06:17:00.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://s.yimg.com/lo/mysterio/api/772df7912d1b475d64c796e7cf18fef8f0d4ad56bf1cd0598617276de308cc2d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2F60d08f64b24aa280a65a64a0ab64454e.jpg",
-   "imageCredit": "Yahoo",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4354b6cf34",
-   "slug": "st-francis-xavier-brings-parishioners-together-in-lurnea-4354b6cf34",
-   "title": "St Francis Xavier brings parishioners together in Lurnea",
-   "summary": "From international food stalls to a ‘Sea Voyager’ station for children, Lurnea parishioners celebrated the missionary journeys of St Francis Xavier at their annual.",
-   "url": "https://catholicweekly.com.au/st-francis-xavier-feast-day-lurnea/?utm_source=rss&utm_medium=rss&utm_campaign=st-francis-xavier-feast-day-lurnea",
-   "canonical": "https://catholicweekly.com.au/st-francis-xavier-feast-day-lurnea",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Staff Writers",
-   "date": "2026-12-11T06:04:39.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Tongan-parishioners.png",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "18836a2730",
-   "slug": "a-machine-cannot-kneel-in-prayer-thai-religious-confront-ai-age-in-18836a2730",
-   "title": "‘A machine cannot kneel in prayer’: Thai religious confront AI age in Bangkok",
-   "summary": "Catholic religious leaders in Thailand emphasize human dignity, compassion, and personal encounter amid the growing influence of technology",
-   "url": "https://www.licas.news/2026/12/11/a-machine-cannot-kneel-in-prayer-thai-religious-confront-ai-age-in-bangkok/",
-   "canonical": "https://licas.news/2026/12/11/a-machine-cannot-kneel-in-prayer-thai-religious-confront-ai-age-in-bangkok",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Chainarong Monthienvichienchai",
-   "date": "2026-12-11T05:47:39.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Thailand",
-   "countries": [
-    "Thailand"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/1-1-3-768x469.jpg",
-   "imageCredit": "LiCAS.news",
    "alsoReportedBy": []
   }
  ]
