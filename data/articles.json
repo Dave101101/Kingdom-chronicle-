@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:22:47.270Z",
+ "updated": "2026-12-23T11:28:56.953Z",
  "count": 1500,
  "articles": [
   {
@@ -46,12 +46,12 @@
    "author": "Crux Now Staff",
    "date": "2026-12-23T11:18:08.000Z",
    "firstSeen": "2026-12-23T11:22:47.270Z",
-   "country": "United States",
+   "country": "Somalia",
    "countries": [
-    "United States",
-    "Somalia"
+    "Somalia",
+    "United States"
    ],
-   "region": "north-america",
+   "region": "africa",
    "category": "government",
    "categories": [
     "government"
@@ -117,6 +117,35 @@
    "sections": [],
    "image": "https://www.christianitytoday.com/wp-content/uploads/2026/12/christimas-tradition-syllabus2.png?resize=1200,628",
    "imageCredit": "Christianity Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9e1134621d",
+   "slug": "pope-leo-on-the-heart-of-the-christmas-message-9e1134621d",
+   "title": "Pope Leo on the “heart of the Christmas message”",
+   "summary": "At the Wednesday general audience of this December 23, Pope Leo reflected on the mystery of Christmas. Drawing on a variety of saints, including his own St.",
+   "url": "https://aleteia.org/2026/12/23/pope-leo-on-the-heart-of-the-christmas-message/",
+   "canonical": "https://aleteia.org/2026/12/23/pope-leo-on-the-heart-of-the-christmas-message",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Kathleen N. Hattrup",
+   "date": "2026-12-23T10:59:32.000Z",
+   "firstSeen": "2026-12-23T11:28:56.953Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F23%2Fpope-leo-on-the-heart-of-the-christmas-message",
+   "imageCredit": "Aleteia",
    "alsoReportedBy": []
   },
   {
@@ -5385,6 +5414,35 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/manfred-weber.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "040c886543",
+   "slug": "christians-in-middle-east-040c886543",
+   "title": "Christians in middle east",
+   "summary": "In recent years the Christian community has been split between some who supported Hezbollah and some who oppose Hezbollah. The Patriarch will also be making an official visit to Greece and an expected ...",
+   "url": "https://www.jpost.com/tags/christians-in-middle-east",
+   "canonical": "https://jpost.com/tags/christians-in-middle-east",
+   "publisher": "The Jerusalem Post",
+   "publisherHome": "https://jpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T07:00:00.000Z",
+   "firstSeen": "2026-12-23T11:28:56.953Z",
+   "country": "Greece",
+   "countries": [
+    "Greece"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45642,74 +45700,6 @@
    "sections": [],
    "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/waging-peace-metzler-guyton.jpg",
    "imageCredit": "Anabaptist World",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "06317077d1",
-   "slug": "exhibit-aims-to-bring-sacred-art-to-forefront-of-our-culture-06317077d1",
-   "title": "Exhibit aims to bring sacred art to ‘forefront of our culture’",
-   "summary": "The Cathedral of St. Jude the Apostle in St. Petersburg, Florida hosts exhibit with over 100 works.",
-   "url": "https://www.ewtnnews.com/world/us/exhibit-aims-to-bring-sacred-art-forefront-of-our-culture",
-   "canonical": "https://ewtnnews.com/world/us/exhibit-aims-to-bring-sacred-art-forefront-of-our-culture",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kate Quiñones",
-   "date": "2026-12-11T12:00:00.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Russia",
-   "countries": [
-    "Russia"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/9d1df105-bc1d-4767-9058-c1d3fe4fb85c?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/11/exhibit-aims-to-bring-sacred-art-to-forefront-of-our-culture/",
-     "canonical": "https://catholicworldreport.com/2026/12/11/exhibit-aims-to-bring-sacred-art-to-forefront-of-our-culture",
-     "date": "2026-12-11T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "d7da408692",
-   "slug": "wcc-general-secretary-offers-keynote-at-racial-justice-conference-in-d7da408692",
-   "title": "WCC general secretary offers keynote at racial justice conference in Germany",
-   "summary": "World Council of Churches general secretary Rev. Prof. Dr Jerry Pillay offered a keynote speech during an International and Ecumenical Conference on Racial Justice held in Breklum, Germany. The conference theme is “ In Such a Time as This: Repairs of the Breach—From Lament to Liberation.”",
-   "url": "https://www.oikoumene.org/news/wcc-general-secretary-offers-keynote-at-racial-justice-conference-in-germany",
-   "canonical": "https://oikoumene.org/news/wcc-general-secretary-offers-keynote-at-racial-justice-conference-in-germany",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-11T11:59:43.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Germany",
-   "countries": [
-    "Germany"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global",
-    "events"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/2026_09_17_Canada_MarceloSchneider_WCC_-34.jpeg?itok=TpXodGZH",
-   "imageCredit": "World Council of Churches",
    "alsoReportedBy": []
   }
  ]
