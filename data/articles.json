@@ -1,7 +1,271 @@
 {
- "updated": "2026-12-23T18:59:53.769Z",
+ "updated": "2026-12-23T20:47:52.607Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "1bc711a1b3",
+   "slug": "two-local-experiences-about-a-baby-born-in-nazareth-1bc711a1b3",
+   "title": "Two local experiences about a baby born in Nazareth",
+   "summary": "Through the eyes of two women from Nazareth, we’re reminded that behind the familiar nativity story is a very human experience of pregnancy, anticipation, and motherhood, one that continues across generations.",
+   "url": "https://www.christiandaily.com/news/two-local-experiences-about-a-baby-born-in-nazareth",
+   "canonical": "https://christiandaily.com/news/two-local-experiences-about-a-baby-born-in-nazareth",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-23T20:45:00.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "Israel",
+   "countries": [
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4568.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "fb1fea78a2",
+   "slug": "new-bill-awaiting-trumps-signature-aims-to-help-religious-fb1fea78a2",
+   "title": "New bill awaiting Trump’s signature aims to help religious institutions improve security",
+   "summary": "(RNS) — The Pray Safe Act directs the Department of Homeland Security to create an online federal database for security best practices, training materials and grant opportunities.",
+   "url": "https://religionnews.com/2026/12/23/new-bill-awaiting-trumps-signature-will-help-religious-institutions-better-secure-their-buildings/",
+   "canonical": "https://religionnews.com/2026/12/23/new-bill-awaiting-trumps-signature-will-help-religious-institutions-better-secure-their-buildings",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Yonat Shimron",
+   "date": "2026-12-23T19:55:56.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Anti-Muslim-Hate-Incidents1.jpg",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4a9ef8df3f",
+   "slug": "sudan-archbishop-urges-peace-building-materials-over-drones-in-2026-4a9ef8df3f",
+   "title": "Sudan archbishop urges peace-building materials over drones in 2026 Christmas message",
+   "summary": "[World Council of Churches] In his 2026 Christmas message, Sudan Archbishop Ezekiel Kondo urged Christian friends and partners to continue journeying with his war-torn country as it searches for peace and stability.",
+   "url": "https://episcopalnewsservice.org/2026/12/23/sudan-archbishop-urges-peace-building-materials-over-drones-in-2026-christmas-message/",
+   "canonical": "https://episcopalnewsservice.org/2026/12/23/sudan-archbishop-urges-peace-building-materials-over-drones-in-2026-christmas-message",
+   "publisher": "Episcopal News Service",
+   "publisherHome": "https://www.episcopalnewsservice.org",
+   "sourceId": "episcopal",
+   "kind": "official",
+   "tier": 2,
+   "author": "Shireen Korkzan",
+   "date": "2026-12-23T19:55:03.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "Sudan",
+   "countries": [
+    "Sudan"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
+   "imageCredit": "Episcopal News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "850ff44b36",
+   "slug": "brazil-appointment-shifts-latin-america-chessboard-850ff44b36",
+   "title": "Brazil appointment shifts Latin America chessboard",
+   "summary": "How São Paulo’s new archbishop might impact episcopal appointments cross the region.",
+   "url": "https://www.pillarcatholic.com/p/brazil-appointment-shifts-latin-america",
+   "canonical": "https://pillarcatholic.com/p/brazil-appointment-shifts-latin-america",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Edgar Beltrán",
+   "date": "2026-12-23T19:31:07.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "Brazil",
+   "countries": [
+    "Brazil"
+   ],
+   "region": "south-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!3OgK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf8003ea-976a-40ad-a4e0-4dd57861b9cb_600x342.png",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8462857f5f",
+   "slug": "kansas-city-chiefs-owners-daughter-gracie-hunt-urges-others-to-seek-8462857f5f",
+   "title": "Kansas City Chiefs Owner's Daughter Gracie Hunt Urges Others to Seek God's Approval, Not Man's",
+   "summary": "Gracie Hunt, daughter of the Kansas City Chiefs owner, recently shared an inspiring message on social media urging people to prioritize divine approval over the fleeting opinions of others.",
+   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/kansas-city-chiefs-owners-daughter-gracie-hunt-urges-others-to-seek-gods-approval-not-mans.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/kansas-city-chiefs-owners-daughter-gracie-hunt-urges-others-to-seek-gods-approval-not-mans.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-23T19:29:00.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/23/114433/114433-hunt_source_file.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e02bff691f",
+   "slug": "what-qualities-do-you-want-in-the-next-archbishop-e02bff691f",
+   "title": "What qualities do you want in the next Archbishop?",
+   "summary": "Ahead of the January 12, 2027 conclave, Bishop Julian Dobbs invites ACNA members to share the qualities they are praying for in the next Archbishop.",
+   "url": "https://anglican.ink/2026/12/23/what-qualities-do-you-want-in-the-next-archbishop/",
+   "canonical": "https://anglican.ink/2026/12/23/what-qualities-do-you-want-in-the-next-archbishop",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Julian M. Dobbs",
+   "date": "2026-12-23T19:22:01.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2026/12/featured-1.png",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "959641cb96",
+   "slug": "nuncio-pope-leo-will-visit-portugal-next-year-959641cb96",
+   "title": "Nuncio: Pope Leo will visit Portugal next year",
+   "summary": "Sources told The Pillar that June 10-14 have been selected for the papal visit.",
+   "url": "https://www.pillarcatholic.com/p/nuncio-pope-leo-will-visit-portugal",
+   "canonical": "https://pillarcatholic.com/p/nuncio-pope-leo-will-visit-portugal",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Filipe d’Avillez",
+   "date": "2026-12-23T19:17:39.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "Portugal",
+   "countries": [
+    "Portugal"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!HmRE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e4d838e-a293-4259-95b6-4da0cc01b7f7_1280x844.png",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5c84176c8b",
+   "slug": "christian-in-somalia-hospitalized-after-muslim-relatives-assault-him-5c84176c8b",
+   "title": "Christian in Somalia Hospitalized after Muslim Relatives Assault Him",
+   "summary": "A 19-year-old Christian in Somalia was hospitalized after his father summoned his cousins on Dec. 14 to assault him for leaving Islam, the new convert said. Mohammed Ahmed of Hawina, in Lower Juba Region, suffered a knife wound to his arm in the attack.",
+   "url": "https://morningstarnews.org/2026/12/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him/",
+   "canonical": "https://morningstarnews.org/2026/12/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him",
+   "publisher": "Morning Star News",
+   "publisherHome": "https://morningstarnews.org",
+   "sourceId": "morningstar",
+   "kind": "advocacy",
+   "tier": 1,
+   "author": "Our East Africa Correspondent",
+   "date": "2026-12-23T19:07:25.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "Somalia",
+   "countries": [
+    "Somalia"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://morningstarnews.org/wp-content/uploads/2026/12/Mosque-of-Islamic-Solidarity-in-Mogadishu-Somalia.-Hiram-A.-Ruiz-Creative-Commons-209x300.jpg",
+   "imageCredit": "Morning Star News",
+   "alsoReportedBy": [
+    {
+     "publisher": "Christian Daily International",
+     "url": "https://www.christiandaily.com/news/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him",
+     "canonical": "https://christiandaily.com/news/christian-in-somalia-hospitalized-after-muslim-relatives-assault-him",
+     "date": "2026-12-23T17:47:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "44c1a22530",
+   "slug": "generosity-is-a-joyful-act-of-faith-in-every-season-44c1a22530",
+   "title": "Generosity is a joyful act of faith in every season",
+   "summary": "God calls us to make generosity the very core of our lives. He invites us into year-round, proactive, grateful, and joyful generosity. He invites us to ask what it would look like to make generosity part of every day of the year.",
+   "url": "https://www.christiandaily.com/news/generosity-is-a-joyful-act-of-faith-in-every-season",
+   "canonical": "https://christiandaily.com/news/generosity-is-a-joyful-act-of-faith-in-every-season",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-23T19:00:00.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4567.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
   {
    "id": "0c0f682616",
    "slug": "in-settlement-st-louis-archdiocese-gains-sacramental-access-for-ice-0c0f682616",
@@ -32,6 +296,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "1e41d68bec",
+   "slug": "top-episcopal-stories-of-2026-find-the-church-amplifying-its-message-1e41d68bec",
+   "title": "Top Episcopal stories of 2026 find the church amplifying its message, clarifying its direction",
+   "summary": "[Episcopal News Service] In some ways, the big church stories in 2026 looked similar to the big church news of 2025. A relatively new presiding bishop continued reshaping churchwide operations.",
+   "url": "https://episcopalnewsservice.org/2026/12/23/top-episcopal-stories-of-2026-find-the-church-amplifying-its-message-clarifying-its-direction/",
+   "canonical": "https://episcopalnewsservice.org/2026/12/23/top-episcopal-stories-of-2026-find-the-church-amplifying-its-message-clarifying-its-direction",
+   "publisher": "Episcopal News Service",
+   "publisherHome": "https://www.episcopalnewsservice.org",
+   "sourceId": "episcopal",
+   "kind": "official",
+   "tier": 2,
+   "author": "David Paulsen",
+   "date": "2026-12-23T18:44:31.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2026/01/ENS_012326_Budde.jpg?resize=700%2C466&ssl=1",
+   "imageCredit": "Episcopal News Service",
+   "alsoReportedBy": []
+  },
+  {
    "id": "102c96a931",
    "slug": "the-warmth-of-christmas-at-bossey-102c96a931",
    "title": "The warmth of Christmas at Bossey",
@@ -58,6 +353,35 @@
    ],
    "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/9-landscape.jpg?itok=1LIp2S9U",
    "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1bb4cd053c",
+   "slug": "jim-putman-senior-pastor-of-real-life-ministries-is-charged-with-1bb4cd053c",
+   "title": "Jim Putman, senior pastor of Real Life Ministries, is charged with poaching",
+   "summary": "Jim Putman, founder and senior pastor of the multi-campus Real Life Ministries in Idaho, is currently facing multiple charges for illegal hunting using bait and an illegal weapon.",
+   "url": "https://www.christianpost.com/news/jim-putman-pastor-of-real-life-ministries-charged-with-poaching.html",
+   "canonical": "https://christianpost.com/news/jim-putman-pastor-of-real-life-ministries-charged-with-poaching.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leonardo Blair",
+   "date": "2026-12-23T18:38:00.000Z",
+   "firstSeen": "2026-12-23T20:47:52.607Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273225_w_550_324.jpg?v=20261223133909",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -408,7 +732,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/ewtn-news/en/WhatsApp_Image_2026-09-18_at_1.05.34_PM_uz2egh?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/digital-missionaries-gather-virtually-at-st-peters-tomb-for-christmas-prayer/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/digital-missionaries-gather-virtually-at-st-peters-tomb-for-christmas-prayer",
+     "date": "2026-12-23T17:43:00.000Z"
+    }
+   ]
   },
   {
    "id": "cccd690e07",
@@ -561,7 +892,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/ewtn-news/en/Screenshot_2026-08-06_at_10.13.04_AM_vuy5wm?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/new-york-prosecutor-charges-31-year-old-man-with-hate-crimes-after-vandalism-of-catholic-church/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/new-york-prosecutor-charges-31-year-old-man-with-hate-crimes-after-vandalism-of-catholic-church",
+     "date": "2026-12-23T17:03:00.000Z"
+    }
+   ]
   },
   {
    "id": "6cf2259c1e",
@@ -729,7 +1067,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/316c76cf-7dda-4f15-8404-c35f56bba8e1?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/indias-rights-commission-reverses-order-on-school-christmas-celebrations/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/indias-rights-commission-reverses-order-on-school-christmas-celebrations",
+     "date": "2026-12-23T16:23:00.000Z"
+    }
+   ]
   },
   {
    "id": "37e9123109",
@@ -758,7 +1103,14 @@
    "sections": [],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4565.jpg",
    "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Christian Post",
+     "url": "https://www.christianpost.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-shows.html",
+     "canonical": "https://christianpost.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-shows.html",
+     "date": "2026-12-23T19:24:00.000Z"
+    }
+   ]
   },
   {
    "id": "197e9e0aad",
@@ -901,7 +1253,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/c6953e62-7995-49f6-9a15-2d1668a3ea27?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/do-you-recognize-me-clint-eastwood-once-met-the-pope-who-may-not-have-known-who-he-was/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/do-you-recognize-me-clint-eastwood-once-met-the-pope-who-may-not-have-known-who-he-was",
+     "date": "2026-12-23T15:43:00.000Z"
+    }
+   ]
   },
   {
    "id": "09d8140a26",
@@ -991,6 +1350,12 @@
      "url": "https://www.pillarcatholic.com/p/indian-archbishop-denies-urging-christians",
      "canonical": "https://pillarcatholic.com/p/indian-archbishop-denies-urging-christians",
      "date": "2026-12-23T17:57:59.000Z"
+    },
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
+     "date": "2026-12-23T15:03:00.000Z"
     }
    ]
   },
@@ -45313,334 +45678,6 @@
    "sections": [],
    "image": "https://media.religionnews.com/uploads/2026/12/webRNS-Our-Lady-Guadalupe1.jpg/",
    "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "40e1be1259",
-   "slug": "members-of-a-maryland-congregation-may-carry-guns-to-synagogue-court-40e1be1259",
-   "title": "Members of a Maryland congregation may carry guns to synagogue, court says",
-   "summary": "(RNS) — The synagogue is not obligated to follow the Maryland county law, which requires a gun-free buffer zone, until the case is decided.",
-   "url": "https://religionnews.com/2026/12/11/court-allows-silver-spring-jewish-center-members-to-carry-guns-on-their-way-to-synagogue/",
-   "canonical": "https://religionnews.com/2026/12/11/court-allows-silver-spring-jewish-center-members-to-carry-guns-on-their-way-to-synagogue",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Yonat Shimron",
-   "date": "2026-12-11T21:06:59.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f3d70171cd",
-   "slug": "bishop-robert-barron-defends-jd-vance-against-claims-of-communism-the-f3d70171cd",
-   "title": "Bishop Robert Barron defends JD Vance against claims of communism: 'The world is not ours'",
-   "summary": "Bishop Robert Barron recently defended Vice President JD Vance against claims that he promoted socialism when he cited Roman Catholic political philosophy during an address about the growing economic disparity in the U.",
-   "url": "https://www.christianpost.com/news/bishop-robert-barron-defends-jd-vance-against-claims-of-communism.html",
-   "canonical": "https://christianpost.com/news/bishop-robert-barron-defends-jd-vance-against-claims-of-communism.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Jon Brown",
-   "date": "2026-12-11T20:58:00.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273092_w_550_309.jpg?v=20261211155817",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "20f64c0da9",
-   "slug": "nigerian-communities-tense-with-fear-following-school-kidnapping-20f64c0da9",
-   "title": "Nigerian Communities “tense with fear” Following School Kidnapping ahead of Christmas: Catholic Priest",
-   "summary": "Fear has gripped communities surrounding Agunbelewo Secondary School in Nigeria’s Catholic Diocese of Lokoja where more than 25 people were abducted in an attack on Tuesday, December 8, a Catholic Priest teaching at the school has said.",
-   "url": "https://www.aciafrica.org/news/25953/nigerian-communities-tense-with-fear-following-school-kidnapping-ahead-of-christmas-catholic-priest",
-   "canonical": "https://aciafrica.org/news/25953/nigerian-communities-tense-with-fear-following-school-kidnapping-ahead-of-christmas-catholic-priest",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-11T20:55:00.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution",
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-12t084341_1797063382.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "dcf9223d57",
-   "slug": "secam-calls-for-urgent-climate-action-good-governance-to-address-dcf9223d57",
-   "title": "SECAM Calls for Urgent Climate Action, Good Governance to Address Africa’s Growing Crises",
-   "summary": "The Symposium of Episcopal Conferences of Africa and Madagascar (SECAM) has called for urgent climate action, stronger governance and renewed efforts to promote justice and peace across Africa.",
-   "url": "https://www.aciafrica.org/news/25941/secam-calls-for-urgent-climate-action-good-governance-to-address-africas-growing-crises",
-   "canonical": "https://aciafrica.org/news/25941/secam-calls-for-urgent-climate-action-good-governance-to-address-africas-growing-crises",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-11T20:50:00.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "Madagascar",
-   "countries": [
-    "Madagascar"
-   ],
-   "region": "africa",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-12t074618_1797058046.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "745aad231b",
-   "slug": "mexican-catholic-sister-remembered-for-48-years-of-missionary-service-745aad231b",
-   "title": "Mexican Catholic Sister Remembered for 48 Years of Missionary Service in Kenya and Tanzania",
-   "summary": "Sr. María Judith Carmona Holguín, a Mexican Catholic missionary who brought vaccinations to rural communities in Kenya and helped establish her Congregation’s mission in Tanzania, died on December 5 while being taken from Nasaltuko to hospital.",
-   "url": "https://www.aciafrica.org/news/25955/mexican-catholic-sister-remembered-for-48-years-of-missionary-service-in-kenya-and-tanzania",
-   "canonical": "https://aciafrica.org/news/25955/mexican-catholic-sister-remembered-for-48-years-of-missionary-service-in-kenya-and-tanzania",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-11T20:45:00.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "Tanzania",
-   "countries": [
-    "Tanzania",
-    "Mexico",
-    "Kenya"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-12t092534_1797065532.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "92c0e4fca8",
-   "slug": "catholic-communicators-forum-in-cameroon-ends-with-call-to-work-as-a-92c0e4fca8",
-   "title": "Catholic Communicators Forum in Cameroon Ends with Call to Work as a Network",
-   "summary": "The Sixth National Forum of Catholic Communicators in Cameroon ended on Friday, December, 11, in the Diocese of Kribi with a call on communicators to work as a network and to turn the forum’s resolutions into concrete action in their dioceses, media outlets and communication structures.",
-   "url": "https://www.aciafrica.org/news/25927/catholic-communicators-forum-in-cameroon-ends-with-call-to-work-as-a-network",
-   "canonical": "https://aciafrica.org/news/25927/catholic-communicators-forum-in-cameroon-ends-with-call-to-work-as-a-network",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-11T20:40:00.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "Cameroon",
-   "countries": [
-    "Cameroon"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-12t072823_1797057220.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "11f1b8910e",
-   "slug": "arson-suspected-in-fire-at-pennsylvania-church-11f1b8910e",
-   "title": "Arson suspected in fire at Pennsylvania church",
-   "summary": "[Episcopal News Service] A fire overnight Dec. 10 at St. Andrew’s-in-the-Field Episcopal Church in the Somerton neighborhood of Philadelphia, Pennsylvania, is reportedly being investigated as arson. Fire crews responded to the fire around 11:30 p.",
-   "url": "https://episcopalnewsservice.org/2026/12/11/arson-suspected-in-fire-at-pennsylvania-church/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/11/arson-suspected-in-fire-at-pennsylvania-church",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "David Paulsen",
-   "date": "2026-12-11T20:33:36.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
-   "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4f5282c670",
-   "slug": "jim-caviezel-says-gods-approval-matters-more-than-hollywoods-what-he-4f5282c670",
-   "title": "Jim Caviezel Says God’s Approval Matters More Than Hollywood’s: ‘What He Thinks of Me Is Everything’",
-   "summary": "Actor Jim Caviezel reflects on why Hollywood largely snubbed \"The Passion of the Christ\" and explains why he now seeks divine approval over industry accolades.",
-   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/jim-caviezel-says-gods-approval-matters-more-than-hollywoods-what-he-thinks-of-me-is-everything.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/jim-caviezel-says-gods-approval-matters-more-than-hollywoods-what-he-thinks-of-me-is-everything.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-11T20:22:00.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/11/107242/107242-zeroad_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b06dbc079b",
-   "slug": "where-nigerian-catholics-were-attacked-in-2026-b06dbc079b",
-   "title": "Where Nigerian Catholics were attacked in 2026",
-   "summary": "Throughout 2026, The Pillar has sought to map major incidents involving Catholics in Nigeria.",
-   "url": "https://www.pillarcatholic.com/p/where-nigerian-catholics-were-attacked",
-   "canonical": "https://pillarcatholic.com/p/where-nigerian-catholics-were-attacked",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Luke Coppen",
-   "date": "2026-12-11T19:49:45.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!7TUH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F58557f3d-75e4-42d8-be63-bdad8452ec50_900x600.jpeg",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "09a6cb88eb",
-   "slug": "political-faith-leaders-reflect-on-unity-peace-after-pope-leo-xivs-09a6cb88eb",
-   "title": "Political, faith leaders reflect on unity, peace after Pope Leo XIV’s visit to Uruguay",
-   "summary": "In Leo’s visit, the Archbishop of Montevideo said “true secularism,” described as “the adequate and free integration of the religious into the public sphere of a plural society,” was manifested.",
-   "url": "https://www.ewtnnews.com/world/americas/political-cultural-and-faith-leaders-reflect-on-pope-leo-xiv-s-visit-to-uruguay",
-   "canonical": "https://ewtnnews.com/world/americas/political-cultural-and-faith-leaders-reflect-on-pope-leo-xiv-s-visit-to-uruguay",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Julieta Villar",
-   "date": "2026-12-11T19:45:00.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Uruguay",
-   "countries": [
-    "Uruguay"
-   ],
-   "region": "south-america",
-   "category": "leaders",
-   "categories": [
-    "leaders",
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/4bc7d2da-a840-426f-b6d9-f024873011da?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/11/political-faith-leaders-reflect-on-unity-peace-after-pope-leo-xivs-visit-to-uruguay/",
-     "canonical": "https://catholicworldreport.com/2026/12/11/political-faith-leaders-reflect-on-unity-peace-after-pope-leo-xivs-visit-to-uruguay",
-     "date": "2026-12-11T19:45:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "8444878385",
-   "slug": "cardinal-koch-advent-means-bringing-gods-closeness-to-those-who-suffer-8444878385",
-   "title": "Cardinal Koch: “Advent means bringing God’s closeness to those who suffer”",
-   "summary": "In the face of a world marked by wars and violence, Cardinal Kurt Koch, President of ACN, invites Christians to become witnesses of hope and reminds them that proclaiming God’s coming to those who suffer is an essential part of the Church’s mission.",
-   "url": "https://www.churchinneed.org/cardinal-koch-advent-means-bringing-gods-closeness-to-those-who-suffer/",
-   "canonical": "https://churchinneed.org/cardinal-koch-advent-means-bringing-gods-closeness-to-those-who-suffer",
-   "publisher": "Aid to the Church in Need",
-   "publisherHome": "https://www.churchinneed.org",
-   "sourceId": "acn",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "ACN Staff",
-   "date": "2026-12-11T19:21:55.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-64.png",
-   "imageCredit": "Aid to the Church in Need",
    "alsoReportedBy": []
   }
  ]
