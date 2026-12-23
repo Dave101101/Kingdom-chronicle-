@@ -1,33 +1,4 @@
 {
- "12-11": {
-  "fetched": "2026-12-11T23:32:24.480Z",
-  "events": [
-   {
-    "year": 1041,
-    "text": "Michael V, adoptive son of Empress Zoë of Byzantium, is proclaimed emperor of the Eastern Roman Empire.",
-    "url": "https://en.wikipedia.org/wiki/Byzantine_Empire",
-    "page": "Byzantine Empire"
-   },
-   {
-    "year": 1317,
-    "text": "The Nyköping Banquet (Swedish: Nyköpings gästabud) takes place as King Birger of Sweden celebrates Christmas at Nyköping Castle. Among the guests are his two brothers Duke Valdemar and Duke Eric, who later that night are imprisoned and eventually starved to death in the castle dungeon.",
-    "url": "https://en.wikipedia.org/wiki/Nyk%C3%B6ping_Banquet",
-    "page": "Nyköping Banquet"
-   },
-   {
-    "year": 1901,
-    "text": "Guglielmo Marconi transmits the first transatlantic radio signal from Poldhu, Cornwall, England to St. John's, Newfoundland.",
-    "url": "https://en.wikipedia.org/wiki/Poldhu",
-    "page": "Poldhu"
-   },
-   {
-    "year": 1925,
-    "text": "Roman Catholic papal encyclical Quas primas introduces the Feast of Christ the King.",
-    "url": "https://en.wikipedia.org/wiki/Pope",
-    "page": "Pope"
-   }
-  ]
- },
  "12-12": {
   "fetched": "2026-12-12T14:51:04.914Z",
   "events": [
@@ -342,7 +313,7 @@
   ]
  },
  "12-23": {
-  "fetched": "2026-12-21T01:24:15.575Z",
+  "fetched": "2026-12-23T01:07:19.594Z",
   "events": [
    {
     "year": 484,
@@ -432,6 +403,83 @@
     "text": "World War II: Pope Pius XII makes a Christmas Eve appeal for peace.",
     "url": "https://en.wikipedia.org/wiki/Pope_Pius_XII",
     "page": "Pope Pius XII"
+   }
+  ]
+ },
+ "12-25": {
+  "fetched": "2026-12-23T01:07:19.594Z",
+  "events": [
+   {
+    "year": 36,
+    "text": "Forces of Emperor Guangwu of the Eastern Han, under the command of Wu Han, conquer the separatist Chengjia empire, reuniting China.",
+    "url": "https://en.wikipedia.org/wiki/Emperor_Guangwu_of_Han",
+    "page": "Emperor Guangwu of Han"
+   },
+   {
+    "year": 336,
+    "text": "First documented sign of Christmas celebration in Rome.",
+    "url": "https://en.wikipedia.org/wiki/Christmas",
+    "page": "Christmas"
+   },
+   {
+    "year": 508,
+    "text": "Clovis I, king of the Franks, is baptized into the Catholic faith at Reims, by Saint Remigius.",
+    "url": "https://en.wikipedia.org/wiki/Franks",
+    "page": "Franks"
+   },
+   {
+    "year": 820,
+    "text": "Eastern Emperor Leo V is murdered in a church of the Great Palace of Constantinople by followers of Michael II.",
+    "url": "https://en.wikipedia.org/wiki/Church_of_the_Virgin_of_the_Pharos",
+    "page": "Church of the Virgin of the Pharos"
+   },
+   {
+    "year": 1000,
+    "text": "The foundation of the Kingdom of Hungary: Hungary is established as a Christian kingdom by Stephen I of Hungary.",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary",
+    "page": "Kingdom of Hungary"
+   },
+   {
+    "year": 1046,
+    "text": "Henry III is crowned Holy Roman Emperor by Pope Clement II.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Clement_II",
+    "page": "Pope Clement II"
+   },
+   {
+    "year": 1066,
+    "text": "William the Conqueror, Duke of Normandy is crowned king of England, at Westminster Abbey, London.",
+    "url": "https://en.wikipedia.org/wiki/Coronations_of_William_the_Conqueror_and_Matilda",
+    "page": "Coronations of William the Conqueror and Matilda"
+   },
+   {
+    "year": 1100,
+    "text": "Baldwin of Boulogne is crowned the first King of Jerusalem in the Church of the Nativity in Bethlehem.",
+    "url": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem",
+    "page": "Baldwin I of Jerusalem"
+   },
+   {
+    "year": 1261,
+    "text": "Eleven-year-old John IV Laskaris of the restored Eastern Roman Empire is deposed and blinded by orders of his co-ruler Michael VIII Palaiologos.",
+    "url": "https://en.wikipedia.org/wiki/John_IV_Doukas_Laskaris",
+    "page": "John IV Doukas Laskaris"
+   },
+   {
+    "year": 1559,
+    "text": "Election of Pope Pius IV following the death of Pope Paul IV four month prior.",
+    "url": "https://en.wikipedia.org/wiki/1559_conclave",
+    "page": "1559 conclave"
+   },
+   {
+    "year": 1724,
+    "text": "J. S. Bach leads the first performance of Gelobet seist du, Jesu Christ, BWV 91, in Leipzig, based on Luther's 1524 Christmas hymn.",
+    "url": "https://en.wikipedia.org/wiki/Gelobet_seist_du%2C_Jesu_Christ%2C_BWV_91",
+    "page": "Gelobet seist du, Jesu Christ, BWV 91"
+   },
+   {
+    "year": 1725,
+    "text": "J. S. Bach leads the first performance of the Christmas cantata Unser Mund sei voll Lachens, BWV 110, making laughter audible in singing.",
+    "url": "https://en.wikipedia.org/wiki/Christmas_cantata",
+    "page": "Christmas cantata"
    }
   ]
  }

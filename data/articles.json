@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:16:46.356Z",
+ "updated": "2026-12-23T01:05:29.246Z",
  "count": 1500,
  "articles": [
   {
@@ -27,6 +27,35 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6780ce8491",
+   "slug": "new-chinese-app-would-have-priests-log-locations-worshippers-check-in-6780ce8491",
+   "title": "New Chinese app would have priests log locations, worshippers check in",
+   "summary": "The WeChat mini-program, under development in Wuhan, would also let users report people who break religious rules, with photos as evidence, according to NetAskari.",
+   "url": "https://www.ewtnnews.com/world/asia-pacific/new-chinese-app-would-have-priests-log-locations-worshippers-check-in",
+   "canonical": "https://ewtnnews.com/world/asia-pacific/new-chinese-app-would-have-priests-log-locations-worshippers-check-in",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Alexander Folz",
+   "date": "2026-12-22T22:56:43.000Z",
+   "firstSeen": "2026-12-23T01:05:29.246Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/images/Teen_on_phone_Credit_Davizro_Photography__Shutterstock?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -36752,35 +36781,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "926feeb7b2",
-   "slug": "the-church-of-england-and-the-wrong-sort-of-christian-926feeb7b2",
-   "title": "The Church of England and the Wrong Sort of Christian",
-   "summary": "There is something profoundly amusing about elements of the Church of England suddenly discovering the dangers of politicising Christianity. Having spent much of my adult life as an Anglican, and ...",
-   "url": "https://anglicanmainstream.org/article/the-church-of-england-and-the-wrong-sort-of-christian/",
-   "canonical": "https://anglicanmainstream.org/article/the-church-of-england-and-the-wrong-sort-of-christian",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-13T16:00:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "3632316162",
    "slug": "south-korea-approves-its-first-abortion-pill-despite-opposition-from-3632316162",
    "title": "South Korea approves its first abortion pill despite opposition from the Catholic Church",
@@ -36807,6 +36807,35 @@
    "sections": [],
    "image": "https://infovaticana.com/wp-content/uploads/2025/08/JDJ_Corea-Seul.jpeg",
    "imageCredit": "InfoVaticana",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "926feeb7b2",
+   "slug": "the-church-of-england-and-the-wrong-sort-of-christian-926feeb7b2",
+   "title": "The Church of England and the Wrong Sort of Christian",
+   "summary": "There is something profoundly amusing about elements of the Church of England suddenly discovering the dangers of politicising Christianity. Having spent much of my adult life as an Anglican, and ...",
+   "url": "https://anglicanmainstream.org/article/the-church-of-england-and-the-wrong-sort-of-christian/",
+   "canonical": "https://anglicanmainstream.org/article/the-church-of-england-and-the-wrong-sort-of-christian",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-13T16:00:00.000Z",
+   "firstSeen": "2026-12-14T14:05:15.851Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45677,48 +45706,6 @@
      "url": "https://www.catholicworldreport.com/2026/12/10/christian-organization-can-display-nativity-at-connecticut-capitol-after-pushing-policy-change/",
      "canonical": "https://catholicworldreport.com/2026/12/10/christian-organization-can-display-nativity-at-connecticut-capitol-after-pushing-policy-change",
      "date": "2026-12-10T22:24:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "d77c51123e",
-   "slug": "pope-leo-urges-bishops-to-be-challenged-by-open-questions-after-d77c51123e",
-   "title": "Pope Leo urges bishops to ‘be challenged’ by open questions after ‘Amoris Laetitia’ meeting",
-   "summary": "\"None of the perspectives opened up by 'Amoris Laetitia' should be abandoned. We are called to delve deeper into this prophetic text.\" The post Pope Leo urges bishops to ‘be challenged’ by open questions after ‘Amoris Laetitia’ meeting first appeared on OSV News .",
-   "url": "https://www.osvnews.com/pope-leo-urges-bishops-to-be-challenged-by-open-questions-after-amoris-laetitia-meeting/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-urges-bishops-to-be-challenged-by-open-questions-after-amoris-laetitia-meeting",
-   "canonical": "https://osvnews.com/pope-leo-urges-bishops-to-be-challenged-by-open-questions-after-amoris-laetitia-meeting",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Courtney Mares",
-   "date": "2026-12-10T22:04:51.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261210T1614-POPE-AMORIS-FINAL-DOCUMENT-1832262-1024x682.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Sun",
-     "url": "https://www.catholicsun.org/2026/12/10/pope-leo-urges-bishops-to-be-challenged-by-open-questions-after-amoris-laetitia-meeting/",
-     "canonical": "https://catholicsun.org/2026/12/10/pope-leo-urges-bishops-to-be-challenged-by-open-questions-after-amoris-laetitia-meeting",
-     "date": "2026-12-10T13:35:00.000Z"
-    },
-    {
-     "publisher": "Angelus News",
-     "url": "https://angelusnews.com/news/pope-amoris-final-document",
-     "canonical": "https://angelusnews.com/news/pope-amoris-final-document",
-     "date": "2026-12-10T13:14:00.000Z"
     }
    ]
   }
