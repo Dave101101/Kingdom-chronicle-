@@ -1,7 +1,150 @@
 {
- "updated": "2026-12-23T04:08:22.123Z",
+ "updated": "2026-12-23T05:57:18.690Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "3ed4d2c308",
+   "slug": "no-sharia-is-not-just-like-catholic-canon-law-3ed4d2c308",
+   "title": "No, Sharia is not just like Catholic canon law",
+   "summary": "Jiu jitsu works against an opponent who lunges. If we sacrifice our liberties to fight Islamism, we do their work for them. If we stand firm, they have nothing to grab.",
+   "url": "https://www.christianpost.com/voices/no-sharia-is-not-just-like-catholic-canon-law.html",
+   "canonical": "https://christianpost.com/voices/no-sharia-is-not-just-like-catholic-canon-law.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Daniel Trippie",
+   "date": "2026-12-23T05:03:34.000Z",
+   "firstSeen": "2026-12-23T05:57:18.690Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273213_w_550_371_430_283.jpg?v=20261223000710",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3ced900084",
+   "slug": "when-god-became-vulnerable-human-worth-at-christmas-3ced900084",
+   "title": "When God became Vulnerable: Human Worth at Christmas",
+   "summary": "The Incarnation reveals that vulnerability and dependence are not barriers to divine presence. Our humanity does not rest on our skills.",
+   "url": "https://livingchurch.org/covenant/when-god-became-vulnerable-human-worth-at-christmas/",
+   "canonical": "https://livingchurch.org/covenant/when-god-became-vulnerable-human-worth-at-christmas",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Amatu Christian-Iwuagwu",
+   "date": "2026-12-23T05:03:08.000Z",
+   "firstSeen": "2026-12-23T05:57:18.690Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-MUTCD_D9-6.svg_.png",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "329e4f40ce",
+   "slug": "how-2-female-mystics-forever-transformed-christmas-with-their-visions-329e4f40ce",
+   "title": "How 2 Female Mystics Forever Transformed Christmas With Their Visions",
+   "summary": "The Nativity is so common that it’s easy to take it for granted. Yet the scene of Christ’s birth hasn’t always been a cherished part of the Christian tradition.",
+   "url": "https://religionunplugged.com/news/2026/12/23/mystics-forever-transformed-christmas-with-their-visions",
+   "canonical": "https://religionunplugged.com/news/2026/12/23/mystics-forever-transformed-christmas-with-their-visions",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Brett Edward Whalen",
+   "date": "2026-12-23T05:01:00.000Z",
+   "firstSeen": "2026-12-23T05:57:18.690Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797079203131-YFB1NSU3V0V1FPI5MYJQ/Anbetung_der_Hirten.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8415974d8f",
+   "slug": "nigerias-christians-are-still-dying-is-washington-distracted-8415974d8f",
+   "title": "Nigeria's Christians are still dying. Is Washington distracted?",
+   "summary": "A year ago, the world seemed to be waking up to the slaughter of Christians in Nigeria. Today the killings continue, but the attention has faded.",
+   "url": "https://www.christianpost.com/voices/nigerias-christians-are-still-dying-is-washington-distracted.html",
+   "canonical": "https://christianpost.com/voices/nigerias-christians-are-still-dying-is-washington-distracted.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "John Stonestreet and Bob Ditmer",
+   "date": "2026-12-23T05:00:43.000Z",
+   "firstSeen": "2026-12-23T05:57:18.690Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273210_w_550_367.jpg?v=20261223000509",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ee7bc05a15",
+   "slug": "ohio-megachurch-gives-away-500-bikes-to-kids-for-christmas-god-sees-ee7bc05a15",
+   "title": "Ohio megachurch gives away 500 bikes to kids for Christmas: 'God sees them, loves them'",
+   "summary": "Five hundred children got an early Christmas present after an Ohio megachurch put brand-new bikes in their hands, aiming to lift some of the holiday burden off stretched families.",
+   "url": "https://www.christianpost.com/news/ohio-megachurch-gives-away-500-bikes-to-kids-for-christmas.html",
+   "canonical": "https://christianpost.com/news/ohio-megachurch-gives-away-500-bikes-to-kids-for-christmas.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Gryboski",
+   "date": "2026-12-23T05:00:34.000Z",
+   "firstSeen": "2026-12-23T05:57:18.690Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273220_w_550_360_508_277.jpg?v=20261222234529",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "fa95420e44",
    "slug": "groups-sue-to-stop-trumps-deportation-of-somali-refugees-fa95420e44",
@@ -19,8 +162,7 @@
    "firstSeen": "2026-12-23T04:08:22.123Z",
    "country": "Somalia",
    "countries": [
-    "Somalia",
-    "United States"
+    "Somalia"
    ],
    "region": "africa",
    "category": "humanitarian",
@@ -49,8 +191,7 @@
    "firstSeen": "2026-12-23T04:08:22.123Z",
    "country": "Somalia",
    "countries": [
-    "Somalia",
-    "United States"
+    "Somalia"
    ],
    "region": "africa",
    "category": "humanitarian",
@@ -437,6 +578,35 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-22T165627.875.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cf182d6f2e",
+   "slug": "more-than-40-gather-at-warringtons-urdu-church-to-pray-cf182d6f2e",
+   "title": "More than 40 gather at Warrington's Urdu church to pray",
+   "summary": "More than 40 people gathered at St Andrew’s Church, Warrington, on December 15 for Urdu Church of England carols and prayers for peace and prosperity.",
+   "url": "https://www.warringtonguardian.co.uk/news/26839820.40-gather-warringtons-urdu-church-pray/",
+   "canonical": "https://warringtonguardian.co.uk/news/26839820.40-gather-warringtons-urdu-church-pray",
+   "publisher": "Warrington Guardian",
+   "publisherHome": "https://warringtonguardian.co.uk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T21:00:00.000Z",
+   "firstSeen": "2026-12-23T05:57:18.690Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.warringtonguardian.co.uk/resources/images/21875365.jpg?type=og-image",
+   "imageCredit": "Warrington Guardian",
    "alsoReportedBy": []
   },
   {
@@ -3276,6 +3446,12 @@
      "url": "https://www.licas.news/2026/12/23/pope-merges-pontifical-academies-of-sciences-and-social-sciences/",
      "canonical": "https://licas.news/2026/12/23/pope-merges-pontifical-academies-of-sciences-and-social-sciences",
      "date": "2026-12-23T01:12:03.000Z"
+    },
+    {
+     "publisher": "ZENIT - English",
+     "url": "https://zenit.org/2026/12/22/another-reform-by-leo-xiv-pope-merges-the-pontifical-academy-of-social-sciences-and-the-pontifical-academy-of-sciences/",
+     "canonical": "https://zenit.org/2026/12/22/another-reform-by-leo-xiv-pope-merges-the-pontifical-academy-of-social-sciences-and-the-pontifical-academy-of-sciences",
+     "date": "2026-12-22T16:13:00.000Z"
     }
    ]
   },
@@ -6609,6 +6785,35 @@
     "Nigeria"
    ],
    "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4d3070da4c",
+   "slug": "catholic-church-4d3070da4c",
+   "title": "Catholic Church",
+   "summary": "All the latest breaking news on Catholic Church. Browse ibtimes archives of photos, videos and articles on Catholic Church.",
+   "url": "https://www.latintimes.com/topics/catholic-church",
+   "canonical": "https://latintimes.com/topics/catholic-church",
+   "publisher": "Latin Times",
+   "publisherHome": "https://latintimes.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-21T16:00:00.000Z",
+   "firstSeen": "2026-12-23T05:57:18.690Z",
+   "country": "Mexico",
+   "countries": [
+    "Mexico"
+   ],
+   "region": "north-america",
    "category": "church-news",
    "categories": [
     "church-news"
@@ -45512,205 +45717,6 @@
    ],
    "sections": [],
    "image": "https://www.licas.news/wp-content/uploads/2026/12/1-1-3-768x469.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "0ecfc78fa6",
-   "slug": "filipino-missionaries-convene-in-nonthaburi-to-champion-human-dignity-0ecfc78fa6",
-   "title": "Filipino missionaries convene in Nonthaburi to champion human dignity through love, service",
-   "summary": "Missionaries reaffirmed their commitment to serving vulnerable communities and promoting human dignity in Thailand",
-   "url": "https://www.licas.news/2026/12/11/filipino-missionaries-convene-in-nonthaburi-to-champion-human-dignity-through-love-service/",
-   "canonical": "https://licas.news/2026/12/11/filipino-missionaries-convene-in-nonthaburi-to-champion-human-dignity-through-love-service",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Chainarong Monthienvichienchai",
-   "date": "2026-12-11T05:28:26.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/2-6-768x576.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "92113df2fa",
-   "slug": "christian-girls-killing-highlights-vulnerability-faced-by-minorities-92113df2fa",
-   "title": "Christian girl's killing highlights vulnerability faced by minorities in Pakistan",
-   "summary": "The killing of a Christian girl in Rahim Yar Khan highlights growing insecurity and lack of justice for Pakistan's religious minorities.",
-   "url": "https://www.thehawk.in/news/world/south-asia/christian-girls-killing-highlights-vulnerability-faced-by-minorities-in-pakistan",
-   "canonical": "https://thehawk.in/news/world/south-asia/christian-girls-killing-highlights-vulnerability-faced-by-minorities-in-pakistan",
-   "publisher": "thehawk",
-   "publisherHome": "https://thehawk.in",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-11T05:12:00.000Z",
-   "firstSeen": "2026-12-20T20:05:26.882Z",
-   "country": "Pakistan",
-   "countries": [
-    "Pakistan"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9dfd3210d9",
-   "slug": "trappist-monastery-enters-new-chapter-under-new-superior-9dfd3210d9",
-   "title": "Trappist monastery enters new chapter under new superior",
-   "summary": "Nestled amid tropical forests, the monastery offers local Catholics opportunities for prayer and spiritual retreats through contemplative traditions",
-   "url": "https://www.licas.news/2026/12/11/trappist-monastery-enters-new-chapter-under-new-superior/",
-   "canonical": "https://licas.news/2026/12/11/trappist-monastery-enters-new-chapter-under-new-superior",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Mathias Hariyadi",
-   "date": "2026-12-11T05:08:09.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/one-year-of-trappist-monastery-in-Pegadungan-of-Ketapang-Regency-768x432.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2ee7f56c90",
-   "slug": "should-you-obey-biblical-money-principles-you-dont-understand-2ee7f56c90",
-   "title": "Should you obey biblical money principles you don't understand?",
-   "summary": "For years, I didn't know the Bible was full of financial principles, and I had no desire to practice them anyway. Here's what changed.",
-   "url": "https://www.christianpost.com/voices/should-you-obey-biblical-money-principles-you-dont-understand.html",
-   "canonical": "https://christianpost.com/voices/should-you-obey-biblical-money-principles-you-dont-understand.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Chuck Bentley",
-   "date": "2026-12-11T05:01:10.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273074_w_550_367.jpg?v=20261210225805",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "593d65587e",
-   "slug": "no-christmas-miracle-here-the-chosen-the-three-kings-disappoints-593d65587e",
-   "title": "No Christmas Miracle Here: ‘The Chosen: The Three Kings’ Disappoints",
-   "summary": "(REVIEW) Don’t write off “The Chosen” because of this special. There is plenty of what makes the series good here. The writing and filmmaking of this particular episode falls short of the standards set by the rest of the series.",
-   "url": "https://religionunplugged.com/news/2026/12/9/no-christmas-miracle-here-the-chosen-the-three-kings-disappoints",
-   "canonical": "https://religionunplugged.com/news/2026/12/9/no-christmas-miracle-here-the-chosen-the-three-kings-disappoints",
-   "publisher": "Religion Unplugged",
-   "publisherHome": "https://religionunplugged.com",
-   "sourceId": "religionunplugged",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Joseph Holmes",
-   "date": "2026-12-11T05:01:00.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796832604827-DNFFPRCG31A7S0FCT1R7/The+Chosen+The+Three+Kings.png?format=1500w",
-   "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "139a263f43",
-   "slug": "christians-are-answering-questions-muslims-arent-asking-139a263f43",
-   "title": "Christians are answering questions Muslims aren't asking",
-   "summary": "The Muslim neighbor no longer lives across an ocean. He lives across the street, sits in the classroom and works down the hall. The question is whether American Christians are ready to meet him.",
-   "url": "https://www.christianpost.com/voices/christians-are-answering-questions-muslims-arent-asking.html",
-   "canonical": "https://christianpost.com/voices/christians-are-answering-questions-muslims-arent-asking.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Rachid Hmami",
-   "date": "2026-12-11T05:00:18.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273072_w_550_360_556_325.jpg?v=20261210225635",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "51b620f9ed",
-   "slug": "christmas-belongs-to-everyone-now-51b620f9ed",
-   "title": "Christmas belongs to everyone now",
-   "summary": "The traditions, even the silly ones, create memories that outlast the moment. The point is not to reject modern Christmas. It is to live it more intentionally",
-   "url": "https://www.licas.news/2026/12/11/christmas-belongs-to-everyone-now/",
-   "canonical": "https://licas.news/2026/12/11/christmas-belongs-to-everyone-now",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "John Singarayar SVD",
-   "date": "2026-12-11T04:43:22.000Z",
-   "firstSeen": "2026-12-11T05:52:41.390Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20251225__88ZK8HH__v1__HighRes__IndiaReligionChristanityChristmas-768x512.jpg",
    "imageCredit": "LiCAS.news",
    "alsoReportedBy": []
   }
