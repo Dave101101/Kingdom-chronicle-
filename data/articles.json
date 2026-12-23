@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-23T18:43:30.862Z",
+ "updated": "2026-12-23T18:59:53.769Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "0c0f682616",
+   "slug": "in-settlement-st-louis-archdiocese-gains-sacramental-access-for-ice-0c0f682616",
+   "title": "In settlement, St. Louis Archdiocese gains sacramental access for ICE detainees",
+   "summary": "The U. S. Conference of Catholic Bishops has identified inconsistencies in detention facilities' policies as an obstacle to protecting detainees' religious freedom.",
+   "url": "https://www.ncronline.org/news/settlement-st-louis-archdiocese-gains-sacramental-access-ice-detainees",
+   "canonical": "https://ncronline.org/news/settlement-st-louis-archdiocese-gains-sacramental-access-ice-detainees",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Camillo Barone",
+   "date": "2026-12-23T18:44:32.000Z",
+   "firstSeen": "2026-12-23T18:59:53.769Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
   {
    "id": "102c96a931",
    "slug": "the-warmth-of-christmas-at-bossey-102c96a931",
@@ -20,9 +49,9 @@
    "country": "International",
    "countries": [],
    "region": "global",
-   "category": "events",
+   "category": "church-news",
    "categories": [
-    "events"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -82,8 +111,7 @@
    "region": "africa",
    "category": "missions",
    "categories": [
-    "missions",
-    "events"
+    "missions"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-23t192441_1798050293.jpg/640",
@@ -228,9 +256,8 @@
     "Uganda"
    ],
    "region": "africa",
-   "category": "government",
+   "category": "leaders",
    "categories": [
-    "government",
     "leaders"
    ],
    "sections": [],
@@ -258,10 +285,9 @@
     "Uganda"
    ],
    "region": "africa",
-   "category": "humanitarian",
+   "category": "leaders",
    "categories": [
-    "humanitarian",
-    "education"
+    "leaders"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-23t190944_1798049394.jpg/640",
@@ -677,35 +703,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "37e9123109",
-   "slug": "proposals-in-scotland-could-end-christmas-carols-in-school-assemblies-37e9123109",
-   "title": "Proposals in Scotland could end Christmas carols in school assemblies, group warns",
-   "summary": "Scottish schools could ban Christmas carols from assemblies under new government proposals, rights group Christian Concern warned on Tuesday (Dec. 22).",
-   "url": "https://www.christiandaily.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-assemblies-group-warns",
-   "canonical": "https://christiandaily.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-assemblies-group-warns",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-23T16:23:00.000Z",
-   "firstSeen": "2026-12-23T16:54:51.995Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4565.jpg",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
    "id": "c58f8cfdb9",
    "slug": "indias-rights-commission-reverses-order-on-school-christmas-c58f8cfdb9",
    "title": "India’s rights commission reverses order on school Christmas celebrations",
@@ -732,6 +729,35 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/316c76cf-7dda-4f15-8404-c35f56bba8e1?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "37e9123109",
+   "slug": "proposals-in-scotland-could-end-christmas-carols-in-school-assemblies-37e9123109",
+   "title": "Proposals in Scotland could end Christmas carols in school assemblies, group warns",
+   "summary": "Scottish schools could ban Christmas carols from assemblies under new government proposals, rights group Christian Concern warned on Tuesday (Dec. 22).",
+   "url": "https://www.christiandaily.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-assemblies-group-warns",
+   "canonical": "https://christiandaily.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-assemblies-group-warns",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-23T16:23:00.000Z",
+   "firstSeen": "2026-12-23T16:54:51.995Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4565.jpg",
+   "imageCredit": "Christian Daily International",
    "alsoReportedBy": []
   },
   {
@@ -851,33 +877,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "09d8140a26",
-   "slug": "alexa-penavega-reflects-on-heaven-grief-and-gods-goodness-after-09d8140a26",
-   "title": "Alexa PenaVega reflects on Heaven, grief and God's goodness after losing daughter",
-   "summary": "\"Spy Kids\" actress Alexa PenaVega shares how her faith has reshaped her understanding of success and generosity following the loss of her daughter, and how she's teaching her children to embrace gratitude and serve others this Christmas.",
-   "url": "https://www.christianpost.com/news/alexa-penavega-reflects-on-heaven-grief-and-gods-goodness.html",
-   "canonical": "https://christianpost.com/news/alexa-penavega-reflects-on-heaven-grief-and-gods-goodness.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leah MarieAnn Klett",
-   "date": "2026-12-23T15:43:00.000Z",
-   "firstSeen": "2026-12-23T16:54:51.995Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273147_w_550_521_400_293.jpg?v=20261223104413",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
    "id": "32e428a448",
    "slug": "do-you-recognize-me-clint-eastwood-once-met-the-pope-who-may-not-have-32e428a448",
    "title": "‘Do you recognize me?’: Clint Eastwood once met the pope, who may not have known who he was",
@@ -902,6 +901,33 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/c6953e62-7995-49f6-9a15-2d1668a3ea27?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "09d8140a26",
+   "slug": "alexa-penavega-reflects-on-heaven-grief-and-gods-goodness-after-09d8140a26",
+   "title": "Alexa PenaVega reflects on Heaven, grief and God's goodness after losing daughter",
+   "summary": "\"Spy Kids\" actress Alexa PenaVega shares how her faith has reshaped her understanding of success and generosity following the loss of her daughter, and how she's teaching her children to embrace gratitude and serve others this Christmas.",
+   "url": "https://www.christianpost.com/news/alexa-penavega-reflects-on-heaven-grief-and-gods-goodness.html",
+   "canonical": "https://christianpost.com/news/alexa-penavega-reflects-on-heaven-grief-and-gods-goodness.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Leah MarieAnn Klett",
+   "date": "2026-12-23T15:43:00.000Z",
+   "firstSeen": "2026-12-23T16:54:51.995Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273147_w_550_521_400_293.jpg?v=20261223104413",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -2745,6 +2771,35 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/2-6-scaled.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f989c105e8",
+   "slug": "marine-killed-another-wounded-in-bomb-blast-outside-catholic-church-f989c105e8",
+   "title": "Marine Killed, Another Wounded in Bomb Blast Outside Catholic Church in Philippines",
+   "summary": "A bomb blast outside a Catholic church in Cotabato City killed a Philippine Marine and wounded another. Authorities are investigating and offering a ...",
+   "url": "https://www.arabtimesonline.com/news/marine-killed-another-wounded-in-bomb-blast-outside-catholic-church-in-philippines/",
+   "canonical": "https://arabtimesonline.com/news/marine-killed-another-wounded-in-bomb-blast-outside-catholic-church-in-philippines",
+   "publisher": "Arab Times",
+   "publisherHome": "https://arabtimesonline.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-23T08:45:00.000Z",
+   "firstSeen": "2026-12-23T18:59:53.769Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/23/thumbs/400x400/155041.jpg",
+   "imageCredit": "Arab Times",
    "alsoReportedBy": []
   },
   {
@@ -5553,6 +5608,35 @@
    "category": "church-news",
    "categories": [
     "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "718fbe449e",
+   "slug": "mizoram-mpcc-president-urges-cm-bjp-president-to-speak-up-for-718fbe449e",
+   "title": "Mizoram: MPCC president urges CM, BJP president to speak up for persecuted Christians",
+   "summary": "Mizoram Congress chief Lal Thanzara urges the Chief Minister and BJP president to speak up for persecuted Christians.",
+   "url": "https://nenow.in/north-east-news/mizoram/mizoram-mpcc-president-urges-cm-bjp-president-to-speak-up-for-persecuted-christians.html",
+   "canonical": "https://nenow.in/north-east-news/mizoram/mizoram-mpcc-president-urges-cm-bjp-president-to-speak-up-for-persecuted-christians.html",
+   "publisher": "Northeast Now",
+   "publisherHome": "https://nenow.in",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-22T16:01:00.000Z",
+   "firstSeen": "2026-12-23T18:59:53.769Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
    ],
    "sections": [],
    "image": "",
@@ -45557,95 +45641,6 @@
    "sections": [],
    "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-64.png",
    "imageCredit": "Aid to the Church in Need",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d62eaa2454",
-   "slug": "jordan-we-cannot-celebrate-christmas-as-if-this-massacre-never-d62eaa2454",
-   "title": "Jordan: “We cannot celebrate Christmas as if this massacre never happened”",
-   "summary": "Church leaders in Jordan have announced the cancellation of all public Christmas festivities, as the country continues to come to grips with the murder of nine Christians in October.",
-   "url": "https://www.churchinneed.org/jordan-we-cannot-celebrate-christmas-as-if-this-massacre-never-happened/",
-   "canonical": "https://churchinneed.org/jordan-we-cannot-celebrate-christmas-as-if-this-massacre-never-happened",
-   "publisher": "Aid to the Church in Need",
-   "publisherHome": "https://www.churchinneed.org",
-   "sourceId": "acn",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "ACN Staff",
-   "date": "2026-12-11T19:06:22.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Jordan",
-   "countries": [
-    "Jordan"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-63.png",
-   "imageCredit": "Aid to the Church in Need",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "146202bd87",
-   "slug": "how-2-medieval-mothers-turned-mystics-transformed-christmas-with-146202bd87",
-   "title": "How 2 medieval mothers-turned-mystics transformed Christmas with their visions of the Nativity",
-   "summary": "(The Conversation) — Medieval women’s intense visions of Jesus’ birth in Bethlehem have shaped how Christians picture the Nativity hundreds of years later.",
-   "url": "https://religionnews.com/2026/12/11/how-2-medieval-mothers-turned-mystics-transformed-christmas-with-their-visions-of-the-nativity/",
-   "canonical": "https://religionnews.com/2026/12/11/how-2-medieval-mothers-turned-mystics-transformed-christmas-with-their-visions-of-the-nativity",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Susanna Granieri",
-   "date": "2026-12-11T19:03:22.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Palestine",
-   "countries": [
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://images.theconversation.com/files/776266/original/file-20261204-62-mbvb49.jpg?ixlib=rb-4.1.1&q=45&auto=format&w=754&fit=clip",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a2b8e64b87",
-   "slug": "eisenkot-wins-vote-to-become-israels-new-prime-minister-and-other-a2b8e64b87",
-   "title": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
-   "summary": "(AP) — The retired general's narrow victory unseated Netanyahu, Israel's longest-serving prime minister, and disbanded the most nationalist and religious government in Israeli history.",
-   "url": "https://religionnews.com/2026/12/11/eisenkot-wins-vote-to-become-israels-new-prime-minister-and-other-mideast-news/",
-   "canonical": "https://religionnews.com/2026/12/11/eisenkot-wins-vote-to-become-israels-new-prime-minister-and-other-mideast-news",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Susanna Granieri",
-   "date": "2026-12-11T19:01:59.000Z",
-   "firstSeen": "2026-12-11T23:30:27.742Z",
-   "country": "Israel",
-   "countries": [
-    "Israel"
-   ],
-   "region": "asia",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]
