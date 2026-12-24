@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-24T17:15:58.336Z",
+ "updated": "2026-12-24T19:05:06.905Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "a2b22bf2fb",
+   "slug": "hegseths-religious-takeover-of-the-pentagon-has-a-long-back-story-a2b22bf2fb",
+   "title": "Hegseth’s religious takeover of the Pentagon has a long back story",
+   "summary": "Defense Secretary Pete Hegseth's effort to infuse religion into the military is part of an evangelical campaign that began 80 years ago.",
+   "url": "https://religionnews.com/2026/12/24/putting-hegseths-religious-regime-in-context/",
+   "canonical": "https://religionnews.com/2026/12/24/putting-hegseths-religious-regime-in-context",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Mark Silk",
+   "date": "2026-12-24T18:17:40.000Z",
+   "firstSeen": "2026-12-24T19:05:06.905Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d5d51661bc",
+   "slug": "sudan-excavation-reveals-scale-of-africas-forgotten-medieval-d5d51661bc",
+   "title": "Sudan excavation reveals scale of Africa’s forgotten medieval Christian kingdom",
+   "summary": "Archaeologists excavating the remains of a monumental church in northern Sudan have uncovered new evidence of the scale and influence of one of Africa’s medieval Christian kingdoms, bringing renewed attention to a period of the continent’s religious history previously unknown.",
+   "url": "https://www.christiandaily.com/news/sudan-excavation-reveals-africas-forgotten-christian-kingdom",
+   "canonical": "https://christiandaily.com/news/sudan-excavation-reveals-africas-forgotten-christian-kingdom",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-24T18:09:00.000Z",
+   "firstSeen": "2026-12-24T19:05:06.905Z",
+   "country": "Sudan",
+   "countries": [
+    "Sudan"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4564.png",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
   {
    "id": "afdc58d57b",
    "slug": "catholic-university-wins-national-rugby-title-after-welcoming-players-afdc58d57b",
@@ -586,7 +644,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/a31f5936-ef7e-4dbf-ac0c-fa43fb333a09?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/24/polish-president-awards-miami-archbishop-wenski-for-service-to-polish-american-communities/",
+     "canonical": "https://catholicworldreport.com/2026/12/24/polish-president-awards-miami-archbishop-wenski-for-service-to-polish-american-communities",
+     "date": "2026-12-24T13:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "578eb67d71",
@@ -792,7 +857,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/fishfeast2?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/24/where-does-the-feast-of-the-7-fishes-christmas-eve-tradition-come-from-3/",
+     "canonical": "https://catholicworldreport.com/2026/12/24/where-does-the-feast-of-the-7-fishes-christmas-eve-tradition-come-from-3",
+     "date": "2026-12-24T12:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "ed7e1ae4d4",
@@ -1063,6 +1135,35 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/17/1797523646327.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d3c8b33a97",
+   "slug": "christian-zionism-backs-genocide-and-ethnic-cleansing-in-the-name-of-d3c8b33a97",
+   "title": "Christian Zionism Backs Genocide and Ethnic Cleansing in the Name of Jesus",
+   "summary": "Christians in the United States cannot remain silent on the ongoing genocide and atrocities committed in the Holy Land.",
+   "url": "https://truthout.org/articles/christian-zionism-backs-genocide-and-ethnic-cleansing-in-the-name-of-jesus/",
+   "canonical": "https://truthout.org/articles/christian-zionism-backs-genocide-and-ethnic-cleansing-in-the-name-of-jesus",
+   "publisher": "Truthout",
+   "publisherHome": "https://truthout.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T10:44:00.000Z",
+   "firstSeen": "2026-12-24T19:05:06.905Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://truthout.org/app/uploads/2026/12/GettyImages-2307965626-1200x675.jpg",
+   "imageCredit": "Truthout",
    "alsoReportedBy": []
   },
   {
@@ -1665,7 +1766,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/8b8d3eef-bc91-4ac1-9276-94bb14e19109?f=auto",
    "imageCredit": "EWTN",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/24/young-woman-from-peru-recalls-pope-leo-xivs-now-viral-rendition-of-feliz-navidad-in-2014/",
+     "canonical": "https://catholicworldreport.com/2026/12/24/young-woman-from-peru-recalls-pope-leo-xivs-now-viral-rendition-of-feliz-navidad-in-2014",
+     "date": "2026-12-24T14:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "f9d76244ee",
@@ -2352,7 +2460,14 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Eurasia Review",
+     "url": "https://www.eurasiareview.com/24122026-indian-church-must-be-a-beacon-of-hope-this-christmas-oped/",
+     "canonical": "https://eurasiareview.com/24122026-indian-church-must-be-a-beacon-of-hope-this-christmas-oped",
+     "date": "2026-12-24T10:10:00.000Z"
+    }
+   ]
   },
   {
    "id": "035ab40bd8",
@@ -45552,105 +45667,6 @@
    "sections": [],
    "image": "https://i.ntd.com/assets/uploads/2026/12/id1190929-Huang-Yizi.jpg-900x506.webp",
    "imageCredit": "NTD News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5d868c361b",
-   "slug": "pope-appoints-archbishop-brown-as-new-apostolic-nuncio-to-australia-5d868c361b",
-   "title": "Pope appoints Archbishop Brown as new Apostolic Nuncio to Australia",
-   "summary": "Pope Leo XIV appoints Archbishop Charles John Brown as the new Apostolic Nuncio to Australia.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-13T11:04:26.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/12/20/Nunzio%20Apostolico%20in%20Albania%20Mons%20Charles%20John%20Brown3aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ab0a7e6c7b",
-   "slug": "the-chosen-creator-hopes-christmas-special-reminds-viewers-of-ab0a7e6c7b",
-   "title": "‘The Chosen’ creator hopes Christmas special reminds viewers of enduring hope in Christ",
-   "summary": "“The Chosen” creator Dallas Jenkins discussed the faith, hope, and timeless message behind the Christmas special “The Chosen: The Three Kings” and what the Magi’s journey teaches us today.",
-   "url": "https://www.ewtnnews.com/world/us/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
-   "canonical": "https://ewtnnews.com/world/us/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Francesca Pollio Fenton",
-   "date": "2026-12-13T11:00:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/47133be2-a8ef-42eb-8692-d8baf4456951?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/13/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ/",
-     "canonical": "https://catholicworldreport.com/2026/12/13/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
-     "date": "2026-12-13T11:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "155b7feb88",
-   "slug": "pope-leo-appoints-nuncio-to-philippines-as-envoy-to-australia-155b7feb88",
-   "title": "Pope Leo appoints nuncio to Philippines as envoy to Australia",
-   "summary": "Pope Leo XIV has transferred Archbishop Charles Brown, who has been serving as the apostolic nuncio to the Philippines, to serve as his representative in Australia.",
-   "url": "https://cbcpnews.net/cbcpnews/pope-leo-appoints-nuncio-to-philippines-as-envoy-to-australia/",
-   "canonical": "https://cbcpnews.net/cbcpnews/pope-leo-appoints-nuncio-to-philippines-as-envoy-to-australia",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-13T10:57:36.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines",
-    "Australia"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/AbpBrown-4.jpg",
-   "imageCredit": "CBCP News",
    "alsoReportedBy": []
   }
  ]
