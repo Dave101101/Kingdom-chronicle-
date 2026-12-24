@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-24T02:10:37.739Z",
+ "updated": "2026-12-24T03:58:39.252Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "fbefa39bdc",
+   "slug": "pope-benedict-xvis-typological-reading-of-the-christmas-story-fbefa39bdc",
+   "title": "Pope Benedict XVI’s typological reading of the Christmas Story",
+   "summary": "Word on Fire (Academic) has recently published Volume 6. 1 in the official English-language Collected Works of Joseph Ratzinger. Part I of this volume includes Ratzinger’s exegesis of the Infancy Narratives.",
+   "url": "https://www.catholicworldreport.com/2026/12/23/pope-benedicts-typological-reading-of-the-christmas-story/",
+   "canonical": "https://catholicworldreport.com/2026/12/23/pope-benedicts-typological-reading-of-the-christmas-story",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Tracey Rowland",
+   "date": "2026-12-24T02:42:25.000Z",
+   "firstSeen": "2026-12-24T03:58:39.252Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/06/Pope-Emeritus-Benedict-XVI-Mass-2015-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "89958171a0",
+   "slug": "tribunal-clears-priest-who-took-over-smyths-zimbabwe-camps-89958171a0",
+   "title": "Tribunal clears priest who took over Smyth’s Zimbabwe camps",
+   "summary": "A Church of England disciplinary tribunal has dismissed a misconduct charge against the Rev. Nick Stott, who took over John Smyth’s Christian camps in Zimbabwe, finding it had not been proved that he knew of Smyth’s abuse there when he was ordained in 2012.",
+   "url": "https://anglican.ink/2026/12/23/tribunal-clears-priest-who-took-over-smyths-zimbabwe-camps/",
+   "canonical": "https://anglican.ink/2026/12/23/tribunal-clears-priest-who-took-over-smyths-zimbabwe-camps",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "George Conger",
+   "date": "2026-12-24T02:11:56.000Z",
+   "firstSeen": "2026-12-24T03:58:39.252Z",
+   "country": "Zimbabwe",
+   "countries": [
+    "Zimbabwe"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2024/11/John-Smyth-2a.webp",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
   {
    "id": "54e5ffa919",
    "slug": "terminally-ill-bishop-of-sheffield-plans-cathedral-farewell-54e5ffa919",
@@ -210,6 +268,12 @@
      "url": "https://www.catholicsun.org/2026/12/23/viva-cristo-rey-church-in-mexico-commemorates-centennial-of-cristero-resistance/",
      "canonical": "https://catholicsun.org/2026/12/23/viva-cristo-rey-church-in-mexico-commemorates-centennial-of-cristero-resistance",
      "date": "2026-12-23T13:41:00.000Z"
+    },
+    {
+     "publisher": "The Boston Pilot",
+     "url": "https://www.thebostonpilot.com/article.php?ID=204030",
+     "canonical": "https://thebostonpilot.com/article.php?ID=204030",
+     "date": "2026-12-23T13:53:00.000Z"
     }
    ]
   },
@@ -45650,67 +45714,6 @@
    "sections": [],
    "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146004.png",
    "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "66dd2460a7",
-   "slug": "africa-dr-congo-appointment-of-bishop-of-popokabaka-66dd2460a7",
-   "title": "AFRICA/DR CONGO - Appointment of bishop of Popokabaka",
-   "summary": "Vatican City - The Holy Father has appointed the Reverend Cyrille Ikomba Mankelele Mambi, of the clergy of Popokabaka, until now apostolic administrator sede vacante et ad nutum Sanctae Sedis of the same diocese, as bishop of the diocese of Popokabaka, Democratic Republic of the Congo.",
-   "url": "https://www.fides.org/en/news/78539-AFRICA_DR_CONGO_Appointment_of_bishop_of_Popokabaka",
-   "canonical": "https://fides.org/en/news/78539-AFRICA_DR_CONGO_Appointment_of_bishop_of_Popokabaka",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-12T07:09:29.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Democratic Republic of the Congo",
-   "countries": [
-    "Democratic Republic of the Congo"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3a2c530b8e",
-   "slug": "the-week-in-review-taybeh-church-reopens-immaculate-conception-and-3a2c530b8e",
-   "title": "The Week In Review: Taybeh church reopens, Immaculate Conception and new windows at Notre-Dame",
-   "summary": "From the first Mass at a fire-damaged church in Taybeh to new developments in Rome, Scotland and Notre-Dame, the week’s Catholic news",
-   "url": "https://thecatholicherald.com/article/week-in-review-december-12",
-   "canonical": "https://thecatholicherald.com/article/week-in-review-december-12",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "The Catholic Herald",
-   "date": "2026-12-12T07:00:21.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "France",
-   "countries": [
-    "France",
-    "Palestine"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/taybeh-mass.png",
-   "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
   }
  ]
