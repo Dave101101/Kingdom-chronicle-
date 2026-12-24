@@ -1,7 +1,120 @@
 {
- "updated": "2026-12-24T20:53:26.843Z",
+ "updated": "2026-12-24T22:41:58.329Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "a6f29e1afd",
+   "slug": "us-catholics-bring-christmas-joy-new-life-to-remote-villages-in-a6f29e1afd",
+   "title": "US Catholics bring Christmas joy, new life to remote villages in Guatemala",
+   "summary": "Christmas came early for children in Guatemala, thanks to the generosity of U. S. donors to Cross Catholic Outreach. The post US Catholics bring Christmas joy, new life to remote villages in Guatemala first appeared on OSV News .",
+   "url": "https://www.osvnews.com/us-catholics-bring-christmas-joy-new-life-to-remote-villages-in-guatemala/?utm_source=rss&utm_medium=rss&utm_campaign=us-catholics-bring-christmas-joy-new-life-to-remote-villages-in-guatemala",
+   "canonical": "https://osvnews.com/us-catholics-bring-christmas-joy-new-life-to-remote-villages-in-guatemala",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Carol Glatz",
+   "date": "2026-12-24T21:45:00.000Z",
+   "firstSeen": "2026-12-24T22:41:58.329Z",
+   "country": "Guatemala",
+   "countries": [
+    "Guatemala",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261223T1700-GUATEMALA-MISSIONS-CHARITY-1832807-1024x682.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7876a060a8",
+   "slug": "usda-secretary-rollins-uses-judges-dissent-to-post-religious-7876a060a8",
+   "title": "USDA secretary Rollins uses judge’s dissent to post religious Christmas message",
+   "summary": "(RNS) — Two days before Christmas, the legal battle over USDA holiday emails sent by department Secretary Brooke Rollins took a turn.",
+   "url": "https://religionnews.com/2026/12/24/usda-secretary-uses-judges-dissent-to-send-religious-christmas-message/",
+   "canonical": "https://religionnews.com/2026/12/24/usda-secretary-uses-judges-dissent-to-send-religious-christmas-message",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Adelle M. Banks",
+   "date": "2026-12-24T21:09:59.000Z",
+   "firstSeen": "2026-12-24T22:41:58.329Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://media.religionnews.com/uploads/2026/11/religion-hub-AP-4287646-EjSO9e-scaled.jpg",
+   "imageCredit": "Religion News Service",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a9aa206d2f",
+   "slug": "christmas-day-with-a-difference-a9aa206d2f",
+   "title": "Christmas Day with a difference",
+   "summary": "Anything that makes you dread Christmas Day does not come from God, says Philippa Martyr.",
+   "url": "https://catholicweekly.com.au/christmas-day-with-a-difference/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-day-with-a-difference",
+   "canonical": "https://catholicweekly.com.au/christmas-day-with-a-difference",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Dr Philippa Martyr",
+   "date": "2026-12-24T21:00:27.000Z",
+   "firstSeen": "2026-12-24T22:41:58.329Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/20261207T1445-1832043-scaled.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "32d1289d92",
+   "slug": "christmas-beauty-32d1289d92",
+   "title": "Christmas Beauty",
+   "summary": "Receiving invitations to accompany folks to interesting places is among the many mundane benefits of the priesthood. As a practical fellow, poorly educated in the fine arts, such friends improve my cultural sensibilities.",
+   "url": "https://www.catholicworldreport.com/2026/12/24/christmas-beauty/",
+   "canonical": "https://catholicworldreport.com/2026/12/24/christmas-beauty",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Father Jerry J. Pokorsky",
+   "date": "2026-12-24T21:00:19.000Z",
+   "firstSeen": "2026-12-24T22:41:58.329Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/babyjesus_manger_light_unsplash-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
   {
    "id": "e15db30859",
    "slug": "can-building-a-hindu-temple-be-a-religious-act-e15db30859",
@@ -88,6 +201,42 @@
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273229_w_550_367_597_756.jpg?v=20261224140946",
    "imageCredit": "The Christian Post",
    "alsoReportedBy": []
+  },
+  {
+   "id": "712139ebd6",
+   "slug": "brighter-christmas-festivities-this-year-in-bethlehem-712139ebd6",
+   "title": "Brighter Christmas festivities this year in Bethlehem",
+   "summary": "Unlike the past three years, when public Christmas festivities Bethlehem were at first cancelled and then permitted but in a more restrained way, the mood this year was more festive and hopeful.",
+   "url": "https://www.ewtnnews.com/world/christmas-eve-festivities-underway-in-bethlehem",
+   "canonical": "https://ewtnnews.com/world/christmas-eve-festivities-underway-in-bethlehem",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Michele Chabin",
+   "date": "2026-12-24T18:57:56.000Z",
+   "firstSeen": "2026-12-24T22:41:58.329Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/24/brighter-christmas-festivities-this-year-in-bethlehem/",
+     "canonical": "https://catholicworldreport.com/2026/12/24/brighter-christmas-festivities-this-year-in-bethlehem",
+     "date": "2026-12-24T18:57:56.000Z"
+    }
+   ]
   },
   {
    "id": "a2b22bf2fb",
@@ -825,6 +974,64 @@
    "sections": [],
    "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/mc-usa-convention-2027-logo-for-web.jpg",
    "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ff1accb821",
+   "slug": "chinese-rights-lawyer-freed-after-detention-amid-christmas-church-ff1accb821",
+   "title": "Chinese rights lawyer freed after detention amid Christmas church restrictions",
+   "summary": "A prominent Chinese human rights lawyer who served seven years in prison following a nationwide crackdown on legal activists was released on Thursday after being held by police for more than a day, ...",
+   "url": "https://www.rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/",
+   "canonical": "https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas",
+   "publisher": "Radio Free Asia",
+   "publisherHome": "https://rfa.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T12:36:00.000Z",
+   "firstSeen": "2026-12-24T22:41:58.329Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.rfa.org/resizer/v2/4Q6FMT4PEVERJGBSLOYNCQWLCE.jpg?smart=true&auth=691c771dace2a15a0d522cc07bcf5448bac7c601a5c4cc0ee067bb3147db8de7&width=1200&height=630",
+   "imageCredit": "Radio Free Asia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "41a65482a1",
+   "slug": "pakistan-christian-home-for-christmas-after-four-years-in-prison-41a65482a1",
+   "title": "Pakistan Christian Home For Christmas After Four Years In Prison Facing Possible Execution Amid Hostilities",
+   "summary": "Pakistani Christian Ishtiaq Saleem reunites with his family for Christmas after four years in prison facing a possible death sentence over alleged blasphemy.",
+   "url": "https://www.worthynews.com/119965-pakistani-christian-freed-blasphemy-prison",
+   "canonical": "https://worthynews.com/119965-pakistani-christian-freed-blasphemy-prison",
+   "publisher": "Worthy Christian News",
+   "publisherHome": "https://worthynews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T12:23:00.000Z",
+   "firstSeen": "2026-12-24T22:41:58.329Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=114379&type=gif&hash=2daf4293797f6792691d377a734f9f14",
+   "imageCredit": "Worthy Christian News",
    "alsoReportedBy": []
   },
   {
@@ -3659,6 +3866,12 @@
      "url": "https://japantoday.com/category/world/seoul-court-orders-28-months%27-jail-for-unification-church-leader1",
      "canonical": "https://japantoday.com/category/world/seoul-court-orders-28-months%27-jail-for-unification-church-leader1",
      "date": "2026-12-24T12:53:00.000Z"
+    },
+    {
+     "publisher": "The News & Observer",
+     "url": "https://www.newsobserver.com/news/nation-world/world/article318714200.html",
+     "canonical": "https://newsobserver.com/news/nation-world/world/article318714200.html",
+     "date": "2026-12-23T20:20:00.000Z"
     }
    ]
   },
@@ -4284,7 +4497,14 @@
    "sections": [],
    "image": "https://www.thenews.com.pk/assets/uploads/2026-12-24/1428862_121325_updates.jpg",
    "imageCredit": "The News International",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "UPI",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/24/han-hak-ja-political-donations/8091798148416/",
+     "canonical": "https://upi.com/Top_News/World-News/2026/12/24/han-hak-ja-political-donations/8091798148416",
+     "date": "2026-12-24T08:46:00.000Z"
+    }
+   ]
   },
   {
    "id": "f7aa25508a",
@@ -45405,261 +45625,6 @@
      "date": "2026-12-16T09:00:00.000Z"
     }
    ]
-  },
-  {
-   "id": "226e181672",
-   "slug": "ny-archbishop-among-7-new-cardinals-226e181672",
-   "title": "NY archbishop among 7 new cardinals",
-   "summary": "While Pope Leo had thus far said there was no hurry to name more cardinals, this December 13, the wait is over and he has announced the first group of “red hats” of his pontificate.",
-   "url": "https://aleteia.org/2026/12/13/ny-archbishop-among-7-new-cardinals/",
-   "canonical": "https://aleteia.org/2026/12/13/ny-archbishop-among-7-new-cardinals",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Kathleen N. Hattrup",
-   "date": "2026-12-13T13:03:37.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Canada",
-   "countries": [
-    "Canada"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "59bb9c6827",
-   "slug": "patriarchs-of-moscow-and-romania-express-solidarity-with-serbian-59bb9c6827",
-   "title": "Patriarchs of Moscow and Romania express solidarity with Serbian Church following Barič tragedy",
-   "summary": "Patriarch Kirill of Moscow and Patriarch Daniel of Romania expressed their profound sorrow and solidarity with the Serbian people in messages addressed to Patriarch Porfirije of Serbia on Saturday, December 12, 2026, following the deadly explosion at an explosives factory in Barič, near Belgrade.",
-   "url": "https://orthodoxtimes.com/patriarchs-of-moscow-and-romania-express-solidarity-with-serbian-church-following-baric-tragedy/",
-   "canonical": "https://orthodoxtimes.com/patriarchs-of-moscow-and-romania-express-solidarity-with-serbian-church-following-baric-tragedy",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-13T12:34:13.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia",
-    "Russia",
-    "Romania"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/mesaj-condoleante-patriarhul-daniel.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2a56c44afb",
-   "slug": "vatican-advises-eight-latin-american-episcopal-conferences-on-2a56c44afb",
-   "title": "Vatican advises eight Latin American episcopal conferences on liturgical abuses",
-   "summary": "Topics of concern included the formation of the faithful, the proper celebration of the sacraments, and the need to avoid forms of syncretism, individualism, and the trivialization of the liturgy.",
-   "url": "https://www.ewtnnews.com/vatican/vatican-warns-eight-latin-american-episcopal-conferences-about-liturgical-abuses",
-   "canonical": "https://ewtnnews.com/vatican/vatican-warns-eight-latin-american-episcopal-conferences-about-liturgical-abuses",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Victoria Cardiel",
-   "date": "2026-12-13T12:30:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/leonadliminaperu-191125-1763559342?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/13/vatican-advises-eight-latin-american-episcopal-conferences-on-liturgical-abuses/",
-     "canonical": "https://catholicworldreport.com/2026/12/13/vatican-advises-eight-latin-american-episcopal-conferences-on-liturgical-abuses",
-     "date": "2026-12-13T12:30:00.000Z"
-    },
-    {
-     "publisher": "CBCP News",
-     "url": "https://cbcpnews.net/cbcpnews/vatican-advises-8-latin-american-episcopal-conferences-on-liturgical-abuses/",
-     "canonical": "https://cbcpnews.net/cbcpnews/vatican-advises-8-latin-american-episcopal-conferences-on-liturgical-abuses",
-     "date": "2026-12-14T11:45:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "76afceb515",
-   "slug": "cbcp-statement-on-archbishop-charles-browns-appointment-as-apostolic-76afceb515",
-   "title": "CBCP statement on Archbishop Charles Brown’s appointment as apostolic nuncio to Australia",
-   "summary": "The Catholic Bishops’ Conference of the Philippines (CBCP) receives the news of the appointment of His",
-   "url": "https://cbcpnews.net/cbcpnews/cbcp-statement-on-archbishop-charles-browns-appointment-as-apostolic-nuncio-to-australia/",
-   "canonical": "https://cbcpnews.net/cbcpnews/cbcp-statement-on-archbishop-charles-browns-appointment-as-apostolic-nuncio-to-australia",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-13T11:45:43.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/2026078-131stCBCPPlenaryAssembly-Ozamis-CBCPNews-04.jpg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "213367be30",
-   "slug": "pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york-213367be30",
-   "title": "Pope names 7 new cardinals, including Archbishop Hicks of New York",
-   "summary": "A red hat will also go to Archbishop Richard Moth of Westminster.",
-   "url": "https://www.ewtnnews.com/vatican/pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york",
-   "canonical": "https://ewtnnews.com/vatican/pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Victoria Cardiel",
-   "date": "2026-12-13T11:39:46.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/Hicks.Feb.6.2026_y8jzqm?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "OSV News",
-     "url": "https://www.osvnews.com/pope-leo-xiv-names-first-new-cardinals-including-new-york-archbishop-hicks/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-xiv-names-first-new-cardinals-including-new-york-archbishop-hicks",
-     "canonical": "https://osvnews.com/pope-leo-xiv-names-first-new-cardinals-including-new-york-archbishop-hicks",
-     "date": "2026-12-13T13:28:10.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/13/pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york/",
-     "canonical": "https://catholicworldreport.com/2026/12/13/pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york",
-     "date": "2026-12-13T11:39:46.000Z"
-    },
-    {
-     "publisher": "The Catholic Weekly",
-     "url": "https://catholicweekly.com.au/pope-leo-announces-new-college-of-cardinals/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-announces-new-college-of-cardinals",
-     "canonical": "https://catholicweekly.com.au/pope-leo-announces-new-college-of-cardinals",
-     "date": "2026-12-13T22:35:16.000Z"
-    },
-    {
-     "publisher": "Catholic Review",
-     "url": "https://catholicreview.org/pope-leo-xiv-names-first-new-cardinals-including-new-york-archbishop-hicks/",
-     "canonical": "https://catholicreview.org/pope-leo-xiv-names-first-new-cardinals-including-new-york-archbishop-hicks",
-     "date": "2026-12-13T07:42:00.000Z"
-    },
-    {
-     "publisher": "U.S. News & World Report",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church",
-     "canonical": "https://usnews.com/news/world/articles/2026-12-13/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church",
-     "date": "2026-12-12T22:20:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "bdc3271a29",
-   "slug": "pope-leo-may-our-hearts-be-filled-with-gods-light-shining-on-our-world-bdc3271a29",
-   "title": "Pope Leo: May our hearts be filled with God's light shining on our world",
-   "summary": "In his reflections before leading the Sunday Angelus, Pope Leo encourages us to open our hearts to the Lord to become \"rooms filled with light, illuminated by grace\" so that \"our words and actions\" may be \"windows\" through which the radiance of God's goodness shines upon the world.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-may-our-hearts-filled-with-god-s-light-shine-on-world.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-may-our-hearts-filled-with-god-s-light-shine-on-world.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-13T11:27:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160611552.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b35a7540ce",
-   "slug": "patriarch-of-alexandria-baptized-25-new-orthodox-christians-in-cote-b35a7540ce",
-   "title": "Patriarch of Alexandria baptized 25 new Orthodox Christians in Côte d’Ivoire",
-   "summary": "As part of his four-day official and pastoral visit to Côte d’Ivoire, Patriarch Theodoros II of Alexandria and All Africa, a guest of President Alassane Ouattara, traveled to the country’s capital, Yamoussoukro.",
-   "url": "https://orthodoxtimes.com/patriarch-of-alexandria-baptized-25-new-orthodox-christians-in-cote-divoire/",
-   "canonical": "https://orthodoxtimes.com/patriarch-of-alexandria-baptized-25-new-orthodox-christians-in-cote-divoire",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-13T11:21:36.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Egypt",
-   "countries": [
-    "Egypt"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/o-patriarchis-alexandreias-vaptise-25-neous-christianous-stin-akti-elefantostou-17-1024x768.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
   }
  ]
 }
