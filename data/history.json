@@ -1,15 +1,4 @@
 {
- "12-12": {
-  "fetched": "2026-12-12T14:51:04.914Z",
-  "events": [
-   {
-    "year": 1254,
-    "text": "Election of pope Alexander IV following the death of pope Innocent IV a couple of days prior.",
-    "url": "https://en.wikipedia.org/wiki/1254_papal_election",
-    "page": "1254 papal election"
-   }
-  ]
- },
  "12-13": {
   "fetched": "2026-12-13T23:50:26.240Z",
   "events": [
@@ -342,7 +331,7 @@
   ]
  },
  "12-24": {
-  "fetched": "2026-12-22T00:51:30.000Z",
+  "fetched": "2026-12-24T00:23:54.160Z",
   "events": [
    {
     "year": 640,
@@ -480,6 +469,41 @@
     "text": "J. S. Bach leads the first performance of the Christmas cantata Unser Mund sei voll Lachens, BWV 110, making laughter audible in singing.",
     "url": "https://en.wikipedia.org/wiki/Christmas_cantata",
     "page": "Christmas cantata"
+   }
+  ]
+ },
+ "12-26": {
+  "fetched": "2026-12-24T00:23:54.160Z",
+  "events": [
+   {
+    "year": 795,
+    "text": "Election of Pope Leo III.",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_III",
+    "page": "Pope Leo III"
+   },
+   {
+    "year": 1481,
+    "text": "Battle of Westbroek: An army of 4,000 to 5,000 soldiers raised by David of Burgundy, Bishop of Utrecht, attacks an armed mob of people from nearby Utrecht who were trying to avenge the massacre of the inhabitants of Westbroek.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Westbroek",
+    "page": "Battle of Westbroek"
+   },
+   {
+    "year": 1723,
+    "text": "Bach led the first performance of Darzu ist erschienen der Sohn Gottes, BWV 40, his first Christmas Cantata composed for Leipzig.",
+    "url": "https://en.wikipedia.org/wiki/Darzu_ist_erschienen_der_Sohn_Gottes%2C_BWV_40",
+    "page": "Darzu ist erschienen der Sohn Gottes, BWV 40"
+   },
+   {
+    "year": 1790,
+    "text": "Louis XVI of France gives his public assent to Civil Constitution of the Clergy during the French Revolution.",
+    "url": "https://en.wikipedia.org/wiki/Civil_Constitution_of_the_Clergy",
+    "page": "Civil Constitution of the Clergy"
+   },
+   {
+    "year": 1941,
+    "text": "British Prime Minister Winston Churchill addresses a joint meeting of the U.S. Congress.",
+    "url": "https://en.wikipedia.org/wiki/Winston_Churchill's_address_to_the_United_States_Congress_(1941)",
+    "page": "Winston Churchill's address to the United States Congress (1941)"
    }
   ]
  }

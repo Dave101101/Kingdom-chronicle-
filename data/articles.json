@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-23T22:36:45.562Z",
+ "updated": "2026-12-24T00:22:00.971Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "0d66a18280",
+   "slug": "what-psalm-91s-popularity-reveals-about-our-need-for-god-0d66a18280",
+   "title": "What Psalm 91’s Popularity Reveals about Our Need for God",
+   "summary": "Psalm 91's popularity reveals a longing for safety, hope, and reassurance in uncertain times. But what does God's protection really mean? Discover how this beloved passage points us toward a faithful God whose presence remains constant even when our circumstances change.",
+   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/psalm-91-popularity-gods-protection-refuge.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/psalm-91-popularity-gods-protection-refuge.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-23T23:30:00.000Z",
+   "firstSeen": "2026-12-24T00:22:00.971Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/9280-gettyimages-1139690005-sergioyoneda.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "68460788c5",
+   "slug": "hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale-68460788c5",
+   "title": "Hong Kong cardinal Christmas message warns security focus hurts morale",
+   "summary": "Hong Kong’s government swiftly pushed back after Cardinal Stephen Chow urged “inner peace” over “external security,” a day after jailed Catholic publisher Jimmy Lai was reported hospitalized.",
+   "url": "https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale",
+   "canonical": "https://ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "EWTN News Staff",
+   "date": "2026-12-23T22:16:00.000Z",
+   "firstSeen": "2026-12-24T00:22:00.971Z",
+   "country": "Hong Kong",
+   "countries": [
+    "Hong Kong"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/images/chow-sau-yan-stephen-sj-daniel-ibanez-2?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale",
+     "date": "2026-12-23T22:16:00.000Z"
+    }
+   ]
+  },
   {
    "id": "eb1aaf5165",
    "slug": "st-louis-archdiocese-settlement-secures-sacraments-for-ice-detainees-eb1aaf5165",
@@ -56,7 +119,14 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261223T1624-CRISTEROS-WAR-CENTENARY-1832771-1024x683.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Catholic Sun",
+     "url": "https://www.catholicsun.org/2026/12/23/viva-cristo-rey-church-in-mexico-commemorates-centennial-of-cristero-resistance/",
+     "canonical": "https://catholicsun.org/2026/12/23/viva-cristo-rey-church-in-mexico-commemorates-centennial-of-cristero-resistance",
+     "date": "2026-12-23T13:41:00.000Z"
+    }
+   ]
   },
   {
    "id": "de619928c3",
@@ -112,7 +182,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/BishopBrendanCahill032726_rubrfv?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/u-s-bishops-migration-committee-criticizes-trump-administration-plan-to-deport-4400-somalis/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/u-s-bishops-migration-committee-criticizes-trump-administration-plan-to-deport-4400-somalis",
+     "date": "2026-12-23T21:36:00.000Z"
+    }
+   ]
   },
   {
    "id": "377baedb4c",
@@ -171,6 +248,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "1ce1daa7e4",
+   "slug": "the-well-brings-christopher-west-and-mike-mangione-to-sydney-1ce1daa7e4",
+   "title": "‘The Well’ brings Christopher West and Mike Mangione to Sydney",
+   "summary": "The world's best-known teacher of St John Paul II's Theology of the Body returns to Sydney in February, joined by singer-songwriter Mike Mangione for two nights of music, story and Eucharistic encounter, before a trans-Tasman partnership takes the tour on to New Zealand.",
+   "url": "https://catholicweekly.com.au/?p=405068&utm_source=rss&utm_medium=rss&utm_campaign=the-well-christopher-west-mike-mangione",
+   "canonical": "https://catholicweekly.com.au?p=405068",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Darren Ally",
+   "date": "2026-12-23T21:00:40.000Z",
+   "firstSeen": "2026-12-24T00:22:00.971Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/Christopher-West.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
    "id": "43430772a1",
    "slug": "ebenezer-remembers-that-a-christmas-carol-is-a-battle-for-a-mans-soul-43430772a1",
    "title": "‘Ebenezer’ remembers that ‘A Christmas Carol’ is a battle for a man’s soul",
@@ -226,7 +332,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/47813815-bae5-4844-a920-08c428484c33?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/23/bishop-of-lourdes-urges-caution-regarding-alleged-visionary-and-her-association/",
+     "canonical": "https://catholicworldreport.com/2026/12/23/bishop-of-lourdes-urges-caution-regarding-alleged-visionary-and-her-association",
+     "date": "2026-12-23T20:56:00.000Z"
+    }
+   ]
   },
   {
    "id": "1bc711a1b3",
@@ -1413,6 +1526,37 @@
      "date": "2026-12-23T19:24:00.000Z"
     }
    ]
+  },
+  {
+   "id": "a267864790",
+   "slug": "martin-sheen-and-wife-janet-celebrate-65-years-of-marriage-with-a267864790",
+   "title": "Martin Sheen and wife Janet celebrate 65 years of marriage with blessing from Pope Leo XIV",
+   "summary": "Martin Sheen and his wife Janet celebrated their 65th wedding anniversary on Dec. 23 with a blessing from Pope Leo XIV.",
+   "url": "https://ew.com/martin-sheen-and-wife-janet-receive-papal-blessing-on-65th-anniversary-12411569",
+   "canonical": "https://ew.com/martin-sheen-and-wife-janet-receive-papal-blessing-on-65th-anniversary-12411569",
+   "publisher": "Entertainment Weekly",
+   "publisherHome": "https://ew.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-23T16:13:00.000Z",
+   "firstSeen": "2026-12-24T00:22:00.971Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
   },
   {
    "id": "197e9e0aad",
@@ -14615,6 +14759,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "c33b225cc3",
+   "slug": "more-anti-christian-attacks-in-indias-west-bengal-c33b225cc3",
+   "title": "More anti-Christian attacks in India’s West Bengal",
+   "summary": "By Bijay Kumar Minj Two more cases of attacks on Christians have been reported in India’s West Bengal state, which saw an unprecedented surge in anti-Christian violence since th ...",
+   "url": "https://www.heraldmalaysia.com/news/more-anti-christian-attacks-in-indias-west-bengal/93959/1",
+   "canonical": "https://heraldmalaysia.com/news/more-anti-christian-attacks-in-indias-west-bengal/93959/1",
+   "publisher": "Herald Malaysia",
+   "publisherHome": "https://heraldmalaysia.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-20T16:00:00.000Z",
+   "firstSeen": "2026-12-23T22:36:45.562Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "0d0698f198",
    "slug": "lead-ministries-demand-justice-for-sawan-masih-who-murdered-on-anti-0d0698f198",
    "title": "LEAD Ministries demand Justice for Sawan Masih who murdered on Anti-Christian slurs by Muslims. Report by Sardar Mushtaq Gill",
@@ -14673,35 +14846,6 @@
    ],
    "image": "https://pakistanchristianpost.com/assets/uploads/images/articles/newsimage1797875885.jpg",
    "imageCredit": "Pakistan Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c33b225cc3",
-   "slug": "more-anti-christian-attacks-in-indias-west-bengal-c33b225cc3",
-   "title": "More anti-Christian attacks in India’s West Bengal",
-   "summary": "By Bijay Kumar Minj Two more cases of attacks on Christians have been reported in India’s West Bengal state, which saw an unprecedented surge in anti-Christian violence since th ...",
-   "url": "https://www.heraldmalaysia.com/news/more-anti-christian-attacks-in-indias-west-bengal/93959/1",
-   "canonical": "https://heraldmalaysia.com/news/more-anti-christian-attacks-in-indias-west-bengal/93959/1",
-   "publisher": "Herald Malaysia",
-   "publisherHome": "https://heraldmalaysia.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-20T16:00:00.000Z",
-   "firstSeen": "2026-12-23T22:36:45.562Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45570,124 +45714,6 @@
    "sections": [],
    "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796737350191-477G63730RZ2F9R4ZNFT/Le_Porte_Dell_Inferno_Krampus_%28179450417%29.jpg?format=1500w",
    "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "eeabd451f9",
-   "slug": "historic-malolos-cathedral-marks-50th-anniversary-of-dedication-eeabd451f9",
-   "title": "Historic Malolos Cathedral marks 50th anniversary of dedication",
-   "summary": "Cardinal Luis Antonio Tagle led the 50th anniversary celebration of the dedication of Malolos Cathedral on",
-   "url": "https://cbcpnews.net/cbcpnews/historic-malolos-cathedral-marks-50th-anniversary-of-dedication/",
-   "canonical": "https://cbcpnews.net/cbcpnews/historic-malolos-cathedral-marks-50th-anniversary-of-dedication",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-12T04:39:27.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history",
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261211-CardinalTagle-MalolosCathedral-50thAnniv-MalolosDioceseFB.jpeg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "20ca1d38f1",
-   "slug": "silence-cannot-be-neutrality-says-bishop-after-russian-strikes-kill-20ca1d38f1",
-   "title": "‘Silence cannot be neutrality,’ says bishop after Russian strikes kill dozens of Ukrainian civilians",
-   "summary": "\"How many more innocent people must die for the world to realize the true nature of this war? How many more Ukrainian cities have to be destroyed?\"",
-   "url": "https://www.osvnews.com/silence-cannot-be-neutrality-says-bishop-after-russian-strikes-kill-dozens-of-ukrainian-civilians/?utm_source=rss&utm_medium=rss&utm_campaign=silence-cannot-be-neutrality-says-bishop-after-russian-strikes-kill-dozens-of-ukrainian-civilians",
-   "canonical": "https://osvnews.com/silence-cannot-be-neutrality-says-bishop-after-russian-strikes-kill-dozens-of-ukrainian-civilians",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Gina Christian",
-   "date": "2026-12-12T02:07:20.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "Ukraine",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "region": "europe",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261211T2038-UKRAINE-BUS-CAR-BOMBINGS-1832364.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ea4e04b50b",
-   "slug": "bonus-whats-cookin-ea4e04b50b",
-   "title": "Bonus: What’s cookin’?",
-   "summary": "Ed gives an update on his Christmas tree.",
-   "url": "https://www.pillarcatholic.com/p/bonus-whats-cookin",
-   "canonical": "https://pillarcatholic.com/p/bonus-whats-cookin",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "JD Flynn",
-   "date": "2026-12-12T01:23:17.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!UWOH!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228958385%2Ff7d02632-e1e6-4d45-86d0-0763a38dbc2a%2Ftranscoded-78390.png",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f137b946e4",
-   "slug": "ep-288-catholic-schools-and-vigano-vigano-vigano-f137b946e4",
-   "title": "Ep. 288: Catholic schools, and Vigano, Vigano, Vigano",
-   "summary": "First grade enrollment is down in U. S. Catholic schools.",
-   "url": "https://www.pillarcatholic.com/p/ep-288-catholic-schools-and-vigano",
-   "canonical": "https://pillarcatholic.com/p/ep-288-catholic-schools-and-vigano",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "JD Flynn",
-   "date": "2026-12-12T01:06:06.000Z",
-   "firstSeen": "2026-12-12T14:48:52.079Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!zECD!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228957375%2F993ca965-e664-4d16-96e9-d8ff1b816947%2Ftranscoded-1797037210.png",
-   "imageCredit": "The Pillar",
    "alsoReportedBy": []
   }
  ]
