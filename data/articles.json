@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:14:05.195Z",
+ "updated": "2026-12-25T19:50:58.985Z",
  "count": 1500,
  "articles": [
   {
@@ -792,6 +792,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/25/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law/",
      "canonical": "https://catholicworldreport.com/2026/12/25/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
      "date": "2026-12-25T11:25:33.000Z"
+    },
+    {
+     "publisher": "CBCP News",
+     "url": "https://cbcpnews.net/cbcpnews/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law/",
+     "canonical": "https://cbcpnews.net/cbcpnews/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
+     "date": "2026-12-25T18:21:42.000Z"
     }
    ]
   },
@@ -1082,6 +1088,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/25/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power/",
      "canonical": "https://catholicworldreport.com/2026/12/25/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
      "date": "2026-12-25T09:51:49.000Z"
+    },
+    {
+     "publisher": "CBCP News",
+     "url": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power/",
+     "canonical": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
+     "date": "2026-12-25T18:15:31.000Z"
     }
    ]
   },
@@ -1823,6 +1835,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "6dfde32dc4",
+   "slug": "just-19-stories-on-churches-good-deeds-we-need-a-channel-to-share-6dfde32dc4",
+   "title": "Just 19 Stories on Churches' Good Deeds: \"We Need a Channel to Share Both Successes and Failures\"",
+   "summary": "What picture of the Korean church did the media present in 2026? Church coverage fell largely into four categories: political conflict, changes in chu ...",
+   "url": "https://www.kmib.co.kr/en/article/20261225500415",
+   "canonical": "https://kmib.co.kr/en/article/20261225500415",
+   "publisher": "The Kukmin Daily",
+   "publisherHome": "https://kmib.co.kr",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T05:01:00.000Z",
+   "firstSeen": "2026-12-25T19:50:58.985Z",
+   "country": "South Korea",
+   "countries": [
+    "South Korea"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/25/.cache/512/20261225500418.jpg",
+   "imageCredit": "KMIB",
+   "alsoReportedBy": []
+  },
+  {
    "id": "163de266fb",
    "slug": "charlie-brown-was-wrong-about-christmas-commercialism-163de266fb",
    "title": "Charlie Brown was wrong about Christmas commercialism",
@@ -2355,7 +2396,14 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Assyrian International News Agency",
+     "url": "http://www.aina.org/news/20261225142801.htm",
+     "canonical": "https://aina.org/news/20261225142801.htm",
+     "date": "2026-12-25T11:28:00.000Z"
+    }
+   ]
   },
   {
    "id": "bfbd5c60bd",
@@ -2871,6 +2919,33 @@
      "date": "2026-12-24T21:18:00.000Z"
     }
    ]
+  },
+  {
+   "id": "0b2964a1dd",
+   "slug": "ex-gop-speechwriter-calls-out-evangelicals-who-gave-trump-a-2018-0b2964a1dd",
+   "title": "Ex-GOP Speechwriter Calls Out Evangelicals Who Gave Trump a 2018 'Mulligan' Over Jensen Huang Remarks",
+   "summary": "Peter Wehner questions whether Trump's evangelical allies apply consistent moral standards following their criticism of Jensen Huang's reinstatement ...",
+   "url": "https://www.inkl.com/news/ex-gop-speechwriter-calls-out-evangelicals-who-gave-trump-a-2018-mulligan-over-jensen-huang-remarks",
+   "canonical": "https://inkl.com/news/ex-gop-speechwriter-calls-out-evangelicals-who-gave-trump-a-2018-mulligan-over-jensen-huang-remarks",
+   "publisher": "inkl",
+   "publisherHome": "https://inkl.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T20:36:00.000Z",
+   "firstSeen": "2026-12-25T19:50:58.985Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
   },
   {
    "id": "041f00784f",
@@ -45533,64 +45608,6 @@
    ],
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-14T154707.138.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "00587cba8e",
-   "slug": "the-paradoxical-holiness-of-saint-john-of-the-cross-00587cba8e",
-   "title": "The paradoxical holiness of Saint John of the Cross",
-   "summary": "John of the Cross, whose feast day is celebrated on December 14th, has been granted many titles since his death: reformer of the Carmelite order, master of Spanish classical poetry, canonized saint, and Doctor of",
-   "url": "https://www.catholicworldreport.com/2026/12/14/the-paradoxical-holiness-of-saint-john-of-the-cross/",
-   "canonical": "https://catholicworldreport.com/2026/12/14/the-paradoxical-holiness-of-saint-john-of-the-cross",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Dawn Beutner",
-   "date": "2026-12-14T16:00:02.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Spain",
-   "countries": [
-    "Spain"
-   ],
-   "region": "europe",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2025/12/StJohnoftheCross_hd_db-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ea5ade1e4c",
-   "slug": "uefa-refuses-malta-request-to-move-good-friday-football-fixture-ea5ade1e4c",
-   "title": "UEFA refuses Malta request to move Good Friday football fixture",
-   "summary": "Malta will play Scotland on Good Friday 2027 after UEFA rejected a request to reschedule the Euro 2028 qualifier, despite the significance of the day for the country's Catholic population",
-   "url": "https://thecatholicherald.com/article/uefa-refuses-malta-request-to-move-good-friday-football-fixture",
-   "canonical": "https://thecatholicherald.com/article/uefa-refuses-malta-request-to-move-good-friday-football-fixture",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Corrie Douglas-Young",
-   "date": "2026-12-14T16:00:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Malta",
-   "countries": [
-    "Malta"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/malta-flag.png",
    "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
   }
