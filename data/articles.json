@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-25T00:43:06.607Z",
+ "updated": "2026-12-25T02:32:32.476Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "cfc2f1d01e",
+   "slug": "christmas-message-from-the-chairman-of-the-global-anglican-council-cfc2f1d01e",
+   "title": "Christmas message from the chairman of the Global Anglican Council",
+   "summary": "The Light Has Come Dear brothers and sisters in Christ, “The true light, which enlightens everyone, was coming into the world… And the Word became flesh and lived among us.”",
+   "url": "https://anglican.ink/2026/12/24/christmas-message-from-the-chairman-of-the-global-anglican-council/",
+   "canonical": "https://anglican.ink/2026/12/24/christmas-message-from-the-chairman-of-the-global-anglican-council",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Laurent Mbanda",
+   "date": "2026-12-25T01:35:21.000Z",
+   "firstSeen": "2026-12-25T02:32:32.476Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2026/10/Lauranet-Mbanda-2026.jpg",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bc13e4acc8",
+   "slug": "gsfa-chairmans-christmas-pastoral-letter-bc13e4acc8",
+   "title": "GSFA Chairman’s Christmas Pastoral Letter",
+   "summary": "December 2026 “Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel” (which means, God with us) Matthew 1:23 Dear GSFA Family and Friends, It has been rightly said that ‘the hinge of history is on the door of a Bethlehem stable’.",
+   "url": "https://anglican.ink/2026/12/24/gsfa-chairmans-christmas-pastoral-letter/",
+   "canonical": "https://anglican.ink/2026/12/24/gsfa-chairmans-christmas-pastoral-letter",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Justin Badi Arama",
+   "date": "2026-12-25T01:30:51.000Z",
+   "firstSeen": "2026-12-25T02:32:32.476Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2025/07/Justin-Badi-Arama-2025.png",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "fa0e03207f",
+   "slug": "gafcon-gets-a-christmas-present-fa0e03207f",
+   "title": "Gafcon gets a Christmas present",
+   "summary": "The Global Anglican Communion, previously known as Gafcon, has given itself a Christmas present: a new website, globalanglicans. org.",
+   "url": "https://anglican.ink/2026/12/24/gafcon-gets-a-christmas-present/",
+   "canonical": "https://anglican.ink/2026/12/24/gafcon-gets-a-christmas-present",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "John Sandeman",
+   "date": "2026-12-25T01:24:27.000Z",
+   "firstSeen": "2026-12-25T02:32:32.476Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2026/12/Globalanglicansorgscreenshot.jpg",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
   {
    "id": "bfbd5c60bd",
    "slug": "cross-desecrated-churches-destroyed-in-myanmar-days-before-christmas-bfbd5c60bd",
@@ -22,9 +105,9 @@
     "Myanmar"
    ],
    "region": "asia",
-   "category": "government",
+   "category": "church-news",
    "categories": [
-    "government"
+    "church-news"
    ],
    "sections": [],
    "image": "https://persecution.org/wp-content/uploads/2026/12/Myanmar-church-1.jpg",
@@ -473,6 +556,35 @@
    ],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4564.png",
    "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ce1dd57e0a",
+   "slug": "pope-calls-for-peace-during-christmas-eve-mass-ce1dd57e0a",
+   "title": "Pope Calls for Peace During Christmas Eve Mass",
+   "summary": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
+   "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+   "canonical": "https://nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+   "publisher": "The New York Times",
+   "publisherHome": "https://nytimes.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T17:34:00.000Z",
+   "firstSeen": "2026-12-25T02:32:32.476Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45482,120 +45594,6 @@
    "sections": [],
    "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/Weather-AP.webp?fit=979%2C653&ssl=1",
    "imageCredit": "Crux",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "feb4e2389c",
-   "slug": "belgrade-explosion-and-severe-weather-popes-prayers-feb4e2389c",
-   "title": "Belgrade explosion and severe weather: Pope’s prayers",
-   "summary": "A series of blasts at an explosives factory near Belgrade, the capital of Serbia, killed at least 13 people and injured more than 1,600, on early Saturday. Pope Leo mentioned the tragedy and assured his prayers after praying the midday Sunday Angelus.",
-   "url": "https://aleteia.org/2026/12/13/belgrade-explosion-and-severe-weather-popes-prayers/",
-   "canonical": "https://aleteia.org/2026/12/13/belgrade-explosion-and-severe-weather-popes-prayers",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Kathleen N. Hattrup",
-   "date": "2026-12-13T14:04:59.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F13%2Fbelgrade-explosion-and-severe-weather-popes-prayers",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "0e686bddbd",
-   "slug": "pope-prays-for-victims-of-devastating-blast-in-belgrade-explosives-0e686bddbd",
-   "title": "Pope prays for victims of devastating blast in Belgrade explosives factory",
-   "summary": "A series of blasts rocked the Prva Iskra explosives factory in Barič, some 18 miles southwest of Belgrade, after a fire broke out in the sprawling facility.",
-   "url": "https://cruxnow.com/vatican/2026/12/pope-prays-for-victims-of-devastating-blast-in-belgrade-explosives-factory/",
-   "canonical": "https://cruxnow.com/vatican/2026/12/pope-prays-for-victims-of-devastating-blast-in-belgrade-explosives-factory",
-   "publisher": "Crux",
-   "publisherHome": "https://cruxnow.com",
-   "sourceId": "crux",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Crux Now Staff",
-   "date": "2026-12-13T14:03:53.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/Serbia-explosion-AP-scaled.webp?fit=1024%2C683&ssl=1",
-   "imageCredit": "Crux",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4948c664a0",
-   "slug": "when-festive-seasons-have-trials-popes-thoughts-4948c664a0",
-   "title": "When festive seasons have trials: Pope’s thoughts",
-   "summary": "Pope Leo offered a reflection on joy and how to protect it even in the midst of trial, before leading the midday Angelus of this Gaudete Sunday, December 13.",
-   "url": "https://aleteia.org/2026/12/13/when-festive-seasons-have-trials-popes-thoughts/",
-   "canonical": "https://aleteia.org/2026/12/13/when-festive-seasons-have-trials-popes-thoughts",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Kathleen N. Hattrup",
-   "date": "2026-12-13T13:43:51.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F13%2Fwhen-festive-seasons-have-trials-popes-thoughts",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5217ab7b1b",
-   "slug": "dad-tricks-9-rules-for-bringing-9-kids-to-mass-5217ab7b1b",
-   "title": "Dad tricks: 9 Rules for bringing 9 kids to Mass",
-   "summary": "It’s hard to bring small children to Mass. I should know. I had nine of them — two are still at home — and now I occasionally assist with grandchildren at Mass.",
-   "url": "https://aleteia.org/2026/12/13/dad-tricks-9-rules-for-bringing-9-kids-to-mass/",
-   "canonical": "https://aleteia.org/2026/12/13/dad-tricks-9-rules-for-bringing-9-kids-to-mass",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Tom Hoopes",
-   "date": "2026-12-13T13:36:35.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F13%2Fdad-tricks-9-rules-for-bringing-9-kids-to-mass",
-   "imageCredit": "Aleteia",
    "alsoReportedBy": []
   }
  ]
