@@ -1,7 +1,92 @@
 {
- "updated": "2026-12-25T15:35:10.756Z",
+ "updated": "2026-12-25T17:25:38.855Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "f351ddbd75",
+   "slug": "american-gospel-filmmaker-says-bethels-prophetic-culture-produces-f351ddbd75",
+   "title": "'American Gospel' filmmaker says Bethel's 'prophetic culture' produces false prophets",
+   "summary": "Filmmaker Brandon Kimber argues that movements emphasizing the pursuit of wonders and signs often adopt a man-centered approach to faith that distracts Christians from the Gospel message by focusing on human achievements instead of Christ’s divine identity and His sacrifice on the cross.",
+   "url": "https://www.christianpost.com/news/american-gospel-filmmaker-signs-wonders-overshadow-the-gospel.html",
+   "canonical": "https://christianpost.com/news/american-gospel-filmmaker-signs-wonders-overshadow-the-gospel.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Samantha Kamman",
+   "date": "2026-12-25T17:01:24.000Z",
+   "firstSeen": "2026-12-25T17:25:38.855Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225120157",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d80173cf1b",
+   "slug": "christ-was-born-on-earth-wrapped-in-swaddling-clothes-in-a-manger-d80173cf1b",
+   "title": "Christ was born on earth, wrapped in swaddling clothes in a manger, breaking the bonds of our iniquities",
+   "summary": "Photo: BASILICA / Raluca-Emanuela Ene",
+   "url": "https://orthodoxtimes.com/christ-was-born-on-earth-wrapped-in-swaddling-clothes-in-a-manger-breaking-the-bonds-of-our-iniquities/",
+   "canonical": "https://orthodoxtimes.com/christ-was-born-on-earth-wrapped-in-swaddling-clothes-in-a-manger-breaking-the-bonds-of-our-iniquities",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-25T16:07:49.000Z",
+   "firstSeen": "2026-12-25T17:25:38.855Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/938411018_1865254315141320_7489228950947997674_n.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "319ac3b790",
+   "slug": "king-urges-nation-to-follow-christs-example-amid-rapid-technological-319ac3b790",
+   "title": "King urges nation to follow Christ’s example amid rapid technological change",
+   "summary": "In his Christmas Day message, King Charles III has drawn on the teachings of Jesus Christ as he warned of the potential for emerging technologies to do both tremendous good and great harm.",
+   "url": "https://www.christiantoday.com/news/king-urges-nation-to-follow-christs-example-amid-rapid-technological-change",
+   "canonical": "https://christiantoday.com/news/king-urges-nation-to-follow-christs-example-amid-rapid-technological-change",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-25T15:52:00.000Z",
+   "firstSeen": "2026-12-25T17:25:38.855Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146088.jpeg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
   {
    "id": "ad81daf469",
    "slug": "patriarchate-of-jerusalem-celebrated-the-feast-of-saint-spyridon-the-ad81daf469",
@@ -22,9 +107,9 @@
     "Holy Land"
    ],
    "region": "asia",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/i-eorti-tou-agiou-spyridonos-sto-patriarcheio-ierosolymon-10.jpg",
@@ -133,9 +218,9 @@
    "author": "Kathleen N. Hattrup",
    "date": "2026-12-25T14:06:36.000Z",
    "firstSeen": "2026-12-25T15:35:10.756Z",
-   "country": "Italy",
+   "country": "Vatican City",
    "countries": [
-    "Italy"
+    "Vatican City"
    ],
    "region": "europe",
    "category": "leaders",
@@ -167,9 +252,9 @@
     "Vatican City"
    ],
    "region": "europe",
-   "category": "persecution",
+   "category": "church-news",
    "categories": [
-    "persecution"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F25%2Fjesus-isnt-the-only-saint-celebrated-on-christmas",
@@ -344,7 +429,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/default-1?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/25/the-christmas-truce-of-1914-heres-what-really-happened-2/",
+     "canonical": "https://catholicworldreport.com/2026/12/25/the-christmas-truce-of-1914-heres-what-really-happened-2",
+     "date": "2026-12-25T13:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "10f4d525b8",
@@ -490,7 +582,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/japanese_cherry_blossoms_CNA_size?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/25/how-the-beauty-of-bachs-music-evangelized-japan/",
+     "canonical": "https://catholicworldreport.com/2026/12/25/how-the-beauty-of-bachs-music-evangelized-japan",
+     "date": "2026-12-25T12:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "b79bd793d8",
@@ -525,6 +624,12 @@
      "url": "https://www.osvnews.com/on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats/?utm_source=rss&utm_medium=rss&utm_campaign=on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats",
      "canonical": "https://osvnews.com/on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats",
      "date": "2026-12-25T13:44:28.000Z"
+    },
+    {
+     "publisher": "Catholic Review",
+     "url": "https://catholicreview.org/on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats/",
+     "canonical": "https://catholicreview.org/on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats",
+     "date": "2026-12-25T08:42:00.000Z"
     }
    ]
   },
@@ -623,6 +728,12 @@
      "url": "https://www.ncregister.com/cna/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
      "canonical": "https://ncregister.com/cna/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
      "date": "2026-12-25T05:47:00.000Z"
+    },
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/25/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law/",
+     "canonical": "https://catholicworldreport.com/2026/12/25/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
+     "date": "2026-12-25T11:25:33.000Z"
     }
    ]
   },
@@ -1038,6 +1149,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "9f8505fa30",
+   "slug": "how-sspx-and-pope-leos-christmas-messages-compare-9f8505fa30",
+   "title": "How SSPX and Pope Leo’s Christmas Messages Compare",
+   "summary": "While both focused on the story of the birth of Jesus Christ, other parts illustrated their different approaches.",
+   "url": "https://www.newsweek.com/how-sspx-and-pope-leos-christmas-messages-compare-12873488",
+   "canonical": "https://newsweek.com/how-sspx-and-pope-leos-christmas-messages-compare-12873488",
+   "publisher": "Newsweek",
+   "publisherHome": "https://newsweek.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T08:52:00.000Z",
+   "firstSeen": "2026-12-25T17:25:38.855Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26359412670323.jpg?w=1200&crop=1",
+   "imageCredit": "Newsweek",
+   "alsoReportedBy": []
+  },
+  {
    "id": "f9f17041c3",
    "slug": "the-nativity-of-our-lord-god-and-saviour-jesus-christ-f9f17041c3",
    "title": "The Nativity of our Lord God and Saviour Jesus Christ",
@@ -1209,6 +1349,37 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/archbshop-wilson-christmas.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "adc26df24c",
+   "slug": "pope-leo-xiv-delivers-christmas-message-to-the-world-from-vatican-city-adc26df24c",
+   "title": "Pope Leo XIV delivers Christmas message to the world from Vatican City",
+   "summary": "Pope Leo presents his Christmas sermon from Vatican City, warning of global AI threats. Later, Father Jonah Teller from the Church of St. Joseph joins 'Fox & Friends' to discuss the meaning of the ...",
+   "url": "https://www.foxnews.com/video/6410187616112",
+   "canonical": "https://foxnews.com/video/6410187616112",
+   "publisher": "Fox News",
+   "publisherHome": "https://foxnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T06:56:00.000Z",
+   "firstSeen": "2026-12-25T17:25:38.855Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/dc8d2654-342c-48cd-9caa-34e7a2979586/b124c631-35c6-4218-bb3e-727952506984/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+   "imageCredit": "Fox News",
    "alsoReportedBy": []
   },
   {
@@ -1530,6 +1701,35 @@
    ],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273230_w_550_357.jpg?v=20261225002730",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "12418f9001",
+   "slug": "christians-in-judea-and-samaria-celebrate-christmas-despite-church-12418f9001",
+   "title": "Christians In Judea And Samaria Celebrate Christmas Despite Church Arson; Israel Pledges Protection",
+   "summary": "Christians in Judea and Samaria celebrate Christmas despite a church arson attack in Taybeh, as Israeli leaders pledge protection and religious freedom.",
+   "url": "https://www.worthynews.com/119995-judea-samaria-christians-christmas-church-arson",
+   "canonical": "https://worthynews.com/119995-judea-samaria-christians-christmas-church-arson",
+   "publisher": "Worthy Christian News",
+   "publisherHome": "https://worthynews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T04:39:00.000Z",
+   "firstSeen": "2026-12-25T17:25:38.855Z",
+   "country": "Israel",
+   "countries": [
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=117907&type=gif&hash=c559ffa931957c81af12eef45381ddee",
+   "imageCredit": "Worthy Christian News",
    "alsoReportedBy": []
   },
   {
@@ -2875,7 +3075,14 @@
    "sections": [],
    "image": "https://gnnhd.tv/media/169681/Christmas-1.jpg",
    "imageCredit": "G News Network",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Minute Mirror",
+     "url": "https://minutemirror.com.pk/christian-community-celebrates-christmas-across-pakistan-with-religious-fervour-679179/",
+     "canonical": "https://minutemirror.com.pk/christian-community-celebrates-christmas-across-pakistan-with-religious-fervour-679179",
+     "date": "2026-12-25T06:59:00.000Z"
+    }
+   ]
   },
   {
    "id": "d5d51661bc",
@@ -3761,7 +3968,14 @@
    ],
    "image": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/46710876-65207632-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill",
    "imageCredit": "CNN",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "NBC News",
+     "url": "https://www.nbcnews.com/video/full-video-pope-leo-leads-christmas-eve-midnight-mass-from-the-vatican-275886149591",
+     "canonical": "https://nbcnews.com/video/full-video-pope-leo-leads-christmas-eve-midnight-mass-from-the-vatican-275886149591",
+     "date": "2026-12-24T17:48:00.000Z"
+    }
+   ]
   },
   {
    "id": "7a798cdd13",
@@ -45376,191 +45590,6 @@
    "sections": [],
    "image": "https://substackcdn.com/image/fetch/$s_!inG2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5688e01-d6e0-44ba-b567-9d92d06e8581_678x452.png",
    "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "0891f0c740",
-   "slug": "pope-leo-silence-has-become-a-rare-commodity-in-a-noisy-digital-age-0891f0c740",
-   "title": "Pope Leo: ‘Silence has become a rare commodity’ in a noisy, digital age",
-   "summary": "The pontiff also said the multiplication of messages and failure to listen make mutual understanding increasingly difficult.",
-   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-silence-has-become-a-rare-commodity-in-a-noisy-digital-age",
-   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-silence-has-become-a-rare-commodity-in-a-noisy-digital-age",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Elias Turk",
-   "date": "2026-12-14T15:46:26.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/c48689b9-2614-4648-bc14-c0162018cb86?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/14/pope-leo-silence-has-become-a-rare-commodity-in-a-noisy-digital-age/",
-     "canonical": "https://catholicworldreport.com/2026/12/14/pope-leo-silence-has-become-a-rare-commodity-in-a-noisy-digital-age",
-     "date": "2026-12-14T15:46:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "629c549edb",
-   "slug": "theres-more-we-can-do-for-palestinian-christians-this-christmas-629c549edb",
-   "title": "There’s more we can do for Palestinian Christians this Christmas",
-   "summary": "The global church has a unique opportunity to help sustain Christianity in the land where it began.",
-   "url": "https://anabaptistworld.org/theres-more-we-can-do-for-palestinian-christians-this-christmas/",
-   "canonical": "https://anabaptistworld.org/theres-more-we-can-do-for-palestinian-christians-this-christmas",
-   "publisher": "Anabaptist World",
-   "publisherHome": "https://anabaptistworld.org",
-   "sourceId": "anabaptistworld",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Eileen Kinch",
-   "date": "2026-12-14T15:45:58.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Palestine",
-   "countries": [
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/webRNS-Israel-Palestinians-West-Bank1.jpg",
-   "imageCredit": "Anabaptist World",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3387537e49",
-   "slug": "wcc-welcomes-cyprus-dialogue-calls-for-meaningful-progress-towards-3387537e49",
-   "title": "WCC welcomes Cyprus dialogue, calls for meaningful progress towards peace",
-   "summary": "World Council of Churches (WCC) general secretary Rev. Prof. Dr Jerry Pillay welcomed the dialogue between the Greek Cypriot and Turkish Cypriot leaders in New York and their agreement to open additional crossing points.",
-   "url": "https://www.oikoumene.org/news/wcc-welcomes-cyprus-dialogue-calls-for-meaningful-progress-towards-peace",
-   "canonical": "https://oikoumene.org/news/wcc-welcomes-cyprus-dialogue-calls-for-meaningful-progress-towards-peace",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-14T15:41:53.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Cyprus",
-   "countries": [
-    "Cyprus"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/photoshelterCopy/Cyprus-2022-Hillert-20220512_AH2_6964.jpg?itok=b_t7Au5z",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d6b82a87bc",
-   "slug": "sudanese-pastors-convicted-of-trespassing-on-their-own-church-property-d6b82a87bc",
-   "title": "Sudanese pastors convicted of trespassing on their own church property",
-   "summary": "Four pastors and a church employee in Sudan have been fined and ordered to vacate their church premises following a court ruling that has renewed concerns over government interference in the affairs of Christian communities.",
-   "url": "https://www.christiantoday.com/news/sudanese-pastors-convicted-of-trespassing-on-their-own-church-property",
-   "canonical": "https://christiantoday.com/news/sudanese-pastors-convicted-of-trespassing-on-their-own-church-property",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-14T15:24:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Sudan",
-   "countries": [
-    "Sudan"
-   ],
-   "region": "africa",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146024.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7e5d9add7b",
-   "slug": "nativity-scene-can-be-displayed-at-connecticut-capitol-after-legal-7e5d9add7b",
-   "title": "Nativity scene can be displayed at Connecticut Capitol after legal action threatened",
-   "summary": "A Christian organization has been given permission to display a nativity scene at the Connecticut Capitol after threatening legal action over a policy banning religious holiday displays.",
-   "url": "https://www.christianpost.com/news/nativity-scene-can-be-displayed-at-connecticut-capitol.html",
-   "canonical": "https://christianpost.com/news/nativity-scene-can-be-displayed-at-connecticut-capitol.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ryan Foley",
-   "date": "2026-12-14T15:19:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273095_w_550_367_580_364.jpg?v=20261214102422",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4d6548b878",
-   "slug": "jenifer-chatfield-consecrated-ninth-bishop-of-northwestern-4d6548b878",
-   "title": "Jenifer Chatfield consecrated ninth bishop of Northwestern Pennsylvania",
-   "summary": "[Diocese of Northwestern Pennsylvania] The Rt. Rev. Jenifer Chatfield became the first woman to lead the Diocese of Northwestern Pennsylvania when she was ordained and consecrated its ninth bishop on Dec.",
-   "url": "https://episcopalnewsservice.org/2026/12/14/jenifer-chatfield-consecrated-ninth-bishop-of-northwestern-pennsylvania/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/14/jenifer-chatfield-consecrated-ninth-bishop-of-northwestern-pennsylvania",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "Shireen Korkzan",
-   "date": "2026-12-14T15:17:59.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2026/12/Bishop-Jenifer-Chatfield-Northwestern-Pennsylvania-consecration.jpeg?resize=700%2C467&ssl=1",
-   "imageCredit": "Episcopal News Service",
    "alsoReportedBy": []
   }
  ]
