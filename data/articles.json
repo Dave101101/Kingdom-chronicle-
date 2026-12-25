@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-25T02:32:32.476Z",
+ "updated": "2026-12-25T04:20:42.427Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "08b67e551e",
+   "slug": "pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone-08b67e551e",
+   "title": "Pope Leo XIV: Christmas ‘reminds us that we are no longer alone’",
+   "summary": "“Let us imitate the shepherds of Bethlehem, brothers and sisters. Let us allow the ‘sign’ given to us by God on this holy night to purify our eyes and our hearts,” Leo exhorted.",
+   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Marco Mancini",
+   "date": "2026-12-25T02:04:57.000Z",
+   "firstSeen": "2026-12-25T04:20:42.427Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/d9ccc2f2-dc67-428c-ab7d-e13934984b6b?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/24/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone/",
+     "canonical": "https://catholicworldreport.com/2026/12/24/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+     "date": "2026-12-25T02:04:57.000Z"
+    }
+   ]
+  },
   {
    "id": "cfc2f1d01e",
    "slug": "christmas-message-from-the-chairman-of-the-global-anglican-council-cfc2f1d01e",
@@ -145,6 +181,12 @@
      "url": "https://www.americamagazine.org/news/2026/12/24/pope-leo-with-jesus-birth-no-one-is-alone-to-face-lifes-struggles/",
      "canonical": "https://americamagazine.org/news/2026/12/24/pope-leo-with-jesus-birth-no-one-is-alone-to-face-lifes-struggles",
      "date": "2026-12-24T11:15:00.000Z"
+    },
+    {
+     "publisher": "The Catholic Weekly",
+     "url": "https://catholicweekly.com.au/no-one-with-jesus-on-christmas/?utm_source=rss&utm_medium=rss&utm_campaign=no-one-with-jesus-on-christmas",
+     "canonical": "https://catholicweekly.com.au/no-one-with-jesus-on-christmas",
+     "date": "2026-12-25T00:51:06.000Z"
     }
    ]
   },
@@ -433,6 +475,35 @@
    "sections": [],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4569.jpg",
    "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0248ff2833",
+   "slug": "churches-across-india-celebrate-christmas-with-midnight-mass-and-0248ff2833",
+   "title": "Churches Across India Celebrate Christmas With Midnight Mass And Prayers As Religious Leaders Spread Message Of Peace And Unity | Watch",
+   "summary": "Christmas was celebrated across India with midnight masses, prayers and candle-lighting ceremonies. Religious leaders in Kottayam and Bhubaneswar highlighted the birth of Jesus Christ and called for a ...",
+   "url": "https://www.freepressjournal.in/india/churches-across-india-celebrate-christmas-with-midnight-mass-and-prayers-as-religious-leaders-spread-message-of-peace-and-unity-watch",
+   "canonical": "https://freepressjournal.in/india/churches-across-india-celebrate-christmas-with-midnight-mass-and-prayers-as-religious-leaders-spread-message-of-peace-and-unity-watch",
+   "publisher": "Free Press Journal",
+   "publisherHome": "https://freepressjournal.in",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T19:07:00.000Z",
+   "firstSeen": "2026-12-25T04:20:42.427Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.assettype.com/freepressjournal/2026-12-25/ar12hbpv/Untitled-Design-34.png",
+   "imageCredit": "Free Press Journal",
    "alsoReportedBy": []
   },
   {
@@ -1057,6 +1128,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "d2440d3b16",
+   "slug": "echoes-of-1964-pope-leo-xiv-urges-practical-solidarity-in-a-fractured-d2440d3b16",
+   "title": "Echoes of 1964? Pope Leo XIV Urges Practical Solidarity in a Fractured World",
+   "summary": "Rather than naming specific flashpoints during Christmas Eve Mass at St. Peter's Basilica, Pope Leo XIV turned to a six-decade-old papal precedent, framing modern geopolitical strain as a moral test of charity and humility.",
+   "url": "https://www.ibtimes.sg/echoes-1964-pope-leo-xiv-urges-practical-solidarity-fractured-world-98035",
+   "canonical": "https://ibtimes.sg/echoes-1964-pope-leo-xiv-urges-practical-solidarity-fractured-world-98035",
+   "publisher": "International Business Times Singapore",
+   "publisherHome": "https://ibtimes.sg",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T14:08:00.000Z",
+   "firstSeen": "2026-12-25T04:20:42.427Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.data.ibtimes.sg/en/full/101414/pope.jpg?w=1200&h=630?q=60",
+   "imageCredit": "International Business Times Singapore",
+   "alsoReportedBy": []
+  },
+  {
    "id": "9077823c43",
    "slug": "open-house-open-hearts-at-thyateira-house-9077823c43",
    "title": "Open House, open hearts at Thyateira House",
@@ -1323,6 +1423,36 @@
    "sections": [],
    "image": "https://www.rfa.org/resizer/v2/4Q6FMT4PEVERJGBSLOYNCQWLCE.jpg?smart=true&auth=691c771dace2a15a0d522cc07bcf5448bac7c601a5c4cc0ee067bb3147db8de7&width=1200&height=630",
    "imageCredit": "Radio Free Asia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a3373dac2f",
+   "slug": "hungary-pledges-continued-aid-for-persecuted-christians-despite-a3373dac2f",
+   "title": "Hungary Pledges Continued Aid For Persecuted Christians Despite Abolishing Dedicated Government Office",
+   "summary": "Hungary pledges continued aid for persecuted Christians despite abolishing a dedicated government office and restructuring its Hungary Helps humanitarian agency.",
+   "url": "https://www.worthynews.com/119967-hungary-aid-persecuted-christians",
+   "canonical": "https://worthynews.com/119967-hungary-aid-persecuted-christians",
+   "publisher": "Worthy Christian News",
+   "publisherHome": "https://worthynews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T12:29:00.000Z",
+   "firstSeen": "2026-12-25T04:20:42.427Z",
+   "country": "Hungary",
+   "countries": [
+    "Hungary"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=109116&type=gif&hash=6ed1965eed3491451791c0bd684e5dc3",
+   "imageCredit": "Worthy Christian News",
    "alsoReportedBy": []
   },
   {
@@ -1979,6 +2109,35 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/1-2.png",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9cbb9cdc18",
+   "slug": "pm-greets-christians-reaffirms-commitment-to-minority-rights-9cbb9cdc18",
+   "title": "PM greets Christians, reaffirms commitment to minority rights",
+   "summary": "Prime Minister, Muhammad Shehbaz Sharif, has extended Christmas greetings to Christians in Pakistan and around the world, saying the protection of religious minorities’ rights was among the government ...",
+   "url": "https://dailytimes.com.pk/1601475/pm-greets-christians-reaffirms-commitment-to-minority-rights/",
+   "canonical": "https://dailytimes.com.pk/1601475/pm-greets-christians-reaffirms-commitment-to-minority-rights",
+   "publisher": "Daily Times",
+   "publisherHome": "https://dailytimes.com.pk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T09:41:00.000Z",
+   "firstSeen": "2026-12-25T04:20:42.427Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -2640,6 +2799,35 @@
    "category": "global",
    "categories": [
     "global"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f132be0312",
+   "slug": "sydneys-christian-union-youth-sing-christmas-carols-for-archbishop-f132be0312",
+   "title": "Sydney’s Christian Union youth sing Christmas carols for Archbishop Makarios",
+   "summary": "Christmas melodies filled the headquarters of the Greek Orthodox Archdiocese of Australia in Sydney. Continuing a cherished Christmas tradition, children Young members of the Christian Union of Sydney ...",
+   "url": "https://neoskosmos.com/en/2026/12/24/news/sydneys-christian-union-youth-sing-christmas-carols-for-archbishop-makarios/",
+   "canonical": "https://neoskosmos.com/en/2026/12/24/news/sydneys-christian-union-youth-sing-christmas-carols-for-archbishop-makarios",
+   "publisher": "Neos Kosmos",
+   "publisherHome": "https://neoskosmos.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T03:59:00.000Z",
+   "firstSeen": "2026-12-25T04:20:42.427Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "leaders",
+   "categories": [
+    "leaders"
    ],
    "sections": [],
    "image": "",
@@ -45406,194 +45594,6 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "243ee76b10",
-   "slug": "new-york-paris-london-see-red-as-pope-leo-xiv-names-first-new-243ee76b10",
-   "title": "New York, Paris, London see red as Pope Leo XIV names first new cardinals",
-   "summary": "Pope Leo XIV named Sunday the first new cardinals of his pontificate, including Archbishop Ronald Hicks of New York.",
-   "url": "https://www.pillarcatholic.com/p/new-york-paris-london-see-red-as",
-   "canonical": "https://pillarcatholic.com/p/new-york-paris-london-see-red-as",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Luke Coppen",
-   "date": "2026-12-13T15:26:35.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "United States",
-   "countries": [
-    "United States",
-    "United Kingdom",
-    "France"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!5eb9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e7ebf6a-835d-4237-95a4-b19e8942b402_900x600.jpeg",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3ecb268226",
-   "slug": "pope-leo-xiv-orders-new-bishop-for-steubenville-ending-merger-talks-3ecb268226",
-   "title": "Pope Leo XIV orders new bishop for Steubenville, ending merger talks",
-   "summary": "The diocese will not merge with the Diocese of Columbus, a possibility that arose in 2022 amid the declining population in the area.",
-   "url": "https://www.ewtnnews.com/world/us/pope-leo-xiv-orders-new-bishop-for-steubenville-ending-merger-talks",
-   "canonical": "https://ewtnnews.com/world/us/pope-leo-xiv-orders-new-bishop-for-steubenville-ending-merger-talks",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Amira Abuzeid",
-   "date": "2026-12-13T15:15:51.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/images/holy-name-cathedral-steubenville-ohio-2012-07-13?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/13/pope-leo-xiv-orders-new-bishop-for-steubenville-ending-merger-talks/",
-     "canonical": "https://catholicworldreport.com/2026/12/13/pope-leo-xiv-orders-new-bishop-for-steubenville-ending-merger-talks",
-     "date": "2026-12-13T15:15:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "698e26347c",
-   "slug": "cardinal-nemet-popes-prayers-give-serbia-hope-and-strength-698e26347c",
-   "title": "Cardinal Nemet: Pope’s prayers give Serbia hope and strength",
-   "summary": "As Pope Leo XIV calls for prayers after an explosion in Serbia, Cardinal Ladislav Nemet, Archbishop of Belgrade, expresses appreciation for the Pope’s closeness.",
-   "url": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-nemet-welcomes-pope-prayers-serbia.html",
-   "canonical": "https://vaticannews.va/en/church/news/2026-12/cardinal-nemet-welcomes-pope-prayers-serbia.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-13T15:15:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/13/14/1797169035058.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4d19f34d4a",
-   "slug": "bishops-join-protest-against-bangladesh-governments-controversial-4d19f34d4a",
-   "title": "Bishops join protest against Bangladesh government’s controversial Islamic directive",
-   "summary": "On Dec. 8, minority-rights organizations in the overwhelmingly Muslim nation of 180 million held a rally outside the National Press Club to express their opposition.",
-   "url": "https://cruxnow.com/church-in-asia/2026/12/catholic-bishops-join-protest-against-governments-controversial-islamic-directive-in-bangladesh/",
-   "canonical": "https://cruxnow.com/church-in-asia/2026/12/catholic-bishops-join-protest-against-governments-controversial-islamic-directive-in-bangladesh",
-   "publisher": "Crux",
-   "publisherHome": "https://cruxnow.com",
-   "sourceId": "crux",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Stephan Uttom Rozario",
-   "date": "2026-12-13T14:56:19.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Bangladesh",
-   "countries": [
-    "Bangladesh"
-   ],
-   "region": "asia",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cruxnow.com/wp-content/uploads/2026/12/Bangladesh-protest-1-scaled.jpg",
-   "imageCredit": "Crux",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "bc1e6848b2",
-   "slug": "ecumenical-patriarch-to-patriarch-of-serbia-the-mother-church-stands-bc1e6848b2",
-   "title": "Ecumenical Patriarch to Patriarch of Serbia: The Mother Church stands by the Serbian people in their time of trial",
-   "summary": "Ecumenical Patriarch Bartholomew conveyed the heartfelt condolences and profound solidarity of the Mother Church, as well as his own personal sympathy, to Patriarch Porfirije of Serbia in a telegram sent on Saturday, December 12, 2026, following the deadly explosion at a factory in Barič, near Belgrade.",
-   "url": "https://orthodoxtimes.com/ecumenical-patriarch-to-patriarch-of-serbia-the-mother-church-stands-by-the-serbian-people-in-their-time-of-trial/",
-   "canonical": "https://orthodoxtimes.com/ecumenical-patriarch-to-patriarch-of-serbia-the-mother-church-stands-by-the-serbian-people-in-their-time-of-trial",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-13T14:55:14.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders",
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/oikoumenikos.png",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4f1d9012a8",
-   "slug": "pope-prays-for-those-suffering-severe-weather-across-latin-america-4f1d9012a8",
-   "title": "Pope prays for those suffering severe weather across Latin America and Caribbean",
-   "summary": "“I assure the affected communities of my prayers,” the pontiff said, expressing his gratitude to all those working to assist the afflicted.",
-   "url": "https://cruxnow.com/vatican/2026/12/pope-prays-for-those-suffering-severe-weather-across-latin-america-and-caribbean/",
-   "canonical": "https://cruxnow.com/vatican/2026/12/pope-prays-for-those-suffering-severe-weather-across-latin-america-and-caribbean",
-   "publisher": "Crux",
-   "publisherHome": "https://cruxnow.com",
-   "sourceId": "crux",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Crux Now Staff",
-   "date": "2026-12-13T14:40:28.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/Weather-AP.webp?fit=979%2C653&ssl=1",
-   "imageCredit": "Crux",
    "alsoReportedBy": []
   }
  ]
