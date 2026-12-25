@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-25T04:20:42.427Z",
+ "updated": "2026-12-25T05:59:52.897Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "91fffeedbe",
+   "slug": "which-way-should-we-face-at-christmas-91fffeedbe",
+   "title": "Which Way Should We Face at Christmas?",
+   "summary": "With hope, we turn our eyes to the east, to the sun rising from darkness. For in Jesus, God joined himself to our death, giving us his life.",
+   "url": "https://livingchurch.org/covenant/which-way-should-we-face-at-christmas/",
+   "canonical": "https://livingchurch.org/covenant/which-way-should-we-face-at-christmas",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Robert Innes",
+   "date": "2026-12-25T05:39:45.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-The_Nativity_with_Donors_and_Saints_Jerome_and_Leonard_MET_DT1476.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9bffa1b269",
+   "slug": "fmr-archbishop-of-canterbury-rowan-williams-faces-backlash-over-jk-9bffa1b269",
+   "title": "Fmr. Archbishop of Canterbury Rowan Williams faces backlash over JK Rowling criticism",
+   "summary": "Rowan Williams, the former archbishop of Canterbury, is facing criticism from Christian leaders and women's rights advocates after accusing \"Harry Potter\" author J. K. Rowling of \"absolutism\" on transgender issues.",
+   "url": "https://www.christianpost.com/news/rowan-williams-faces-backlash-over-jk-rowling-criticism.html",
+   "canonical": "https://christianpost.com/news/rowan-williams-faces-backlash-over-jk-rowling-criticism.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christian Today",
+   "date": "2026-12-25T04:21:53.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273247_w_550_388_653_335.jpg?v=20261225000823",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "08b67e551e",
    "slug": "pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone-08b67e551e",
@@ -247,6 +303,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "b497c5f7e3",
+   "slug": "jesus-christ-was-born-for-each-one-of-us-archbishop-of-canterbury-b497c5f7e3",
+   "title": "\"Jesus Christ was born for each one of us\": Archbishop of Canterbury Dame Sarah Mullaly marks Christmas",
+   "summary": "The Archbishop of Canterbury and the leader of the Anglican Communion, Dame Sarah Mullaly, greeted the faithful on Christmas, recalling that \"Jesus Christ was born for each one of us\".",
+   "url": "https://www.malaysiasun.com/news/279524259/jesus-christ-was-born-for-each-one-of-us-archbishop-of-canterbury-dame-sarah-mullaly-marks-christmas",
+   "canonical": "https://malaysiasun.com/news/279524259/jesus-christ-was-born-for-each-one-of-us-archbishop-of-canterbury-dame-sarah-mullaly-marks-christmas",
+   "publisher": "Malaysia Sun",
+   "publisherHome": "https://malaysiasun.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T22:00:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://chitra-api.kreatio.com/api/v1/wps/224bc33/7ec846e1-b15a-4242-b97e-abfc95a8e992/0/ANI-20261225035235-600x315.jpg",
+   "imageCredit": "Malaysia Sun",
+   "alsoReportedBy": []
+  },
+  {
    "id": "cc780a32d3",
    "slug": "pope-christs-birth-answers-the-longing-of-men-and-women-in-every-age-cc780a32d3",
    "title": "Pope: Christ’s birth answers the longing of men and women in every age and place",
@@ -334,6 +419,35 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273243_w_550_309.jpg?v=20261224184917",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "dc8a7f7391",
+   "slug": "christian-families-celebrating-christmas-in-fear-in-independent-india-dc8a7f7391",
+   "title": "Christian families celebrating Christmas in fear in independent India: Cardinal Cleemis",
+   "summary": "Thiruvananthapuram: Cardinal Baselios Cleemis Catholicos has said that Christian families are celebrating Christmas in independent India amid deep fear and anxiety. He urged people not to remain ...",
+   "url": "https://english.mathrubhumi.com/news/kerala/christian-families-celebrating-christmas-in-fear-in-independent-india-cardinal-cleemis-xvc6fvjj",
+   "canonical": "https://english.mathrubhumi.com/news/kerala/christian-families-celebrating-christmas-in-fear-in-independent-india-cardinal-cleemis-xvc6fvjj",
+   "publisher": "Mathrubhumi English",
+   "publisherHome": "https://english.mathrubhumi.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T21:21:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vzvnhexwgc7ebzzy0m/0/new-project-17-jpg.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
+   "imageCredit": "Mathrubhumi English",
    "alsoReportedBy": []
   },
   {
@@ -883,6 +997,91 @@
    ],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/ecumenical-patriarch-1140x570-3.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f1eb518891",
+   "slug": "christmas-for-the-forgotten-christians-f1eb518891",
+   "title": "Christmas for the forgotten Christians",
+   "summary": "Whilst in Europe we debate the display of nativity scenes in schools, elsewhere simply making it to Christmas Mass alive is by no means a given. Defending those communities is not a religious battle, ...",
+   "url": "https://www.ilfoglio.it/en/foglio-ai/2026/12/25/news/il-natale-dei-cristiani-dimenticati--417317",
+   "canonical": "https://ilfoglio.it/en/foglio-ai/2026/12/25/news/il-natale-dei-cristiani-dimenticati--417317",
+   "publisher": "Il Foglio",
+   "publisherHome": "https://ilfoglio.it",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://ilfoglio-produzione.fra1.cdn.digitaloceanspaces.com/ilfoglio/stories/2026/12/21/1200x675/e05eadfb-c6ad-441b-acac-158225bfcf03.jpeg?v=1797856211",
+   "imageCredit": "Il Foglio",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "52d631f968",
+   "slug": "christian-community-marks-christmas-with-religious-devotion-across-52d631f968",
+   "title": "Christian community marks Christmas with religious devotion across Pakistan",
+   "summary": "Churches hold special prayers amid tight security. President, PM reaffirm commitment to minority rights. Leaders highlight Christians' contributions to Pakistan. Christians across Pakistan are ...",
+   "url": "https://www.geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+   "canonical": "https://geo.tv/latest/696463-christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+   "publisher": "Geo News",
+   "publisherHome": "https://geo.tv",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.geo.tv/assets/uploads/updates/2026-12-25/696463_101910_updates.jpg",
+   "imageCredit": "Geo News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "80c53cbb95",
+   "slug": "christmas-around-the-world-a-day-to-reflect-and-revel-80c53cbb95",
+   "title": "Christmas Around the World: A Day to Reflect and Revel",
+   "summary": "Christmas Day has arrived. In a year shadowed by persistent wars in Ukraine and Iran, and punctuated by a pivotal U. S. congressional election that reflected concerns over rising costs, the holiday ...",
+   "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "canonical": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "publisher": "The New York Times",
+   "publisherHome": "https://nytimes.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -1482,6 +1681,37 @@
    "sections": [],
    "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=114379&type=gif&hash=2daf4293797f6792691d377a734f9f14",
    "imageCredit": "Worthy Christian News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a79836b267",
+   "slug": "christians-in-pakistan-and-worldwide-celebrate-christmas-with-festive-a79836b267",
+   "title": "Christians in Pakistan and worldwide celebrate Christmas with festive spirit",
+   "summary": "Christians across Pakistan and the world celebrate Christmas with decorated churches, Vatican prayers led by Pope Leo, peace services in Gaza, and joyful global traditions.",
+   "url": "https://dailytimes.com.pk/1601535/christians-in-pakistan-and-worldwide-celebrate-christmas-with-festive-spirit/",
+   "canonical": "https://dailytimes.com.pk/1601535/christians-in-pakistan-and-worldwide-celebrate-christmas-with-festive-spirit",
+   "publisher": "Daily Times",
+   "publisherHome": "https://dailytimes.com.pk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T12:20:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -2748,6 +2978,33 @@
    "alsoReportedBy": []
   },
   {
+   "id": "c737134770",
+   "slug": "republican-debate-about-christian-nationalism-is-alien-to-european-c737134770",
+   "title": "Republican debate about ‘Christian nationalism’ is alien to European allies",
+   "summary": "\"Christian nationalism\" is a favorite boogeyman for the Left. But for many European conservatives, it is not a radical proposal for the future.",
+   "url": "https://www.washingtonexaminer.com/news/world/4836418/republican-debate-christian-nationalism-alien-european-allies/",
+   "canonical": "https://washingtonexaminer.com/news/world/4836418/republican-debate-christian-nationalism-alien-european-allies",
+   "publisher": "Washington Examiner",
+   "publisherHome": "https://washingtonexaminer.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T05:00:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP18177490039775.jpg?resize=1200,683",
+   "imageCredit": "Washington Examiner",
+   "alsoReportedBy": []
+  },
+  {
    "id": "9d8a50b8b3",
    "slug": "islamic-state-branch-reportedly-kills-66-including-three-ebola-9d8a50b8b3",
    "title": "Islamic State Branch Reportedly Kills 66 Including Three Ebola Workers in DRC as Attacks on Christians Surge",
@@ -3716,7 +3973,14 @@
    "sections": [],
    "image": "https://newsimage.radio.gov.pk/20261224/18253950421798116154.jpg",
    "imageCredit": "Radio Pakistan",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Nation",
+     "url": "https://www.nation.com.pk/25-Dec-2026/christian-community-celebrate-christmas-across-pakistan-leaders-call-religious-harmony",
+     "canonical": "https://nation.com.pk/25-Dec-2026/christian-community-celebrate-christmas-across-pakistan-leaders-call-religious-harmony",
+     "date": "2026-12-24T12:40:00.000Z"
+    }
+   ]
   },
   {
    "id": "cccee007a2",
@@ -45315,286 +45579,6 @@
      "date": "2026-12-13T09:47:00.000Z"
     }
    ]
-  },
-  {
-   "id": "03ca2e27e2",
-   "slug": "pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-03ca2e27e2",
-   "title": "Pope Leo XIV urges Christians to 'test everything and hold fast to what is good'",
-   "summary": "The pontiff called on Catholics to practice discernment, bear witness to their faith through charity and reach out to those experiencing loneliness.",
-   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good",
-   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Antonio Tarallo",
-   "date": "2026-12-13T18:08:14.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/8712070d-d871-4677-9e3a-8806d15bea1a?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/13/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good/",
-     "canonical": "https://catholicworldreport.com/2026/12/13/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good",
-     "date": "2026-12-13T18:08:14.000Z"
-    },
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25971/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good",
-     "canonical": "https://aciafrica.org/news/25971/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good",
-     "date": "2026-12-13T16:08:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "10b946a7c0",
-   "slug": "future-cardinals-express-gratitude-pledge-faithful-service-to-pope-10b946a7c0",
-   "title": "Future Cardinals express gratitude, pledge faithful service to Pope",
-   "summary": "Several Cardinals-elect express their gratitude to Pope Leo XIV for their appointment and pledge to serve the Pope and the Church with fidelity and dedication.",
-   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/seven-cardinal-elects-thank-pope-leo-xiv-pledge-service.html",
-   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/seven-cardinal-elects-thank-pope-leo-xiv-pledge-service.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-13T17:57:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2024/12/07/2024-12-07-concistoro-per-la-creazione-di-nuovi-cardinali/1733588877567.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "312ccca28a",
-   "slug": "gabons-interior-ministry-intervenes-in-evangelical-church-crisis-312ccca28a",
-   "title": "Gabon's Interior Ministry intervenes in evangelical church crisis",
-   "summary": "Gabon’s government has stepped up its intervention in a leadership dispute within the Evangelical Church of Gabon, warning rival factions to agree on a new national synod or face further administrative action.",
-   "url": "https://www.christiandaily.com/news/gabon-s-interior-ministry-intervenes-in-evangelical-church-crisis",
-   "canonical": "https://christiandaily.com/news/gabon-s-interior-ministry-intervenes-in-evangelical-church-crisis",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-13T17:30:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Gabon",
-   "countries": [
-    "Gabon"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4522.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2ecccfa314",
-   "slug": "with-humor-and-emotion-archbishop-hicks-reflects-on-being-named-a-2ecccfa314",
-   "title": "With humor and emotion, Archbishop Hicks reflects on being named a cardinal",
-   "summary": "Hicks, 59, is among seven prelates selected by Leo to become cardinals at a consistory scheduled for Feb. 22, 2027. The announcement comes nearly a year after the first U.",
-   "url": "https://www.ncronline.org/news/humor-and-emotion-archbishop-hicks-reflects-being-named-cardinal",
-   "canonical": "https://ncronline.org/news/humor-and-emotion-archbishop-hicks-reflects-being-named-cardinal",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Camillo Barone",
-   "date": "2026-12-13T17:29:21.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "166058ad19",
-   "slug": "pope-leo-at-st-lucy-parish-life-is-a-beautiful-adventure-166058ad19",
-   "title": "Pope Leo at St. Lucy Parish: ‘Life is a beautiful adventure’",
-   "summary": "Visiting the Parish of St. Lucy in Rome on its patronal feast, Pope Leo XIV answers questions from children and encourages them to move forward with the courage of “lions” and to serve others, “because this gives meaning to our lives.”",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-13T17:14:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-visita-pastorale-alla-parrocchia-di-santa-lucia/1797176213436.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "267f5e3c78",
-   "slug": "christian-leaders-offer-prayers-after-13-killed-over-1-700-injured-in-267f5e3c78",
-   "title": "Christian leaders offer prayers after 13 killed, over 1,700 injured in explosives factory blast in Serbia",
-   "summary": "The heads of the Serbian and Bulgarian Orthodox churches offered prayers on Saturday for the people killed and hurt when an explosives factory near Belgrade blew up, leaving at least 11 dead and more than 1,700 injured.",
-   "url": "https://www.christianpost.com/news/13-killed-over-1700-injured-in-explosives-factory-blast.html",
-   "canonical": "https://christianpost.com/news/13-killed-over-1700-injured-in-explosives-factory-blast.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Anugrah Kumar",
-   "date": "2026-12-13T16:40:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Serbia",
-   "countries": [
-    "Serbia"
-   ],
-   "region": "europe",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273103_w_550_367.jpg?v=20261213114305",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cb6d3a85ab",
-   "slug": "pope-at-mass-in-frenzy-of-daily-life-we-risk-losing-sight-of-what-cb6d3a85ab",
-   "title": "Pope at Mass: In frenzy of daily life, we risk losing sight of what truly matters",
-   "summary": "Pope Leo XIV celebrates Mass at Rome’s Parish of Saint Lucy and invites the faithful to rediscover the value of silence and prayer in a world “seemingly far from God, yet still thirsting for truth and goodness.”",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-13T16:11:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-visita-pastorale-alla-parrocchia-di-santa-lucia/1797178336373.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3632316162",
-   "slug": "south-korea-approves-its-first-abortion-pill-despite-opposition-from-3632316162",
-   "title": "South Korea approves its first abortion pill despite opposition from the Catholic Church",
-   "summary": "South Korea authorizes the abortion pill Mifegymiso up to nine weeks. Catholic priests and bishops denounce the abandonment of unborn life.",
-   "url": "https://infovaticana.com/en/2026/12/14/south-korea-approves-its-first-abortion-pill-despite-opposition-from-the-catholic-church/",
-   "canonical": "https://infovaticana.com/en/2026/12/14/south-korea-approves-its-first-abortion-pill-despite-opposition-from-the-catholic-church",
-   "publisher": "INFOVATICANA",
-   "publisherHome": "https://infovaticana.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-13T16:00:00.000Z",
-   "firstSeen": "2026-12-22T23:16:46.356Z",
-   "country": "South Korea",
-   "countries": [
-    "South Korea"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://infovaticana.com/wp-content/uploads/2025/08/JDJ_Corea-Seul.jpeg",
-   "imageCredit": "InfoVaticana",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "926feeb7b2",
-   "slug": "the-church-of-england-and-the-wrong-sort-of-christian-926feeb7b2",
-   "title": "The Church of England and the Wrong Sort of Christian",
-   "summary": "There is something profoundly amusing about elements of the Church of England suddenly discovering the dangers of politicising Christianity. Having spent much of my adult life as an Anglican, and ...",
-   "url": "https://anglicanmainstream.org/article/the-church-of-england-and-the-wrong-sort-of-christian/",
-   "canonical": "https://anglicanmainstream.org/article/the-church-of-england-and-the-wrong-sort-of-christian",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-13T16:00:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
   }
  ]
 }
