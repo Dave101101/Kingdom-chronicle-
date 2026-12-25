@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-25T17:25:38.855Z",
+ "updated": "2026-12-25T19:14:05.195Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "e25a70ba79",
+   "slug": "in-southern-africa-even-ancestor-worshippers-celebrate-christmas-e25a70ba79",
+   "title": "In Southern Africa, Even Ancestor Worshippers Celebrate Christmas",
+   "summary": "African traditional religious practices persist alongside Christmas celebrations in South Africa, Zimbabwe, and Mozambique.",
+   "url": "https://livingchurch.org/church-life/in-southern-africa-even-ancestor-worshippers-celebrate-christmas/",
+   "canonical": "https://livingchurch.org/church-life/in-southern-africa-even-ancestor-worshippers-celebrate-christmas",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Daniel Sitole",
+   "date": "2026-12-25T18:28:17.000Z",
+   "firstSeen": "2026-12-25T19:14:05.195Z",
+   "country": "South Africa",
+   "countries": [
+    "South Africa"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/23865114036_2e132c4cb1_k-e1798222770184.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1b6e33dbd9",
+   "slug": "museum-of-the-bible-marks-christmas-with-annunciation-exhibition-in-1b6e33dbd9",
+   "title": "Museum of the Bible marks Christmas with Annunciation exhibition in new art gallery",
+   "summary": "Museum of the Bible in Washington, D. C. , has opened its first permanent art gallery with an exhibition spanning several centuries that explores the biblical account of the angel Gabriel's announcement to Mary.",
+   "url": "https://www.christiandaily.com/news/museum-of-the-bible-marks-christmas-with-annunciation-exhibition-in-new-art-gallery",
+   "canonical": "https://christiandaily.com/news/museum-of-the-bible-marks-christmas-with-annunciation-exhibition-in-new-art-gallery",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-25T17:50:00.000Z",
+   "firstSeen": "2026-12-25T19:14:05.195Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4520.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
   {
    "id": "f351ddbd75",
    "slug": "american-gospel-filmmaker-says-bethels-prophetic-culture-produces-f351ddbd75",
@@ -738,6 +796,33 @@
    ]
   },
   {
+   "id": "c1dc7d695a",
+   "slug": "trump-admins-religious-christmas-messages-put-church-state-divide-in-c1dc7d695a",
+   "title": "Trump Admin’s Religious Christmas Messages Put Church-State Divide in Focus",
+   "summary": "A federal appeals court declined to lift restrictions on Agriculture Secretary Rollins sending religious messages to employees.",
+   "url": "https://www.newsweek.com/trump-admins-religious-christmas-messages-put-church-state-divide-in-focus-12873711",
+   "canonical": "https://newsweek.com/trump-admins-religious-christmas-messages-put-church-state-divide-in-focus-12873711",
+   "publisher": "Newsweek",
+   "publisherHome": "https://newsweek.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T11:04:00.000Z",
+   "firstSeen": "2026-12-25T19:14:05.195Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26358822659883.jpg?w=1200&crop=1",
+   "imageCredit": "Newsweek",
+   "alsoReportedBy": []
+  },
+  {
    "id": "f78f5f746f",
    "slug": "from-nativity-scenes-to-family-gatherings-how-lebanon-celebrates-f78f5f746f",
    "title": "From Nativity scenes to family gatherings: How Lebanon celebrates Christmas",
@@ -938,6 +1023,33 @@
    "alsoReportedBy": []
   },
   {
+   "id": "eb99f7a4da",
+   "slug": "how-did-christians-celebrate-christmas-across-the-middle-east-this-eb99f7a4da",
+   "title": "How did Christians celebrate Christmas across the Middle East this year?",
+   "summary": "Amid ongoing conflict and political upheaval, The New Arab takes a look at how Christians across the Middle East celebrated Christmas Day ...",
+   "url": "https://www.newarab.com/news/how-did-christians-celebrate-christmas-across-middle-east",
+   "canonical": "https://newarab.com/news/how-did-christians-celebrate-christmas-across-middle-east",
+   "publisher": "The New Arab",
+   "publisherHome": "https://newarab.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T09:53:00.000Z",
+   "firstSeen": "2026-12-25T19:14:05.195Z",
+   "country": "Asia",
+   "countries": [],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2310718202.jpeg?itok=fzwDzdVc",
+   "imageCredit": "The New Arab",
+   "alsoReportedBy": []
+  },
+  {
    "id": "6d627f5cc2",
    "slug": "pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power-6d627f5cc2",
    "title": "Pope Leo XIV at Christmas: Christ is free from every ‘logic of power’",
@@ -972,6 +1084,35 @@
      "date": "2026-12-25T09:51:49.000Z"
     }
    ]
+  },
+  {
+   "id": "a9a3094d5e",
+   "slug": "in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-a9a3094d5e",
+   "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
+   "summary": "More than 100 worshippers filed into the stone church in the Syrian village of al-Quniyah Friday for Christmas morning Mass among white columns decked out with wreaths and red ribbons.",
+   "url": "https://www.baltimoresun.com/2026/12/25/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession/",
+   "canonical": "https://baltimoresun.com/2026/12/25/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession",
+   "publisher": "The Baltimore Sun",
+   "publisherHome": "https://baltimoresun.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T09:46:00.000Z",
+   "firstSeen": "2026-12-25T19:14:05.195Z",
+   "country": "Syria",
+   "countries": [
+    "Syria"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.baltimoresun.com/wp-content/uploads/2026/12/Syria_Christmas_Idlib_78748-1.jpg?w=6000&h=4000",
+   "imageCredit": "The Baltimore Sun",
+   "alsoReportedBy": []
   },
   {
    "id": "bef7cf2deb",
@@ -1291,7 +1432,14 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Vanguard",
+     "url": "https://www.vanguardngr.com/2026/12/400-muslims-join-christians-in-christmas-celebration-in-kaduna/",
+     "canonical": "https://vanguardngr.com/2026/12/400-muslims-join-christians-in-christmas-celebration-in-kaduna",
+     "date": "2026-12-25T10:32:00.000Z"
+    }
+   ]
   },
   {
    "id": "3f1de86816",
@@ -3207,6 +3355,35 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/walsh%20rugby.jpg",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "36f536c609",
+   "slug": "president-pm-felicitate-christian-community-on-christmas-36f536c609",
+   "title": "President, PM felicitate Christian community on Christmas",
+   "summary": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif have extended their warmest greetings and heartfelt felicitations to the Christian community in Pakistan and across the world on the ...",
+   "url": "https://www.radio.gov.pk/25-12-2026/president-pm-felicitate-christian-community-on-christmas",
+   "canonical": "https://radio.gov.pk/25-12-2026/president-pm-felicitate-christian-community-on-christmas",
+   "publisher": "Radio Pakistan",
+   "publisherHome": "https://radio.gov.pk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T17:04:00.000Z",
+   "firstSeen": "2026-12-25T19:14:05.195Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://newsimage.radio.gov.pk/20261225/20296108801798174052.jpg",
+   "imageCredit": "Radio Pakistan",
    "alsoReportedBy": []
   },
   {
@@ -7340,6 +7517,12 @@
      "url": "https://www.newsobserver.com/news/nation-world/world/article318714200.html",
      "canonical": "https://newsobserver.com/news/nation-world/world/article318714200.html",
      "date": "2026-12-23T20:20:00.000Z"
+    },
+    {
+     "publisher": "The Asahi Shimbun",
+     "url": "https://www.asahi.com/ajw/articles/17163822",
+     "canonical": "https://asahi.com/ajw/articles/17163822",
+     "date": "2026-12-25T04:39:00.000Z"
     }
    ]
   },
@@ -45409,187 +45592,6 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/malta-flag.png",
    "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a078829635",
-   "slug": "brazil-renewed-commitment-to-be-a-church-that-offers-hope-a078829635",
-   "title": "Brazil: Renewed commitment to be a church that offers hope",
-   "summary": "Rev. Dr Mauro Batista de Souza assumes leadership, urging the church to “go where life is threatened” A church committed to translating its confession of faith into concrete action, particularly in ...",
-   "url": "https://lutheranworld.org/news/brazil-renewed-commitment-be-church-offers-hope",
-   "canonical": "https://lutheranworld.org/news/brazil-renewed-commitment-be-church-offers-hope",
-   "publisher": "The Lutheran World Federation",
-   "publisherHome": "https://lutheranworld.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T16:00:00.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "region": "south-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://lutheranworld.org/sites/default/files/2026-12/Installation-IECLB-President-Mauro-1.jpg",
-   "imageCredit": "The Lutheran World Federation",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "79a38b539a",
-   "slug": "is-the-church-of-england-making-progress-on-safeguarding-79a38b539a",
-   "title": "Is the Church of England making progress on safeguarding?",
-   "summary": "The General Synod of the Church of England has had another debate about safeguarding, and improved its mandatory code. But has this been a sign that safeguarding is now being treated as important?",
-   "url": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding/",
-   "canonical": "https://anglicanmainstream.org/article/is-the-church-of-england-making-progress-on-safeguarding",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T16:00:00.000Z",
-   "firstSeen": "2026-12-15T10:49:30.857Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cd7c10fe46",
-   "slug": "3-mistakes-the-church-of-england-made-in-opposing-tommy-robinsons-cd7c10fe46",
-   "title": "3 mistakes the Church of England made in opposing Tommy Robinson’s carol service",
-   "summary": "Everyone is invited to celebrate Christmas, according to the Church of England. And yet when Tommy Robinson and his supporters gathered to sing carols in central London on Saturday, the bishops were ...",
-   "url": "https://anglicanmainstream.org/article/3-mistakes-the-church-of-england-made-in-opposing-tommy-robinsons-carol-service/",
-   "canonical": "https://anglicanmainstream.org/article/3-mistakes-the-church-of-england-made-in-opposing-tommy-robinsons-carol-service",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T16:00:00.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "802cb56deb",
-   "slug": "christian-community-in-dadyal-azad-kashmir-alleges-church-and-802cb56deb",
-   "title": "Christian Community in Dadyal, Azad Kashmir, Alleges Church and Cemetery Land Grab Through Construction of a Mosque. By Sardar Mushtaq Gill",
-   "summary": "",
-   "url": "https://www.pakistanchristianpost.com/head-line-news-details/8731",
-   "canonical": "https://pakistanchristianpost.com/head-line-news-details/8731",
-   "publisher": "Pakistan Christian Post",
-   "publisherHome": "https://pakistanchristianpost.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T16:00:00.000Z",
-   "firstSeen": "2026-12-16T05:57:06.980Z",
-   "country": "Pakistan",
-   "countries": [
-    "Pakistan"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://pakistanchristianpost.com/assets/uploads/images/headlineNews/newsimage1797285518.jpg",
-   "imageCredit": "Pakistan Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "74a8978df8",
-   "slug": "in-secular-sweden-a-christian-saint-lights-up-midwinter-74a8978df8",
-   "title": "In secular Sweden, a Christian saint lights up midwinter",
-   "summary": "Sweden may be one of the world’s most secular nations, where Catholics make up just 1% of the population. Yet every Dec. 13, thousands across the country gather for St.",
-   "url": "https://www.osvnews.com/in-secular-sweden-a-christian-saint-lights-up-midwinter/?utm_source=rss&utm_medium=rss&utm_campaign=in-secular-sweden-a-christian-saint-lights-up-midwinter",
-   "canonical": "https://osvnews.com/in-secular-sweden-a-christian-saint-lights-up-midwinter",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Junno Arocho Esteves",
-   "date": "2026-12-14T15:55:12.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Sweden",
-   "countries": [
-    "Sweden"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261214T1015-SWEDEN-ST-LUCY-1832433-950x1024.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Weekly",
-     "url": "https://catholicweekly.com.au/sweden-st-lucy/?utm_source=rss&utm_medium=rss&utm_campaign=sweden-st-lucy",
-     "canonical": "https://catholicweekly.com.au/sweden-st-lucy",
-     "date": "2026-12-14T22:10:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "964c14c599",
-   "slug": "why-angolan-archbishop-is-surprise-pick-for-cardinal-in-more-than-one-964c14c599",
-   "title": "Why Angolan archbishop is surprise pick for cardinal, in more than one way",
-   "summary": "On Sunday Pope Leo XIV announced the names of seven men who will be created cardinals in the upcoming consistory in February.",
-   "url": "https://www.pillarcatholic.com/p/why-angolan-archbishop-is-surprise",
-   "canonical": "https://pillarcatholic.com/p/why-angolan-archbishop-is-surprise",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Filipe d’Avillez",
-   "date": "2026-12-14T15:51:06.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!inG2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5688e01-d6e0-44ba-b567-9d92d06e8581_678x452.png",
-   "imageCredit": "The Pillar",
    "alsoReportedBy": []
   }
  ]
