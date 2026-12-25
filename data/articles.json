@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-25T19:50:58.985Z",
+ "updated": "2026-12-25T21:39:20.706Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "4fce3e764d",
+   "slug": "brian-harradine-defender-of-tasmania-trade-unions-and-life-4fce3e764d",
+   "title": "Brian Harradine – defender of Tasmania, trade unions, and life",
+   "summary": "What does it really look like to bring Catholic social teaching into the heart of Australian politics without ever compromising on conscience?",
+   "url": "https://catholicweekly.com.au/?p=405090&utm_source=rss&utm_medium=rss&utm_campaign=brian-harradine-defender-of-tasmania-trade-unions-and-life",
+   "canonical": "https://catholicweekly.com.au?p=405090",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Michael Cook",
+   "date": "2026-12-25T21:00:48.000Z",
+   "firstSeen": "2026-12-25T21:39:20.706Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/960px-Senator_Brian_Harradine.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c0009b7e6c",
+   "slug": "joy-to-the-world-does-not-require-empire-c0009b7e6c",
+   "title": "Joy to the world does not require empire",
+   "summary": "Thinking about the joy the Messiah’s arrival brings to God’s people. Three cries belong together—“hurry up and come,” “how long, O Lord?” and “joy to the World”. They let us hear Christmas from the perspective of those who long for liberation and are still waiting.",
+   "url": "https://www.christiandaily.com/news/joy-to-the-world-does-not-require-empire",
+   "canonical": "https://christiandaily.com/news/joy-to-the-world-does-not-require-empire",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-25T20:45:00.000Z",
+   "firstSeen": "2026-12-25T21:39:20.706Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4570.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
   {
    "id": "e25a70ba79",
    "slug": "in-southern-africa-even-ancestor-worshippers-celebrate-christmas-e25a70ba79",
@@ -688,6 +744,12 @@
      "url": "https://catholicreview.org/on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats/",
      "canonical": "https://catholicreview.org/on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats",
      "date": "2026-12-25T08:42:00.000Z"
+    },
+    {
+     "publisher": "HuffPost",
+     "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+     "canonical": "https://huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772",
+     "date": "2026-12-25T10:57:00.000Z"
     }
    ]
   },
@@ -1743,7 +1805,14 @@
    "sections": [],
    "image": "https://dailypost.ng/cms-api/media/file/1000097445.jpg",
    "imageCredit": "Daily Post Nigeria",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "TVC News",
+     "url": "https://www.tvcnews.tv/christmas-muslims-join-christians-in-adamawa-church-service-to-promote-religious-harmony/",
+     "canonical": "https://tvcnews.tv/christmas-muslims-join-christians-in-adamawa-church-service-to-promote-religious-harmony",
+     "date": "2026-12-25T04:02:00.000Z"
+    }
+   ]
   },
   {
    "id": "04bb5590f8",
@@ -2008,7 +2077,14 @@
    "sections": [],
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1136+0+105/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg",
    "imageCredit": "NPR",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/25/wires/pope-leo-xiv-laments-suffering-children-ukraine-gaza-sudan-christmas-message/",
+     "canonical": "https://bostonglobe.com/2026/12/25/wires/pope-leo-xiv-laments-suffering-children-ukraine-gaza-sudan-christmas-message",
+     "date": "2026-12-25T12:21:00.000Z"
+    }
+   ]
   },
   {
    "id": "dc8515172b",
@@ -2285,6 +2361,35 @@
      "date": "2026-12-24T14:04:00.000Z"
     }
    ]
+  },
+  {
+   "id": "14cec12f69",
+   "slug": "hrw-flags-rising-attacks-on-indian-christians-as-christmas-14cec12f69",
+   "title": "HRW flags rising attacks on Indian Christians as Christmas celebrations face disruption",
+   "summary": "Christian groups reported at least 416 attacks in first nine months of 2026. West Bengal recorded 60 incidents targeting Christians from May to Sept. Churches curtailed or cancelled Xmas events amid ...",
+   "url": "https://www.geo.tv/latest/696548-hrw-flags-rising-attacks-on-indian-christians-as-christmas-celebrations-face-disruption",
+   "canonical": "https://geo.tv/latest/696548-hrw-flags-rising-attacks-on-indian-christians-as-christmas-celebrations-face-disruption",
+   "publisher": "Geo News",
+   "publisherHome": "https://geo.tv",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T02:00:00.000Z",
+   "firstSeen": "2026-12-25T21:39:20.706Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.geo.tv/assets/uploads/updates/2026-12-26/696548_124845_updates.jpg",
+   "imageCredit": "Geo News",
+   "alsoReportedBy": []
   },
   {
    "id": "cfc2f1d01e",
@@ -45520,95 +45625,6 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261214T1040-POPE-ST-LUCY-MASS-ROME-1832417-1024x682.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9780264530",
-   "slug": "candace-cameron-bure-reveals-the-turning-point-in-her-christian-faith-9780264530",
-   "title": "Candace Cameron Bure Reveals the Turning Point in Her Christian Faith",
-   "summary": "Actress Candace Cameron Bure recently shared how the birth of her first child transformed her spiritual journey from simply professing Christianity to actively living out her faith.",
-   "url": "https://www.crosswalk.com/headlines/contributors/amber-ginter/candace-cameron-bure-reveals-the-turning-point-in-her-christian-faith.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/amber-ginter/candace-cameron-bure-reveals-the-turning-point-in-her-christian-faith.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T16:14:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/2024/06/06/36195/36195-candacecamersonbure-gettyimages-2149057284-vi_source_file.jpeg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f7c678e45c",
-   "slug": "ecumenical-patriarch-attended-presentation-of-research-findings-on-f7c678e45c",
-   "title": "Ecumenical Patriarch attended presentation of research findings on the historic church of Panagia Paramythia",
-   "summary": "The Ecumenical Patriarch Bartholomew attended, on the morning of Monday, December 14, 2026, an event organised by the Faculty of Architecture and Design of Özyeğin University in Constantinople to mark the completion of the research project for the documentation and conservation of the historic Church of Panagia Paramythia.",
-   "url": "https://orthodoxtimes.com/ecumenical-patriarch-attended-presentation-of-research-findings-on-the-historic-church-of-panagia-paramythia/",
-   "canonical": "https://orthodoxtimes.com/ecumenical-patriarch-attended-presentation-of-research-findings-on-the-historic-church-of-panagia-paramythia",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-14T16:12:04.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Turkey",
-   "countries": [
-    "Turkey"
-   ],
-   "region": "asia",
-   "category": "global",
-   "categories": [
-    "global",
-    "leaders"
-   ],
-   "sections": [
-    "history",
-    "global-church"
-   ],
-   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-87.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c8b34d821c",
-   "slug": "the-york-church-fire-shows-why-christians-cannot-retreat-from-the-c8b34d821c",
-   "title": "The York church fire shows why Christians cannot retreat from the world",
-   "summary": "The damage to a historic church in York is a reminder that Christians cannot preserve their spiritual and cultural inheritance by withdrawing from temporal affairs",
-   "url": "https://thecatholicherald.com/article/the-york-church-fire-shows-why-christians-cannot-retreat-from-the-world",
-   "canonical": "https://thecatholicherald.com/article/the-york-church-fire-shows-why-christians-cannot-retreat-from-the-world",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Thomas Colsy",
-   "date": "2026-12-14T16:00:21.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-14T154707.138.png",
-   "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
   }
  ]
