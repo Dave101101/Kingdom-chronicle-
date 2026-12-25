@@ -1,33 +1,4 @@
 {
- "12-13": {
-  "fetched": "2026-12-13T23:50:26.240Z",
-  "events": [
-   {
-    "year": 1294,
-    "text": "Saint Celestine V resigns the papacy after only five months to return to his previous life as an ascetic hermit.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V",
-    "page": "Pope Celestine V"
-   },
-   {
-    "year": 1545,
-    "text": "The Council of Trent begins as the embodiment of the Counter-Reformation.",
-    "url": "https://en.wikipedia.org/wiki/Council_of_Trent",
-    "page": "Council of Trent"
-   },
-   {
-    "year": 1818,
-    "text": "Cyril VI of Constantinople resigns from his position as Ecumenical Patriarch under pressure from the Ottoman Empire.",
-    "url": "https://en.wikipedia.org/wiki/Cyril_VI_of_Constantinople",
-    "page": "Cyril VI of Constantinople"
-   },
-   {
-    "year": 1959,
-    "text": "Archbishop Makarios III becomes the first President of Cyprus.",
-    "url": "https://en.wikipedia.org/wiki/List_of_archbishops_of_Cyprus",
-    "page": "List of archbishops of Cyprus"
-   }
-  ]
- },
  "12-14": {
   "fetched": "2026-12-14T22:12:20.058Z",
   "events": [
@@ -396,7 +367,7 @@
   ]
  },
  "12-25": {
-  "fetched": "2026-12-23T01:07:19.594Z",
+  "fetched": "2026-12-25T00:45:14.506Z",
   "events": [
    {
     "year": 36,
@@ -504,6 +475,35 @@
     "text": "British Prime Minister Winston Churchill addresses a joint meeting of the U.S. Congress.",
     "url": "https://en.wikipedia.org/wiki/Winston_Churchill's_address_to_the_United_States_Congress_(1941)",
     "page": "Winston Churchill's address to the United States Congress (1941)"
+   }
+  ]
+ },
+ "12-27": {
+  "fetched": "2026-12-25T00:45:14.506Z",
+  "events": [
+   {
+    "year": 1655,
+    "text": "Second Northern War/the Deluge: Monks at the Jasna Góra Monastery in Częstochowa are successful in fending off a month-long siege.",
+    "url": "https://en.wikipedia.org/wiki/Jasna_G%C3%B3ra_Monastery",
+    "page": "Jasna Góra Monastery"
+   },
+   {
+    "year": 1939,
+    "text": "The 7.8 Mw Erzincan earthquake shakes eastern Turkey with a maximum Mercalli intensity of XI (Extreme). At least 32,700 people were killed.",
+    "url": "https://en.wikipedia.org/wiki/1939_Erzincan_earthquake",
+    "page": "1939 Erzincan earthquake"
+   },
+   {
+    "year": 1983,
+    "text": "Pope John Paul II visits Mehmet Ali Ağca in Rebibbia's prison and personally forgives him for the 1981 attack on him in St. Peter's Square.",
+    "url": "https://en.wikipedia.org/wiki/Pope_John_Paul_II",
+    "page": "Pope John Paul II"
+   },
+   {
+    "year": 1997,
+    "text": "Protestant paramilitary leader Billy Wright is assassinated in Northern Ireland, United Kingdom.",
+    "url": "https://en.wikipedia.org/wiki/Billy_Wright_(loyalist)",
+    "page": "Billy Wright (loyalist)"
    }
   ]
  }
