@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-25T21:39:20.706Z",
+ "updated": "2026-12-25T23:27:59.352Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "a662784f40",
+   "slug": "archaeologists-reach-floor-of-sudans-great-church-of-jesus-largest-a662784f40",
+   "title": "Archaeologists reach floor of Sudan's 'Great Church of Jesus,' largest church in medieval Nubia",
+   "summary": "Archaeologists excavating the remains of a monumental church in northern Sudan have uncovered new evidence of the scale and influence of one of Africa’s medieval Christian kingdoms, bringing renewed attention to a period of the continent’s religious history previously unknown.",
+   "url": "https://www.christianpost.com/news/archaeologists-uncover-huge-medieval-church-in-sudan-desert.html",
+   "canonical": "https://christianpost.com/news/archaeologists-uncover-huge-medieval-church-in-sudan-desert.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christian Daily International",
+   "date": "2026-12-25T21:56:59.000Z",
+   "firstSeen": "2026-12-25T23:27:59.352Z",
+   "country": "Sudan",
+   "countries": [
+    "Sudan"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "4fce3e764d",
    "slug": "brian-harradine-defender-of-tasmania-trade-unions-and-life-4fce3e764d",
@@ -1504,14 +1535,20 @@
     "church-news"
    ],
    "sections": [],
-   "image": "",
-   "imageCredit": "",
+   "image": "https://dailypost.ng/cms-api/media/file/kaduna.jpg",
+   "imageCredit": "Daily Post Nigeria",
    "alsoReportedBy": [
     {
      "publisher": "Vanguard",
      "url": "https://www.vanguardngr.com/2026/12/400-muslims-join-christians-in-christmas-celebration-in-kaduna/",
      "canonical": "https://vanguardngr.com/2026/12/400-muslims-join-christians-in-christmas-celebration-in-kaduna",
      "date": "2026-12-25T10:32:00.000Z"
+    },
+    {
+     "publisher": "Daily Post Nigeria",
+     "url": "https://dailypost.ng/2026/12/25/over-400-muslims-join-christians-for-christmas-celebration-in-kaduna/",
+     "canonical": "https://dailypost.ng/2026/12/25/over-400-muslims-join-christians-for-christmas-celebration-in-kaduna",
+     "date": "2026-12-25T13:19:00.000Z"
     }
    ]
   },
@@ -2389,6 +2426,35 @@
    "sections": [],
    "image": "https://www.geo.tv/assets/uploads/updates/2026-12-26/696548_124845_updates.jpg",
    "imageCredit": "Geo News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a1248d842c",
+   "slug": "zardari-lauds-christian-communitys-role-a1248d842c",
+   "title": "Zardari lauds Christian community's role",
+   "summary": "President Asif Ali Zardari on Friday praised the contributions of the Christian community in Pakistan and stressed religious equality and freedom for minority communities on the occasion of Christmas.",
+   "url": "https://tribune.com.pk/story/2647457/zardari-lauds-christian-communitys-role",
+   "canonical": "https://tribune.com.pk/story/2647457/zardari-lauds-christian-communitys-role",
+   "publisher": "The Express Tribune",
+   "publisherHome": "https://tribune.com.pk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T02:00:00.000Z",
+   "firstSeen": "2026-12-25T23:27:59.352Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i.tribune.com.pk/media/images/461798234603-10/461798234603-10-640x480.webp",
+   "imageCredit": "The Express Tribune",
    "alsoReportedBy": []
   },
   {
@@ -3818,7 +3884,14 @@
    "sections": [],
    "image": "https://www.geo.tv/assets/uploads/updates/2026-12-25/696463_101910_updates.jpg",
    "imageCredit": "Geo News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Daily Times",
+     "url": "https://dailytimes.com.pk/1601989/christian-community-marks-christmas-with-religious-devotion-across-pakistan/",
+     "canonical": "https://dailytimes.com.pk/1601989/christian-community-marks-christmas-with-religious-devotion-across-pakistan",
+     "date": "2026-12-25T14:18:00.000Z"
+    }
+   ]
   },
   {
    "id": "0978e32d54",
@@ -45568,64 +45641,6 @@
      "date": "2026-12-14T16:26:00.000Z"
     }
    ]
-  },
-  {
-   "id": "063db1822e",
-   "slug": "synodality-and-steubenville-the-biggest-story-in-the-church-in-america-063db1822e",
-   "title": "Synodality and Steubenville: The biggest story in the Church in America",
-   "summary": "This is what independent journalism is all about, Charlie Brown.",
-   "url": "https://www.pillarcatholic.com/p/synodality-and-steubenville-the-biggest",
-   "canonical": "https://pillarcatholic.com/p/synodality-and-steubenville-the-biggest",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ed. Condon",
-   "date": "2026-12-14T16:21:43.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/youtube/w_728,c_limit/NCIUf8eYPqA",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d456f47fce",
-   "slug": "pope-leo-st-lucy-lost-her-eyes-but-teaches-us-to-see-what-matters-most-d456f47fce",
-   "title": "Pope Leo: St. Lucy lost her eyes, but teaches us to see what matters most",
-   "summary": "Celebrating Mass on the third Sunday of Advent, known as Gaudete Sunday, the Pope Leo XIV reflected on St. Lucy's association with light overcoming darkness. The post Pope Leo: St.",
-   "url": "https://www.osvnews.com/pope-leo-st-lucy-lost-her-eyes-but-teaches-us-to-see-what-matters-most/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-st-lucy-lost-her-eyes-but-teaches-us-to-see-what-matters-most",
-   "canonical": "https://osvnews.com/pope-leo-st-lucy-lost-her-eyes-but-teaches-us-to-see-what-matters-most",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Courtney Mares",
-   "date": "2026-12-14T16:20:20.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261214T1040-POPE-ST-LUCY-MASS-ROME-1832417-1024x682.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": []
   }
  ]
 }
