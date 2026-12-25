@@ -1,7 +1,152 @@
 {
- "updated": "2026-12-25T07:48:22.734Z",
+ "updated": "2026-12-25T09:37:20.111Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "215115fe93",
+   "slug": "chestertons-christmas-seeing-the-world-turned-upside-down-215115fe93",
+   "title": "Chesterton’s Christmas: seeing the world turned upside down",
+   "summary": "The writer saw in Dickens’s celebration of Christmas something deeper than festivity: the enduring traditions of Christendom and the astonishing mystery of Bethlehem",
+   "url": "https://thecatholicherald.com/article/chestertons-christmas-seeing-the-world-turned-upside-down",
+   "canonical": "https://thecatholicherald.com/article/chestertons-christmas-seeing-the-world-turned-upside-down",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Robert O’Brien",
+   "date": "2026-12-25T09:00:00.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/advent-2026-40030.jpg",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "12e408f0c8",
+   "slug": "advent-and-christmas-lectionaries-reveal-the-fullness-of-who-christ-is-12e408f0c8",
+   "title": "Advent and Christmas lectionaries reveal the fullness of who Christ is",
+   "summary": "On Christmas, it is the Gospels that take center stage, each of them indispensable. The cosmic and the particular are intertwined in a way our minds cannot comprehend.",
+   "url": "https://www.ncronline.org/opinion/ncr-voices/advent-and-christmas-lectionaries-reveal-fullness-who-christ",
+   "canonical": "https://ncronline.org/opinion/ncr-voices/advent-and-christmas-lectionaries-reveal-fullness-who-christ",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Michael Sean Winters",
+   "date": "2026-12-25T09:00:00.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f9f17041c3",
+   "slug": "the-nativity-of-our-lord-god-and-saviour-jesus-christ-f9f17041c3",
+   "title": "The Nativity of our Lord God and Saviour Jesus Christ",
+   "summary": "Our Lord Jesus Christ, the Savior of the world, was born of the Most Holy Virgin Mary in the city of Bethlehem during the reign of the emperor Augustus (Octavian).",
+   "url": "https://orthodoxtimes.com/the-nativity-of-our-lord-god-and-saviour-jesus-christ-4/",
+   "canonical": "https://orthodoxtimes.com/the-nativity-of-our-lord-god-and-saviour-jesus-christ-4",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-25T08:50:18.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2024/12/christmas.jpeg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bbf7637e8e",
+   "slug": "christmas-amid-conflict-a-palestinian-christians-perspective-bbf7637e8e",
+   "title": "Christmas amid conflict: A Palestinian Christian's perspective",
+   "summary": "Dr Salim Munayer speaks about the hardships facing Christians in the Holy Land, his concerns about the response of the Western Church and why he thinks genuine reconciliation requires more than an end to violence.",
+   "url": "https://www.christiantoday.com/news/christmas-amid-conflict-a-palestinian-christian-s-perspective",
+   "canonical": "https://christiantoday.com/news/christmas-amid-conflict-a-palestinian-christian-s-perspective",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-25T08:38:00.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146087.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3859b60a38",
+   "slug": "why-the-holy-lands-christian-communities-need-us-to-visit-3859b60a38",
+   "title": "Why the Holy Land’s Christian communities need us to visit",
+   "summary": "Brendan Metcalfe of Friends of the Holy Land describes what the absence of pilgrims has meant for Bethlehem and how Christians around the world can help communities in the Holy Land stay.",
+   "url": "https://www.christiantoday.com/news/why-the-holy-lands-christian-communities-need-us-to-visit",
+   "canonical": "https://christiantoday.com/news/why-the-holy-lands-christian-communities-need-us-to-visit",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-25T08:32:00.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146086.png",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
   {
    "id": "3f1de86816",
    "slug": "a-merry-christmas-from-the-catholic-herald-3f1de86816",
@@ -265,6 +410,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/24/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone/",
      "canonical": "https://catholicworldreport.com/2026/12/24/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
      "date": "2026-12-25T02:04:57.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26207/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+     "canonical": "https://aciafrica.org/news/26207/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+     "date": "2026-12-24T14:04:00.000Z"
     }
    ]
   },
@@ -563,7 +714,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798153930827.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "LiCAS.news",
+     "url": "https://www.licas.news/2026/12/25/pope-christs-birth-answers-the-longing-of-men-and-women-in-every-age-and-place/",
+     "canonical": "https://licas.news/2026/12/25/pope-christs-birth-answers-the-longing-of-men-and-women-in-every-age-and-place",
+     "date": "2026-12-25T09:24:18.000Z"
+    }
+   ]
   },
   {
    "id": "a6f29e1afd",
@@ -853,6 +1011,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "78d574d8c8",
+   "slug": "photos-show-christmas-festivities-across-muslim-majority-countries-78d574d8c8",
+   "title": "Photos Show Christmas Festivities Across Muslim-Majority Countries",
+   "summary": "From Christmas markets in Beirut to church services in Lahore, celebrations are taking place across Muslim-majority countries.",
+   "url": "https://www.newsweek.com/photos-show-christmas-festivities-across-muslim-majority-countries-12854815",
+   "canonical": "https://newsweek.com/photos-show-christmas-festivities-across-muslim-majority-countries-12854815",
+   "publisher": "Newsweek",
+   "publisherHome": "https://newsweek.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T19:00:00.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2309102609.jpg?w=1200&crop=1",
+   "imageCredit": "Newsweek",
+   "alsoReportedBy": []
+  },
+  {
    "id": "712139ebd6",
    "slug": "brighter-christmas-festivities-this-year-in-bethlehem-712139ebd6",
    "title": "Brighter Christmas festivities this year in Bethlehem",
@@ -969,6 +1156,35 @@
    "category": "leaders",
    "categories": [
     "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "568cf2fb58",
+   "slug": "thousands-gather-for-christmas-in-bethlehem-with-cautious-hope-568cf2fb58",
+   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+   "summary": "Thousands of people are gathering in Bethlehem’s Manger Square for Christmas Eve celebrations, lifting spirits in Jesus' birthplace as it struggles to rebound from years of wars and conflict.",
+   "url": "https://apnews.com/article/christmas-eve-bethlehem-palestinians-israel-eisenkot-33ce245cdd17082c8544603ff3b6232a",
+   "canonical": "https://apnews.com/article/christmas-eve-bethlehem-palestinians-israel-eisenkot-33ce245cdd17082c8544603ff3b6232a",
+   "publisher": "Associated Press News",
+   "publisherHome": "https://apnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T17:24:00.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
    ],
    "sections": [],
    "image": "",
@@ -1259,35 +1475,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "80c53cbb95",
-   "slug": "christmas-around-the-world-a-day-to-reflect-and-revel-80c53cbb95",
-   "title": "Christmas Around the World: A Day to Reflect and Revel",
-   "summary": "Christmas Day has arrived. In a year shadowed by persistent wars in Ukraine and Iran, and punctuated by a pivotal U. S. congressional election that reflected concerns over rising costs, the holiday ...",
-   "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "canonical": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-   "publisher": "The New York Times",
-   "publisherHome": "https://nytimes.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-24T16:00:00.000Z",
-   "firstSeen": "2026-12-25T05:59:52.897Z",
-   "country": "Ukraine",
-   "countries": [
-    "Ukraine"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "0978e32d54",
    "slug": "christmas-celebrations-face-growing-pressure-in-china-amid-0978e32d54",
    "title": "Christmas celebrations face growing pressure in China amid nationalist push",
@@ -1314,6 +1501,35 @@
    "sections": [],
    "image": "https://www.rfa.org/resizer/v2/BMOLHDATMBEL3IIB4WPPBUKTKA.jpg?smart=true&auth=51f8c6858ab1bb83f80d9ad956c24f4d3d8e939ad7bf32fa7ac452c6d096e68d&width=1200&height=630",
    "imageCredit": "Radio Free Asia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "80c53cbb95",
+   "slug": "christmas-around-the-world-a-day-to-reflect-and-revel-80c53cbb95",
+   "title": "Christmas Around the World: A Day to Reflect and Revel",
+   "summary": "Christmas Day has arrived. In a year shadowed by persistent wars in Ukraine and Iran, and punctuated by a pivotal U. S. congressional election that reflected concerns over rising costs, the holiday ...",
+   "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "canonical": "https://nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "publisher": "The New York Times",
+   "publisherHome": "https://nytimes.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-25T05:59:52.897Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -2342,6 +2558,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "61a081cbbf",
+   "slug": "attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-61a081cbbf",
+   "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
+   "summary": "Christians across the Middle East began Christmas celebrations as conflicts raged in the region. Israel struck Gaza, killing two people, while Yemen's Houthi rebels claimed new attacks on ...",
+   "url": "https://www.timesunion.com/news/article/attacks-hit-gaza-and-saudi-arabia-as-christmas-22596333.php",
+   "canonical": "https://timesunion.com/news/article/attacks-hit-gaza-and-saudi-arabia-as-christmas-22596333.php",
+   "publisher": "Times Union",
+   "publisherHome": "https://timesunion.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T11:04:00.000Z",
+   "firstSeen": "2026-12-25T09:37:20.111Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine",
+    "Saudi Arabia",
+    "Lebanon"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "cd97fc9d4a",
    "slug": "patriarch-of-bulgaria-let-us-open-our-hearts-to-our-fellow-human-cd97fc9d4a",
    "title": "Patriarch of Bulgaria: “Let us open our hearts to our fellow human beings”",
@@ -2397,7 +2644,14 @@
    "sections": [],
    "image": "https://substackcdn.com/image/fetch/$s_!0jid!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b22b2c3-256b-4595-b119-00b966e45bf3_900x557.jpeg",
    "imageCredit": "The Pillar",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Christian Today",
+     "url": "https://www.christiantoday.com/news/holy-land-christians-celebrate-christmas-amid-fears-for-their-future",
+     "canonical": "https://christiantoday.com/news/holy-land-christians-celebrate-christmas-amid-fears-for-their-future",
+     "date": "2026-12-25T08:28:00.000Z"
+    }
+   ]
   },
   {
    "id": "2ce91631b9",
@@ -45307,241 +45561,6 @@
    ],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8bb663fee2",
-   "slug": "pope-leo-to-receive-bavarian-leader-soder-at-the-vatican-8bb663fee2",
-   "title": "Pope Leo to receive Bavarian leader Söder at the Vatican",
-   "summary": "Pope Leo XIV is due to receive Bavarian State Premier Markus Söder for a private audience at the Vatican later this week, Söder said on Monday, describing it as a \"great honour.",
-   "url": "https://www.yahoo.com/news/world/articles/pope-leo-receive-bavarian-leader-134835107.html",
-   "canonical": "https://yahoo.com/news/world/articles/pope-leo-receive-bavarian-leader-134835107.html",
-   "publisher": "Yahoo News",
-   "publisherHome": "https://yahoo.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T05:48:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City",
-    "Germany"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://s.yimg.com/lo/mysterio/api/39faaa460defe7b8e534b4903f834675a958b15456f4b6961ae849bdefc338ec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F6005208e70297eaecbdf98d5525aa782.jpg",
-   "imageCredit": "Yahoo",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f5c9472525",
-   "slug": "kenyas-political-goons-bring-violence-into-churches-as-elections-loom-f5c9472525",
-   "title": "Kenya’s ‘Political Goons’ Bring Violence Into Churches As Elections Loom",
-   "summary": "“Goonism” refers to young, mostly unemployed, men hired to break up meetings, intimidate opponents, and attack civil gatherings.",
-   "url": "https://religionunplugged.com/news/kenya-political-goons-bring-violence-into-the-church-as-2027-elections-loom",
-   "canonical": "https://religionunplugged.com/news/kenya-political-goons-bring-violence-into-the-church-as-2027-elections-loom",
-   "publisher": "Religion Unplugged",
-   "publisherHome": "https://religionunplugged.com",
-   "sourceId": "religionunplugged",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Joseph Maina",
-   "date": "2026-12-14T05:01:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya"
-   ],
-   "region": "africa",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1796677530022-Z909JSL5ZTD4ZIWVEIVI/Kenya+goonism+YouTube+screenshot.webp?format=1500w",
-   "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cae6f1ce99",
-   "slug": "why-the-church-should-care-about-the-hemp-ban-cae6f1ce99",
-   "title": "Why the church should care about the hemp ban",
-   "summary": "One of my medicines just became harder to get. I have been using cannabis for several years now. It has helped me with sleep, chronic pain and now with nausea from chemotherapy.",
-   "url": "https://baptistnews.com/article/why-the-church-should-care-about-the-hemp-ban/",
-   "canonical": "https://baptistnews.com/article/why-the-church-should-care-about-the-hemp-ban",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Ashley Robinson",
-   "date": "2026-12-14T04:24:56.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_328567010.jpg?fit=150%2C62&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e99e44b33b",
-   "slug": "cardinal-david-to-lawmakers-national-budget-is-the-peoples-purse-e99e44b33b",
-   "title": "Cardinal David to lawmakers: National budget is ‘the people’s purse’",
-   "summary": "Cardinal Pablo Virgilio David challenged a lawmaker’s defense of changes made by",
-   "url": "https://cbcpnews.net/cbcpnews/cardinal-david-to-lawmakers-national-budget-is-the-peoples-purse/",
-   "canonical": "https://cbcpnews.net/cbcpnews/cardinal-david-to-lawmakers-national-budget-is-the-peoples-purse",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-14T04:09:16.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261209-CardinalDavid-KalookanCathedral-01.jpg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "21744d1fb1",
-   "slug": "pope-names-7-new-cardinals-21744d1fb1",
-   "title": "Pope names 7 new cardinals",
-   "summary": "Pope Leo XIV will create his first seven cardinals at a consistory scheduled for Feb. 22, 2027, he announced",
-   "url": "https://cbcpnews.net/cbcpnews/pope-names-7-new-cardinals/",
-   "canonical": "https://cbcpnews.net/cbcpnews/pope-names-7-new-cardinals",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-14T03:51:04.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/20261213-POPELEOXIV-ANGELUS-VATICANMEDIA-01.jpeg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e2dbbead05",
-   "slug": "pope-leo-names-seven-new-cardinals-in-first-appointments-of-his-papacy-e2dbbead05",
-   "title": "Pope Leo Names Seven New Cardinals In First Appointments Of His Papacy",
-   "summary": "New York Archbishop Ronald Hicks joins six other appointees, as Leo seeks to balance global representation with traditional Church leadership centres.",
-   "url": "https://www.arise.tv/pope-leo-names-seven-new-cardinals-in-first-appointments-of-his-papacy/",
-   "canonical": "https://arise.tv/pope-leo-names-seven-new-cardinals-in-first-appointments-of-his-papacy",
-   "publisher": "Arise News",
-   "publisherHome": "https://arise.tv",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T03:42:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://global.ariseplay.com/amg/www.arise.tv/uploads/2025/11/Pope-Leo-XIV-Lists-Nigeria-As-One-Of-The-Countries-Where-Christians-Are-Persecuted-.jpeg",
-   "imageCredit": "Arise News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1f0a016298",
-   "slug": "china-sentences-pastor-to-six-and-a-half-years-in-prison-over-audio-1f0a016298",
-   "title": "China sentences pastor to six-and-a-half years in prison over audio Bible distribution",
-   "summary": "A Chinese court sentenced Protestant pastor Huang Yizi to six-and-a-half years in prison on December 8 on charges of “illegal business operations” connected to his distribution of audio Bible players, ...",
-   "url": "https://www.dailymirror.lk/international/China-sentences-pastor-to-six-and-a-half-years-in-prison-over-audio-Bible-distribution/107-357254",
-   "canonical": "https://dailymirror.lk/international/China-sentences-pastor-to-six-and-a-half-years-in-prison-over-audio-Bible-distribution/107-357254",
-   "publisher": "Daily Mirror",
-   "publisherHome": "https://dailymirror.lk",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-14T03:01:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "China",
-   "countries": [
-    "China"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_d367e58b74.jpg",
-   "imageCredit": "Daily Mirror",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7ca33f273c",
-   "slug": "southeast-asias-ai-chip-trade-puts-catholic-business-ethics-to-test-7ca33f273c",
-   "title": "Southeast Asia’s AI chip trade puts Catholic business ethics to test",
-   "summary": "The region’s growing technology industry challenges Catholic professionals to uphold honesty and moral responsibility despite mounting commercial pressures",
-   "url": "https://www.licas.news/2026/12/14/southeast-asias-ai-chip-trade-puts-catholic-business-ethics-to-test/",
-   "canonical": "https://licas.news/2026/12/14/southeast-asias-ai-chip-trade-puts-catholic-business-ethics-to-test",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Benedict Tang",
-   "date": "2026-12-14T02:00:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Asia",
-   "countries": [],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20261028__D4MK8HK__v1__HighRes__MalaysiaCrimeTechnologyAi-768x512.jpg",
-   "imageCredit": "LiCAS.news",
    "alsoReportedBy": []
   }
  ]
