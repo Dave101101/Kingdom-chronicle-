@@ -1,7 +1,94 @@
 {
- "updated": "2026-12-25T05:59:52.897Z",
+ "updated": "2026-12-25T07:48:22.734Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "3f1de86816",
+   "slug": "a-merry-christmas-from-the-catholic-herald-3f1de86816",
+   "title": "A Merry Christmas from the Catholic Herald",
+   "summary": "As the Church breaks her Advent fast, the Editor reflects on the Word made flesh and thanks the readers who made this a year of renewal",
+   "url": "https://thecatholicherald.com/article/a-merry-christmas-from-the-catholic-herald",
+   "canonical": "https://thecatholicherald.com/article/a-merry-christmas-from-the-catholic-herald",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Edward Barrett-Shortt",
+   "date": "2026-12-25T07:00:21.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-22T151108.460.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c662ff17c0",
+   "slug": "archbishop-john-wilson-urges-catholics-to-share-the-joy-of-christ-c662ff17c0",
+   "title": "Archbishop John Wilson urges Catholics to share the joy of Christ this Christmas",
+   "summary": "In his Christmas message, the Archbishop of Southwark encourages Catholics to encounter Christ through Scripture and the Eucharist, and to share his love with others, particularly those experiencing loneliness and suffering",
+   "url": "https://thecatholicherald.com/article/archbishop-john-wilson-urges-catholics-to-share-the-joy-of-christ-this-christmas",
+   "canonical": "https://thecatholicherald.com/article/archbishop-john-wilson-urges-catholics-to-share-the-joy-of-christ-this-christmas",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-25T07:00:00.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/archbshop-wilson-christmas.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cc6e05b3af",
+   "slug": "attack-on-christianity-gop-lawmakers-slam-satanic-christmas-display-cc6e05b3af",
+   "title": "'Attack on Christianity': GOP lawmakers slam satanic Christmas display in Wisconsin state capitol",
+   "summary": "Republican lawmakers shared photos this week of a satanic display in the Wisconsin state capitol building, calling it an “attack on Christianity” just days before the Christmas holiday.",
+   "url": "https://www.christianpost.com/news/gop-lawmakers-slam-satanic-displays-in-wisconsin-state-capitol.html",
+   "canonical": "https://christianpost.com/news/gop-lawmakers-slam-satanic-displays-in-wisconsin-state-capitol.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Ian M. Giatti",
+   "date": "2026-12-25T05:52:09.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273238_w_550_413_588_437.jpg?v=20261225005250",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "91fffeedbe",
    "slug": "which-way-should-we-face-at-christmas-91fffeedbe",
@@ -27,6 +114,93 @@
    "sections": [],
    "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-The_Nativity_with_Donors_and_Saints_Jerome_and_Leonard_MET_DT1476.jpg",
    "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "04bb5590f8",
+   "slug": "how-to-keep-christ-in-christmas-when-gifts-steal-the-focus-04bb5590f8",
+   "title": "How to keep Christ in Christmas when gifts steal the focus",
+   "summary": "Exchanging gifts is a joy, but our satisfaction can't depend on what is under the tree. Psalm 73 points families to a treasure that lasts.",
+   "url": "https://www.christianpost.com/voices/how-to-keep-christ-in-christmas-when-gifts-steal-the-focus.html",
+   "canonical": "https://christianpost.com/voices/how-to-keep-christ-in-christmas-when-gifts-steal-the-focus.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Chuck Bentley",
+   "date": "2026-12-25T05:31:20.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273233_w_550_367_580_364.jpg?v=20261225003332",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6a18234ce4",
+   "slug": "whose-son-is-jesus-the-bible-gives-5-answers-6a18234ce4",
+   "title": "Whose son is Jesus? The Bible gives 5 answers",
+   "summary": "Many of us will hear Isaiah's promise this Christmas that \"to us a son is given.\" But whose Son is He? The Bible's five answers show why Christ is all we need Him to be.",
+   "url": "https://www.christianpost.com/voices/whose-son-is-jesus-the-bible-gives-5-answers.html",
+   "canonical": "https://christianpost.com/voices/whose-son-is-jesus-the-bible-gives-5-answers.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "John Stonestreet and Timothy D Padgett",
+   "date": "2026-12-25T05:07:01.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273232_w_550_309_547_177.jpg?v=20261225002839",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "163de266fb",
+   "slug": "charlie-brown-was-wrong-about-christmas-commercialism-163de266fb",
+   "title": "Charlie Brown was wrong about Christmas commercialism",
+   "summary": "Charlie Brown spends his Christmas special decrying commercialism. It's one of many reasons he's rightly called a blockhead.",
+   "url": "https://www.christianpost.com/voices/charlie-brown-was-wrong-about-christmas-commercialism.html",
+   "canonical": "https://christianpost.com/voices/charlie-brown-was-wrong-about-christmas-commercialism.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Rod D. Martin",
+   "date": "2026-12-25T05:00:10.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "opinion"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273230_w_550_357.jpg?v=20261225002730",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -204,6 +378,35 @@
    "sections": [],
    "image": "https://persecution.org/wp-content/uploads/2026/12/Myanmar-church-1.jpg",
    "imageCredit": "International Christian Concern",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e19e438b98",
+   "slug": "pakistans-ambassador-in-washington-felicitates-christian-community-on-e19e438b98",
+   "title": "Pakistan’s ambassador in Washington felicitates Christian community on Christmas, stresses interfaith harmony",
+   "summary": "Pakistan’s Ambassador to the United States Rizwan Saeed Sheikh on Friday extended heartfelt felicitations to the Christian community ...",
+   "url": "https://www.app.com.pk/diplomatic-corner/pakistans-ambassador-in-washington-felicitates-christian-community-on-christmas-stresses-interfaith-harmony/",
+   "canonical": "https://app.com.pk/diplomatic-corner/pakistans-ambassador-in-washington-felicitates-christian-community-on-christmas-stresses-interfaith-harmony",
+   "publisher": "Associated Press Of Pakistan",
+   "publisherHome": "https://app.com.pk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T23:48:00.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -1085,6 +1288,93 @@
    "alsoReportedBy": []
   },
   {
+   "id": "0978e32d54",
+   "slug": "christmas-celebrations-face-growing-pressure-in-china-amid-0978e32d54",
+   "title": "Christmas celebrations face growing pressure in China amid nationalist push",
+   "summary": "Christians report restrictions on religious gatherings as campaigns discourage the celebration of Western holidays.",
+   "url": "https://www.rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure/",
+   "canonical": "https://rfa.org/english/china/2026/12/25/china-christans-face-growing-pressure",
+   "publisher": "Radio Free Asia",
+   "publisherHome": "https://rfa.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.rfa.org/resizer/v2/BMOLHDATMBEL3IIB4WPPBUKTKA.jpg?smart=true&auth=51f8c6858ab1bb83f80d9ad956c24f4d3d8e939ad7bf32fa7ac452c6d096e68d&width=1200&height=630",
+   "imageCredit": "Radio Free Asia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e77324a177",
+   "slug": "religious-harmony-stressed-as-christmas-2026-festivities-begin-across-e77324a177",
+   "title": "Religious harmony stressed as Christmas 2026 festivities begin across Pakistan",
+   "summary": "The Christian community in Pakistan is celebrating Christmas today (25 December 2026), joining millions of people around the world in marking ...",
+   "url": "https://pakobserver.net/religious-harmony-stressed-as-christmas-2026-festivities-begin-across-pakistan/",
+   "canonical": "https://pakobserver.net/religious-harmony-stressed-as-christmas-2026-festivities-begin-across-pakistan",
+   "publisher": "Pakistan Observer",
+   "publisherHome": "https://pakobserver.net",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9a75fd9556",
+   "slug": "eisenkot-wishes-christians-worldwide-merry-christmas-9a75fd9556",
+   "title": "Eisenkot wishes Christians worldwide Merry Christmas",
+   "summary": "You are an integral part of the Israeli story, in the place that is the cradle of Christianity,” the prime minister told Christian citizens.",
+   "url": "https://www.clevelandjewishnews.com/jns/eisenkot-wishes-christians-worldwide-merry-christmas/article_33d10f3e-bd5f-5218-85b3-befaf378f148.html",
+   "canonical": "https://clevelandjewishnews.com/jns/eisenkot-wishes-christians-worldwide-merry-christmas/article_33d10f3e-bd5f-5218-85b3-befaf378f148.html",
+   "publisher": "Cleveland Jewish News",
+   "publisherHome": "https://clevelandjewishnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "Israel",
+   "countries": [
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "cc670c86cd",
    "slug": "how-kenyan-women-celebrate-christmas-in-a-coastal-village-cc670c86cd",
    "title": "How Kenyan Women Celebrate Christmas in a Coastal Village",
@@ -1324,6 +1614,35 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/ARCHBISHOP-MAKARIOS.jpeg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "37984ed6fb",
+   "slug": "christmas-celebrated-across-pakistan-civil-military-leadership-greets-37984ed6fb",
+   "title": "Christmas celebrated across Pakistan; civil, military leadership greets Christian community",
+   "summary": "Pakistan celebrates Christmas as leaders extend greetings, while authorities ensure security, traffic and sanitation arrangements.",
+   "url": "https://www.samaa.tv/2087362858-christmas-celebrated-across-pakistan-civil-military-leadership-greets-christian-community",
+   "canonical": "https://samaa.tv/2087362858-christmas-celebrated-across-pakistan-civil-military-leadership-greets-christian-community",
+   "publisher": "Samaa TV",
+   "publisherHome": "https://samaa.tv",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T14:15:00.000Z",
+   "firstSeen": "2026-12-25T07:48:22.734Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45224,361 +45543,6 @@
    "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20261028__D4MK8HK__v1__HighRes__MalaysiaCrimeTechnologyAi-768x512.jpg",
    "imageCredit": "LiCAS.news",
    "alsoReportedBy": []
-  },
-  {
-   "id": "533e9d2be8",
-   "slug": "filipino-educators-in-thailand-renew-faith-and-missionary-commitment-533e9d2be8",
-   "title": "Filipino educators in Thailand renew faith and missionary commitment",
-   "summary": "The annual recollection strengthens professional solidarity and provides spiritual support for Filipino teachers navigating the challenges of overseas employment",
-   "url": "https://www.licas.news/2026/12/14/filipino-educators-in-thailand-renew-faith-and-missionary-commitment/",
-   "canonical": "https://licas.news/2026/12/14/filipino-educators-in-thailand-renew-faith-and-missionary-commitment",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Chainarong Monthienvichienchai",
-   "date": "2026-12-14T01:52:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines",
-    "Thailand"
-   ],
-   "region": "asia",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/3-6-768x406.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1adc695721",
-   "slug": "women-reflect-on-answering-the-call-of-emmaus-2026-1adc695721",
-   "title": "Women reflect on answering the call of Emmaus 2026",
-   "summary": "The Catholic Women’s Network celebrated the third year of its Emmaus spiritual accompaniment program with about 50 women gathering in Leichhardt on 9 December.",
-   "url": "https://catholicweekly.com.au/women-reflect-on-answering-the-call-of-emmaus-2026/?utm_source=rss&utm_medium=rss&utm_campaign=women-reflect-on-answering-the-call-of-emmaus-2026",
-   "canonical": "https://catholicweekly.com.au/women-reflect-on-answering-the-call-of-emmaus-2026",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Elizabeth Nunes",
-   "date": "2026-12-14T01:19:38.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/IMG_6809-scaled-e1797211102394.jpeg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4c526e9737",
-   "slug": "remittances-cannot-hug-back-an-islamic-ethic-of-care-for-filipino-4c526e9737",
-   "title": "Remittances cannot hug back: An Islamic ethic of care for Filipino migrant workers’ families",
-   "summary": "A child is a trust — something placed in a parent's hands by God, for which the parent will one day be asked to account",
-   "url": "https://www.licas.news/2026/12/14/remittances-cannot-hug-back-an-islamic-ethic-of-care-for-filipino-migrant-workers-families/",
-   "canonical": "https://licas.news/2026/12/14/remittances-cannot-hug-back-an-islamic-ethic-of-care-for-filipino-migrant-workers-families",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ahmad Sayyid Al Adam",
-   "date": "2026-12-14T00:44:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20260319__A3VJ9Z7__v1__HighRes__PhilippinesIranUsIsraelWar-768x512.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6408e3ceea",
-   "slug": "philippa-martyr-the-best-way-to-receive-holy-communion-6408e3ceea",
-   "title": "Philippa Martyr: The best way to receive Holy Communion",
-   "summary": "We have lots of choices about how to receive Holy Communion. So is there really a best way? asks Philippa Martyr",
-   "url": "https://catholicweekly.com.au/best-way-to-receive-holy-communion/?utm_source=rss&utm_medium=rss&utm_campaign=best-way-to-receive-holy-communion",
-   "canonical": "https://catholicweekly.com.au/best-way-to-receive-holy-communion",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Dr Philippa Martyr",
-   "date": "2026-12-14T00:18:15.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2024/10/20241002T0500-CARDINAL-PAROLIN-UN-MASS-1782715-scaled.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "25497c6e8f",
-   "slug": "sixty-years-of-british-christmas-postage-stamps-25497c6e8f",
-   "title": "Sixty years of British Christmas postage stamps",
-   "summary": "Sixty years ago, two six-year-old children designed Britain’s first Christmas stamps. Since then, these miniature works of art have carried images of the Nativity and Christmas customs into millions of British homes.",
-   "url": "https://www.christiantoday.com/news/sixty-years-of-british-christmas-postage-stamps",
-   "canonical": "https://christiantoday.com/news/sixty-years-of-british-christmas-postage-stamps",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-13T23:48:28.076Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/59/145944.png",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8e53a0dd60",
-   "slug": "church-welcomes-new-nuncio-to-australia-8e53a0dd60",
-   "title": "Church welcomes new Nuncio to Australia",
-   "summary": "Pope Leo XIV has appointed the Most Reverend Charles John Brown as Apostolic Nuncio to Australia.",
-   "url": "https://catholicweekly.com.au/church-welcomes-new-nuncio-to-australia/?utm_source=rss&utm_medium=rss&utm_campaign=church-welcomes-new-nuncio-to-australia",
-   "canonical": "https://catholicweekly.com.au/church-welcomes-new-nuncio-to-australia",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "ACBC Media Blog",
-   "date": "2026-12-13T23:41:44.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/ABP-CHARLES-BROWN-CBCP-02-scaled.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Leader",
-     "url": "https://catholicleader.com.au/news/australia/church-welcomes-new-papal-nuncio-to-australia/",
-     "canonical": "https://catholicleader.com.au/news/australia/church-welcomes-new-papal-nuncio-to-australia",
-     "date": "2026-12-14T16:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "3208a8528d",
-   "slug": "four-pioneering-priests-mark-milestone-in-cambodias-postwar-catholic-3208a8528d",
-   "title": "Four pioneering priests mark milestone in Cambodia’s postwar Catholic revival",
-   "summary": "The anniversary reflects decades of Catholic recovery following religious persecution, displacement, and the near destruction of Church institutions",
-   "url": "https://www.licas.news/2026/12/14/four-pioneering-priests-mark-milestone-in-cambodias-postwar-catholic-revival/",
-   "canonical": "https://licas.news/2026/12/14/four-pioneering-priests-mark-milestone-in-cambodias-postwar-catholic-revival",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "LiCAS.news reporter, Cambodia",
-   "date": "2026-12-13T23:34:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Cambodia",
-   "countries": [
-    "Cambodia"
-   ],
-   "region": "asia",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/1-1-768x542.jpeg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a101933925",
-   "slug": "australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-a101933925",
-   "title": "Australian bishops welcome New York-born Archbishop Charles Brown as nuncio",
-   "summary": "The archbishop, a former Vatican doctrinal official, will oversee the search for new bishops in Australia, where appointments have waited on a nuncio since June.",
-   "url": "https://www.ewtnnews.com/world/asia-pacific/australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-nuncio",
-   "canonical": "https://ewtnnews.com/world/asia-pacific/australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-nuncio",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "EWTN News Staff",
-   "date": "2026-12-13T23:21:51.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Australia",
-   "countries": [
-    "Australia",
-    "United States"
-   ],
-   "region": "oceania",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/55a85eb8-a2c2-4d42-b821-59ad96e13fb1?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/13/australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-nuncio/",
-     "canonical": "https://catholicworldreport.com/2026/12/13/australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-nuncio",
-     "date": "2026-12-13T23:21:51.000Z"
-    },
-    {
-     "publisher": "CBCP News",
-     "url": "https://cbcpnews.net/cbcpnews/australian-bishops-welcome-new-nuncio-archbishop-brown/",
-     "canonical": "https://cbcpnews.net/cbcpnews/australian-bishops-welcome-new-nuncio-archbishop-brown",
-     "date": "2026-12-14T10:26:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "d4a9d5bdf1",
-   "slug": "pakistans-blasphemy-laws-cast-a-daily-shadow-over-believers-d4a9d5bdf1",
-   "title": "Pakistan’s blasphemy laws cast a daily shadow over believers",
-   "summary": "Believers in Pakistan wake up each day expecting persecution for their faith, as recent legislation in Punjab Province reminds us of.",
-   "url": "https://www.mnnonline.org/news/pakistans-blasphemy-laws-cast-a-daily-shadow-over-believers/",
-   "canonical": "https://mnnonline.org/news/pakistans-blasphemy-laws-cast-a-daily-shadow-over-believers",
-   "publisher": "Mission Network News",
-   "publisherHome": "https://mnnonline.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-13T21:01:00.000Z",
-   "firstSeen": "2026-12-20T09:59:14.395Z",
-   "country": "Pakistan",
-   "countries": [
-    "Pakistan"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution",
-    "religious-freedom"
-   ],
-   "sections": [],
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/04/muhammad-taha-khan-CCTIwsKSgo-unsplash-1-e1776479685552.jpg",
-   "imageCredit": "Mission Network News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "88db4aec00",
-   "slug": "secam-lauds-pope-leo-xivs-naming-of-two-african-archbishops-to-the-88db4aec00",
-   "title": "SECAM Lauds Pope Leo XIV’s Naming of Two African Archbishops to the College of Cardinals",
-   "summary": "The Symposium of Episcopal Conferences of Africa and Madagascar (SECAM) has lauded by Pope Leo XIV’s naming of two African Archbishops among the seven new Cardinals as “a source of encouragement for the Church in Africa.”",
-   "url": "https://www.aciafrica.org/news/25973/secam-lauds-pope-leo-xivs-naming-of-two-african-archbishops-to-the-college-of-cardinals",
-   "canonical": "https://aciafrica.org/news/25973/secam-lauds-pope-leo-xivs-naming-of-two-african-archbishops-to-the-college-of-cardinals",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-13T19:27:00.000Z",
-   "firstSeen": "2026-12-14T14:05:15.851Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-14t092644_1797236971.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cb0b521687",
-   "slug": "pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday-cb0b521687",
-   "title": "Pope Leo XIV calls for Christian joy on Gaudete Sunday",
-   "summary": "On the third Sunday of Advent, known as Gaudete Sunday, the pope urged Catholics to bring light to those who are suffering.",
-   "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday",
-   "canonical": "https://ewtnnews.com/vatican/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Antonio Tarallo",
-   "date": "2026-12-13T18:47:00.000Z",
-   "firstSeen": "2026-12-13T23:48:28.076Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/9afd769c-433d-4edd-9a53-2c7b5079a76e?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/13/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday/",
-     "canonical": "https://catholicworldreport.com/2026/12/13/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday",
-     "date": "2026-12-13T18:47:00.000Z"
-    },
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25969/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday-2026",
-     "canonical": "https://aciafrica.org/news/25969/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday-2026",
-     "date": "2026-12-13T09:47:00.000Z"
-    }
-   ]
   }
  ]
 }
