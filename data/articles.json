@@ -1,7 +1,154 @@
 {
- "updated": "2026-12-26T14:52:19.182Z",
+ "updated": "2026-12-26T16:41:19.374Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "cf3e07dbae",
+   "slug": "the-enduring-catholic-roots-of-a-scandinavian-christmas-cf3e07dbae",
+   "title": "The enduring Catholic roots of a Scandinavian Christmas",
+   "summary": "From St Lucia’s candlelit processions to ancient festive dishes, Scandinavia’s Christmas traditions bear enduring witness to its Catholic ancestry",
+   "url": "https://thecatholicherald.com/article/the-enduring-catholic-roots-of-a-scandinavian-christmas",
+   "canonical": "https://thecatholicherald.com/article/the-enduring-catholic-roots-of-a-scandinavian-christmas",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Max-Martin Skalenius",
+   "date": "2026-12-26T16:00:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-26T161142.855.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b239d30851",
+   "slug": "archbishop-kulbokas-missiles-strike-kyiv-as-christmas-truce-ends-in-b239d30851",
+   "title": "Archbishop Kulbokas: Missiles strike Kyiv as Christmas truce ends in Ukraine",
+   "summary": "Archbishop Visvaldas Kulbokas, Apostolic Nuncio to Ukraine, tells Vatican News about his recent visit to Zaporizhzhia, where he spent Christmas Eve with the Latin-rite Catholic community and celebrated Christmas Day with the Greek Catholic community.",
+   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html",
+   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-26T15:47:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/26/11/1798279916859.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "44614950c3",
+   "slug": "patriarch-of-alexandria-may-fear-turn-into-hope-and-division-into-44614950c3",
+   "title": "Patriarch of Alexandria: May fear turn into hope and division into brotherhood",
+   "summary": "Patriarch Theodoros II of Alexandria and All Africa presided over the Christmas celebrations in Cairo on Friday, December 25, 2026. The Patriarch presided over Matins and the Divine Liturgy, concelebrating with Metropolitan Nikodimos of Memphis, Patriarchal Vicar of Cairo, and Bishop Stephanos of Hippo.",
+   "url": "https://orthodoxtimes.com/patriarch-of-alexandria-may-fear-turn-into-hope-and-division-into-brotherhood/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-alexandria-may-fear-turn-into-hope-and-division-into-brotherhood",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-26T15:24:08.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/alexandreias-xmas-2026-1-820x1024.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b88bfc5850",
+   "slug": "estonia-metropolitan-eugene-steps-down-from-holy-synod-ahead-of-legal-b88bfc5850",
+   "title": "Estonia: Metropolitan Eugene steps down from Holy Synod ahead of legal deadline",
+   "summary": "Just three days before the deadline set by the Estonian authorities for the Estonian Christian Orthodox Church to comply with new legislation, Metropolitan Eugene requested to step down from the Holy Synod of the Church, which falls under the jurisdiction of the Moscow Patriarchate.",
+   "url": "https://orthodoxtimes.com/estonia-metropolitan-eugene-steps-down-from-holy-synod-ahead-of-legal-deadline/",
+   "canonical": "https://orthodoxtimes.com/estonia-metropolitan-eugene-steps-down-from-holy-synod-ahead-of-legal-deadline",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-26T15:09:45.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "Estonia",
+   "countries": [
+    "Estonia"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/evgenios.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "05bb0bb060",
+   "slug": "senate-in-pakistan-passes-bill-raising-marriage-age-in-khyber-05bb0bb060",
+   "title": "Senate in Pakistan passes bill raising marriage age in Khyber Pakhtunkhwa",
+   "summary": "Pakistan’s Senate on Thursday (Dec. 24) passed a bill raising the minimum marriage age to 18 for both sexes in the northwestern Khyber Pakhtunkhwa Province, with the aim of protecting Christian and Hindu girls from forced marriages/conversions.",
+   "url": "https://www.christiandaily.com/news/senate-in-pakistan-passes-bill-raising-marriage-age-in-khyber-pakhtunkhwa",
+   "canonical": "https://christiandaily.com/news/senate-in-pakistan-passes-bill-raising-marriage-age-in-khyber-pakhtunkhwa",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-26T15:07:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4571.png",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
   {
    "id": "806ff65e87",
    "slug": "cardinal-rigali-who-led-philadelphia-and-st-louis-archdioceses-dies-806ff65e87",
@@ -58,7 +205,48 @@
    "sections": [],
    "image": "https://morningstarnews.org/wp-content/uploads/2026/12/Pastor-Ahamada-Hasakya-was-attacked-in-Kaiti-Butaleja-District-Uganda-on-Dec.-15-2026.-Morning-Star-News-242x300.jpg",
    "imageCredit": "Morning Star News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Christian Daily International",
+     "url": "https://www.christiandaily.com/news/attack-leaves-pastor-in-uganda-with-broken-leg",
+     "canonical": "https://christiandaily.com/news/attack-leaves-pastor-in-uganda-with-broken-leg",
+     "date": "2026-12-26T15:23:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "167e463e3d",
+   "slug": "catholic-bioethicists-critical-of-new-organ-donation-procedure-167e463e3d",
+   "title": "Catholic bioethicists critical of new organ donation procedure",
+   "summary": "The technique restarts the heart to preserve organs for donation, but deliberately prevents blood flow to the brain.",
+   "url": "https://www.ewtnnews.com/world/us/public-comment-closes-dec-28-on-new-rules-for-controversial-organ-procurment-method",
+   "canonical": "https://ewtnnews.com/world/us/public-comment-closes-dec-28-on-new-rules-for-controversial-organ-procurment-method",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Amira Abuzeid",
+   "date": "2026-12-26T14:00:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/32bcfeca-77b5-4460-bc50-2757c01d29e5?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/catholic-bioethicists-critical-of-new-organ-donation-procedure/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/catholic-bioethicists-critical-of-new-organ-donation-procedure",
+     "date": "2026-12-26T14:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "e053f80adb",
@@ -172,7 +360,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/dabef9d1-f6bd-4616-8668-8793d3d50114?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/silent-nights-in-lebanons-mountains-the-monastery-of-the-divine-nativity/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/silent-nights-in-lebanons-mountains-the-monastery-of-the-divine-nativity",
+     "date": "2026-12-26T13:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "23a52e5479",
@@ -295,6 +490,40 @@
    "alsoReportedBy": []
   },
   {
+   "id": "26051c6b8b",
+   "slug": "when-does-christmas-actually-end-here-are-the-different-views-26051c6b8b",
+   "title": "When does Christmas actually end? Here are the different views",
+   "summary": "Just how many days is Christmas? When should you take the tree down and remove the decorations?",
+   "url": "https://www.ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
+   "canonical": "https://ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Christine Rousselle",
+   "date": "2026-12-26T12:00:00.000Z",
+   "firstSeen": "2026-12-26T14:52:19.182Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/images/three-kings?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/when-does-christmas-actually-end-here-are-the-different-views/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/when-does-christmas-actually-end-here-are-the-different-views",
+     "date": "2026-12-26T12:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "902939d9d1",
    "slug": "why-christmas-should-last-until-candlemas-902939d9d1",
    "title": "Why Christmas should last until Candlemas",
@@ -321,33 +550,6 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/advent-2026-40044.jpg",
    "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "26051c6b8b",
-   "slug": "when-does-christmas-actually-end-here-are-the-different-views-26051c6b8b",
-   "title": "When does Christmas actually end? Here are the different views",
-   "summary": "Just how many days is Christmas? When should you take the tree down and remove the decorations?",
-   "url": "https://www.ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
-   "canonical": "https://ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Christine Rousselle",
-   "date": "2026-12-26T12:00:00.000Z",
-   "firstSeen": "2026-12-26T14:52:19.182Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/images/three-kings?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -409,7 +611,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/9eb8d72a-b16f-4cae-b42a-ec2ab89a4c01?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
+     "date": "2026-12-26T14:33:55.000Z"
+    }
+   ]
   },
   {
    "id": "029dad027b",
@@ -646,7 +855,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/shutterstock_66722119?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/new-catholic-dating-app-zelie-puts-prayer-at-center-of-dating-experience/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/new-catholic-dating-app-zelie-puts-prayer-at-center-of-dating-experience",
+     "date": "2026-12-26T11:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "c4de21430b",
@@ -788,7 +1004,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/9eb8d72a-b16f-4cae-b42a-ec2ab89a4c01?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/st-stephen-visiting-the-spot-where-the-first-martyr-died-3/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/st-stephen-visiting-the-spot-where-the-first-martyr-died-3",
+     "date": "2026-12-26T09:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "72dda2f258",
@@ -900,7 +1123,20 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/a550b104-1da6-48a5-80c7-a85defe7ce07?f=auto",
    "imageCredit": "EWTN",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/pope-leo-mourns-cardinal-rigali-philadelphia-archbishop-who-gave-years-of-service-to-church/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/pope-leo-mourns-cardinal-rigali-philadelphia-archbishop-who-gave-years-of-service-to-church",
+     "date": "2026-12-26T13:38:51.000Z"
+    },
+    {
+     "publisher": "National Catholic Register",
+     "url": "https://www.ncregister.com/cna/ewtn-news-pope-leo-mourns-cardinal-rigali",
+     "canonical": "https://ncregister.com/cna/ewtn-news-pope-leo-mourns-cardinal-rigali",
+     "date": "2026-12-26T07:36:00.000Z"
+    }
+   ]
   },
   {
    "id": "4e896bfde6",
@@ -1340,6 +1576,64 @@
      "date": "2026-12-25T23:56:32.000Z"
     }
    ]
+  },
+  {
+   "id": "79daf546a3",
+   "slug": "christians-in-china-face-tighter-curbs-on-christmas-gatherings-amid-79daf546a3",
+   "title": "Christians in China face tighter curbs on Christmas gatherings amid nationalist push: Report",
+   "summary": "Underground Christian churches in China face severe restrictions on Christmas gatherings amid a growing nationalist push discouraging Western ...",
+   "url": "https://www.ap7am.com/en/142293/christians-in-china-face-tighter-curbs-on-christmas-gatherings-amid-nationalist-push-report",
+   "canonical": "https://ap7am.com/en/142293/christians-in-china-face-tighter-curbs-on-christmas-gatherings-amid-nationalist-push-report",
+   "publisher": "ap7am.com",
+   "publisherHome": "https://ap7am.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T23:53:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://imgc.ap7am.com/bimg/cr-20261226_80af4b083c5429c9.jpg?format=webp",
+   "imageCredit": "AP7AM",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "047633b0fa",
+   "slug": "christmas-2026-churches-attacked-christians-harassed-across-india-047633b0fa",
+   "title": "Christmas 2026: Churches Attacked, Christians Harassed Across India",
+   "summary": "Churches were attacked, worshippers assaulted and Christmas celebrations disrupted across India, with multiple incidents reported in West Bengal and other states ...",
+   "url": "https://www.outlookindia.com/national/christmas-2026-attacks-on-christians-india",
+   "canonical": "https://outlookindia.com/national/christmas-2026-attacks-on-christians-india",
+   "publisher": "Outlook India",
+   "publisherHome": "https://outlookindia.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T23:43:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cf-images.assettype.com/outlookindia/2026-12-26/8neewlov/Christmas-prayers-in-Guwahati.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "imageCredit": "Outlook India",
+   "alsoReportedBy": []
   },
   {
    "id": "ac718717cd",
@@ -1944,6 +2238,37 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4cd25978c3",
+   "slug": "kalacha-church-where-biblical-stories-meet-northern-kenyas-heritage-4cd25978c3",
+   "title": "Kalacha Church: Where biblical stories meet Northern Kenya’s heritage",
+   "summary": "The church’s biblical paintings and unusual architecture offer a different perspective on the heritage of the Chalbi Desert region.",
+   "url": "https://www.the-star.co.ke/news/big-read/2026-10-31-kalacha-church-a-hidden-attraction-on-the-edge-of-the-chalbi-desert",
+   "canonical": "https://the-star.co.ke/news/big-read/2026-10-31-kalacha-church-a-hidden-attraction-on-the-edge-of-the-chalbi-desert",
+   "publisher": "The Star",
+   "publisherHome": "https://the-star.co.ke",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T16:01:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://cdn.radioafrica.digital/image/2026/10/2bae3b1b-347d-488b-9a19-f6d16ca30946.webp?1798303397122",
+   "imageCredit": "The Star",
    "alsoReportedBy": []
   },
   {
@@ -4120,6 +4445,35 @@
    "sections": [],
    "image": "https://www.morungexpress.com/uploads/2026/12/78930221_1798200438_202612254061102.webp",
    "imageCredit": "The Morung Express",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d1f0d045cd",
+   "slug": "s-korea-celebrates-christmas-with-masses-church-services-d1f0d045cd",
+   "title": "S. Korea celebrates Christmas with masses, church services",
+   "summary": "Churches across South Korea are holding Christmas services and masses to celebrate the birth of Jesus Christ. Seoul’s Myeongdong Cathedral is holding its Christmas Day Mass, which started at noon, ...",
+   "url": "https://www.military-stuff.org/s-korea-celebrates-christmas-with-masses-church-services/",
+   "canonical": "https://military-stuff.org/s-korea-celebrates-christmas-with-masses-church-services",
+   "publisher": "The Military Channel",
+   "publisherHome": "https://military-stuff.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T04:00:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "South Korea",
+   "countries": [
+    "South Korea"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i.ytimg.com/vi/79p-_qu_lyY/maxresdefault.jpg",
+   "imageCredit": "military-stuff",
    "alsoReportedBy": []
   },
   {
@@ -45228,312 +45582,6 @@
    "image": "https://cruxnow.com/wp-content/uploads/2026/12/Father-Paulo-Silvestre-1.jpg",
    "imageCredit": "Crux",
    "alsoReportedBy": []
-  },
-  {
-   "id": "7217214b63",
-   "slug": "when-marriages-break-church-must-not-abandon-fathers-7217214b63",
-   "title": "When marriages break, Church must not abandon fathers",
-   "summary": "Catholic pastoral care must protect children’s relationships with both parents while recognizing the struggles of separated and divorced fathers",
-   "url": "https://www.licas.news/2026/12/15/when-marriages-break-church-must-not-abandon-fathers/",
-   "canonical": "https://licas.news/2026/12/15/when-marriages-break-church-must-not-abandon-fathers",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Benedict Tang",
-   "date": "2026-12-15T06:25:54.000Z",
-   "firstSeen": "2026-12-15T07:12:44.648Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20130405__Hkg8450296__v1001__HighRes__FblAsiaSinCorruptionSex-768x452.jpg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2728247928",
-   "slug": "evangelical-leaders-tony-perkins-and-al-mohler-criticise-donald-trump-2728247928",
-   "title": "Evangelical Leaders Tony Perkins and Al Mohler Criticise Donald Trump Over NVIDIA CEO Reinstatement",
-   "summary": "Donald Trump faces criticism from evangelical leaders Tony Perkins and Albert Mohler over his defence of reinstated NVIDIA CEO Jensen Huang ...",
-   "url": "https://www.ibtimes.co.uk/evangelical-leaders-tony-perkins-al-mohler-criticise-donald-trump-over-nvidia-ceo-reinstatement-1838913",
-   "canonical": "https://ibtimes.co.uk/evangelical-leaders-tony-perkins-al-mohler-criticise-donald-trump-over-nvidia-ceo-reinstatement-1838913",
-   "publisher": "International Business Times UK",
-   "publisherHome": "https://ibtimes.co.uk",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T06:24:00.000Z",
-   "firstSeen": "2026-12-15T15:04:26.663Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://d.ibtimes.co.uk/en/full/1843185/donald-trump-jensen-huang.png",
-   "imageCredit": "International Business Times UK",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8cf92e53a7",
-   "slug": "mexico-says-pope-leo-xiv-agreed-to-visit-though-vatican-sets-no-date-8cf92e53a7",
-   "title": "Mexico Says Pope Leo XIV Agreed to Visit, Though Vatican Sets No Date",
-   "summary": "Pope Leo XIV has agreed in principle to visit Mexico, according to the Interior Ministry, but the Vatican has not confirmed a date, venue or itinerary.",
-   "url": "https://www.latintimes.com/mexico-says-pope-leo-xiv-agreed-visit-though-vatican-sets-no-date-602765",
-   "canonical": "https://latintimes.com/mexico-says-pope-leo-xiv-agreed-visit-though-vatican-sets-no-date-602765",
-   "publisher": "Latin Times",
-   "publisherHome": "https://latintimes.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T06:15:00.000Z",
-   "firstSeen": "2026-12-15T15:04:26.663Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City",
-    "Mexico"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://d.latintimes.com/en/full/596209/pope-leo-visits-peru.jpg",
-   "imageCredit": "Latin Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "22a3119f18",
-   "slug": "thai-catholics-adjust-christmas-observances-to-mourn-queen-mother-22a3119f18",
-   "title": "Thai Catholics adjust Christmas observances to mourn Queen Mother Sirikit",
-   "summary": "Bishops encourage the faithful to participate in traditional mourning rites while remaining faithful to Christian beliefs and practices",
-   "url": "https://www.licas.news/2026/12/15/thai-catholics-adjust-christmas-observances-to-mourn-queen-mother-sirikit/",
-   "canonical": "https://licas.news/2026/12/15/thai-catholics-adjust-christmas-observances-to-mourn-queen-mother-sirikit",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Chainarong Monthienvichienchai",
-   "date": "2026-12-15T05:50:53.000Z",
-   "firstSeen": "2026-12-15T07:12:44.648Z",
-   "country": "Thailand",
-   "countries": [
-    "Thailand"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/1-2-768x513.jpeg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "20da7f91e9",
-   "slug": "the-burden-of-administration-20da7f91e9",
-   "title": "The Burden of Administration",
-   "summary": "Hildegard of Bingen, though a visionary and mystic, knew that the gifts and burdens of administration are central to Christian leadership.",
-   "url": "https://livingchurch.org/covenant/hildegard-and-the-necessary-burden-of-administration/",
-   "canonical": "https://livingchurch.org/covenant/hildegard-and-the-necessary-burden-of-administration",
-   "publisher": "The Living Church",
-   "publisherHome": "https://livingchurch.org",
-   "sourceId": "livingchurch",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Lauren Whitnah",
-   "date": "2026-12-15T05:25:13.000Z",
-   "firstSeen": "2026-12-15T07:12:44.648Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-Hirsau-Kloster-Marienkapelle-242-GewoelbeschlussStein-Hildegard_von_Bingen-2026-gje.jpg",
-   "imageCredit": "The Living Church",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4e8d33daf9",
-   "slug": "baugh-foundation-announces-scholarships-for-children-of-cbf-pastors-4e8d33daf9",
-   "title": "Baugh Foundation announces scholarships for children of CBF pastors",
-   "summary": "Children of pastors serving Cooperative Baptist Fellowship churches may qualify for a new $15,000-per-year academic scholarship from the Eula Mae and John Baugh Foundation. The scholarship is available to children of active, paid, ordained pastors serving congregations that have maintained...",
-   "url": "https://baptistnews.com/article/baugh-foundation-announces-scholarships-for-children-of-cbf-pastors/",
-   "canonical": "https://baptistnews.com/article/baugh-foundation-announces-scholarships-for-children-of-cbf-pastors",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Mark Wingfield",
-   "date": "2026-12-15T05:22:33.000Z",
-   "firstSeen": "2026-12-15T05:24:28.440Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_2662045899.jpg?fit=150%2C62&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ad48397721",
-   "slug": "the-churchs-obligation-to-the-poor-has-nothing-to-do-with-secular-ad48397721",
-   "title": "The Church’s Obligation To The Poor Has Nothing To Do With Secular Approval",
-   "summary": "(ANALYSIS) A South Korean study linking belief in Satan, demons and hell to views on poverty draws questionable conclusions from survey data. But Christianity has long recognized both personal responsibility and systemic injustice.",
-   "url": "https://religionunplugged.com/news/church-obligation-to-the-poor-has-nothing-to-do-with-secular-approval",
-   "canonical": "https://religionunplugged.com/news/church-obligation-to-the-poor-has-nothing-to-do-with-secular-approval",
-   "publisher": "Religion Unplugged",
-   "publisherHome": "https://religionunplugged.com",
-   "sourceId": "religionunplugged",
-   "kind": "christian",
-   "tier": 2,
-   "author": "John Mac Ghlionn",
-   "date": "2026-12-15T05:01:00.000Z",
-   "firstSeen": "2026-12-15T05:24:28.440Z",
-   "country": "South Korea",
-   "countries": [
-    "South Korea"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1794946721035-LDS0X65Q4N4U59NC3JXX/image-asset.jpeg?format=1500w",
-   "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d160fdd850",
-   "slug": "church-draws-doj-backing-after-accusing-dem-led-city-of-crossing-the-d160fdd850",
-   "title": "Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom",
-   "summary": "The Department of Justice backs St. George Greek Orthodox Church against Norwalk, saying its zoning fight over live music may reflect religious discrimination.",
-   "url": "https://www.yahoo.com/news/us/articles/church-draws-doj-backing-accusing-110042395.html",
-   "canonical": "https://yahoo.com/news/us/articles/church-draws-doj-backing-accusing-110042395.html",
-   "publisher": "Yahoo News",
-   "publisherHome": "https://yahoo.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T03:00:00.000Z",
-   "firstSeen": "2026-12-15T15:04:26.663Z",
-   "country": "Greece",
-   "countries": [
-    "Greece"
-   ],
-   "region": "europe",
-   "category": "religious-freedom",
-   "categories": [
-    "religious-freedom"
-   ],
-   "sections": [],
-   "image": "https://s.yimg.com/lo/mysterio/api/8dccc79573acf107a8c0775aa6b2df6afa79bb56ab87a2cd3b1bb6a6ca10debc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffox_news_text_979%2Ff1b4256b1c7c7d5c7b6edd069dda56ee.jpg",
-   "imageCredit": "Yahoo",
-   "alsoReportedBy": [
-    {
-     "publisher": "Fox News",
-     "url": "https://www.foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom",
-     "canonical": "https://foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom",
-     "date": "2026-12-15T03:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "72cb154fa2",
-   "slug": "knights-of-columbus-donate-2-millionth-coat-through-coats-for-kids-72cb154fa2",
-   "title": "Knights of Columbus donate 2 millionth coat through Coats for Kids programme",
-   "summary": "The milestone was marked with the distribution of 1,000 winter coats at Catholic schools across New York City, including the presentation of a symbolic golden coat to a Bronx pupil",
-   "url": "https://thecatholicherald.com/article/knights-of-columbus-donate-2-millionth-coat-through-coats-for-kids-programme",
-   "canonical": "https://thecatholicherald.com/article/knights-of-columbus-donate-2-millionth-coat-through-coats-for-kids-programme",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Christine Rousselle",
-   "date": "2026-12-15T00:43:27.000Z",
-   "firstSeen": "2026-12-15T01:48:04.291Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Coats%20for%20Kids%20Two%20Millionth-3.JPG",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8e876733b7",
-   "slug": "russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-8e876733b7",
-   "title": "Russia announces ceasefire in Ukraine for Catholic and Orthodox Christmas, the New Year",
-   "summary": "During the ceasefires, “all artillery fire, missile strikes, air strikes, precision-guided weapons of all types, and unmanned aerial vehicles will be completely suspended” in Ukraine, Russia said.",
-   "url": "https://www.ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year",
-   "canonical": "https://ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Amira Abuzeid",
-   "date": "2026-12-15T00:39:14.000Z",
-   "firstSeen": "2026-12-15T01:48:04.291Z",
-   "country": "Ukraine",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/1fee2e56-ead6-465f-b357-3ef24e6d888b?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/14/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year/",
-     "canonical": "https://catholicworldreport.com/2026/12/14/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year",
-     "date": "2026-12-15T00:39:14.000Z"
-    },
-    {
-     "publisher": "ACI Africa",
-     "url": "https://www.aciafrica.org/news/25987/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year",
-     "canonical": "https://aciafrica.org/news/25987/russia-announces-ceasefire-in-ukraine-for-catholic-and-orthodox-christmas-the-new-year",
-     "date": "2026-12-14T20:29:00.000Z"
-    }
-   ]
   }
  ]
 }
