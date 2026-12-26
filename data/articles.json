@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:30:29.700Z",
+ "updated": "2026-12-26T18:52:38.649Z",
  "count": 1500,
  "articles": [
   {
@@ -1756,6 +1756,35 @@
    "sections": [],
    "image": "https://cf-images.assettype.com/outlookindia/2026-12-26/8neewlov/Christmas-prayers-in-Guwahati.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
    "imageCredit": "Outlook India",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f2b3606d8b",
+   "slug": "india-cannot-become-christian-or-muslim-nation-up-man-booked-over-f2b3606d8b",
+   "title": "‘India cannot become Christian or Muslim nation’: UP man booked over alleged anti-Christian remarks",
+   "summary": "A man has been booked in Ballia, Uttar Pradesh, for allegedly posting videos with objectionable remarks about Christianity outside a church on Christmas.",
+   "url": "https://english.mathrubhumi.com/news/crime/up-ballia-man-booked-objectionable-remarks-christianity-ptie1bo957o",
+   "canonical": "https://english.mathrubhumi.com/news/crime/up-ballia-man-booked-objectionable-remarks-christianity-ptie1bo957o",
+   "publisher": "Mathrubhumi English",
+   "publisherHome": "https://english.mathrubhumi.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T23:01:00.000Z",
+   "firstSeen": "2026-12-26T18:52:38.649Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1w0prw085ahpd5iuo2p/0/arrest.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
+   "imageCredit": "Mathrubhumi English",
    "alsoReportedBy": []
   },
   {
@@ -45561,33 +45590,6 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-14T134643.834.png",
    "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "18c194a8ef",
-   "slug": "ayaan-hirsi-ali-european-christianity-under-siege-as-governments-fail-18c194a8ef",
-   "title": "Ayaan Hirsi Ali: European Christianity 'under siege' as governments fail to act",
-   "summary": "A potential €500 fine is being used to deter terror attacks.",
-   "url": "https://www.christiantoday.com/news/ayaan-hirsi-ali-european-christianity-under-siege-as-governments-fail-to-act",
-   "canonical": "https://christiantoday.com/news/ayaan-hirsi-ali-european-christianity-under-siege-as-governments-fail-to-act",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-15T07:52:00.000Z",
-   "firstSeen": "2026-12-15T09:01:37.764Z",
-   "country": "Europe",
-   "countries": [],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]
