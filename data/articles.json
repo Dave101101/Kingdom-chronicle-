@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:53:36.186Z",
+ "updated": "2026-12-26T07:42:08.256Z",
  "count": 1500,
  "articles": [
   {
@@ -257,6 +257,35 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/b793adc3-c4ce-455d-a87a-f601e2b9cd23?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ac718717cd",
+   "slug": "social-media-postings-lead-to-booking-for-anti-christian-remarks-ac718717cd",
+   "title": "Social Media Postings Lead To Booking For Anti-Christian Remarks",
+   "summary": "A man identifying as Rudracharya Maharaj has been booked in Ballia, Uttar Pradesh, for allegedly posting videos on social media containing objectionable remarks about Christianity. The videos, ...",
+   "url": "https://www.rediff.com/news/report/ballia-man-booked-for-objectionable-remarks-on-christianity/20261226.htm",
+   "canonical": "https://rediff.com/news/report/ballia-man-booked-for-objectionable-remarks-on-christianity/20261226.htm",
+   "publisher": "Rediff",
+   "publisherHome": "https://rediff.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T22:19:00.000Z",
+   "firstSeen": "2026-12-26T07:42:08.256Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://im.rediff.com/1200-630/news/2026/oct/mob-clash-shields-from-behind-01.png",
+   "imageCredit": "Rediff.com",
    "alsoReportedBy": []
   },
   {
@@ -573,6 +602,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "fbafe8ab56",
+   "slug": "methodist-prelate-warns-christians-against-immorality-urges-nigerians-fbafe8ab56",
+   "title": "Methodist prelate warns Christians against immorality, urges Nigerians to share responsibility for nation’s challenges",
+   "summary": "The Prelate of the Methodist Church Nigeria, His Eminence, Dr. Oliver Abba, has urged Christians to shun drunkenness, fornication and ...",
+   "url": "https://championnews.com.ng/methodist-prelate-warns-christians-against-immorality-urges-nigerians-to-share-responsibility-for-nations-challenges/",
+   "canonical": "https://championnews.com.ng/methodist-prelate-warns-christians-against-immorality-urges-nigerians-to-share-responsibility-for-nations-challenges",
+   "publisher": "Champion Newspapers LTD",
+   "publisherHome": "https://championnews.com.ng",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T16:01:00.000Z",
+   "firstSeen": "2026-12-26T05:53:36.186Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://championnews.com.ng/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-7.21.17-PM.jpeg",
+   "imageCredit": "Champion Newspapers LTD",
+   "alsoReportedBy": []
+  },
+  {
    "id": "4fbbe58455",
    "slug": "have-some-christmas-courage-like-chinas-christians-4fbbe58455",
    "title": "Have some Christmas courage, like China's Christians",
@@ -604,20 +662,20 @@
    "alsoReportedBy": []
   },
   {
-   "id": "fbafe8ab56",
-   "slug": "methodist-prelate-warns-christians-against-immorality-urges-nigerians-fbafe8ab56",
-   "title": "Methodist prelate warns Christians against immorality, urges Nigerians to share responsibility for nation’s challenges",
-   "summary": "The Prelate of the Methodist Church Nigeria, His Eminence, Dr. Oliver Abba, has urged Christians to shun drunkenness, fornication and ...",
-   "url": "https://championnews.com.ng/methodist-prelate-warns-christians-against-immorality-urges-nigerians-to-share-responsibility-for-nations-challenges/",
-   "canonical": "https://championnews.com.ng/methodist-prelate-warns-christians-against-immorality-urges-nigerians-to-share-responsibility-for-nations-challenges",
-   "publisher": "Champion Newspapers LTD",
-   "publisherHome": "https://championnews.com.ng",
+   "id": "10d25938fc",
+   "slug": "christmas-tinubu-support-group-urges-christians-to-promote-unity-says-10d25938fc",
+   "title": "Christmas: Tinubu Support Group Urges Christians To Promote Unity, Says National Cohesion Key To Lasting Progress",
+   "summary": "Tinubu Support Group has urged Christians to promote unity as national unity remains essential for lasting progress. The group, under the aegis of 313 Network for Asiwaju 2027 has also urged ...",
+   "url": "https://independent.ng/christmas-tinubu-support-group-urges-christians-to-promote-unity-says-national-cohesion-key-to-lasting-progress/",
+   "canonical": "https://independent.ng/christmas-tinubu-support-group-urges-christians-to-promote-unity-says-national-cohesion-key-to-lasting-progress",
+   "publisher": "Independent Newspaper Nigeria",
+   "publisherHome": "https://independent.ng",
    "sourceId": "bing",
    "kind": "general",
    "tier": 3,
    "author": "",
    "date": "2026-12-25T16:01:00.000Z",
-   "firstSeen": "2026-12-26T05:53:36.186Z",
+   "firstSeen": "2026-12-26T07:42:08.256Z",
    "country": "Nigeria",
    "countries": [
     "Nigeria"
@@ -628,8 +686,37 @@
     "church-news"
    ],
    "sections": [],
-   "image": "https://championnews.com.ng/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-7.21.17-PM.jpeg",
-   "imageCredit": "Champion Newspapers LTD",
+   "image": "https://independent.ng/wp-content/uploads/2026/12/President-Tinubu.jpg",
+   "imageCredit": "Independent Newspaper Nigeria",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "4741da11e5",
+   "slug": "christian-community-in-sindh-celebrates-christmas-with-traditional-4741da11e5",
+   "title": "Christian community in Sindh celebrates Christmas with traditional zeal",
+   "summary": "Many bakeries in Karachi run out of Christmas cakes; Bilawal, Aseefa attend Xmas celebration at Larkana church.",
+   "url": "https://www.dawn.com/news/2053809/christian-community-in-sindh-celebrates-christmas-with-traditional-zeal",
+   "canonical": "https://dawn.com/news/2053809/christian-community-in-sindh-celebrates-christmas-with-traditional-zeal",
+   "publisher": "Dawn",
+   "publisherHome": "https://dawn.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T16:01:00.000Z",
+   "firstSeen": "2026-12-26T07:42:08.256Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -1326,6 +1413,12 @@
      "url": "https://cbcpnews.net/cbcpnews/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law/",
      "canonical": "https://cbcpnews.net/cbcpnews/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
      "date": "2026-12-25T18:21:42.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26211/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
+     "canonical": "https://aciafrica.org/news/26211/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law",
+     "date": "2026-12-25T11:25:00.000Z"
     }
    ]
   },
@@ -1651,6 +1744,12 @@
      "url": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power/",
      "canonical": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
      "date": "2026-12-25T18:15:31.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26209/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
+     "canonical": "https://aciafrica.org/news/26209/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
+     "date": "2026-12-25T09:51:00.000Z"
     }
    ]
   },
@@ -4053,6 +4152,12 @@
      "url": "https://minutemirror.com.pk/christian-community-celebrates-christmas-across-pakistan-with-religious-fervour-679179/",
      "canonical": "https://minutemirror.com.pk/christian-community-celebrates-christmas-across-pakistan-with-religious-fervour-679179",
      "date": "2026-12-25T06:59:00.000Z"
+    },
+    {
+     "publisher": "Radio Pakistan",
+     "url": "https://www.radio.gov.pk/25-12-2026/christian-community-in-pakistan-celebrates-christmas-today",
+     "canonical": "https://radio.gov.pk/25-12-2026/christian-community-in-pakistan-celebrates-christmas-today",
+     "date": "2026-12-25T00:44:00.000Z"
     }
    ]
   },
@@ -45488,103 +45593,6 @@
      "date": "2026-12-14T18:26:00.000Z"
     }
    ]
-  },
-  {
-   "id": "536a6b9963",
-   "slug": "pope-urges-priests-to-rethink-ministry-engage-youth-in-an-536a6b9963",
-   "title": "Pope urges priests to rethink ministry, engage youth in an increasingly secular world",
-   "summary": "As secularization continues to reshape society, Pope Leo XIV called on priests to rekindle faith, hope and charity, reexamine their pastoral priorities and root themselves more deeply in the Gospel.",
-   "url": "https://www.osvnews.com/pope-urges-priests-to-rethink-ministry-engage-youth-in-an-increasingly-secular-world/?utm_source=rss&utm_medium=rss&utm_campaign=pope-urges-priests-to-rethink-ministry-engage-youth-in-an-increasingly-secular-world",
-   "canonical": "https://osvnews.com/pope-urges-priests-to-rethink-ministry-engage-youth-in-an-increasingly-secular-world",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Josephine Peterson",
-   "date": "2026-12-14T18:14:27.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2024/12/unnamed-file.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Weekly",
-     "url": "https://catholicweekly.com.au/pope-urges-priests-to-rethink-ministry-type/?utm_source=rss&utm_medium=rss&utm_campaign=pope-urges-priests-to-rethink-ministry-type",
-     "canonical": "https://catholicweekly.com.au/pope-urges-priests-to-rethink-ministry-type",
-     "date": "2026-12-14T22:18:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "e87aa4a455",
-   "slug": "cardinal-parolin-speaks-by-phone-with-iranian-president-pezeshkian-e87aa4a455",
-   "title": "Cardinal Parolin speaks by phone with Iranian President Pezeshkian",
-   "summary": "During a telephone call with Iranian President Masoud Pezeshkian, Cardinal Secretary of State Pietro Parolin conveys Pope Leo XIV’s closeness to the Iranian people and reiterates the need for dialogue to achieve a just and lasting peace in the Middle East.",
-   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html",
-   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-14T18:13:55.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Iran",
-   "countries": [
-    "Iran"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/dvb.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "834d0260f4",
-   "slug": "russian-drone-strike-torches-monastery-church-in-ukraine-report-834d0260f4",
-   "title": "Russian drone strike torches monastery church in Ukraine: report",
-   "summary": "A Russian drone strike set off a fire that destroyed a village church belonging to the Sviatohirsk Lavra, a major Orthodox monastery in the Donetsk region of eastern Ukraine, according to reports.",
-   "url": "https://www.christianpost.com/news/russian-drone-strike-burns-monastery-church-in-ukraine-report.html",
-   "canonical": "https://christianpost.com/news/russian-drone-strike-burns-monastery-church-in-ukraine-report.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Anugrah Kumar",
-   "date": "2026-12-14T18:09:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Ukraine",
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273108_w_550_367_566_409.jpg?v=20261214130959",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
   }
  ]
 }
