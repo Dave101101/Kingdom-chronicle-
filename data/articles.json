@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:27:59.352Z",
+ "updated": "2026-12-25T23:59:31.757Z",
  "count": 1500,
  "articles": [
   {
@@ -2238,6 +2238,33 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7050e4359a",
+   "slug": "middle-east-leaders-mark-christmas-call-for-unity-at-christmas-7050e4359a",
+   "title": "Middle East Leaders Mark Christmas Call for Unity at Christmas",
+   "summary": "Leaders across the Middle East extended Christmas greetings to Christian communities, calling for peace in 2027, reaffirming their commitment to religious coexistence and expressing hopes for greater ...",
+   "url": "https://themedialine.org/headlines/middle-east-leaders-mark-christmas-with-calls-for-peace-and-religious-unity-in-2027/",
+   "canonical": "https://themedialine.org/headlines/middle-east-leaders-mark-christmas-with-calls-for-peace-and-religious-unity-in-2027",
+   "publisher": "The Media Line",
+   "publisherHome": "https://themedialine.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T03:14:00.000Z",
+   "firstSeen": "2026-12-25T23:59:31.757Z",
+   "country": "Asia",
+   "countries": [],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://themedialine.org/wp-content/uploads/2026/12/ab50511d-99e0-46aa-878a-d3cd067f5bb6.jpeg",
+   "imageCredit": "The Media Line",
    "alsoReportedBy": []
   },
   {
@@ -45603,44 +45630,6 @@
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/Rustic-Joy-to-the-World-Sign.jpg?fit=150%2C70&ssl=1",
    "imageCredit": "Baptist News Global",
    "alsoReportedBy": []
-  },
-  {
-   "id": "e6f63e4cab",
-   "slug": "what-the-black-sheep-in-the-vatican-nativity-scene-really-means-e6f63e4cab",
-   "title": "What the black sheep in the Vatican Nativity scene really means",
-   "summary": "An ox, an ass, and a black sheep — here’s the hidden meaning of this year’s Vatican portrayal of the birth of Jesus.",
-   "url": "https://www.ewtnnews.com/vatican/what-the-black-sheep-in-the-vatican-nativity-scene-really-means",
-   "canonical": "https://ewtnnews.com/vatican/what-the-black-sheep-in-the-vatican-nativity-scene-really-means",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Ishmael Adibuah",
-   "date": "2026-12-14T16:26:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cdn.ewtn.com/v1/8cbba16f-bfb3-4989-b1f5-fe899c90322e?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/14/what-the-black-sheep-in-the-vatican-nativity-scene-really-means/",
-     "canonical": "https://catholicworldreport.com/2026/12/14/what-the-black-sheep-in-the-vatican-nativity-scene-really-means",
-     "date": "2026-12-14T16:26:00.000Z"
-    }
-   ]
   }
  ]
 }
