@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-26T07:42:08.256Z",
+ "updated": "2026-12-26T09:29:59.998Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "d56e5ab119",
+   "slug": "christmas-celebrated-with-splendor-at-the-phanar-d56e5ab119",
+   "title": "Christmas celebrated with splendor at the Phanar",
+   "summary": "The Nativity of our Lord Jesus Christ was celebrated with great splendor and in an atmosphere of spiritual joy at the headquarters of the Ecumenical Patriarchate. On Friday morning, December 25, 2026, Ecumenical Patriarch Bartholomew presided over the Divine Liturgy at the Patriarchal Church of Saint George.",
+   "url": "https://orthodoxtimes.com/christmas-celebrated-with-splendor-at-the-phanar/",
+   "canonical": "https://orthodoxtimes.com/christmas-celebrated-with-splendor-at-the-phanar",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-26T09:00:53.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/i-eorti-ton-christougennon-sto-fanari-2-683x1024.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3bb5eebd24",
+   "slug": "lords-day-reflection-filled-with-wisdom-3bb5eebd24",
+   "title": "Lord's Day Reflection: Filled with wisdom!",
+   "summary": "As the Church celebrates the Feast of the Holy Family of Jesus, Mary, and Joseph, Fr. Edmund Power reflects on the theme: “Filled with wisdom!\"",
+   "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html",
+   "canonical": "https://vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-26T09:00:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/09/30/Sunday-Gospel-Reflection1AEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "72dda2f258",
+   "slug": "almodovars-bitter-christmas-ends-the-cinematic-year-with-a-quiet-bang-72dda2f258",
+   "title": "Almodóvar's 'Bitter Christmas' ends the cinematic year with a quiet bang",
+   "summary": "The prologue of John's Gospel declares \"the word became flesh and made his dwelling among us.\" In this movie, Raúl, a filmmaker, does the opposite: He takes flesh and turns it back into words.",
+   "url": "https://www.ncronline.org/culture/almod-vars-bitter-christmas-ends-cinematic-year-quiet-bang",
+   "canonical": "https://ncronline.org/culture/almod-vars-bitter-christmas-ends-cinematic-year-quiet-bang",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jose Solís",
+   "date": "2026-12-26T09:00:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9346778c87",
+   "slug": "synaxis-of-the-holy-theotokos-9346778c87",
+   "title": "Synaxis of the Holy Theotokos",
+   "summary": "This Synaxis – which is to say, our coming together to glorify the Theotokos – is celebrated especially in her honour because she gave birth supernaturally to the Son and Word Of God, and thus became the instrument of the salvation of mankind.",
+   "url": "https://orthodoxtimes.com/synaxis-of-the-holy-theotokos-5/",
+   "canonical": "https://orthodoxtimes.com/synaxis-of-the-holy-theotokos-5",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-26T08:33:10.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2024/12/synaxis-theotokos.png",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
   {
    "id": "4e896bfde6",
    "slug": "are-we-machines-or-gods-christmas-has-a-better-answer-4e896bfde6",
@@ -231,6 +341,64 @@
    "alsoReportedBy": []
   },
   {
+   "id": "60a82feeef",
+   "slug": "brazils-house-gives-christian-bloc-a-vote-60a82feeef",
+   "title": "Brazil’s House Gives Christian Bloc a Vote",
+   "summary": "Brazil’s Chamber of Deputies voted on 16 December to give a Christian caucus a vote in leaders’ meetings; critics say it strains church-state separation.",
+   "url": "https://www.riotimesonline.com/brazil-chamber-christian-caucus-leaders-vote-2026/",
+   "canonical": "https://riotimesonline.com/brazil-chamber-christian-caucus-leaders-vote-2026",
+   "publisher": "The Rio Times",
+   "publisherHome": "https://riotimesonline.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-26T00:21:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "Brazil",
+   "countries": [
+    "Brazil"
+   ],
+   "region": "south-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.riotimesonline.com/wp-content/uploads/2026/12/hugo-motta-chamber-of-deputies-session-2025.jpg",
+   "imageCredit": "The Rio Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "67082bfe2c",
+   "slug": "the-horrifying-persecution-of-christians-in-nigeria-i-saw-40-fellow-67082bfe2c",
+   "title": "The horrifying persecution of Christians in Nigeria: 'I saw 40 fellow worshippers being slaughtered and lost both my legs when Islamists stormed our church'",
+   "summary": "Nigeria has been ranked as one of the most dangerous countries in the world for Christians, following prolific coordinated attacks by Islamist terrorist groups.",
+   "url": "https://www.dailymail.com/news/article-16371259/The-horrifying-persecution-Christians-Nigeria-saw-40-fellow-worshippers-slaughtered-lost-legs-Islamists-stormed-church.html",
+   "canonical": "https://dailymail.com/news/article-16371259/The-horrifying-persecution-Christians-Nigeria-saw-40-fellow-worshippers-slaughtered-lost-legs-Islamists-stormed-church.html",
+   "publisher": "Daily Mail",
+   "publisherHome": "https://dailymail.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T23:59:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "4cdc48b2bf",
    "slug": "contrary-to-islamic-faith-maldives-orders-christmas-festivities-shut-4cdc48b2bf",
    "title": "‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down",
@@ -432,6 +600,93 @@
    "alsoReportedBy": []
   },
   {
+   "id": "e8f7e2e753",
+   "slug": "synodality-in-action-nairobi-archbishop-brings-together-clergy-e8f7e2e753",
+   "title": "“Synodality in action”: Nairobi Archbishop Brings Together Clergy, Religious for Christmas Celebration",
+   "summary": "Archbishop Philip Subira Anyolo of the Catholic Archdiocese of Nairobi (ADN) in Kenya has underscored the importance of fraternity and communion among Clergy and Religious, expressing appreciation for their diverse ministries in continuing the mission of Jesus Christ.",
+   "url": "https://www.aciafrica.org/news/26221/synodality-in-action-nairobi-archbishop-brings-together-clergy-religious-for-christmas-celebration",
+   "canonical": "https://aciafrica.org/news/26221/synodality-in-action-nairobi-archbishop-brings-together-clergy-religious-for-christmas-celebration",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-25T20:42:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-26t094416_1798274753.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c19f4ee9c7",
+   "slug": "our-people-have-a-right-to-peace-cardinal-ambongo-calls-for-inclusive-c19f4ee9c7",
+   "title": "“Our people have a right to peace”: Cardinal Ambongo Calls for Inclusive Dialogue in DR Congo",
+   "summary": "Cardinal Fridolin Ambongo of the Catholic Archdiocese of Kinshasa in the Democratic Republic of Congo (DRC) has used his Christmas 2026 message to appeal for sincere and inclusive dialogue among political leaders and other stakeholders in the Central African nation.",
+   "url": "https://www.aciafrica.org/news/26217/our-people-have-a-right-to-peace-cardinal-ambongo-calls-for-inclusive-dialogue-in-dr-congo",
+   "canonical": "https://aciafrica.org/news/26217/our-people-have-a-right-to-peace-cardinal-ambongo-calls-for-inclusive-dialogue-in-dr-congo",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-25T19:36:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "region": "africa",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-26t091326_1798274268.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bbd7a62235",
+   "slug": "our-wounds-must-not-become-the-inheritance-of-our-children-south-bbd7a62235",
+   "title": "“Our wounds must not become the inheritance of our children”: South Sudanese Bishop in Christmas Homily",
+   "summary": "A Catholic Bishop in South Sudan has called for the healing of families wounded by years of conflict, underscoring their role in raising a generation capable of building a peaceful nation free from hatred, tribal prejudice, and revenge.",
+   "url": "https://www.aciafrica.org/news/26219/our-wounds-must-not-become-the-inheritance-of-our-children-south-sudanese-bishop-in-christmas-homily",
+   "canonical": "https://aciafrica.org/news/26219/our-wounds-must-not-become-the-inheritance-of-our-children-south-sudanese-bishop-in-christmas-homily",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-25T18:37:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "South Sudan",
+   "countries": [
+    "South Sudan"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-26t094008_1798274545.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "e25a70ba79",
    "slug": "in-southern-africa-even-ancestor-worshippers-celebrate-christmas-e25a70ba79",
    "title": "In Southern Africa, Even Ancestor Worshippers Celebrate Christmas",
@@ -487,6 +742,36 @@
    "sections": [],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4520.jpg",
    "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e7dee95fbe",
+   "slug": "catholic-bishop-warns-against-exploiting-cameroons-2027-elections-to-e7dee95fbe",
+   "title": "Catholic Bishop Warns against Exploiting Cameroon’s 2027 Elections to Sow Division",
+   "summary": "Bishop Abraham Kome of Cameroon’s Catholic Diocese of Bafang has cautioned against political exploitation of the country’s forthcoming municipal and legislative elections at the expense of national unity.",
+   "url": "https://www.aciafrica.org/news/26213/catholic-bishop-warns-against-exploiting-cameroons-2027-elections-to-sow-division",
+   "canonical": "https://aciafrica.org/news/26213/catholic-bishop-warns-against-exploiting-cameroons-2027-elections-to-sow-division",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-25T17:25:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "Cameroon",
+   "countries": [
+    "Cameroon"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-26t091602_1798274104.jpg/640",
+   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   },
   {
@@ -631,6 +916,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "10d25938fc",
+   "slug": "christmas-tinubu-support-group-urges-christians-to-promote-unity-says-10d25938fc",
+   "title": "Christmas: Tinubu Support Group Urges Christians To Promote Unity, Says National Cohesion Key To Lasting Progress",
+   "summary": "Tinubu Support Group has urged Christians to promote unity as national unity remains essential for lasting progress. The group, under the aegis of 313 Network for Asiwaju 2027 has also urged ...",
+   "url": "https://independent.ng/christmas-tinubu-support-group-urges-christians-to-promote-unity-says-national-cohesion-key-to-lasting-progress/",
+   "canonical": "https://independent.ng/christmas-tinubu-support-group-urges-christians-to-promote-unity-says-national-cohesion-key-to-lasting-progress",
+   "publisher": "Independent Newspaper Nigeria",
+   "publisherHome": "https://independent.ng",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T16:01:00.000Z",
+   "firstSeen": "2026-12-26T07:42:08.256Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://independent.ng/wp-content/uploads/2026/12/President-Tinubu.jpg",
+   "imageCredit": "Independent Newspaper Nigeria",
+   "alsoReportedBy": []
+  },
+  {
    "id": "4fbbe58455",
    "slug": "have-some-christmas-courage-like-chinas-christians-4fbbe58455",
    "title": "Have some Christmas courage, like China's Christians",
@@ -659,35 +973,6 @@
    ],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "10d25938fc",
-   "slug": "christmas-tinubu-support-group-urges-christians-to-promote-unity-says-10d25938fc",
-   "title": "Christmas: Tinubu Support Group Urges Christians To Promote Unity, Says National Cohesion Key To Lasting Progress",
-   "summary": "Tinubu Support Group has urged Christians to promote unity as national unity remains essential for lasting progress. The group, under the aegis of 313 Network for Asiwaju 2027 has also urged ...",
-   "url": "https://independent.ng/christmas-tinubu-support-group-urges-christians-to-promote-unity-says-national-cohesion-key-to-lasting-progress/",
-   "canonical": "https://independent.ng/christmas-tinubu-support-group-urges-christians-to-promote-unity-says-national-cohesion-key-to-lasting-progress",
-   "publisher": "Independent Newspaper Nigeria",
-   "publisherHome": "https://independent.ng",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-25T16:01:00.000Z",
-   "firstSeen": "2026-12-26T07:42:08.256Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://independent.ng/wp-content/uploads/2026/12/President-Tinubu.jpg",
-   "imageCredit": "Independent Newspaper Nigeria",
    "alsoReportedBy": []
   },
   {
@@ -952,6 +1237,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "9ea9ad5167",
+   "slug": "nigerian-catholic-bishop-warns-against-political-exploitation-of-9ea9ad5167",
+   "title": "Nigerian Catholic Bishop Warns against Political Exploitation of Religious, Ethnic Differences ahead of 2027 Elections",
+   "summary": "Bishop John Namaza Niyiring of Nigeria’s Catholic Diocese of Kano has appealed for greater reconciliation between Christians and Muslims, cautioning against the exploitation of religious and ethnic differences for political gain ahead of the West African nation’s 2027 general elections.",
+   "url": "https://www.aciafrica.org/news/26215/nigerian-catholic-bishop-warns-against-political-exploitation-of-religious-ethnic-differences-ahead-of-2027-elections",
+   "canonical": "https://aciafrica.org/news/26215/nigerian-catholic-bishop-warns-against-political-exploitation-of-religious-ethnic-differences-ahead-of-2027-elections",
+   "publisher": "ACI Africa",
+   "publisherHome": "https://www.aciafrica.org",
+   "sourceId": "aciafrica",
+   "kind": "christian",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-25T13:35:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-26t091429_1798274198.jpg/640",
+   "imageCredit": "ACI Africa",
+   "alsoReportedBy": []
+  },
+  {
    "id": "f0dab6cffa",
    "slug": "the-eco-friendly-touch-in-pope-leos-gift-f0dab6cffa",
    "title": "The eco-friendly touch in Pope Leo’s gift",
@@ -978,6 +1292,35 @@
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F25%2Fthe-eco-friendly-touch-in-pope-leos-gift",
    "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0e3380b031",
+   "slug": "india-celebrates-christmas-with-solemnity-and-festive-cheer-0e3380b031",
+   "title": "India celebrates Christmas with solemnity and festive cheer",
+   "summary": "Christians across India celebrated Christmas with solemn prayers, midnight masses, snowfall in Kashmir and festive gatherings across churches ...",
+   "url": "https://www.daily-sun.com/world/916755/india-celebrates-christmas-with-solemnity-and-festive-cheer",
+   "canonical": "https://daily-sun.com/world/916755/india-celebrates-christmas-with-solemnity-and-festive-cheer",
+   "publisher": "Daily Sun",
+   "publisherHome": "https://daily-sun.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T13:28:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -4721,6 +5064,35 @@
    ],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "274e192367",
+   "slug": "pakistan-belongs-to-all-christian-community-vital-to-national-274e192367",
+   "title": "Pakistan belongs to all, Christian community vital to national identity, says PM Shehbaz",
+   "summary": "PM Shehbaz Sharif reaffirms equal rights for all citizens, calling the Christian community an integral part of Pakistan's national identity at a Christmas event in Islamabad.",
+   "url": "https://dunyanews.tv/en/Pakistan/990204-pakistan-belongs-to-all-christian-community-vital-to-national-identit",
+   "canonical": "https://dunyanews.tv/en/Pakistan/990204-pakistan-belongs-to-all-christian-community-vital-to-national-identit",
+   "publisher": "Dunya News",
+   "publisherHome": "https://dunyanews.tv",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T16:00:00.000Z",
+   "firstSeen": "2026-12-26T09:29:59.998Z",
+   "country": "Pakistan",
+   "countries": [
+    "Pakistan"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://img.dunyanews.tv/news/2026/December/12-25-26/news_big_images/990204_14884105.jpg",
+   "imageCredit": "Dunya News",
    "alsoReportedBy": []
   },
   {
@@ -45192,405 +45564,6 @@
      "url": "https://www.catholicworldreport.com/2026/12/14/vatican-secretary-of-state-continues-direct-diplomacy-with-irans-president/",
      "canonical": "https://catholicworldreport.com/2026/12/14/vatican-secretary-of-state-continues-direct-diplomacy-with-irans-president",
      "date": "2026-12-14T20:05:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "36f5191cde",
-   "slug": "inter-anglican-standing-commission-on-unity-faith-and-order-meets-in-36f5191cde",
-   "title": "Inter-Anglican Standing Commission on Unity, Faith and Order meets in London",
-   "summary": "[Anglican Communion News Service] Members of the Inter-Anglican Standing Commission on Unity, Faith and Order (IASCUFO) gathered at the Royal Foundation of St. Katharine in London, England, for their annual in-person plenary.",
-   "url": "https://episcopalnewsservice.org/2026/12/14/inter-anglican-standing-commission-on-unity-faith-and-order-meets-in-london/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/14/inter-anglican-standing-commission-on-unity-faith-and-order-meets-in-london",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "Shireen Korkzan",
-   "date": "2026-12-14T19:58:04.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
-   "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": [
-    {
-     "publisher": "Anglican Communion News Service",
-     "url": "https://www.anglicannews.org/news/2026/12/inter-anglican-standing-commission-on-unity,-faith-and-order-meets-in-london.aspx",
-     "canonical": "https://anglicannews.org/news/2026/12/inter-anglican-standing-commission-on-unity,-faith-and-order-meets-in-london.aspx",
-     "date": "2026-12-11T11:06:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "8d8ca49828",
-   "slug": "ny-bishop-violence-distorts-our-relationship-with-god-each-other-8d8ca49828",
-   "title": "NY Bishop: Violence Distorts Our Relationship with God, Each Other",
-   "summary": "Two bishops, close to the experiences of Asian and Muslim Americans, reflect on the murder of a Chinese immigrant and a fatal mosque shooting.",
-   "url": "https://livingchurch.org/news/news-episcopal-church/ny-bishop-violence-distorts-our-relationship-with-god-each-other/",
-   "canonical": "https://livingchurch.org/news/news-episcopal-church/ny-bishop-violence-distorts-our-relationship-with-god-each-other",
-   "publisher": "The Living Church",
-   "publisherHome": "https://livingchurch.org",
-   "sourceId": "livingchurch",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Caleb Maglaya Galaraga",
-   "date": "2026-12-14T19:48:26.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/Older-Man-Two-Photos-Text-Meme.png",
-   "imageCredit": "The Living Church",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3cb8298e9a",
-   "slug": "talarico-claims-ice-would-lock-up-jesus-mary-and-joseph-if-in-the-us-3cb8298e9a",
-   "title": "Talarico claims ICE would lock up Jesus, Mary and Joseph if in the US today",
-   "summary": "Sen. -elect James Talarico, D-Texas, claimed that the Holy Family would be locked up by Immigration and Customs Enforcement if they were in the U. S. today, in the latest example of the lawmaker making provocative statements.",
-   "url": "https://www.christianpost.com/news/talarico-ice-would-lock-up-jesus-mary-and-joseph-if-in-the-us.html",
-   "canonical": "https://christianpost.com/news/talarico-ice-would-lock-up-jesus-mary-and-joseph-if-in-the-us.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ryan Foley",
-   "date": "2026-12-14T19:40:56.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273113_w_550_335_456_179.jpg?v=20261214144129",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "987e98e9ed",
-   "slug": "after-vatican-summit-sisters-say-unhealthy-obedience-fuels-abuse-of-987e98e9ed",
-   "title": "After Vatican summit, sisters say unhealthy obedience fuels abuse of nuns",
-   "summary": "\"Does God want us to be like robots and just do whatever our superior tells us? No, that's not what he wants,\" says Little Way Sr. Theresa Aletheia Noble, whose ministry tends to those harmed by the church.",
-   "url": "https://www.ncronline.org/vatican/vatican-news/after-vatican-summit-sisters-say-unhealthy-obedience-fuels-abuse-nuns",
-   "canonical": "https://ncronline.org/vatican/vatican-news/after-vatican-summit-sisters-say-unhealthy-obedience-fuels-abuse-nuns",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Justin McLellan",
-   "date": "2026-12-14T19:33:12.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d437aa1e97",
-   "slug": "u-s-supreme-court-declines-to-review-challenges-to-ten-commandments-d437aa1e97",
-   "title": "U.S. Supreme Court declines to review challenges to Ten Commandments displays in public schools",
-   "summary": "“The First Amendment does not require the exclusion of religion from public life or the erasure of its profound influence on American history and law,” a legal analyst told EWTN News.",
-   "url": "https://www.ewtnnews.com/world/us/supreme-court-declines-to-review-challenges-to-ten-commandments-displays-in-public-schools",
-   "canonical": "https://ewtnnews.com/world/us/supreme-court-declines-to-review-challenges-to-ten-commandments-displays-in-public-schools",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Amira Abuzeid",
-   "date": "2026-12-14T19:06:00.000Z",
-   "firstSeen": "2026-12-14T22:10:26.704Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "government",
-   "categories": [
-    "government",
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/shutterstock_2342942251_mnzutx?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/14/u-s-supreme-court-declines-to-review-challenges-to-ten-commandments-displays-in-public-schools/",
-     "canonical": "https://catholicworldreport.com/2026/12/14/u-s-supreme-court-declines-to-review-challenges-to-ten-commandments-displays-in-public-schools",
-     "date": "2026-12-14T19:06:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "67ee86ccc4",
-   "slug": "churches-face-tests-as-climate-change-raises-insurance-rates-67ee86ccc4",
-   "title": "Churches face tests as climate change raises insurance rates",
-   "summary": "As climate change causes double-digit increases in homeowner insurance rates, many houses of worship are facing even bigger rate hikes, along with increased deductibles and policy cancelations, causing leadership stress and cuts to staffing and ministry programs.",
-   "url": "https://baptistnews.com/article/churches-face-tests-as-climate-change-raises-insurance-rates/",
-   "canonical": "https://baptistnews.com/article/churches-face-tests-as-climate-change-raises-insurance-rates",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Steve Rabey",
-   "date": "2026-12-14T18:49:44.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_1213936063.jpg?fit=150%2C62&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "dd5378e230",
-   "slug": "steve-wood-former-acna-archbishop-resigns-as-bishop-of-his-diocese-dd5378e230",
-   "title": "Steve Wood, former ACNA archbishop, resigns as bishop of his diocese",
-   "summary": "(RNS) — On Dec. 2, a church court in the Anglican Church in North America found Wood guilty of violating his ordination vows.",
-   "url": "https://religionnews.com/2026/12/14/steve-wood-former-acna-archbishop-resigns-as-bishop-of-his-diocese/",
-   "canonical": "https://religionnews.com/2026/12/14/steve-wood-former-acna-archbishop-resigns-as-bishop-of-his-diocese",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kathryn Post",
-   "date": "2026-12-14T18:36:06.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "North America",
-   "countries": [],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "dc77fa7e5f",
-   "slug": "angolas-cardinal-designate-ready-to-collaborate-with-pope-leo-xiv-dc77fa7e5f",
-   "title": "Angola’s Cardinal-Designate Ready to Collaborate With Pope Leo XIV",
-   "summary": "Archbishop José Manuel Imbamba of Saurimo Archdiocese in Angola has expressed readiness to collaborate directly with Pope Leo XIV in missions entrusted to him after being named Cardinal by the Holy Father on Sunday, December 13.",
-   "url": "https://www.aciafrica.org/news/25983/angolas-cardinal-designate-ready-to-collaborate-with-pope-leo-xiv",
-   "canonical": "https://aciafrica.org/news/25983/angolas-cardinal-designate-ready-to-collaborate-with-pope-leo-xiv",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-14T18:32:00.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-14t173930_1797273238.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b39921e357",
-   "slug": "catholic-scouts-in-angola-attain-state-recognition-free-to-enter-b39921e357",
-   "title": "Catholic Scouts in Angola Attain State Recognition, Free to Enter Partnerships",
-   "summary": "The National Corps Association of Catholic Scouts of Angola (ACNECA) can now open bank accounts, sign partnerships and assume institutional commitments after the Angolan State recognized it as a legal entity, a member of the Association's Communication and Image Secretariat has said.",
-   "url": "https://www.aciafrica.org/news/25981/catholic-scouts-in-angola-attain-state-recognition-free-to-enter-partnerships",
-   "canonical": "https://aciafrica.org/news/25981/catholic-scouts-in-angola-attain-state-recognition-free-to-enter-partnerships",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-14T18:30:00.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-14t175238_1797273150.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f7ba87a6ee",
-   "slug": "catholic-bishop-in-angola-denounces-lack-of-medicines-at-rural-f7ba87a6ee",
-   "title": "Catholic Bishop in Angola Denounces Lack of Medicines at Rural Facility After Toddler Dies on Way to Seek Treatment",
-   "summary": "Bishop Martín Lasarte Topolansky of Angola's Lwena Catholic Diocese has denounced the lack of medicines and medical care in rural communities after a three-year-old child died while his parents were trying to take him to the city of Luena for treatment.",
-   "url": "https://www.aciafrica.org/news/25979/catholic-bishop-in-angola-denounces-lack-of-medicines-at-rural-facility-after-toddler-dies-on-way-to-seek-treatment",
-   "canonical": "https://aciafrica.org/news/25979/catholic-bishop-in-angola-denounces-lack-of-medicines-at-rural-facility-after-toddler-dies-on-way-to-seek-treatment",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-14T18:29:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-14t174937_1797273012.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "40481913d9",
-   "slug": "catholics-in-mozambique-told-to-turn-murdered-bishops-memory-into-40481913d9",
-   "title": "Catholics in Mozambique Told to Turn Murdered Bishop's Memory into Renewed Commitment to Mission",
-   "summary": "Archbishop João Carlos Hatoa Nunes of Mozambique’s Catholic Archdiocese of Maputo has urged Christians to turn the memory of Bishop Osório Citora Afonso of Quelimane Diocese , who was murdered in June, into a renewed commitment to service, unity and the building of a Church that is close to the people.",
-   "url": "https://www.aciafrica.org/news/25977/catholics-in-mozambique-told-to-turn-murdered-bishops-memory-into-renewed-commitment-to-mission",
-   "canonical": "https://aciafrica.org/news/25977/catholics-in-mozambique-told-to-turn-murdered-bishops-memory-into-renewed-commitment-to-mission",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-14T18:28:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Mozambique",
-   "countries": [
-    "Mozambique"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-14t174648_1797272954.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "516fb120ac",
-   "slug": "apostolic-nuncio-in-mozambique-appeals-for-peace-in-cabo-delgado-516fb120ac",
-   "title": "Apostolic Nuncio in Mozambique Appeals for Peace in Cabo Delgado, Prays for Victims of Terrorism",
-   "summary": "The Apostolic Nuncio in Mozambique has appealed for peace in the country, particularly in the northern Cabo Delgado Province, and in the world, urging Christians to keep praying for the victims of terrorism and for all people affected by violence.",
-   "url": "https://www.aciafrica.org/news/25975/apostolic-nuncio-in-mozambique-appeals-for-peace-in-cabo-delgado-prays-for-victims-of-terrorism",
-   "canonical": "https://aciafrica.org/news/25975/apostolic-nuncio-in-mozambique-appeals-for-peace-in-cabo-delgado-prays-for-victims-of-terrorism",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-14T18:26:00.000Z",
-   "firstSeen": "2026-12-14T18:31:37.036Z",
-   "country": "Mozambique",
-   "countries": [
-    "Mozambique"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-14t174231_1797272873.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ddae1c429a",
-   "slug": "faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack-ddae1c429a",
-   "title": "Faith amid the ashes: First Divine Liturgy since Taybeh church attack",
-   "summary": "Those attending stood in prayer amid the visible damage left by the fire throughout the church.",
-   "url": "https://www.ewtnnews.com/world/middle-east/faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack",
-   "canonical": "https://ewtnnews.com/world/middle-east/faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Sanad Sahelia",
-   "date": "2026-12-14T18:26:00.000Z",
-   "firstSeen": "2026-12-14T22:10:26.704Z",
-   "country": "Palestine",
-   "countries": [
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/65182e48-41ea-4679-a583-4664578428f5?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/14/faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack/",
-     "canonical": "https://catholicworldreport.com/2026/12/14/faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack",
-     "date": "2026-12-14T18:26:00.000Z"
     }
    ]
   }
