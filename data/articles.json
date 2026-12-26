@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-25T23:59:31.757Z",
+ "updated": "2026-12-26T01:47:41.184Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "4cdc48b2bf",
+   "slug": "contrary-to-islamic-faith-maldives-orders-christmas-festivities-shut-4cdc48b2bf",
+   "title": "‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down",
+   "summary": "Police, customs, and councils were told to halt festivities and take legal action, but several luxury resorts did not follow the order.",
+   "url": "https://www.ewtnnews.com/world/asia-pacific/maldives-officials-ban-christmas-celebrations-citing-islamic-faith",
+   "canonical": "https://ewtnnews.com/world/asia-pacific/maldives-officials-ban-christmas-celebrations-citing-islamic-faith",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "EWTN News Staff",
+   "date": "2026-12-25T23:56:32.000Z",
+   "firstSeen": "2026-12-26T01:47:41.184Z",
+   "country": "Maldives",
+   "countries": [
+    "Maldives"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/b793adc3-c4ce-455d-a87a-f601e2b9cd23?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
   {
    "id": "a662784f40",
    "slug": "archaeologists-reach-floor-of-sudans-great-church-of-jesus-largest-a662784f40",
@@ -45603,33 +45632,6 @@
      "date": "2026-12-17T15:29:33.000Z"
     }
    ]
-  },
-  {
-   "id": "8dbb279073",
-   "slug": "repair-the-joy-8dbb279073",
-   "title": "Repair the joy",
-   "summary": "Bringing out Christmas decorations with my wife, we came across an item we use each year — a long, narrow board with individual letters made of wood affixed to it declaring, “Joy to the World.”",
-   "url": "https://baptistnews.com/article/repair-the-joy/",
-   "canonical": "https://baptistnews.com/article/repair-the-joy",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Tony Tench",
-   "date": "2026-12-14T16:26:20.000Z",
-   "firstSeen": "2026-12-14T20:21:14.286Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/Rustic-Joy-to-the-World-Sign.jpg?fit=150%2C70&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
   }
  ]
 }
