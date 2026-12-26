@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-26T18:52:38.649Z",
+ "updated": "2026-12-26T20:40:39.400Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "a3951dd6e5",
+   "slug": "liturgy-as-art-a3951dd6e5",
+   "title": "Liturgy as art",
+   "summary": "The Mass is more than a collection of prayers and ceremonies: like a great work of art, it has the power to move worshippers in ways that cannot easily be put into words",
+   "url": "https://thecatholicherald.com/article/liturgy-as-art",
+   "canonical": "https://thecatholicherald.com/article/liturgy-as-art",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Joseph Shaw",
+   "date": "2026-12-26T20:00:00.000Z",
+   "firstSeen": "2026-12-26T20:40:39.400Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/advent-2026-40031.jpg",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
   {
    "id": "10ea8e3595",
    "slug": "obituary-cardinal-justin-rigali-dies-at-91-10ea8e3595",
@@ -23932,6 +23961,12 @@
      "url": "https://www.usnews.com/news/world/articles/2026-12-21/pope-leo-urges-vatican-cardinals-to-act-decisively-on-sexual-abuse-by-clergy",
      "canonical": "https://usnews.com/news/world/articles/2026-12-21/pope-leo-urges-vatican-cardinals-to-act-decisively-on-sexual-abuse-by-clergy",
      "date": "2026-12-20T20:07:00.000Z"
+    },
+    {
+     "publisher": "Charlotte Observer",
+     "url": "https://www.charlotteobserver.com/news/nation-world/world/article318659342.html",
+     "canonical": "https://charlotteobserver.com/news/nation-world/world/article318659342.html",
+     "date": "2026-12-20T21:04:00.000Z"
     }
    ]
   },
@@ -45561,35 +45596,6 @@
    "sections": [],
    "image": "https://media.religionnews.com/uploads/2024/12/AI-jesus-427x285.jpeg/",
    "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "624396701d",
-   "slug": "the-hidden-architectural-treasures-of-englands-catholic-churches-624396701d",
-   "title": "The hidden architectural treasures of England’s Catholic churches",
-   "summary": "Michael Hodges’s new gazetteer reveals the extraordinary architectural riches of Catholic England and the extent of the destruction wrought in the wake of Vatican II",
-   "url": "https://thecatholicherald.com/article/the-hidden-architectural-treasures-of-england-s-catholic-churches",
-   "canonical": "https://thecatholicherald.com/article/the-hidden-architectural-treasures-of-england-s-catholic-churches",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Melanie McDonagh",
-   "date": "2026-12-15T08:00:21.000Z",
-   "firstSeen": "2026-12-15T09:01:37.764Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-14T134643.834.png",
-   "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
   }
  ]
