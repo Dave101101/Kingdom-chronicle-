@@ -1,7 +1,123 @@
 {
- "updated": "2026-12-26T16:41:19.374Z",
+ "updated": "2026-12-26T18:30:29.700Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "10ea8e3595",
+   "slug": "obituary-cardinal-justin-rigali-dies-at-91-10ea8e3595",
+   "title": "Obituary: Cardinal Justin Rigali dies at 91",
+   "summary": "Cardinal Rigali led the Archdioceses of St Louis and Philadelphia before retiring in 2011. Pope Leo XIV and Archbishop Nelson Perez have paid tribute to his service to the Church",
+   "url": "https://thecatholicherald.com/article/obituary-cardinal-justin-rigali",
+   "canonical": "https://thecatholicherald.com/article/obituary-cardinal-justin-rigali",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christine Rousselle",
+   "date": "2026-12-26T18:24:49.000Z",
+   "firstSeen": "2026-12-26T18:30:29.700Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/GettyImages-163215181.jpg",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f20ad97f0d",
+   "slug": "mobs-disrupt-christmas-at-churches-schools-in-6-indian-states-f20ad97f0d",
+   "title": "Mobs disrupt Christmas at churches, schools in 6 Indian states",
+   "summary": "Mobs and Hindu nationalist groups disrupted church services, prayer meetings and school programs in at least six Indian states on and before Christmas, according to Christian leaders and news reports.",
+   "url": "https://www.christianpost.com/news/mobs-disrupt-christmas-at-churches-schools-in-6-indian-states.html",
+   "canonical": "https://christianpost.com/news/mobs-disrupt-christmas-at-churches-schools-in-6-indian-states.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Anugrah Kumar",
+   "date": "2026-12-26T17:25:07.000Z",
+   "firstSeen": "2026-12-26T18:30:29.700Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273256_w_550_367.jpg?v=20261226122846",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e37b448711",
+   "slug": "harry-potter-fans-should-be-troubled-by-hbos-treatment-of-st-joan-of-e37b448711",
+   "title": "Harry Potter fans should be troubled by HBO’s treatment of St Joan of Arc",
+   "summary": "HBO’s decision to turn St Joan of Arc into a witch is a bizarre addition to its Harry Potter reboot – and one that gets the history of a Catholic saint spectacularly wrong",
+   "url": "https://thecatholicherald.com/article/harry-potter-fans-should-be-troubled-by-hbo-s-treatment-of-st-joan-of-arc",
+   "canonical": "https://thecatholicherald.com/article/harry-potter-fans-should-be-troubled-by-hbo-s-treatment-of-st-joan-of-arc",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christine Rousselle",
+   "date": "2026-12-26T17:00:21.000Z",
+   "firstSeen": "2026-12-26T18:30:29.700Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/harry%20potter%20show.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9e0f5f3065",
+   "slug": "james-talaricos-church-alters-christmas-hymns-omitting-jesus-as-king-9e0f5f3065",
+   "title": "James Talarico’s church alters Christmas hymns, omitting Jesus as King, Lord",
+   "summary": "The longtime Austin church where U. S. Senator-elect James Talarico is a member altered carols at its Christmas Eve service to remove Jesus’ titles of King and Lord.",
+   "url": "https://www.christianpost.com/news/talaricos-church-drops-king-lord-from-christmas-hymns.html",
+   "canonical": "https://christianpost.com/news/talaricos-church-drops-king-lord-from-christmas-hymns.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Anugrah Kumar",
+   "date": "2026-12-26T16:25:12.000Z",
+   "firstSeen": "2026-12-26T18:30:29.700Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273254_w_550_335_456_179.jpg?v=20261226112833",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "cf3e07dbae",
    "slug": "the-enduring-catholic-roots-of-a-scandinavian-christmas-cf3e07dbae",
@@ -1604,7 +1720,14 @@
    "sections": [],
    "image": "https://imgc.ap7am.com/bimg/cr-20261226_80af4b083c5429c9.jpg?format=webp",
    "imageCredit": "AP7AM",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "thehawk",
+     "url": "https://www.thehawk.in/news/world/far-east/christians-in-china-face-tighter-curbs-on-christmas-gatherings-amid-nationalist-push-report",
+     "canonical": "https://thehawk.in/news/world/far-east/christians-in-china-face-tighter-curbs-on-christmas-gatherings-amid-nationalist-push-report",
+     "date": "2026-12-26T07:41:00.000Z"
+    }
+   ]
   },
   {
    "id": "047633b0fa",
@@ -2181,6 +2304,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "4cd25978c3",
+   "slug": "kalacha-church-where-biblical-stories-meet-northern-kenyas-heritage-4cd25978c3",
+   "title": "Kalacha Church: Where biblical stories meet Northern Kenya’s heritage",
+   "summary": "The church’s biblical paintings and unusual architecture offer a different perspective on the heritage of the Chalbi Desert region.",
+   "url": "https://www.the-star.co.ke/news/big-read/2026-10-31-kalacha-church-a-hidden-attraction-on-the-edge-of-the-chalbi-desert",
+   "canonical": "https://the-star.co.ke/news/big-read/2026-10-31-kalacha-church-a-hidden-attraction-on-the-edge-of-the-chalbi-desert",
+   "publisher": "The Star",
+   "publisherHome": "https://the-star.co.ke",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T16:01:00.000Z",
+   "firstSeen": "2026-12-26T16:41:19.374Z",
+   "country": "Kenya",
+   "countries": [
+    "Kenya"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://cdn.radioafrica.digital/image/2026/10/2bae3b1b-347d-488b-9a19-f6d16ca30946.webp?1798303397122",
+   "imageCredit": "The Star",
+   "alsoReportedBy": []
+  },
+  {
    "id": "4fbbe58455",
    "slug": "have-some-christmas-courage-like-chinas-christians-4fbbe58455",
    "title": "Have some Christmas courage, like China's Christians",
@@ -2238,37 +2392,6 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4cd25978c3",
-   "slug": "kalacha-church-where-biblical-stories-meet-northern-kenyas-heritage-4cd25978c3",
-   "title": "Kalacha Church: Where biblical stories meet Northern Kenya’s heritage",
-   "summary": "The church’s biblical paintings and unusual architecture offer a different perspective on the heritage of the Chalbi Desert region.",
-   "url": "https://www.the-star.co.ke/news/big-read/2026-10-31-kalacha-church-a-hidden-attraction-on-the-edge-of-the-chalbi-desert",
-   "canonical": "https://the-star.co.ke/news/big-read/2026-10-31-kalacha-church-a-hidden-attraction-on-the-edge-of-the-chalbi-desert",
-   "publisher": "The Star",
-   "publisherHome": "https://the-star.co.ke",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-25T16:01:00.000Z",
-   "firstSeen": "2026-12-26T16:41:19.374Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://cdn.radioafrica.digital/image/2026/10/2bae3b1b-347d-488b-9a19-f6d16ca30946.webp?1798303397122",
-   "imageCredit": "The Star",
    "alsoReportedBy": []
   },
   {
@@ -45465,122 +45588,6 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c977dbfbd4",
-   "slug": "catholic-church-leaders-in-india-urge-compassionate-ministry-to-c977dbfbd4",
-   "title": "Catholic Church leaders in India urge compassionate ministry to transgender persons",
-   "summary": "Diocesan family commission representatives highlight the need for counseling, social assistance and compassionate responses to rejection and discrimination",
-   "url": "https://www.licas.news/2026/12/15/catholic-church-leaders-in-india-urge-compassionate-ministry-to-transgender-persons/",
-   "canonical": "https://licas.news/2026/12/15/catholic-church-leaders-in-india-urge-compassionate-ministry-to-transgender-persons",
-   "publisher": "LiCAS.news",
-   "publisherHome": "https://www.licas.news",
-   "sourceId": "licas",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Fr. Ritchie Vincent, India",
-   "date": "2026-12-15T07:10:47.000Z",
-   "firstSeen": "2026-12-15T07:12:44.648Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.licas.news/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-19.59.35-768x350.jpeg",
-   "imageCredit": "LiCAS.news",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e7ac46e740",
-   "slug": "record-crowds-quiet-fruits-pope-leos-2026-journeys-e7ac46e740",
-   "title": "Record crowds, quiet fruits: Pope Leo’s 2026 journeys",
-   "summary": "Pope Leo XIV spent 2026 drawing crowds that outran even the most hopeful forecasts: 1. 2 million people at Madrid's Plaza de Cibeles, an estimated 800,000 along the Champs Elysees and in the Place de ...",
-   "url": "https://catholicreview.org/record-crowds-quiet-fruits-pope-leos-2026-journeys/",
-   "canonical": "https://catholicreview.org/record-crowds-quiet-fruits-pope-leos-2026-journeys",
-   "publisher": "Catholic Review",
-   "publisherHome": "https://catholicreview.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T07:10:00.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://catholicreview.org/wp-content/uploads/2026/12/20261215T0942-YEAR-END-2026-IMPACT-PAPAL-TRIPS-1832496.JPG.jpg",
-   "imageCredit": "Catholic Review",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6589062936",
-   "slug": "cardinal-pizzaballa-visits-taybeh-church-after-settler-attacks-6589062936",
-   "title": "Cardinal Pizzaballa visits Taybeh church after settler attacks",
-   "summary": "Latin Patriarch of Jerusalem meets priests in Taybeh after the December 1 attacks on three Christian religious sites",
-   "url": "https://thecatholicherald.com/article/cardinal-pizzaballa-visits-fire-damaged-church-after-west-bank-settler-attacks",
-   "canonical": "https://thecatholicherald.com/article/cardinal-pizzaballa-visits-fire-damaged-church-after-west-bank-settler-attacks",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Corrie Douglas-Young",
-   "date": "2026-12-15T07:00:00.000Z",
-   "firstSeen": "2026-12-15T07:12:44.648Z",
-   "country": "Palestine",
-   "countries": [
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/pizzaballa-taybeh.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "73dc94b161",
-   "slug": "police-detain-suspect-in-slaying-of-brazilian-priest-still-looking-73dc94b161",
-   "title": "Police detain suspect in slaying of Brazilian priest, still looking for motive",
-   "summary": "Authorities recovered the remains of Father Paulo Régis Silvestre, 65, after the suspect led officers to the place where the body was buried.",
-   "url": "https://cruxnow.com/church-in-the-americas/2026/12/police-detain-suspect-in-slaying-of-brazilian-priest/",
-   "canonical": "https://cruxnow.com/church-in-the-americas/2026/12/police-detain-suspect-in-slaying-of-brazilian-priest",
-   "publisher": "Crux",
-   "publisherHome": "https://cruxnow.com",
-   "sourceId": "crux",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Eduardo Campos Lima",
-   "date": "2026-12-15T06:51:00.000Z",
-   "firstSeen": "2026-12-15T20:32:22.517Z",
-   "country": "Brazil",
-   "countries": [
-    "Brazil"
-   ],
-   "region": "south-america",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://cruxnow.com/wp-content/uploads/2026/12/Father-Paulo-Silvestre-1.jpg",
-   "imageCredit": "Crux",
    "alsoReportedBy": []
   }
  ]
