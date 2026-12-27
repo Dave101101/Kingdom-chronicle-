@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T21:24:30.381Z",
- "count": 1975,
+ "updated": "2026-12-27T21:29:58.451Z",
+ "count": 2074,
  "articles": [
   {
    "id": "d43171be12",
@@ -17,15 +17,14 @@
    "author": "",
    "date": "2026-12-27T21:15:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Italy",
+   "country": "Burundi",
    "countries": [
-    "Italy"
+    "Burundi"
    ],
-   "region": "europe",
-   "category": "education",
+   "region": "africa",
+   "category": "church-news",
    "categories": [
-    "education",
-    "events"
+    "church-news"
    ],
    "sections": [
     "history"
@@ -235,8 +234,7 @@
    "region": "africa",
    "category": "leaders",
    "categories": [
-    "leaders",
-    "government"
+    "leaders"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-27t215254_1798405212.jpg/640",
@@ -502,9 +500,11 @@
    "author": "",
    "date": "2026-12-27T15:44:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
+   "country": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "region": "africa",
    "category": "church-news",
    "categories": [
     "church-news"
@@ -596,9 +596,9 @@
     "Vatican City"
    ],
    "region": "europe",
-   "category": "events",
+   "category": "church-news",
    "categories": [
-    "events"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=es&slug=2026%2F12%2F27%2F2026-en-el-vaticano-las-12-fechas-clave-que-marcaron-el-ano",
@@ -709,6 +709,36 @@
    "lang": "fr"
   },
   {
+   "id": "728f87a099",
+   "slug": "kirche-statt-knaller-wie-menschen-im-kloster-nutschau-silvester-mit-728f87a099",
+   "title": "Kirche statt Knaller / Wie Menschen im Kloster Nütschau Silvester mit Gebet und Gesang feiern",
+   "summary": "Seit seinem Freiwilligen Sozialen Jahr kehrt der 25-jährige David zu Silvester ins Kloster Nütschau zurück. Dort kommen Menschen verschiedener Generationen zusammen, um auf das vergangene Jahr zurückzublicken und gemeinsam zu feiern.",
+   "url": "https://www.domradio.de/artikel/wie-menschen-im-kloster-nuetschau-silvester-mit-gebet-und-gesang-feiern",
+   "canonical": "https://domradio.de/artikel/wie-menschen-im-kloster-nuetschau-silvester-mit-gebet-und-gesang-feiern",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T15:15:03.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/feuerwerk_2.jpg?itok=pzQui5Nd",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "1d329d5a75",
    "slug": "d-52-katholische-kirchen-im-jahr-2025-profaniert-1d329d5a75",
    "title": "D: 52 katholische Kirchen im Jahr 2025 profaniert",
@@ -788,9 +818,9 @@
     "Cameroon"
    ],
    "region": "africa",
-   "category": "government",
+   "category": "leaders",
    "categories": [
-    "government"
+    "leaders"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-27t215446_1798405118.jpg/640",
@@ -830,6 +860,36 @@
    "lang": "de"
   },
   {
+   "id": "930ae19bb0",
+   "slug": "verbindung-von-tradition-und-gegenwart-rapper-freeman-vienna-widmet-930ae19bb0",
+   "title": "\"Verbindung von Tradition und Gegenwart\" / Rapper Freeman Vienna widmet Österreichs Sternsingern einen Song",
+   "summary": "Mit dem Song \"Drei Könige\" will Rapper Philipp Michalitsch alias Freeman Vienna auch Menschen ohne Bezug zur Kirche erreichen. Die Diözese Eisenstadt unterstützt die Produktion. Am Dreikönigstag erscheint das Musikvideo.",
+   "url": "https://www.domradio.de/artikel/rapper-freeman-vienna-widmet-oesterreichs-sternsingern-einen-song",
+   "canonical": "https://domradio.de/artikel/rapper-freeman-vienna-widmet-oesterreichs-sternsingern-einen-song",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T14:54:33.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Austria",
+   "countries": [
+    "Austria"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2550918493.jpg?itok=s9ldB2DI",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "30ebf5d61b",
    "slug": "la-seyne-sur-mer-une-statue-de-la-vierge-a-lenfant-profanee-le-30ebf5d61b",
    "title": "La Seyne-sur-Mer : une statue de la Vierge à l’Enfant profanée le lendemain de Noël",
@@ -858,6 +918,36 @@
    "imageCredit": "Aleteia (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "69729bd8b7",
+   "slug": "19-briefe-mit-bargeld-busfahrgast-rettet-weihnachtsgeschenke-fur-ein-69729bd8b7",
+   "title": "19 Briefe mit Bargeld / Busfahrgast rettet Weihnachtsgeschenke für ein Münchner Altenheim",
+   "summary": "Eine 27-Jährige gibt an Heiligabend einen Beutel mit Briefen und Bargeld bei der Münchner Polizei ab. Die Beamten machen den Besitzer ausfindig: Ein 88-Jähriger wollte damit Mitarbeitern eines Altenheims eine Freude machen.",
+   "url": "https://www.domradio.de/artikel/busfahrgast-rettet-weihnachtsgeschenke-fuer-ein-muenchner-altenheim",
+   "canonical": "https://domradio.de/artikel/busfahrgast-rettet-weihnachtsgeschenke-fuer-ein-muenchner-altenheim",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T14:39:34.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_4269171321.jpg?itok=70HNjCt0",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "2efd94e783",
@@ -1004,9 +1094,9 @@
     "South Africa"
    ],
    "region": "africa",
-   "category": "events",
+   "category": "education",
    "categories": [
-    "events"
+    "education"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-27t221525_1798406144.jpg/640",
@@ -1314,6 +1404,36 @@
    "imageCredit": "ZENIT (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "066b82d1f5",
+   "slug": "fureinander-zu-sorgen-einander-wertzuschatzen-papst-leo-xiv-betont-066b82d1f5",
+   "title": "\"Füreinander zu sorgen, einander wertzuschätzen\" / Papst Leo XIV. betont Rolle der Familien bei der Glaubensweitergabe",
+   "summary": "Zum Fest der Heiligen Familie ruft Papst Leo XIV. beim Mittagsgebet dazu auf, den Glauben in den Familien zu leben. Er betont die Verantwortung der Erwachsenen, den Kindern und Jugendlichen ein Vorbild zu sein.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-betont-rolle-der-familien-bei-der-glaubensweitergabe",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-betont-rolle-der-familien-bei-der-glaubensweitergabe",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T12:55:31.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2796034679.jpg?itok=1jLywuOx",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "a8898be4ca",
@@ -1670,9 +1790,9 @@
    "author": "Agnès Pinard Legry",
    "date": "2026-12-27T12:00:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Spain",
+   "country": "France",
    "countries": [
-    "Spain"
+    "France"
    ],
    "region": "europe",
    "category": "church-news",
@@ -1712,6 +1832,36 @@
    "imageCredit": "Aleteia (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "e4e12371a2",
+   "slug": "gott-verbirgt-sich-um-sich-zu-zeigen-weihbischof-puff-ermutigt-zur-e4e12371a2",
+   "title": "\"Gott verbirgt sich, um sich zu zeigen\" / Weihbischof Puff ermutigt zur Offenheit für eine Begegnung mit Gott",
+   "summary": "Eine Begegnung mit Gott lasse sich nicht erzwingen, sagt Weihbischof Ansgar Puff. Am Fest der Heiligen Familie hat er im Kölner Dom anhand von Simeon und Hanna erklärt, was Menschen zu einer solchen Begegnung beitragen können.",
+   "url": "https://www.domradio.de/artikel/weihbischof-puff-ermutigt-zur-offenheit-fuer-eine-begegnung-mit-gott",
+   "canonical": "https://domradio.de/artikel/weihbischof-puff-ermutigt-zur-offenheit-fuer-eine-begegnung-mit-gott",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T11:44:11.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/image042_1.jpg?itok=vzkT6ZE0",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "27650419ad",
@@ -2256,6 +2406,69 @@
    "lang": "es"
   },
   {
+   "id": "a9049697a7",
+   "slug": "eine-fehlinterpretation-volkskundler-groschwitz-erklart-die-a9049697a7",
+   "title": "\"Eine Fehlinterpretation\" / Volkskundler Groschwitz erklärt die christlichen Wurzeln der Raunächte",
+   "summary": "Die zwölf Nächte zwischen Weihnachten und dem Dreikönigstag werden oft mit germanischem Brauchtum verbunden. Volkskundler Helmut Groschwitz widerspricht dieser Deutung und erklärt, warum die Raunächte heute Zuspruch finden.",
+   "url": "https://www.domradio.de/artikel/volkskundler-groschwitz-erklaert-die-christlichen-wurzeln-der-raunaechte",
+   "canonical": "https://domradio.de/artikel/volkskundler-groschwitz-erklaert-die-christlichen-wurzeln-der-raunaechte",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T10:54:48.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2556359345.jpg?itok=qAg0LUlg",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "772e62911b",
+   "slug": "pope-leo-planning-historic-trip-to-uk-after-king-charles-and-queen-772e62911b",
+   "title": "Pope Leo 'planning historic trip to UK' after King Charles and Queen Camilla's 'soul-stirring' Vatican moment",
+   "summary": "A visit across the border into Northern Ireland has not been mentioned and no sitting pope has ever visited Northern Ireland.",
+   "url": "https://www.belfastlive.co.uk/news/northern-ireland/pope-leo-planning-historic-trip-35109937",
+   "canonical": "https://belfastlive.co.uk/news/northern-ireland/pope-leo-planning-historic-trip-35109937",
+   "publisher": "Belfast Live",
+   "publisherHome": "https://belfastlive.co.uk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-27T10:53:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom",
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "history",
+    "global-church"
+   ],
+   "image": "https://i2-prod.belfastlive.co.uk/article35109934.ece/ALTERNATES/s1200d/0_VATICAN-RELIGION-POPE.jpg",
+   "imageCredit": "Belfast Live",
+   "alsoReportedBy": []
+  },
+  {
    "id": "856a817198",
    "slug": "angelus-de-la-sainte-famille-le-pape-rappelle-la-responsabilite-856a817198",
    "title": "Angélus de la Sainte Famille: le Pape rappelle la responsabilité intergénérationnelle",
@@ -2381,6 +2594,36 @@
    "lang": "pt"
   },
   {
+   "id": "8ef5107008",
+   "slug": "zwischen-krippe-und-martyrium-christen-in-jerusalem-gedenken-des-8ef5107008",
+   "title": "Zwischen Krippe und Martyrium / Christen in Jerusalem gedenken des ersten Märtyrers Stephanus",
+   "summary": "Mehrere hundert Christen feierten am zweiten Weihnachtstag im Jerusalemer Kidrontal einen Vespergottesdienst zum Gedenken an den heiligen Stephanus. Die Feier erinnerte an das Leiden und die Nöte der Menschen in der Welt.",
+   "url": "https://www.domradio.de/artikel/christen-jerusalem-gedenken-des-ersten-maertyrers-stephanus",
+   "canonical": "https://domradio.de/artikel/christen-jerusalem-gedenken-des-ersten-maertyrers-stephanus",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T10:00:49.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2789438419.jpg?itok=7v_kioOw",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "dbae7dc7ec",
    "slug": "holy-people-who-had-trouble-with-their-families-dbae7dc7ec",
    "title": "Holy people who had trouble with their families",
@@ -2434,6 +2677,66 @@
    "imageCredit": "Aleteia (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "ed29b43724",
+   "slug": "einflussreicher-kirchenmann-papst-leo-xiv-betrauert-tod-des-us-ed29b43724",
+   "title": "Einflussreicher Kirchenmann / Papst Leo XIV. betrauert Tod des US-amerikanischen Kardinals Rigali",
+   "summary": "Kardinal Justin Rigali starb am ersten Weihnachtsfeiertag im Alter von 91 Jahren. In einem Telegramm würdigt Papst Leo XIV. den früheren Erzbischof von Philadelphia und dankt ihm für dessen langjährigen Dienst in der Kirche.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-betrauert-tod-des-us-amerikanischen-kardinals-rigali",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-betrauert-tod-des-us-amerikanischen-kardinals-rigali",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T09:58:54.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/h_epd_00524485.jpg?itok=bA-nA6op",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "21d404e1b4",
+   "slug": "hochster-wert-seit-100-jahren-israel-verzeichnet-rund-um-weihnachten-21d404e1b4",
+   "title": "Höchster Wert seit 100 Jahren / Israel verzeichnet rund um Weihnachten mehrere Temperaturrekorde",
+   "summary": "In Jerusalem stieg die Temperatur am ersten Weihnachtsfeiertag auf 27,4 Grad und damit laut Medienberichten auf den höchsten Wert seit 20 Jahren. Als Ursachen gelten der Klimawandel und das Wetterphänomen El Niño.",
+   "url": "https://www.domradio.de/artikel/israel-verzeichnet-rund-um-weihnachten-mehrere-temperaturrekorde",
+   "canonical": "https://domradio.de/artikel/israel-verzeichnet-rund-um-weihnachten-mehrere-temperaturrekorde",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T09:43:32.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Israel",
+   "countries": [
+    "Israel"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_4228400015.jpg?itok=E__M4pcE",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "7c766ca301",
@@ -2495,6 +2798,36 @@
    "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/Llamados-Poster-January-2027-scaled.jpg",
    "imageCredit": "CBCP News",
    "alsoReportedBy": []
+  },
+  {
+   "id": "ef02f5543b",
+   "slug": "weniger-als-im-vorjahr-katholische-kirche-profanierte-2025-bundesweit-ef02f5543b",
+   "title": "Weniger als im Vorjahr / Katholische Kirche profanierte 2025 bundesweit mindestens 52 Kirchen",
+   "summary": "Seit Beginn des 20. Jahrhunderts wurde die Gottesdienstnutzung in 674 katholischen Kirchen in Deutschland beendet. Laut einem Bericht der „Neuen Osnabrücker Zeitung“ gibt es bundesweit noch knapp 24. 000 katholische Kirchengebäude.",
+   "url": "https://www.domradio.de/artikel/katholische-kirche-profanierte-2025-bundesweit-mindestens-52-kirchen",
+   "canonical": "https://domradio.de/artikel/katholische-kirche-profanierte-2025-bundesweit-mindestens-52-kirchen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T09:33:02.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/profan3.jpg?itok=Oov20z7w",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "5b57a98e6c",
@@ -2663,11 +2996,11 @@
    "author": "Pierre d’Elbée",
    "date": "2026-12-27T09:00:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "France",
+   "country": "South Africa",
    "countries": [
-    "France"
+    "South Africa"
    ],
-   "region": "europe",
+   "region": "africa",
    "category": "church-news",
    "categories": [
     "church-news"
@@ -3206,6 +3539,36 @@
    "imageCredit": "Réforme",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "1f258865d5",
+   "slug": "man-lasst-den-schwacheren-nicht-zuruck-warum-tatort-schauspieler-1f258865d5",
+   "title": "\"Man lässt den Schwächeren nicht zurück\" / Warum \"Tatort\"-Schauspieler Krassnitzer immer wieder ins Kloster geht",
+   "summary": "Nach 27 Jahren verabschiedet sich Harald Krassnitzer vom Wiener \"Tatort\". Der Schauspieler spricht im Interview über seinen Kirchenaustritt, die Bedeutung der Nächstenliebe und seine regelmäßigen Auszeiten im Kloster.",
+   "url": "https://www.domradio.de/artikel/warum-tatort-schauspieler-krassnitzer-immer-wieder-ins-kloster-geht",
+   "canonical": "https://domradio.de/artikel/warum-tatort-schauspieler-krassnitzer-immer-wieder-ins-kloster-geht",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-27T04:00:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/TV%20Ausblick%20-%20ARD%20-%20_Tatort_%20Dann%20sind%20wir%20Helden_x.jpg?itok=921IbNgH",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "3b1e14aa3c",
@@ -4034,8 +4397,7 @@
    "region": "europe",
    "category": "leaders",
    "categories": [
-    "leaders",
-    "persecution"
+    "leaders"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F26%2Fquoi-de-neuf-cent-apres-la-condamnation-de-laction-francaise",
@@ -4841,6 +5203,36 @@
    "lang": "fr"
   },
   {
+   "id": "18743bdc67",
+   "slug": "eine-art-zeitgenossische-krippe-santegidio-empfangt-rund-20-000-18743bdc67",
+   "title": "\"Eine Art zeitgenössische Krippe\" / Sant’Egidio empfängt rund 20.000 Menschen zum Weihnachtsessen",
+   "summary": "Obdachlose, Geflüchtete und Familien in Not feiern mit der Gemeinschaft Sant’Egidio in Rom Weihnachten. Was 1982 mit rund 20 Gästen begann, ist inzwischen eine Initiative, die etwa 250. 000 Menschen in 70 Ländern erreicht.",
+   "url": "https://www.domradio.de/artikel/santegidio-empfaengt-rund-20000-menschen-zum-weihnachtsessen",
+   "canonical": "https://domradio.de/artikel/santegidio-empfaengt-rund-20000-menschen-zum-weihnachtsessen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T15:16:21.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/IMG_0794.JPG?itok=lzjN-UDx",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "f367ed7f65",
    "slug": "equador-remove-lama-apos-chuvas-deixarem-17-mortos-f367ed7f65",
    "title": "Equador remove lama após chuvas deixarem 17 mortos",
@@ -5456,6 +5848,36 @@
    "lang": "fr"
   },
   {
+   "id": "00e1b60931",
+   "slug": "viele-familien-verlassen-das-heilige-land-weltkirchenrat-sieht-00e1b60931",
+   "title": "\"Viele Familien verlassen das Heilige Land\" / Weltkirchenrat sieht Zukunft der Christen im Heiligen Land gefährdet",
+   "summary": "Weltkirchenrat-Generalsekretär Jerry Pillay fordert von Israels neuer Regierung einen Kurswechsel. Er warnt vor der Gewalt durch Siedler gegen Christen im Westjordanland und in Ostjerusalem und drängt auf politisches Handeln.",
+   "url": "https://www.domradio.de/artikel/weltkirchenrat-sieht-zukunft-der-christen-im-heiligen-land-gefaehrdet",
+   "canonical": "https://domradio.de/artikel/weltkirchenrat-sieht-zukunft-der-christen-im-heiligen-land-gefaehrdet",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T12:34:08.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261202-0916-000027.jpg?itok=DYE8GLYg",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "2d4f0998f9",
    "slug": "leon-xiv-sobre-san-esteban-la-santidad-de-los-martires-brilla-como-2d4f0998f9",
    "title": "León XIV sobre San Esteban: “La santidad de los mártires brilla como luz de esperanza y conversión”",
@@ -5514,6 +5936,36 @@
    "lang": "pt"
   },
   {
+   "id": "95ed3b62a9",
+   "slug": "mit-jesus-wird-die-hoffnung-geboren-papst-leo-xiv-ruft-verfolgte-95ed3b62a9",
+   "title": "\"Mit Jesus wird die Hoffnung geboren\" / Papst Leo XIV. ruft verfolgte Christen zum Durchhalten im Glauben auf",
+   "summary": "Zum Fest des heiligen Stephanus erinnert Papst Leo XIV. beim Mittagsgebet an den ersten Märtyrer der Kirche. Er ermutigt Christen, ihren Glauben trotz Anfeindungen zu leben und sich für Frieden und Versöhnung einzusetzen.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-ruft-verfolgte-christen-zum-durchhalten-im-glauben-auf",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-ruft-verfolgte-christen-zum-durchhalten-im-glauben-auf",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T12:28:35.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Papst%20Leo%20XIV._6.jpg?itok=W4oansxr",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "290de24f2b",
    "slug": "papa-manifesta-pesar-pelo-falecimento-do-cardeal-estadunidense-justin-290de24f2b",
    "title": "Papa manifesta pesar pelo falecimento do cardeal estadunidense Justin Rigali",
@@ -5544,6 +5996,36 @@
    "imageCredit": "Vatican News (Português)",
    "alsoReportedBy": [],
    "lang": "pt"
+  },
+  {
+   "id": "a433c2558a",
+   "slug": "freundlich-ruhig-aber-bestimmt-weihbischof-lohmann-ruft-christen-zum-a433c2558a",
+   "title": "\"Freundlich, ruhig, aber bestimmt\" / Weihbischof Lohmann ruft Christen zum Widerspruch gegen Hetze auf",
+   "summary": "In seiner Predigt zum zweiten Weihnachtsfeiertag in Dorsten warnt der Münsteraner Weihbischof Rolf Lohmann vor einer Spaltung der Gesellschaft. Er ruft Christen dazu auf, Hetze gegen Geflüchtete und Minderheiten zu widersprechen.",
+   "url": "https://www.domradio.de/artikel/weihbischof-lohmann-ruft-christen-zum-widerspruch-gegen-hetze-auf",
+   "canonical": "https://domradio.de/artikel/weihbischof-lohmann-ruft-christen-zum-widerspruch-gegen-hetze-auf",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T12:26:22.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/rolf-lohmann.jpg?itok=8kIZJ-Ux",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "1133a98b42",
@@ -5808,9 +6290,8 @@
    "country": "International",
    "countries": [],
    "region": "global",
-   "category": "religious-freedom",
+   "category": "persecution",
    "categories": [
-    "religious-freedom",
     "persecution"
    ],
    "sections": [
@@ -5909,9 +6390,11 @@
    "author": "",
    "date": "2026-12-26T11:32:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
+   "country": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "region": "africa",
    "category": "church-news",
    "categories": [
     "church-news"
@@ -6413,9 +6896,8 @@
     "Vatican City"
    ],
    "region": "europe",
-   "category": "persecution",
+   "category": "leaders",
    "categories": [
-    "persecution",
     "leaders"
    ],
    "sections": [
@@ -6587,6 +7069,36 @@
    ]
   },
   {
+   "id": "2b826432b1",
+   "slug": "platz-fur-stephanus-neben-der-krippe-weihbischof-steinhauser-ruft-zum-2b826432b1",
+   "title": "\"Platz für Stephanus neben der Krippe\" / Weihbischof Steinhäuser ruft zum Einsatz für Religionsfreiheit auf",
+   "summary": "Am zweiten Weihnachtstag erinnert die Kirche an den Märtyrer Stephanus. Im Kölner Dom hat Weihbischof Rolf Steinhäuser erklärt, was dessen Schicksal mit der Krippe verbindet und was daraus für Christen heute folgt.",
+   "url": "https://www.domradio.de/artikel/weihbischof-steinhaeuser-ruft-zum-einsatz-fuer-religionsfreiheit-auf",
+   "canonical": "https://domradio.de/artikel/weihbischof-steinhaeuser-ruft-zum-einsatz-fuer-religionsfreiheit-auf",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T10:51:28.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/DSC_2030.JPG?itok=jpWhFYKH",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "6224c9a635",
    "slug": "de-san-esteban-a-los-ultimos-informes-que-dicen-sobre-la-persecucion-6224c9a635",
    "title": "De san Esteban a los últimos informes: qué dicen sobre la persecución religiosa",
@@ -6629,11 +7141,11 @@
    "author": "",
    "date": "2026-12-26T10:39:08.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Portugal",
+   "country": "Angola",
    "countries": [
-    "Portugal"
+    "Angola"
    ],
-   "region": "europe",
+   "region": "africa",
    "category": "church-news",
    "categories": [
     "church-news"
@@ -6676,6 +7188,36 @@
    "image": "https://www.the-sun.com/wp-content/uploads/sites/6/2026/12/newspress-collage-xczrebgar-1798327117297.jpg?quality=90&strip=all&1798310385&w=1920&h=1080&crop=1",
    "imageCredit": "The US Sun",
    "alsoReportedBy": []
+  },
+  {
+   "id": "fabf8642bf",
+   "slug": "christen-brauchen-verlasslichen-politischen-schutz-missio-munchen-fabf8642bf",
+   "title": "\"Christen brauchen verlässlichen politischen Schutz\" / Missio München fordert Schutz für Christen vor Gewalt im Heiligen Land",
+   "summary": "Nach Übergriffen extremistischer Siedler im Westjordanland befürchtet missio-Präsident Wolfgang Huber die Abwanderung weiterer Christen. Zum Gedenktag für verfolgte Christen hofft Huber auf einen Kurswechsel Israels.",
+   "url": "https://www.domradio.de/artikel/missio-muenchen-fordert-schutz-fuer-christen-vor-gewalt-im-heiligen-land",
+   "canonical": "https://domradio.de/artikel/missio-muenchen-fordert-schutz-fuer-christen-vor-gewalt-im-heiligen-land",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T10:24:24.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261202-0916-000005.jpg?itok=-giKr1TK",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "da4a129b21",
@@ -6737,6 +7279,97 @@
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/alvanias-xristoygenna-2026-scaled.jpg",
    "imageCredit": "Orthodox Times",
    "alsoReportedBy": []
+  },
+  {
+   "id": "4ab35e2624",
+   "slug": "mehrere-tausend-euro-sachschaden-unbekannte-beschadigen-an-4ab35e2624",
+   "title": "Mehrere Tausend Euro Sachschaden / Unbekannte beschädigen an Weihnachten Krippenfiguren in Meppen",
+   "summary": "Am ersten Weihnachtsfeiertag haben Unbekannte in der St. -Vinzentius-Kirche in Meppen mehrere Krippenfiguren beschädigt. Die Polizei sucht Zeugen, die sich zwischen 14. 15 und 14. 45 Uhr in der Kirche oder ihrer Umgebung aufhielten.",
+   "url": "https://www.domradio.de/artikel/unbekannte-beschaedigen-weihnachten-krippenfiguren-meppen",
+   "canonical": "https://domradio.de/artikel/unbekannte-beschaedigen-weihnachten-krippenfiguren-meppen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T10:21:38.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2191765605.jpg?itok=7eW_UXHv",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "d869464cda",
+   "slug": "bei-menschenrechten-keine-zweideutigkeit-zdk-fordert-von-der-d869464cda",
+   "title": "\"Bei Menschenrechten keine Zweideutigkeit\" / ZdK fordert von der Bundesregierung mehr Einsatz für Menschen in Gaza",
+   "summary": "Die Präsidentin des ZdK Irme Stetter-Karp kritisiert die aus ihrer Sicht zu zögerliche Haltung der Bundesregierung zur Lage in Gaza. Sie fordert die Durchsetzung des Völkerrechts und einen ungehinderten Zugang für Hilfsgüter.",
+   "url": "https://www.domradio.de/artikel/zdk-fordert-von-der-bundesregierung-mehr-einsatz-fuer-menschen-gaza",
+   "canonical": "https://domradio.de/artikel/zdk-fordert-von-der-bundesregierung-mehr-einsatz-fuer-menschen-gaza",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T10:20:03.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom",
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/250901-0916-000057.jpg?itok=LU7ibSan",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "1e53c5ffb3",
+   "slug": "wesentlicher-bestandteil-unserer-gesellschaft-israels-prasident-1e53c5ffb3",
+   "title": "\"Wesentlicher Bestandteil unserer Gesellschaft\" / Israels Präsident Herzog verspricht Schutz für christliche Gemeinden",
+   "summary": "Nach Angriffen auf Kirchen und Geistliche in Jerusalem hatte Israels Regierung zusätzliche Überwachungskameras angekündigt. Nun verspricht Staatspräsident Isaac Herzog in seiner Weihnachtsbotschaft Schutz für Christen.",
+   "url": "https://www.domradio.de/artikel/israels-praesident-herzog-verspricht-schutz-fuer-christliche-gemeinden",
+   "canonical": "https://domradio.de/artikel/israels-praesident-herzog-verspricht-schutz-fuer-christliche-gemeinden",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-26T10:17:59.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/christen%20im%20heiligen%20land.jpg?itok=chEgfCtR",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "e290172c56",
@@ -6895,35 +7528,6 @@
    "lang": "pt"
   },
   {
-   "id": "c30174e2eb",
-   "slug": "from-the-manger-to-the-cross-zero-a-d-producer-on-faith-filmmaking-c30174e2eb",
-   "title": "From the manger to the cross: Zero A.D. producer on faith, filmmaking and the connection between Christmas and the cross",
-   "summary": "Christian Today spoke with producer Leo Severino about the inspiration behind Zero A. D. , the role of his personal faith in filmmaking, and the resurgence of biblical storytelling on screen.",
-   "url": "https://www.christiantoday.com/news/from-the-manger-to-the-cross-zero-ad-producer-on-faith-filmmaking-and-the-connection-between-christmas-and-the-cross",
-   "canonical": "https://christiantoday.com/news/from-the-manger-to-the-cross-zero-ad-producer-on-faith-filmmaking-and-the-connection-between-christmas-and-the-cross",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-26T09:39:00.000Z",
-   "firstSeen": "2026-12-26T11:19:04.884Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146053.webp",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
    "id": "59a0af5078",
    "slug": "gro-britannien-charles-ruft-in-weihnachtsrede-zu-mitgefuhl-auf-59a0af5078",
    "title": "Großbritannien: Charles ruft in Weihnachtsrede zu Mitgefühl auf",
@@ -6954,6 +7558,35 @@
    "imageCredit": "Vatican News (Deutsch)",
    "alsoReportedBy": [],
    "lang": "de"
+  },
+  {
+   "id": "c30174e2eb",
+   "slug": "from-the-manger-to-the-cross-zero-a-d-producer-on-faith-filmmaking-c30174e2eb",
+   "title": "From the manger to the cross: Zero A.D. producer on faith, filmmaking and the connection between Christmas and the cross",
+   "summary": "Christian Today spoke with producer Leo Severino about the inspiration behind Zero A. D. , the role of his personal faith in filmmaking, and the resurgence of biblical storytelling on screen.",
+   "url": "https://www.christiantoday.com/news/from-the-manger-to-the-cross-zero-ad-producer-on-faith-filmmaking-and-the-connection-between-christmas-and-the-cross",
+   "canonical": "https://christiantoday.com/news/from-the-manger-to-the-cross-zero-ad-producer-on-faith-filmmaking-and-the-connection-between-christmas-and-the-cross",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-26T09:39:00.000Z",
+   "firstSeen": "2026-12-26T11:19:04.884Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146053.webp",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
   },
   {
    "id": "4d9bcc5538",
@@ -8357,9 +8990,9 @@
    "country": "International",
    "countries": [],
    "region": "global",
-   "category": "global",
+   "category": "church-news",
    "categories": [
-    "global"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=pt&slug=2026%2F12%2F25%2Ffalar-com-a-ia-nao-faz-ninguem-se-sentir-menos-sozinho",
@@ -8531,9 +9164,9 @@
    "country": "International",
    "countries": [],
    "region": "global",
-   "category": "government",
+   "category": "church-news",
    "categories": [
-    "government"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F25%2Fincendie-le-sapin-de-noel-geant-a-beyrouth-est-reconstruit-en-un-jour",
@@ -9169,9 +9802,9 @@
     "Vatican City"
    ],
    "region": "europe",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=es&slug=2026%2F12%2F25%2Fvaticano-2027-que-temas-se-vislumbran-para-el-proximo-ano",
@@ -9269,6 +9902,36 @@
    "lang": "fr"
   },
   {
+   "id": "28b184e786",
+   "slug": "stellung-halten-und-beziehen-theologin-spricht-uber-verunsicherung-28b184e786",
+   "title": "\"Stellung halten und beziehen\" / Theologin spricht über Verunsicherung beim Kirchenasyl",
+   "summary": "Kirchenasyl ist für Geflüchtete die letzte Chance, in Deutschland einen Asylantrag zu stellen. Durch die Verschärfungen in der europäischen Migrationspolitik kommt das Kirchenasyl weiter unter Druck, sagt Expertin Dietlind Jochims.",
+   "url": "https://www.domradio.de/artikel/theologin-spricht-ueber-verunsicherung-beim-kirchenasyl",
+   "canonical": "https://domradio.de/artikel/theologin-spricht-ueber-verunsicherung-beim-kirchenasyl",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T14:56:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/240819-0916-000075.jpg?itok=-rGohVoo",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "a019ed7498",
    "slug": "israel-prasident-verspricht-christen-schutz-und-verteidigung-a019ed7498",
    "title": "Israel: Präsident verspricht Christen Schutz und Verteidigung",
@@ -9301,6 +9964,36 @@
    "lang": "de"
   },
   {
+   "id": "51bf9f6331",
+   "slug": "mit-fast-145-000-namen-und-350-000-euro-nach-bethlehem-dormitio-51bf9f6331",
+   "title": "Mit fast 145.000 Namen und 350.000 Euro nach Bethlehem / Dormitio-Mönche legen Fürbitten in Geburtsgrotte Jesu nieder",
+   "summary": "Jahr für Jahr in der Heiligen Nacht pilgern die Benediktiner der deutschsprachigen Dormitio-Abtei zur Geburtsstätte Jesu - im Gepäck haben sie Zigtausende Namen und Anliegen von Gläubigen und eine hohe Geldspende.",
+   "url": "https://www.domradio.de/artikel/dormitio-moenche-legen-fuerbitten-geburtsgrotte-jesu-nieder",
+   "canonical": "https://domradio.de/artikel/dormitio-moenche-legen-fuerbitten-geburtsgrotte-jesu-nieder",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T14:53:13.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/zugang-zu-der-geburtsgrotte-der-geburtskirche-bethlehem.jpg?itok=FJaiEn5S",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "87ac882e0e",
    "slug": "pour-toi-dieu-sest-fait-homme-4-titres-vendredi-25-decembre-2026-87ac882e0e",
    "title": "« Pour toi, Dieu s’est fait homme » – 4 titres, vendredi 25 décembre 2026",
@@ -9327,6 +10020,36 @@
    "imageCredit": "ZENIT (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "b104d86daa",
+   "slug": "dramatische-appelle-in-einer-dusteren-und-kalten-weltlage-papst-b104d86daa",
+   "title": "Dramatische Appelle in einer düsteren und kalten Weltlage / Papst predigt an Weihnachten vom Licht in tiefer Dunkelheit",
+   "summary": "Die Predigten des Papstes an Weihnachten werden in jedem Jahr besonders beachtet. Er muss religiös zur Sprache bringen, was die Menschheit derzeit bewegt. Leo XIV. hat sich intensiv darauf eingelassen.",
+   "url": "https://www.domradio.de/artikel/papst-predigt-weihnachten-vom-licht-tiefer-dunkelheit",
+   "canonical": "https://domradio.de/artikel/papst-predigt-weihnachten-vom-licht-tiefer-dunkelheit",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T14:52:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261225-0916-000023.jpg?itok=bKhMHDje",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "61dffb85aa",
@@ -9443,6 +10166,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "31640f10e3",
+   "slug": "ein-loch-im-kalender-die-raunachte-bewegen-menschen-seit-jahrhunderten-31640f10e3",
+   "title": "Ein Loch im Kalender / Die Raunächte bewegen Menschen seit Jahrhunderten",
+   "summary": "In den Tagen \"zwischen den Jahren\" glaubten die Menschen früher, die Gesetze der Natur seien außer Kraft gesetzt und böse Geister zögen umher. Heute sind es andere Dämonen, die die Menschen in den Raunächten heimsuchen.",
+   "url": "https://www.domradio.de/artikel/die-raunaechte-bewegen-menschen-seit-jahrhunderten",
+   "canonical": "https://domradio.de/artikel/die-raunaechte-bewegen-menschen-seit-jahrhunderten",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T14:22:13.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/nebel-ueber-einem-tal_0.jpg?itok=WOQM4WT5",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "7b6590ce5b",
    "slug": "pope-leos-christmas-greetings-and-urbi-et-orbi-blessing-7b6590ce5b",
    "title": "Pope Leo’s Christmas greetings and “urbi et orbi” blessing",
@@ -9486,15 +10239,14 @@
    "author": "La rédaction d'Aleteia",
    "date": "2026-12-25T14:00:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "United States",
+   "country": "Vatican City",
    "countries": [
-    "United States"
+    "Vatican City"
    ],
-   "region": "north-america",
-   "category": "leaders",
+   "region": "europe",
+   "category": "church-news",
    "categories": [
-    "leaders",
-    "persecution"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F25%2Fils-ont-rejoint-le-cortege-des-saints-en-2026",
@@ -9648,6 +10400,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "5de5c34b3f",
+   "slug": "frankenstein-mensch-monster-gegenuber-katholische-universitat-zeigt-5de5c34b3f",
+   "title": "\"Frankenstein. Mensch. Monster. Gegenüber\" / Katholische Universität zeigt \"Frankenstein\"-Schau in Ingolstadt",
+   "summary": "Im Mary Shelleys Roman \"Frankenstein\" gilt Ingolstadt quasi als Geburtsort von dessen Kreatur. In der oberbayerischen Stadt beschäftigt sich nun eine Ausstellung der Katholischen Universität mit der Geschichte.",
+   "url": "https://www.domradio.de/artikel/katholische-universitaet-zeigt-frankenstein-schau-ingolstadt",
+   "canonical": "https://domradio.de/artikel/katholische-universitaet-zeigt-frankenstein-schau-ingolstadt",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T13:30:38.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/230627-0916-000129.jpg?itok=wAwLgXDn",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "f0dab6cffa",
    "slug": "the-eco-friendly-touch-in-pope-leos-gift-f0dab6cffa",
    "title": "The eco-friendly touch in Pope Leo’s gift",
@@ -9792,6 +10574,66 @@
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273211_w_550_366_475_299.jpg?v=20261225081903",
    "imageCredit": "The Christian Post",
    "alsoReportedBy": []
+  },
+  {
+   "id": "1870fd836b",
+   "slug": "die-menschen-sind-frohlicher-kardinal-nemet-sieht-nach-machtwechsel-1870fd836b",
+   "title": "\"Die Menschen sind fröhlicher\" / Kardinal Nemet sieht nach Machtwechsel neue Hoffnung für Serbien",
+   "summary": "Der Erzbischof von Belgrad, Kardinal Ladislav Nemet, sieht im politischen Machtwechsel in Serbien eine Chance zur gesellschaftlichen Erneuerung. Besonders große Hoffnungen setzt er dabei in die junge Generation.",
+   "url": "https://www.domradio.de/artikel/kardinal-nemet-sieht-nach-machtwechsel-neue-hoffnung-fuer-serbien",
+   "canonical": "https://domradio.de/artikel/kardinal-nemet-sieht-nach-machtwechsel-neue-hoffnung-fuer-serbien",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T13:14:33.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Serbia",
+   "countries": [
+    "Serbia"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/260119-0916-000003.jpg?itok=dXezF3TD",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "13f9c17e33",
+   "slug": "traditioneller-gottesdienst-der-royals-konigin-camilla-verpasst-13f9c17e33",
+   "title": "Traditioneller Gottesdienst der Royals / Königin Camilla verpasst Weihnachtsgottesdienst wegen Grippe",
+   "summary": "Am ersten Weihnachtsfeiertag nehmen die britischen Royals traditionell an einem Weihnachtsgottesdienst teil. Kurz vor Beginn sagt die Königin ihre Teilnahme ab. König Charles wird wie geplant an der Messe teilnehmen.",
+   "url": "https://www.domradio.de/artikel/koenigin-camilla-verpasst-weihnachtsgottesdienst-wegen-grippe",
+   "canonical": "https://domradio.de/artikel/koenigin-camilla-verpasst-weihnachtsgottesdienst-wegen-grippe",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T13:09:19.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Wimbledon%20-%20K%C3%B6nigin%20Camilla.jpg?itok=BMx4GI45",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "408fa26e1f",
@@ -9945,6 +10787,66 @@
    "imageCredit": "Réforme",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "6552d53d42",
+   "slug": "grenze-zwischen-glaube-und-wissen-harald-lesch-sucht-im-zdf-nach-6552d53d42",
+   "title": "Grenze zwischen Glaube und Wissen / Harald Lesch sucht im ZDF nach Erklärungen für Wunder",
+   "summary": "Von Mose bis Carlo Acutis: Die ZDF-Reportage \"Terra X\" untersucht berühmte Wundergeschichten. Im Mittelpunkt steht die Frage, was Wissenschaft dazu sagen kann. Die Sendung läuft am 27. Dezember um 19.",
+   "url": "https://www.domradio.de/artikel/harald-lesch-sucht-im-zdf-nach-erklaerungen-fuer-wunder",
+   "canonical": "https://domradio.de/artikel/harald-lesch-sucht-im-zdf-nach-erklaerungen-fuer-wunder",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T12:42:02.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/240325-0916-000021.jpg?itok=9BjT0_S4",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "f51d9ceab8",
+   "slug": "was-menschen-auf-dem-petersplatz-wirklich-bewegt-unterwegs-mit-leo-f51d9ceab8",
+   "title": "Was Menschen auf dem Petersplatz wirklich bewegt / Unterwegs mit Leo auf dem Petersplatz beim \"Urbi et Orbi\"",
+   "summary": "Manche reisen direkt vom Flughafen an, andere hoffen auf ein Wiedersehen mit ihrer Familie in der Ukraine. DOMRADIO. DE hat sich beim \"Urbi et Orbi\" unter die Menschen auf dem Petersplatz gemischt und mit ihnen gesprochen.",
+   "url": "https://www.domradio.de/artikel/unterwegs-mit-leo-auf-dem-petersplatz-beim-urbi-et-orbi",
+   "canonical": "https://domradio.de/artikel/unterwegs-mit-leo-auf-dem-petersplatz-beim-urbi-et-orbi",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T12:32:51.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/251225-0916-000053.jpg?itok=-tT6zmZg",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "10f4d525b8",
@@ -10474,11 +11376,11 @@
    "author": "Martin Dumas Primbault, envoyé spécial à Bethléem",
    "date": "2026-12-25T11:20:39.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Holy Land",
+   "country": "France",
    "countries": [
-    "Holy Land"
+    "France"
    ],
-   "region": "asia",
+   "region": "europe",
    "category": "events",
    "categories": [
     "events"
@@ -10583,33 +11485,6 @@
    "lang": "es"
   },
   {
-   "id": "c1dc7d695a",
-   "slug": "trump-admins-religious-christmas-messages-put-church-state-divide-in-c1dc7d695a",
-   "title": "Trump Admin’s Religious Christmas Messages Put Church-State Divide in Focus",
-   "summary": "A federal appeals court declined to lift restrictions on Agriculture Secretary Rollins sending religious messages to employees.",
-   "url": "https://www.newsweek.com/trump-admins-religious-christmas-messages-put-church-state-divide-in-focus-12873711",
-   "canonical": "https://newsweek.com/trump-admins-religious-christmas-messages-put-church-state-divide-in-focus-12873711",
-   "publisher": "Newsweek",
-   "publisherHome": "https://newsweek.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-25T11:04:00.000Z",
-   "firstSeen": "2026-12-25T19:14:05.195Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26358822659883.jpg?w=1200&crop=1",
-   "imageCredit": "Newsweek",
-   "alsoReportedBy": []
-  },
-  {
    "id": "6d4cabe975",
    "slug": "urbi-et-orbi-leon-xiv-invite-a-un-reveil-des-consciences-pour-la-paix-6d4cabe975",
    "title": "Urbi et Orbi: Léon XIV invite à un réveil des consciences pour la paix dans le monde",
@@ -10638,6 +11513,33 @@
    "imageCredit": "Vatican News (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "c1dc7d695a",
+   "slug": "trump-admins-religious-christmas-messages-put-church-state-divide-in-c1dc7d695a",
+   "title": "Trump Admin’s Religious Christmas Messages Put Church-State Divide in Focus",
+   "summary": "A federal appeals court declined to lift restrictions on Agriculture Secretary Rollins sending religious messages to employees.",
+   "url": "https://www.newsweek.com/trump-admins-religious-christmas-messages-put-church-state-divide-in-focus-12873711",
+   "canonical": "https://newsweek.com/trump-admins-religious-christmas-messages-put-church-state-divide-in-focus-12873711",
+   "publisher": "Newsweek",
+   "publisherHome": "https://newsweek.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-25T11:04:00.000Z",
+   "firstSeen": "2026-12-25T19:14:05.195Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26358822659883.jpg?w=1200&crop=1",
+   "imageCredit": "Newsweek",
+   "alsoReportedBy": []
   },
   {
    "id": "e1e2cca15f",
@@ -10769,6 +11671,36 @@
    "lang": "pt"
   },
   {
+   "id": "d7899d86a5",
+   "slug": "keine-zweideutigkeit-bei-menschenrechten-zdk-prasidentin-mahnt-freien-d7899d86a5",
+   "title": "Keine Zweideutigkeit bei Menschenrechten / ZdK-Präsidentin mahnt freien Zugang für Hilfsgüter nach Gaza an",
+   "summary": "ZdK-Präsidentin Irme Stetter-Karp fordert ein klares Eintreten für Menschenrechte und Völkerrecht sowie einen ungehinderten Zugang für humanitäre Hilfsgüter nach Gaza. Bei Menschenrechten dürfe es keine Zweideutigkeit geben, mahnt sie.",
+   "url": "https://www.domradio.de/artikel/zdk-praesidentin-mahnt-freien-zugang-fuer-hilfsgueter-nach-gaza",
+   "canonical": "https://domradio.de/artikel/zdk-praesidentin-mahnt-freien-zugang-fuer-hilfsgueter-nach-gaza",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T10:51:07.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "religious-freedom",
+   "categories": [
+    "religious-freedom"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/missio%20Aachen%20warnt%20vor%20humanit%C3%A4rer%20Winterkrise%20in%20Gaza.jpg?itok=g5tg6ueg",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "7a4fc96a11",
    "slug": "weihnachten-in-der-schweiz-wurde-dialog-und-prasenz-7a4fc96a11",
    "title": "Weihnachten in der Schweiz: Würde, Dialog und Präsenz",
@@ -10826,6 +11758,36 @@
    "image": "https://www.licas.news/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-18.00.32-768x513.jpeg",
    "imageCredit": "LiCAS.news",
    "alsoReportedBy": []
+  },
+  {
+   "id": "1c7f077a5d",
+   "slug": "gegen-verherrlichung-der-effizienz-papst-betont-an-weihnachten-1c7f077a5d",
+   "title": "Gegen Verherrlichung der Effizienz / Papst betont an Weihnachten Unantastbarkeit der Menschenwürde",
+   "summary": "Leo XIV. ist besorgt: Die Menschheit ist bedroht durch Kriege, Unrecht und KI. Dagegen predigt er die Unverletzlichkeit der Menschenwürde. An Weihnachten schlägt der Papst den Bogen von der Krippe in die Gegenwart.",
+   "url": "https://www.domradio.de/artikel/papst-betont-weihnachten-unantastbarkeit-der-menschenwuerde",
+   "canonical": "https://domradio.de/artikel/papst-betont-weihnachten-unantastbarkeit-der-menschenwuerde",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T10:37:48.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/h_epd_00524485.jpg?itok=bA-nA6op",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "b033e0c944",
@@ -11498,6 +12460,36 @@
    "lang": "fr"
   },
   {
+   "id": "053faab94c",
+   "slug": "umfrage-zeigt-erhohte-anfalligkeit-vatikan-plant-anti-burnout-053faab94c",
+   "title": "Umfrage zeigt erhöhte Anfälligkeit / Vatikan plant Anti-Burnout-Fortbildungen für Bischöfe weltweit",
+   "summary": "In Deutschland haben jüngst etliche Bischöfe ihren Rücktritt vor der Altersgrenze eingereicht. Aber auch andernorts greift das Phänomen um sich. Neben körperlichen Gebrechen spielt dabei die Psyche offenbar eine Rolle.",
+   "url": "https://www.domradio.de/artikel/vatikan-plant-anti-burnout-fortbildungen-fuer-bischoefe-weltweit",
+   "canonical": "https://domradio.de/artikel/vatikan-plant-anti-burnout-fortbildungen-fuer-bischoefe-weltweit",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T09:15:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/depressionen_banner.jpg?itok=Rb6xF38h",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "59c6b00757",
    "slug": "he-has-burst-out-of-all-things-and-broken-the-bounds-of-eternity-59c6b00757",
    "title": "“He has burst out of all things and broken the bounds of eternity”",
@@ -11763,6 +12755,96 @@
    "alsoReportedBy": []
   },
   {
+   "id": "feb9572320",
+   "slug": "glucklich-werden-wir-durch-zeit-domkapitular-meiering-betont-die-ganz-feb9572320",
+   "title": "\"Glücklich werden wir durch Zeit\" / Domkapitular Meiering betont die ganz einfachen Dinge",
+   "summary": "Nicht Geschenke sind nach Ansicht des Kölner Domkapitulars entscheidend für ein gelungenes Weihnachtsfest. Wichtig sei vor allem, die Menschen um sich herum spüren zu lassen, dass sie geliebt werden, sagt er im ARD-Gottesdienst.",
+   "url": "https://www.domradio.de/artikel/domkapitular-meiering-betont-die-ganz-einfachen-dinge",
+   "canonical": "https://domradio.de/artikel/domkapitular-meiering-betont-die-ganz-einfachen-dinge",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T08:23:12.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/DSC_8765_0.JPG?itok=YwJhx62X",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "45db0e7c11",
+   "slug": "geloster-und-familiarer-in-chile-wird-weihnachten-im-sommer-gefeiert-45db0e7c11",
+   "title": "\"Gelöster und familiärer\" / In Chile wird Weihnachten im Sommer gefeiert",
+   "summary": "In Europa wird Weihnachten mit Schnee, Keksen und Kaminfeuer in Verbindung gebracht. Auf der Südhalbkugel ist das anders, dort wird die Geburt Jesu im Sommer gefeiert. Was macht das mit dem Weihnachtsfest?",
+   "url": "https://www.domradio.de/artikel/chile-wird-weihnachten-im-sommer-gefeiert",
+   "canonical": "https://domradio.de/artikel/chile-wird-weihnachten-im-sommer-gefeiert",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T08:18:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Chile",
+   "countries": [
+    "Chile"
+   ],
+   "region": "south-america",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/archivbild-weihnachtsbaum-nazareth_0.jpg?itok=zoTMTLu-",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "0c16f251f0",
+   "slug": "ruckblick-auf-das-jahr-konig-charles-iii-halt-weihnachtsansprache-0c16f251f0",
+   "title": "Rückblick auf das Jahr / König Charles III. hält Weihnachtsansprache",
+   "summary": "Für viele britische Familien gehört sie zum Weihnachtsfest wie das Festessen selbst: die TV-Ansprache des Königs am ersten Weihnachtstag. Was Charles III. zu sagen hat, bleibt bis zur Ausstrahlung ein Geheimnis.",
+   "url": "https://www.domradio.de/artikel/koenig-charles-iii-haelt-weihnachtsansprache",
+   "canonical": "https://domradio.de/artikel/koenig-charles-iii-haelt-weihnachtsansprache",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T08:14:16.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/251024-0916-000014.jpg?itok=4PL4QabL",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "8fd103ce60",
    "slug": "vier-ordensschwestern-und-481-215-sterne-8fd103ce60",
    "title": "Vier Ordensschwestern und 481.215 Sterne",
@@ -11791,6 +12873,36 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/23/20160428t1148-2979-cns-vatican-letter-astronomy-sisters-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News (Deutsch)",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "98b5e21f7c",
+   "slug": "wunsch-nach-frieden-leo-xiv-predigt-bei-christmette-im-vatikan-98b5e21f7c",
+   "title": "Wunsch nach Frieden / Leo XIV. predigt bei Christmette im Vatikan",
+   "summary": "In vielen Ländern herrscht Krieg. Doch gibt es mancherorts auch Anzeichen für Waffenruhen. Leo XIV. setzt beim Thema Frieden auf die uralte Kraft von Weihnachten. Bei dem Gottesdienst im Petersdom wurde in mehreren Sprachen gebetet.",
+   "url": "https://www.domradio.de/artikel/leo-xiv-predigt-bei-christmette-im-vatikan",
+   "canonical": "https://domradio.de/artikel/leo-xiv-predigt-bei-christmette-im-vatikan",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-25T07:34:16.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/251225-0916-000093.jpg?itok=GcNUqSwd",
+   "imageCredit": "DOMRADIO.DE",
    "alsoReportedBy": [],
    "lang": "de"
   },
@@ -14001,6 +15113,34 @@
    "alsoReportedBy": []
   },
   {
+   "id": "3aaa25b390",
+   "slug": "este-ano-las-celebraciones-navidenas-fueron-mas-alegres-en-belen-3aaa25b390",
+   "title": "Este año las celebraciones navideñas fueron más alegres en Belén",
+   "summary": "A diferencia de los tres años anteriores, cuando las celebraciones públicas fueron primero canceladas y luego permitidas, pero con restricciones, el ambiente este año fue más festivo y esperanzador.",
+   "url": "https://www.ewtnnews.com/es/mundo/medio-oriente/navidad-en-belen",
+   "canonical": "https://ewtnnews.com/es/mundo/medio-oriente/navidad-en-belen",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Michele Chabin",
+   "date": "2026-12-24T20:30:00.000Z",
+   "firstSeen": "2026-12-27T21:24:30.381Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
    "id": "041f00784f",
    "slug": "australian-church-leaders-warn-against-ai-threats-and-urge-human-041f00784f",
    "title": "Australian church leaders warn against AI threats and urge human connection at Christmas",
@@ -14028,34 +15168,6 @@
    "image": "",
    "imageCredit": "",
    "alsoReportedBy": []
-  },
-  {
-   "id": "3aaa25b390",
-   "slug": "este-ano-las-celebraciones-navidenas-fueron-mas-alegres-en-belen-3aaa25b390",
-   "title": "Este año las celebraciones navideñas fueron más alegres en Belén",
-   "summary": "A diferencia de los tres años anteriores, cuando las celebraciones públicas fueron primero canceladas y luego permitidas, pero con restricciones, el ambiente este año fue más festivo y esperanzador.",
-   "url": "https://www.ewtnnews.com/es/mundo/medio-oriente/navidad-en-belen",
-   "canonical": "https://ewtnnews.com/es/mundo/medio-oriente/navidad-en-belen",
-   "publisher": "EWTN Noticias (ACI Prensa)",
-   "publisherHome": "https://www.ewtnnews.com/es",
-   "sourceId": "ewtn-es",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Michele Chabin",
-   "date": "2026-12-24T20:30:00.000Z",
-   "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
-   "imageCredit": "EWTN Noticias (ACI Prensa)",
-   "alsoReportedBy": [],
-   "lang": "es"
   },
   {
    "id": "dbc4587619",
@@ -15433,6 +16545,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "8b8bf37722",
+   "slug": "volles-programm-und-deutsche-gru-e-so-feiert-leo-xiv-sein-zweites-8b8bf37722",
+   "title": "Volles Programm und deutsche Grüße / So feiert Leo XIV. sein zweites Weihnachten als Papst",
+   "summary": "Zum zweiten Mal feiert Leo XIV. Weihnachten als Papst. Nach Christmette im Petersdom, Weihnachtsansprache und \"Urbi et Orbi\" wartet ein dichtes Programm bis in den Januar. Zeit für eine Krippenbetrachtung nimmt er sich trotzdem.",
+   "url": "https://www.domradio.de/artikel/so-feiert-leo-xiv-sein-zweites-weihnachten-als-papst",
+   "canonical": "https://domradio.de/artikel/so-feiert-leo-xiv-sein-zweites-weihnachten-als-papst",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T15:17:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/251225-0916-000093.jpg?itok=GcNUqSwd",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "89fe5b8fcb",
    "slug": "a-noel-un-chretien-qui-ignore-tout-du-judaisme-passe-a-cote-du-christ-89fe5b8fcb",
    "title": "« À Noël, un chrétien qui ignore tout du judaïsme passe à côté du Christ »",
@@ -15735,6 +16877,36 @@
    "lang": "es"
   },
   {
+   "id": "e9159dbdf5",
+   "slug": "kirchen-keine-symbole-der-sklaverei-indiens-bischofe-entsetzt-uber-e9159dbdf5",
+   "title": "Kirchen \"keine Symbole der Sklaverei\" / Indiens Bischöfe entsetzt über Forderung nach Abriss von Kirchen",
+   "summary": "Die regierende Indische Volkspartei strebt ein Indien des Hinduismus an und fordern den Abriss aller nicht-hinduistischen Gotteshäuser. In der Ideologie der Hindu-Nationalisten sind Christentum und Islam bestenfalls geduldet.",
+   "url": "https://www.domradio.de/artikel/indiens-bischoefe-entsetzt-ueber-forderung-nach-abriss-von-kirchen",
+   "canonical": "https://domradio.de/artikel/indiens-bischoefe-entsetzt-ueber-forderung-nach-abriss-von-kirchen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T14:26:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_1008587176_1920.jpg?itok=Mmf5C5JZ",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "c60b9d3a0c",
    "slug": "archbishop-of-australia-true-peace-is-born-when-we-are-reconciled-c60b9d3a0c",
    "title": "Archbishop of Australia: “True peace is born when we are reconciled with God”",
@@ -15881,6 +17053,66 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News (Deutsch)",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "dfead4c219",
+   "slug": "das-toten-beenden-renovabis-chef-hofft-auf-dauerhaften-frieden-in-der-dfead4c219",
+   "title": "\"Das Töten beenden\" / Renovabis-Chef hofft auf dauerhaften Frieden in der Ukraine",
+   "summary": "\"Jeder Tag ohne Raketen rettet Leben\", ist Renovabis-Chef Thomas Schwartz überzeugt. Deshalb setzt er auf die angekündigte Waffenruhe im Ukrainekrieg. Doch für einen künftigen Frieden braucht es mehr.",
+   "url": "https://www.domradio.de/artikel/renovabis-chef-hofft-auf-dauerhaften-frieden-der-ukraine",
+   "canonical": "https://domradio.de/artikel/renovabis-chef-hofft-auf-dauerhaften-frieden-der-ukraine",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T13:54:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2128699682.jpg?itok=3p2ZCvcE",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "001cc53b7b",
+   "slug": "bethlehem-atmet-auf-nach-dunklen-jahren-endlich-wieder-001cc53b7b",
+   "title": "Bethlehem atmet auf / Nach dunklen Jahren endlich wieder Weihnachtsfreude in Bethlehem",
+   "summary": "In Bethlehem feiert die Geburtsstadt Jesu wieder ein Weihnachtsfest mit Musik und Lichterglanz. Tausende Menschen empfangen Kardinal Pierbattista Pizzaballa auf dem Krippenplatz obwohl der Gaza-Krieg weiter die Region überschattet.",
+   "url": "https://www.domradio.de/artikel/nach-dunklen-jahren-endlich-wieder-weihnachtsfreude-bethlehem",
+   "canonical": "https://domradio.de/artikel/nach-dunklen-jahren-endlich-wieder-weihnachtsfreude-bethlehem",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T13:51:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Weihnachtsprozession%20in%20Bethlehem_0.jpg?itok=vywaRihe",
+   "imageCredit": "DOMRADIO.DE",
    "alsoReportedBy": [],
    "lang": "de"
   },
@@ -16850,6 +18082,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "f0d9df1227",
+   "slug": "gemeinsames-singen-ist-die-gro-te-starke-evangelischer-bischof-sieht-f0d9df1227",
+   "title": "\"Gemeinsames Singen ist die größte Stärke\" / Evangelischer Bischof sieht Kirchengemeinden als Gegenspieler der AfD",
+   "summary": "Der evangelische Landesbischof für Mitteldeutschland Friedrich Kramer hat sich klar gegen die Politik der AfD positioniert. Jetzt plädiert er für Pragmatismus. Man müsse über politische Gräben hinweg zusammenkommen.",
+   "url": "https://www.domradio.de/artikel/evangelischer-bischof-sieht-kirchengemeinden-als-gegenspieler-der-afd",
+   "canonical": "https://domradio.de/artikel/evangelischer-bischof-sieht-kirchengemeinden-als-gegenspieler-der-afd",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T11:25:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/friedrich-kramer-landesbischof-der-evangelischen-kirche-mitteldeutschland.jpg?itok=VEh4h2lw",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "dc610ece2a",
    "slug": "oracion-para-bendecir-la-mesa-en-navidad-dc610ece2a",
    "title": "Oración para bendecir la mesa en Navidad",
@@ -16878,6 +18140,96 @@
    "imageCredit": "EWTN Noticias (ACI Prensa)",
    "alsoReportedBy": [],
    "lang": "es"
+  },
+  {
+   "id": "0e5402c97a",
+   "slug": "fur-mich-der-ruhrendste-ritus-worauf-sich-schwester-katharina-an-0e5402c97a",
+   "title": "\"Für mich der rührendste Ritus\" / Worauf sich Schwester Katharina an Heiligabend am meisten freut",
+   "summary": "Während vielerorts noch die letzten Geschenke verpackt und Böden geschrubbt werden, bereiten sich auch die Olper Franziskanerinnen auf die Heilige Nacht vor. Schwester Katharina freut sich besonders auf eine jüngst begonnene Tradition.",
+   "url": "https://www.domradio.de/artikel/worauf-sich-schwester-katharina-heiligabend-am-meisten-freut",
+   "canonical": "https://domradio.de/artikel/worauf-sich-schwester-katharina-heiligabend-am-meisten-freut",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T11:20:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Schwester%20Katharina%20%C3%B6ffnet%20die%20T%C3%BCr.jpg?itok=jfATy8b2",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "cdd9af1c41",
+   "slug": "franz-von-assisi-sitzt-jetzt-mit-am-tisch-bonner-paar-rettet-cdd9af1c41",
+   "title": "Franz von Assisi sitzt jetzt mit am Tisch / Bonner Paar rettet Kirchenfenster und renoviert es",
+   "summary": "Ein Fenster mit Franz von Assisi war ein Geschenk der Kirche, schmückte ein Hotelfoyer und sollte dann von einem Glaser entsorgt werden. Die abenteuerliche Geschichte eines oberbayerischen Buntglasfensters mit Happy End im Rheinland.",
+   "url": "https://www.domradio.de/artikel/bonner-paar-rettet-kirchenfenster-und-renoviert-es",
+   "canonical": "https://domradio.de/artikel/bonner-paar-rettet-kirchenfenster-und-renoviert-es",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T11:17:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261219-0916-000051.jpg?itok=CmK5Kewu",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "4fe1fdc5c7",
+   "slug": "ein-weihnachtswunder-fur-lary-wie-das-caritas-baby-hospital-in-4fe1fdc5c7",
+   "title": "Ein Weihnachtswunder für Lary / Wie das Caritas Baby Hospital in Bethlehem Leben rettet",
+   "summary": "Der 11-jährige Lary ist an einem lebensbedrohlichen Gehirnabszess erkrankt. Als ihn nur eine Operation binnen 48 Stunden in Jordanien retten kann, setzt das Caritas Baby Hospital in Bethlehem trotz Weihnachten alle Hebel in Bewegung.",
+   "url": "https://www.domradio.de/artikel/wie-das-caritas-baby-hospital-bethlehem-leben-rettet",
+   "canonical": "https://domradio.de/artikel/wie-das-caritas-baby-hospital-bethlehem-leben-rettet",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T11:16:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Bild%201_Weihnachtsreportage_Familie%20Hazboun%20vor%20dem%20Caritas%20Baby%20Hospital_Andrea%20Krogmann.jpg?itok=w6SyBJbU",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "4ebfbaba9e",
@@ -17020,9 +18372,9 @@
     "Ukraine"
    ],
    "region": "europe",
-   "category": "humanitarian",
+   "category": "church-news",
    "categories": [
-    "humanitarian"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -17271,9 +18623,9 @@
     "Italy"
    ],
    "region": "europe",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=pt&slug=2026%2F12%2F24%2Fpor-que-tem-quatro-missas-diferentes-no-natal",
@@ -17426,6 +18778,36 @@
    "imageCredit": "La Croix",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "5183682471",
+   "slug": "wir-wollen-nicht-zu-einem-museum-des-christentums-werden-christen-in-5183682471",
+   "title": "\"Wir wollen nicht zu einem Museum des Christentums werden\" / Christen in Taybeh feiern Weihnachten zwischen Hoffnung und Angst",
+   "summary": "Für Pfarrer Bashar Fawadleh ist Weihnachten in diesem Jahr von Sorge überschattet. In Taybeh, dem einzigen christlichen Dorf im Westjordanland, bedrohen Angriffe und Einschüchterungen die Existenz der Christen.",
+   "url": "https://www.domradio.de/artikel/christen-taybeh-feiern-weihnachten-zwischen-hoffnung-und-angst",
+   "canonical": "https://domradio.de/artikel/christen-taybeh-feiern-weihnachten-zwischen-hoffnung-und-angst",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T10:24:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/250801-0916-000173.jpg?itok=MGoVWcmI",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "c2427a06f3",
@@ -17894,9 +19276,9 @@
    "author": "",
    "date": "2026-12-24T09:34:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "El Salvador",
+   "country": "Cuba",
    "countries": [
-    "El Salvador"
+    "Cuba"
    ],
    "region": "north-america",
    "category": "church-news",
@@ -17998,6 +19380,36 @@
    "imageCredit": "Vatican News (Português)",
    "alsoReportedBy": [],
    "lang": "pt"
+  },
+  {
+   "id": "8d312330ce",
+   "slug": "hoffnung-auf-definitiven-waffenstillstand-papst-telefoniert-mit-8d312330ce",
+   "title": "\"Hoffnung auf definitiven Waffenstillstand\" / Papst telefoniert mit Selenskyj wegen Weihnachts-Waffenruhe",
+   "summary": "Für die Weihnachts- und Neujahrstage haben Kiew und Moskau eine Waffenruhe vereinbart. Der Papst hat sich im Telefonat mit Präsident Wolodymyr Selenskyj noch einmal dafür stark gemacht. Und er hofft auf mehr.",
+   "url": "https://www.domradio.de/artikel/papst-telefoniert-mit-selenskyj-wegen-weihnachts-waffenruhe",
+   "canonical": "https://domradio.de/artikel/papst-telefoniert-mit-selenskyj-wegen-weihnachts-waffenruhe",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T09:23:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Wolodymyr_Selenskyj_41412821.jpg?itok=05KFHB0X",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "a7762f2368",
@@ -18757,6 +20169,36 @@
    "lang": "pt"
   },
   {
+   "id": "cd43a4fdd7",
+   "slug": "dankbarkeit-inspiriert-und-aktiviert-bundesprasident-steinmeiers-cd43a4fdd7",
+   "title": "\"Dankbarkeit inspiriert und aktiviert\" / Bundespräsident Steinmeiers letzte Weihnachtsansprache",
+   "summary": "Mit einem Appell für mehr Miteinander verabschiedet sich Bundespräsident Steinmeier in der letzten Weihnachtsansprache seiner Amtszeit. Der Einsatz für andere Menschen sei \"das beste Gegenmittel zu Hass und Wut\".",
+   "url": "https://www.domradio.de/artikel/bundespraesident-steinmeiers-letzte-weihnachtsansprache",
+   "canonical": "https://domradio.de/artikel/bundespraesident-steinmeiers-letzte-weihnachtsansprache",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T07:14:48.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Weihnachtsansprache%20Bundespr%C3%A4sident%20Steinmeier.jpg?itok=_A0M79zv",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "622b949e3f",
    "slug": "a-bengali-christmas-in-kestopur-blends-church-traditions-with-local-622b949e3f",
    "title": "A Bengali Christmas in Kestopur blends church traditions with local customs and festive cheer",
@@ -19103,6 +20545,66 @@
    "image": "",
    "imageCredit": "",
    "alsoReportedBy": []
+  },
+  {
+   "id": "ea15cf0aaf",
+   "slug": "sie-wollen-das-echte-abt-mauritius-erlebt-mehr-interesse-junger-ea15cf0aaf",
+   "title": "\"Sie wollen das Echte\" / Abt Mauritius erlebt mehr Interesse junger Menschen am Klosterleben",
+   "summary": "Die Benediktiner der Abtei Maria Laach spüren bei der \"Generation Z\" ein deutlich gestiegenes Interesse am Klosterleben. Abt Mauritius Wilde wirbt zudem um Milde mit Christen, die vor allem die Weihnachtstraditionen schätzen.",
+   "url": "https://www.domradio.de/artikel/abt-mauritius-erlebt-mehr-interesse-junger-menschen-am-klosterleben",
+   "canonical": "https://domradio.de/artikel/abt-mauritius-erlebt-mehr-interesse-junger-menschen-am-klosterleben",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T04:00:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Mauritius",
+   "countries": [
+    "Mauritius"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/benediktinerbrueder_40761326.jpg?itok=GMj830Ee",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "02785f9aaa",
+   "slug": "weihnachtsgeschehen-mit-menschen-wie-du-und-ich-in-der-kolner-02785f9aaa",
+   "title": "\"Weihnachtsgeschehen mit Menschen wie du und ich\" / In der Kölner Domkrippe spiegelt sich das Leben von der Domplatte",
+   "summary": "In wechselnden Bildern erzählt die Krippe im Kölner Dom das Wunder von der Menschwerdung Gottes. 1992 von dem Künstlerehepaar Barbara und Theo Heiermann geschaffen, zeigt sie aber auch Typen aus dem Hier und Jetzt.",
+   "url": "https://www.domradio.de/artikel/der-koelner-domkrippe-spiegelt-sich-das-leben-von-der-domplatte",
+   "canonical": "https://domradio.de/artikel/der-koelner-domkrippe-spiegelt-sich-das-leben-von-der-domplatte",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-24T04:00:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Krippe%204.jpg?itok=hb-EWZrx",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "f132be0312",
@@ -20818,9 +22320,8 @@
    "author": "Mónica Alcalá",
    "date": "2026-12-23T18:27:53.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "United States",
+   "country": "Mexico",
    "countries": [
-    "United States",
     "Mexico"
    ],
    "region": "north-america",
@@ -21651,6 +23152,36 @@
    ]
   },
   {
+   "id": "76ae2faead",
+   "slug": "technologie-wird-zu-einem-instrument-der-nahe-papst-leo-xiv-ist-zu-76ae2faead",
+   "title": "\"Technologie wird zu einem Instrument der Nähe\" / Papst Leo XIV. ist zu Weihnachten auf Großbildschirmen in 3D zu sehen",
+   "summary": "Dass Papst Leo XIV. zu Weihnachten im Vatikan fast omnipräsent ist, verwundert nicht. Nun lächelt er auch in Italiens wichtigsten Großstädten Rom und Mailand auf Riesenbildschirmen und in spezieller 3D-Technik auf die Menschen herab.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-ist-zu-weihnachten-auf-grossbildschirmen-3d-zu-sehen",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-ist-zu-weihnachten-auf-grossbildschirmen-3d-zu-sehen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T17:01:37.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Papst%20Leo%20XIV%20im%20argentinischen%20C%C3%B3rdoba.jpg?itok=FmVYIGcq",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "6cf2259c1e",
    "slug": "the-10-best-christian-moves-of-2026-6cf2259c1e",
    "title": "The 10 Best Christian Moves of 2026",
@@ -22045,6 +23576,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "ea13dd371b",
+   "slug": "hoffnung-warme-und-heimat-diese-schwerpunkte-setzen-die-bischofe-in-ea13dd371b",
+   "title": "Hoffnung, Wärme und Heimat / Diese Schwerpunkte setzen die Bischöfe in ihren Weihnachtsbotschaften",
+   "summary": "In ihren Weihnachtsbotschaften erinnern die deutschen Bischöfe an die zentrale Botschaft des Festes: Nächstenliebe statt Egoismus, Verantwortung füreinander und Hoffnung in schwierigen Zeiten. Eine Übersicht.",
+   "url": "https://www.domradio.de/artikel/diese-schwerpunkte-setzen-die-bischoefe-ihren-weihnachtsbotschaften",
+   "canonical": "https://domradio.de/artikel/diese-schwerpunkte-setzen-die-bischoefe-ihren-weihnachtsbotschaften",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T16:06:44.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/web_krippen-gereon_helmes__DSC9169.jpg?itok=Rr-pgcUS",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "c745bbb378",
    "slug": "jan-17-2027-second-sunday-in-ordinary-time-c745bbb378",
    "title": "Jan. 17, 2027: Second Sunday in Ordinary Time",
@@ -22070,6 +23631,36 @@
    "image": "",
    "imageCredit": "",
    "alsoReportedBy": []
+  },
+  {
+   "id": "5fc23f690b",
+   "slug": "julenissen-pinnekj-tt-und-der-papst-norwegen-uberrascht-mit-5fc23f690b",
+   "title": "Julenissen, Pinnekjøtt und der Papst / Norwegen überrascht mit katholischer TV-Tradition zu Weihnachten",
+   "summary": "Heiligabend kommt auch in Norwegen die Familie zusammen mit Gottesdienst, Abendessen und Bescherung. Danach gibt es eine feste Tradition im mehrheitlich protestantischen Land: die Christmette mit dem Papst aus dem Petersdom im TV.",
+   "url": "https://www.domradio.de/artikel/norwegen-ueberrascht-mit-katholischer-tv-tradition-zu-weihnachten",
+   "canonical": "https://domradio.de/artikel/norwegen-ueberrascht-mit-katholischer-tv-tradition-zu-weihnachten",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T16:00:21.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Norway",
+   "countries": [
+    "Norway"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Fernbedienung.jpg?itok=pI8Yr-Gl",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "f236ef7eff",
@@ -22409,6 +24000,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "50a1c07e63",
+   "slug": "schriftrolle-mit-rund-100-000-namen-benediktiner-tragen-zu-50a1c07e63",
+   "title": "Schriftrolle mit rund 100.000 Namen / Benediktiner tragen zu Weihnachten Tausende Bitten nach Bethlehem",
+   "summary": "Jedes Jahr in der Heiligen Nacht pilgern die Benediktiner der deutschsprachigen Dormitio-Abtei zur Geburtsstätte Jesu. Im Gepäck haben sie Zigtausende Namen von Gläubigen. Sie rechnen diesmal mit einem Besuch ohne Hindernisse.",
+   "url": "https://www.domradio.de/artikel/benediktiner-tragen-zu-weihnachten-tausende-bitten-nach-bethlehem",
+   "canonical": "https://domradio.de/artikel/benediktiner-tragen-zu-weihnachten-tausende-bitten-nach-bethlehem",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T15:56:20.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/pater-matthias-mit-einer-meterlangen-schriftrolle-mit-namen-aus-aller-welt_0.jpg?itok=eVui54VH",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "56d309e8b7",
    "slug": "quelle-eglise-pour-la-messe-de-noel-a-la-campagne-la-bataille-des-56d309e8b7",
    "title": "« Quelle église pour la messe de Noël ? » : à la campagne, la « bataille » des clochers et le casse-tête des prêtres",
@@ -22525,6 +24146,36 @@
    "imageCredit": "La Croix",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "33f066a7bd",
+   "slug": "publizist-und-langjahriger-weggefahrte-jesuit-antonio-spadaro-soll-33f066a7bd",
+   "title": "Publizist und langjähriger Weggefährte / Jesuit Antonio Spadaro soll Franziskus-Lehrstuhl aufbauen",
+   "summary": "Antonio Spadaro galt als einer der engsten Vertrauten von Papst Franziskus. Nun soll der Jesuit nach seinem Ausscheiden aus dem Vatikan einen Lehrstuhl über den verstorbenen Papst an prominenter Stelle aufbauen.",
+   "url": "https://www.domradio.de/artikel/jesuit-antonio-spadaro-soll-franziskus-lehrstuhl-aufbauen",
+   "canonical": "https://domradio.de/artikel/jesuit-antonio-spadaro-soll-franziskus-lehrstuhl-aufbauen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T15:47:57.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/260413-0916-000017.jpg?itok=uVMvfwmW",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "32e428a448",
@@ -22675,6 +24326,66 @@
    "alsoReportedBy": []
   },
   {
+   "id": "e1dedf3aa2",
+   "slug": "zwischen-weihnachtstexten-und-widerstand-hamburger-erzbischof-he-e-e1dedf3aa2",
+   "title": "Zwischen Weihnachtstexten und Widerstand / Hamburger Erzbischof Heße greift zu Weihnachten die Jugendproteste auf",
+   "summary": "Erzbischof Stefan Heße spricht zu Weihnachten über innere und äußere Widerstände. Dabei geht er auch auf die Zukunftssorgen junger Menschen ein und zieht einen Vergleich zu den Herausforderungen, denen Maria und Josef begegneten.",
+   "url": "https://www.domradio.de/artikel/hamburger-erzbischof-hesse-greift-zu-weihnachten-die-jugendproteste-auf",
+   "canonical": "https://domradio.de/artikel/hamburger-erzbischof-hesse-greift-zu-weihnachten-die-jugendproteste-auf",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T15:28:08.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/240327-0916-000111_0.jpg?itok=nUXE11x5",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "7ceac194bb",
+   "slug": "frieden-beginnt-in-der-familie-patriarch-bartholomaios-fordert-in-7ceac194bb",
+   "title": "Frieden beginnt in der Familie / Patriarch Bartholomaios fordert in Weihnachtsbotschaft Ende der Kriege",
+   "summary": "In seiner Weihnachtsbotschaft hat das Ehrenoberhaupt der Weltorthodoxie, Patriarch Bartholomaios I. , dazu aufgefordert, Kriege zu beenden und die Zivilbevölkerung zu schützen. Er verurteilte dabei jede Form von Kriegstreiberei.",
+   "url": "https://www.domradio.de/artikel/patriarch-bartholomaios-fordert-weihnachtsbotschaft-ende-der-kriege",
+   "canonical": "https://domradio.de/artikel/patriarch-bartholomaios-fordert-weihnachtsbotschaft-ende-der-kriege",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T15:25:09.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Bartholomaios_I_41336811.jpg?itok=ZkxDsR8z",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "11e9ed4ada",
    "slug": "terra-santa-pizzaballa-o-sentido-do-natal-e-redescobrir-o-desejo-de-11e9ed4ada",
    "title": "Terra Santa, Pizzaballa: o sentido do Natal é redescobrir o desejo de recomeçar",
@@ -22694,9 +24405,9 @@
     "Holy Land"
    ],
    "region": "asia",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -23053,7 +24764,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/22/12/1797938513093.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News (Deutsch)",
-   "alsoReportedBy": [],
+   "alsoReportedBy": [
+    {
+     "publisher": "DOMRADIO.DE",
+     "url": "https://www.domradio.de/artikel/ex-bundespraesident-gauck-wirbt-fuer-neuen-umgang-der-kirche-mit-der-afd",
+     "canonical": "https://domradio.de/artikel/ex-bundespraesident-gauck-wirbt-fuer-neuen-umgang-der-kirche-mit-der-afd",
+     "date": "2026-12-23T15:33:18.000Z"
+    }
+   ],
    "lang": "de"
   },
   {
@@ -23492,9 +25210,9 @@
    "country": "Europe",
    "countries": [],
    "region": "europe",
-   "category": "leaders",
+   "category": "humanitarian",
    "categories": [
-    "leaders"
+    "humanitarian"
    ],
    "sections": [
     "global-church"
@@ -24424,6 +26142,36 @@
    "lang": "pt"
   },
   {
+   "id": "f6dc454eae",
+   "slug": "gott-ist-den-menschen-nah-papst-spricht-uber-den-kern-der-botschaft-f6dc454eae",
+   "title": "Gott ist den Menschen nah / Papst spricht über den Kern der Botschaft von Weihnachten",
+   "summary": "Am Tag vor Heiligabend hat Papst Leo XIV. noch einmal Pilger aus aller Welt zur Generalaudienz empfangen. Er nutzte die Gelegenheit, um das Geheimnis von Weihachten zu ergründen. Dazu holte er ideengeschichtlich weit aus.",
+   "url": "https://www.domradio.de/artikel/papst-spricht-ueber-den-kern-der-botschaft-von-weihnachten",
+   "canonical": "https://domradio.de/artikel/papst-spricht-ueber-den-kern-der-botschaft-von-weihnachten",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T12:20:50.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261118-0916-000033.jpg?itok=qPqx1iIQ",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "c370fc224e",
    "slug": "trazer-a-paz-para-a-minha-casa-a-missao-de-lison-12-anos-c370fc224e",
    "title": "“Trazer a paz para a minha casa”: a missão de Lison, 12 anos",
@@ -24697,37 +26445,6 @@
    "lang": "pt"
   },
   {
-   "id": "588586df9a",
-   "slug": "echr-rules-against-turkey-in-historic-church-property-case-588586df9a",
-   "title": "ECHR rules against Turkey in historic church property case",
-   "summary": "Turkey is bound by ECHR rulings as a member of the Council of Europe, but it has ignored at least one past judgment.",
-   "url": "https://www.christiantoday.com/news/echr-rules-against-turkey-in-historic-church-property-case",
-   "canonical": "https://christiantoday.com/news/echr-rules-against-turkey-in-historic-church-property-case",
-   "publisher": "Christian Today",
-   "publisherHome": "https://www.christiantoday.com",
-   "sourceId": "christiantoday",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-23T11:52:00.000Z",
-   "firstSeen": "2026-12-23T13:17:03.404Z",
-   "country": "Turkey",
-   "countries": [
-    "Turkey"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146064.jpg",
-   "imageCredit": "Christian Today",
-   "alsoReportedBy": []
-  },
-  {
    "id": "586af622f7",
    "slug": "petersdom-deutscher-diakon-singt-evangelium-bei-christmette-mit-papst-586af622f7",
    "title": "Petersdom: Deutscher Diakon singt Evangelium bei Christmette mit Papst",
@@ -24758,6 +26475,37 @@
    "imageCredit": "Vatican News (Deutsch)",
    "alsoReportedBy": [],
    "lang": "de"
+  },
+  {
+   "id": "588586df9a",
+   "slug": "echr-rules-against-turkey-in-historic-church-property-case-588586df9a",
+   "title": "ECHR rules against Turkey in historic church property case",
+   "summary": "Turkey is bound by ECHR rulings as a member of the Council of Europe, but it has ignored at least one past judgment.",
+   "url": "https://www.christiantoday.com/news/echr-rules-against-turkey-in-historic-church-property-case",
+   "canonical": "https://christiantoday.com/news/echr-rules-against-turkey-in-historic-church-property-case",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-23T11:52:00.000Z",
+   "firstSeen": "2026-12-23T13:17:03.404Z",
+   "country": "Turkey",
+   "countries": [
+    "Turkey"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146064.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
   },
   {
    "id": "c40122befe",
@@ -25059,6 +26807,36 @@
    "image": "https://www.christiantoday.com/media/original/thumbnail/14/60/146072.jpg",
    "imageCredit": "Christian Today",
    "alsoReportedBy": []
+  },
+  {
+   "id": "4ac75fe44c",
+   "slug": "stutzpfeiler-der-demokratie-medienbischof-batzing-verteidigt-4ac75fe44c",
+   "title": "Stützpfeiler der Demokratie / Medienbischof Bätzing verteidigt öffentlich-rechtlichen Rundfunk",
+   "summary": "Das Landesparlament in Magdeburg wird sich erneut mit der Kündigung der Medienstaatsverträge befassen. AfD-Ministerpräsident Siegmund sieht den Zeitplan davon nicht bedroht. Medienbischof Bätzing setzt sich für den Rundfunk ein.",
+   "url": "https://www.domradio.de/artikel/medienbischof-baetzing-verteidigt-oeffentlich-rechtlichen-rundfunk",
+   "canonical": "https://domradio.de/artikel/medienbischof-baetzing-verteidigt-oeffentlich-rechtlichen-rundfunk",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T11:15:47.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/250310-0916-000083.jpg?itok=G3l7JnLB",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "ea77d23001",
@@ -25397,6 +27175,36 @@
      "date": "2026-12-25T13:25:00.000Z"
     }
    ]
+  },
+  {
+   "id": "e730a103ba",
+   "slug": "nikolaus-in-den-tropen-wie-singapurs-deutschsprachige-katholiken-e730a103ba",
+   "title": "Nikolaus in den Tropen / Wie Singapurs deutschsprachige Katholiken Advent feiern",
+   "summary": "Adventskranz, Plätzchen und Glühwein fern der Heimat? Die deutschsprachige katholische Gemeinde St. Elisabeth in Singapur feiert Advent zwischen Heimweh und Heimat. Wer über die Feiertage bleibt, feiert Heiligabend ökumenisch.",
+   "url": "https://www.domradio.de/artikel/wie-singapurs-deutschsprachige-katholiken-advent-feiern",
+   "canonical": "https://domradio.de/artikel/wie-singapurs-deutschsprachige-katholiken-advent-feiern",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T10:55:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Singapore",
+   "countries": [
+    "Singapore"
+   ],
+   "region": "asia",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2709483273.jpg?itok=iPEIdtZg",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "fcc215c39e",
@@ -26015,6 +27823,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "0f5af41573",
+   "slug": "was-ist-das-fur-ein-herrlicher-duft-die-franzosische-0f5af41573",
+   "title": "\"Was ist das für ein herrlicher Duft?\" / Die französische Weihnachtstradition bietet viele Schätze",
+   "summary": "Sich den musikalischen Bräuchen und Traditionen anderer Länder zu nähern, kann den eigenen Zugang zum Fest verändern, nimmt doch jede Kultur für sich das Weihnachtsfest anders in den Blick.",
+   "url": "https://www.domradio.de/artikel/die-franzoesische-weihnachtstradition-bietet-viele-schaetze",
+   "canonical": "https://domradio.de/artikel/die-franzoesische-weihnachtstradition-bietet-viele-schaetze",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T09:25:21.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/euro_2016_eiffelturm_49725959.jpg?itok=EvjYrCMo",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "e36b464c0d",
    "slug": "el-papa-en-la-catequesis-navidad-es-la-manifestacion-radical-del-dios-e36b464c0d",
    "title": "El Papa en la catequesis: Navidad es la manifestación radical del “Dios cercano”",
@@ -26046,6 +27884,36 @@
    "imageCredit": "Vatican News (Español)",
    "alsoReportedBy": [],
    "lang": "es"
+  },
+  {
+   "id": "fa48465504",
+   "slug": "wink-in-richtung-urbi-et-orbi-warum-veroffentlicht-fernandez-den-fa48465504",
+   "title": "Wink in Richtung \"Urbi et Orbi\"? / Warum veröffentlicht Fernández den Fegefeuertext kurz vor Weihnachten?",
+   "summary": "An Weihnachten spendet der Papst den Segen \"Urbi et Orbi\". Damit verbunden ist ein vollkommener Ablass. Auch Bischöfe erteilen weltweit diesen Segen. Das wirft im Zusammenhang mit einer neuen Stellungnahme aus dem Vatikan Fragen auf.",
+   "url": "https://www.domradio.de/artikel/warum-veroeffentlicht-fernandez-den-fegefeuertext-kurz-vor-weihnachten",
+   "canonical": "https://domradio.de/artikel/warum-veroeffentlicht-fernandez-den-fegefeuertext-kurz-vor-weihnachten",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T09:24:24.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/251225-0916-000093.jpg?itok=GcNUqSwd",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "99a64f0c96",
@@ -26820,6 +28688,36 @@
    "lang": "de"
   },
   {
+   "id": "f17c0b1a42",
+   "slug": "spende-statt-weihnachtspost-passauer-bischof-oster-unterstutzt-zu-f17c0b1a42",
+   "title": "Spende statt Weihnachtspost / Passauer Bischof Oster unterstützt zu Weihnachten soziale Projekte",
+   "summary": "In Passau und Altötting freuen sich soziale Einrichtungen, dass der Bischof von Passau, Stefan Oster, zu Weihnachten keine offiziellen Grüße per Post verschickt. Das eingesparte Geld wird für einen guten Zweck verwendet.",
+   "url": "https://www.domradio.de/artikel/passauer-bischof-oster-unterstuetzt-zu-weihnachten-soziale-projekte",
+   "canonical": "https://domradio.de/artikel/passauer-bischof-oster-unterstuetzt-zu-weihnachten-soziale-projekte",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T08:00:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/210323-093-000083.jpg?itok=uXL7GbnH",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "0dfb45ffe1",
    "slug": "ha-7-anos-em-todo-natal-ele-cumpre-sua-promessa-0dfb45ffe1",
    "title": "Há 7 anos, em todo Natal ele cumpre sua promessa",
@@ -26932,9 +28830,9 @@
     "Spain"
    ],
    "region": "europe",
-   "category": "government",
+   "category": "church-news",
    "categories": [
-    "government"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.vidanuevadigital.com/wp-content/uploads/2026/06/leon-xiv-ayuso.jpg",
@@ -27173,6 +29071,66 @@
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273220_w_550_360_508_277.jpg?v=20261222234529",
    "imageCredit": "The Christian Post",
    "alsoReportedBy": []
+  },
+  {
+   "id": "8b5aae790a",
+   "slug": "bunte-lichter-und-ein-weihnachtsbaum-jerusalemer-kardinal-feiert-8b5aae790a",
+   "title": "Bunte Lichter und ein Weihnachtsbaum / Jerusalemer Kardinal feiert Weihnachtsgottesdienst in Bethlehem",
+   "summary": "Auch in diesem Jahr feiert der Jerusalemer Patriarch Kardinal Pierbattista Pizzaballa die Christmette in Bethlehem. Das Begleitprogramm soll diesmal fröhlicher ausfallen. Zudem werden wieder mehr ausländische Besucher erwartet.",
+   "url": "https://www.domradio.de/artikel/jerusalemer-kardinal-feiert-weihnachtsgottesdienst-bethlehem",
+   "canonical": "https://domradio.de/artikel/jerusalemer-kardinal-feiert-weihnachtsgottesdienst-bethlehem",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T04:15:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2719382971.jpg?itok=Bc0J8PwB",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "ecae5f49e8",
+   "slug": "nicht-vor-dem-goldenen-gotzen-niederknien-papst-leo-xiv-und-die-neue-ecae5f49e8",
+   "title": "Nicht vor dem goldenen Götzen niederknien / Papst Leo XIV. und die neue Weltordnung",
+   "summary": "Papst Leo XIV. setzt mit seiner Diplomatie eigene Akzente gegenüber den USA und Israel. Der Theologe Massimo Faggioli sieht darin eine besondere Rolle des ersten US-amerikanischen Papstes in einer Welt im Umbruch.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-und-die-neue-weltordnung",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-und-die-neue-weltordnung",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-23T04:00:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Erstes%20Mittagsgebet%20von%20Papst%20Leo%20XIV.jpg?itok=TzCVWw7a",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "9822925938",
@@ -28239,6 +30197,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "438fbc18b5",
+   "slug": "wo-ein-unschuldiges-kind-dem-dunkel-trotzt-wie-viel-weihnachten-438fbc18b5",
+   "title": "Wo ein unschuldiges Kind dem Dunkel trotzt / Wie viel Weihnachten steckt in Harry Potter?",
+   "summary": "An Weihnachten startet die neue Harry-Potter-Serie auf HBO Max. Auch in der Zaubererwelt wird Weihnachten ausgiebig gefeiert, doch von Jesu Geburt ist kaum die Rede. Dabei steckt im Kern der Geschichte ein zutiefst christliches Motiv.",
+   "url": "https://www.domradio.de/artikel/wie-viel-weihnachten-steckt-harry-potter",
+   "canonical": "https://domradio.de/artikel/wie-viel-weihnachten-steckt-harry-potter",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T20:23:50.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/alastair-stout-dominic-mclaughlin_1920.jpg?itok=9-wToiPE",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "ea73d2fef6",
    "slug": "our-hope-for-change-should-not-be-diminished-by-past-disappointments-ea73d2fef6",
    "title": "Our hope for change should not be diminished by past disappointments",
@@ -28945,9 +30933,9 @@
     "Portugal"
    ],
    "region": "europe",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [],
    "image": "https://www.vidanuevadigital.com/wp-content/uploads/2026/11/4710a74a4f19697fa22d8a4455620f71c5f60521.jpg",
@@ -29941,15 +31929,15 @@
    "author": "",
    "date": "2026-12-22T16:10:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "United States",
+   "country": "Cuba",
    "countries": [
-    "United States",
-    "Cuba"
+    "Cuba",
+    "United States"
    ],
    "region": "north-america",
-   "category": "government",
+   "category": "leaders",
    "categories": [
-    "government"
+    "leaders"
    ],
    "sections": [
     "global-church"
@@ -29958,33 +31946,6 @@
    "imageCredit": "Vatican News (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
-  },
-  {
-   "id": "7e658128b5",
-   "slug": "live-laugh-love-making-evangelicalism-in-the-image-of-white-womanhood-7e658128b5",
-   "title": "Live, Laugh, Love — Making Evangelicalism in the Image of White Womanhood",
-   "summary": "In her much-anticipated follow-up to Jesus and John Wayne Kristin Kobes DuMez is once again not only seeking to understand evangelical theology, but the culture as well. Doing that, she told me, has “illuminat[ed] how traditional histories of evangelicalism tended to...",
-   "url": "https://baptistnews.com/article/live-laugh-love-making-evangelicalism-in-the-image-of-white-womanhood-2/",
-   "canonical": "https://baptistnews.com/article/live-laugh-love-making-evangelicalism-in-the-image-of-white-womanhood-2",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Curated Content",
-   "date": "2026-12-22T16:09:00.000Z",
-   "firstSeen": "2026-12-22T19:31:30.363Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/01/Religion-Dispatches-logo2.png?fit=225%2C225&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
   },
   {
    "id": "82e1224fb1",
@@ -30017,6 +31978,33 @@
    "imageCredit": "Vatican News (Español)",
    "alsoReportedBy": [],
    "lang": "es"
+  },
+  {
+   "id": "7e658128b5",
+   "slug": "live-laugh-love-making-evangelicalism-in-the-image-of-white-womanhood-7e658128b5",
+   "title": "Live, Laugh, Love — Making Evangelicalism in the Image of White Womanhood",
+   "summary": "In her much-anticipated follow-up to Jesus and John Wayne Kristin Kobes DuMez is once again not only seeking to understand evangelical theology, but the culture as well. Doing that, she told me, has “illuminat[ed] how traditional histories of evangelicalism tended to...",
+   "url": "https://baptistnews.com/article/live-laugh-love-making-evangelicalism-in-the-image-of-white-womanhood-2/",
+   "canonical": "https://baptistnews.com/article/live-laugh-love-making-evangelicalism-in-the-image-of-white-womanhood-2",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Curated Content",
+   "date": "2026-12-22T16:09:00.000Z",
+   "firstSeen": "2026-12-22T19:31:30.363Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/01/Religion-Dispatches-logo2.png?fit=225%2C225&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
   },
   {
    "id": "ff5ae328e5",
@@ -30347,6 +32335,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "ad406b5ce5",
+   "slug": "aus-200-wurden-200-000-euro-obdachloser-lost-spendenlawine-fur-ad406b5ce5",
+   "title": "Aus 200 wurden 200.000 Euro / Obdachloser löst Spendenlawine für alleinerziehende Mütter aus",
+   "summary": "Vor einem Jahr hat der Obdachlose \"Schwalbe\" aus Stuttgart 200 Euro Flaschenpfand für alleinerziehende Mütter gespendet und eine Spendenwelle ausgelöst. Weit über 200. 000 Euro sind zusammengekommen. Das Tausendfache der 200 Euro.",
+   "url": "https://www.domradio.de/artikel/obdachloser-loest-spendenlawine-fuer-alleinerziehende-muetter-aus",
+   "canonical": "https://domradio.de/artikel/obdachloser-loest-spendenlawine-fuer-alleinerziehende-muetter-aus",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T15:29:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Spende_0.jpg?itok=ApocoxwD",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "942f5ff661",
    "slug": "horarios-de-las-misas-del-papa-leon-xiv-en-navidad-y-ano-nuevo-942f5ff661",
    "title": "Horarios de las misas del Papa León XIV en Navidad y Año Nuevo",
@@ -30406,6 +32424,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "e5e1eaae81",
+   "slug": "erfahrung-und-netzwerke-alexander-fehr-wird-kanzler-der-universitat-e5e1eaae81",
+   "title": "Erfahrung und Netzwerke / Alexander Fehr wird Kanzler der Universität Eichstätt-Ingolstadt",
+   "summary": "An einer Universität geht es nicht nur um Forschung und Lehre. Auch eine verlässliche Verwaltung ist für ihren Betrieb wichtig. An der Katholischen Universität Eichstätt-Ingolstadt steht hier ein Wechsel an.",
+   "url": "https://www.domradio.de/artikel/alexander-fehr-wird-kanzler-der-universitaet-eichstaett-ingolstadt",
+   "canonical": "https://domradio.de/artikel/alexander-fehr-wird-kanzler-der-universitaet-eichstaett-ingolstadt",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T15:23:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/230627-0916-000129.jpg?itok=wAwLgXDn",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "417e161eb1",
    "slug": "father-spadaro-leaves-vatican-post-to-develop-francis-chair-at-romes-417e161eb1",
    "title": "Father Spadaro leaves Vatican post to develop ‘Francis Chair’ at Rome’s Jesuit university",
@@ -30436,6 +32484,36 @@
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/spadaro.png",
    "imageCredit": "The Catholic Herald",
    "alsoReportedBy": []
+  },
+  {
+   "id": "d5b256eb74",
+   "slug": "die-hausliche-pflege-kennt-keine-weihnachtspause-caritas-chefin-d5b256eb74",
+   "title": "\"Die häusliche Pflege kennt keine Weihnachtspause\" / Caritas-Chefin betont Pflege von Angehörigen als Ganzjahresprogramm",
+   "summary": "Wenn ein Mensch aus der Familie pflegebedürftig wird, ändert sich meist auch für die Angehörigen vieles. In sogenannten Pflegeübungszentren der Caritas erhält man Unterstützung und kann auch Hilfsmittel ausprobieren.",
+   "url": "https://www.domradio.de/artikel/caritas-chefin-betont-pflege-von-angehoerigen-als-ganzjahresprogramm",
+   "canonical": "https://domradio.de/artikel/caritas-chefin-betont-pflege-von-angehoerigen-als-ganzjahresprogramm",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T15:22:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_739696369.jpg?itok=6wldmc9L",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "441906bca5",
@@ -30488,10 +32566,10 @@
    "author": "",
    "date": "2026-12-22T15:18:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "United States",
+   "country": "Cuba",
    "countries": [
-    "United States",
-    "Cuba"
+    "Cuba",
+    "United States"
    ],
    "region": "north-america",
    "category": "humanitarian",
@@ -30564,6 +32642,36 @@
    "lang": "es"
   },
   {
+   "id": "52f448de0c",
+   "slug": "alles-kann-man-nicht-vorhersehen-wenn-der-pfarrer-an-weihnachten-52f448de0c",
+   "title": "\"Alles kann man nicht vorhersehen\" / Wenn der Pfarrer an Weihnachten plötzlich ausfällt",
+   "summary": "Was passiert, wenn es der Priester nicht zur Christmette schafft? In Deutschland nimmt eine Grippewelle zunehmend Fahrt auf. Und das ausgerechnet vor den Feiertagen. Viele Ausfälle können kompensiert werden.",
+   "url": "https://www.domradio.de/artikel/wenn-der-pfarrer-weihnachten-ploetzlich-ausfaellt",
+   "canonical": "https://domradio.de/artikel/wenn-der-pfarrer-weihnachten-ploetzlich-ausfaellt",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T15:04:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/web_christmette-2025_ottersbach__NZ83756.jpg?itok=vu_afejc",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "eb9d528612",
    "slug": "new-evangelical-press-association-leader-withdraws-from-post-eb9d528612",
    "title": "New Evangelical Press Association leader withdraws from post",
@@ -30589,6 +32697,36 @@
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/headshot-1793802514026.jpg?fit=659%2C800&ssl=1",
    "imageCredit": "Baptist News Global",
    "alsoReportedBy": []
+  },
+  {
+   "id": "bbd48766fe",
+   "slug": "die-monche-gehen-landkreis-mittelsachsen-ubernimmt-teile-von-kloster-bbd48766fe",
+   "title": "Die Mönche gehen / Landkreis Mittelsachsen übernimmt Teile von Kloster Wechselburg",
+   "summary": "Nach mehr als 30 Jahren ziehen sich zum Jahresende die Benediktiner aus dem Kloster Wechselburg in Sachsen zurück. Teile der Anlage werden dann vorerst vom Landkreis Mittelsachsen übernommen. Jetzt steht die Zukunft der Basilika fest.",
+   "url": "https://www.domradio.de/artikel/landkreis-mittelsachsen-uebernimmt-teile-von-kloster-wechselburg",
+   "canonical": "https://domradio.de/artikel/landkreis-mittelsachsen-uebernimmt-teile-von-kloster-wechselburg",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T14:47:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2010393071.jpg?itok=F5-1UC3f",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "60cc1de8c8",
@@ -30761,11 +32899,11 @@
    "author": "",
    "date": "2026-12-22T14:27:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Vatican City",
+   "country": "Sri Lanka",
    "countries": [
-    "Vatican City"
+    "Sri Lanka"
    ],
-   "region": "europe",
+   "region": "asia",
    "category": "church-news",
    "categories": [
     "church-news"
@@ -30933,6 +33071,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "82e3a0609a",
+   "slug": "wissenschaftlicher-senat-des-papstes-papst-leo-xiv-fusioniert-82e3a0609a",
+   "title": "\"Wissenschaftlicher Senat des Papstes\" / Papst Leo XIV. fusioniert Wissenschafts-Akademien",
+   "summary": "Leo XIV. hat zwei Einrichtungen zusammengelegt, die ihn in wissenschaftlichen Fragen beraten. Die Trennung von Natur- und Sozialwissenschaften bleibt dabei bestehen. Der Dialog zwischen den Wissensgebieten soll so gefördert werden.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-fusioniert-wissenschafts-akademien",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-fusioniert-wissenschafts-akademien",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T14:11:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/paepstliche-akademie-der-wissenschaften_2.jpg?itok=40y5jM9p",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "4bf7008dbe",
    "slug": "ucrania-la-alerta-de-unicef-una-infancia-pasada-bajo-tierra-4bf7008dbe",
    "title": "Ucrania, la alerta de UNICEF: una infancia pasada bajo tierra",
@@ -30963,6 +33131,36 @@
    "imageCredit": "Vatican News (Español)",
    "alsoReportedBy": [],
    "lang": "es"
+  },
+  {
+   "id": "39b989745f",
+   "slug": "wie-geht-es-medienmogul-jimmy-lai-gefangnis-verlegt-katholik-und-39b989745f",
+   "title": "Wie geht es Medienmogul Jimmy Lai? / Gefängnis verlegt Katholik und China-Kritiker ins Krankenhaus",
+   "summary": "Wer sich für Freiheit und Demokratie engagiert, muss in der chinesischen Sonderverwaltungszone Hongkong mit staatlichen Übergriffen rechnen. Der Fall eines prominenten Katholiken löst internationale Empörung aus.",
+   "url": "https://www.domradio.de/artikel/gefaengnis-verlegt-katholik-und-china-kritiker-ins-krankenhaus",
+   "canonical": "https://domradio.de/artikel/gefaengnis-verlegt-katholik-und-china-kritiker-ins-krankenhaus",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T14:10:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_170638406.jpg?itok=6GOdi-y5",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "7bdbeca06b",
@@ -31122,6 +33320,96 @@
    "alsoReportedBy": []
   },
   {
+   "id": "46d8bb4dca",
+   "slug": "gegenwind-fur-laurent-ulrich-missbrauchsopfer-wollen-pariser-46d8bb4dca",
+   "title": "Gegenwind für Laurent Ulrich / Missbrauchsopfer wollen Pariser Erzbischof als Kardinal verhindern",
+   "summary": "Der Pariser Erzbischof Laurent Ulrich soll im Februar vom Papst zum Kardinal ernannt werden. Eine Gruppe von Missbrauchsopfern will das verhindern. Es geht um Ulrichs Verhalten auf seinem früheren Posten in Lille.",
+   "url": "https://www.domradio.de/artikel/missbrauchsopfer-wollen-pariser-erzbischof-als-kardinal-verhindern",
+   "canonical": "https://domradio.de/artikel/missbrauchsopfer-wollen-pariser-erzbischof-als-kardinal-verhindern",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T13:52:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/260926-0916-000083.jpg?itok=_KX4MW4A",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "9e160847d5",
+   "slug": "gefahrliche-situationen-fur-frauen-hilfsorganisationen-mahnen-zur-9e160847d5",
+   "title": "Gefährliche Situationen für Frauen / Hilfsorganisationen mahnen zur Hilfe für Erdbebenopfer in Venezuela",
+   "summary": "An Heiligabend ist es ein halbes Jahr her, dass ein katastrophales Erdbeben weite Teile Venezuelas verwüstete. Mehr als 6. 000 Tausend Menschen starben. Hilfsorganisationen rufen nun zu einem langen Atem der Unterstützung auf.",
+   "url": "https://www.domradio.de/artikel/hilfsorganisationen-mahnen-zur-hilfe-fuer-erdbebenopfer-venezuela",
+   "canonical": "https://domradio.de/artikel/hilfsorganisationen-mahnen-zur-hilfe-fuer-erdbebenopfer-venezuela",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T13:47:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Venezuela",
+   "countries": [
+    "Venezuela"
+   ],
+   "region": "south-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Nach%20Erdbeben%20in%20Venezuela_0.jpg?itok=HfBOfMxr",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "8a08c0846e",
+   "slug": "finale-reinigung-der-gerechten-vatikanischer-glaubenshuter-korrigiert-8a08c0846e",
+   "title": "\"Finale Reinigung der Gerechten\" / Vatikanischer Glaubenshüter korrigiert Ideen vom Fegefeuer",
+   "summary": "Das Fegefeuer als Ort der Bewährung für die Seelen Verstorbener im Jenseits ist unter den christlichen Kirchen umstritten. Nun hat Roms oberster Glaubenshüter versucht, diese Lehre neu zu fassen und zu entschärfen.",
+   "url": "https://www.domradio.de/artikel/vatikanischer-glaubenshueter-korrigiert-ideen-vom-fegefeuer",
+   "canonical": "https://domradio.de/artikel/vatikanischer-glaubenshueter-korrigiert-ideen-vom-fegefeuer",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T13:46:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261125-0916-000149.jpg?itok=9kh550xv",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "a2178d6a2b",
    "slug": "cardinal-sturla-people-are-returning-to-church-after-popes-visit-to-a2178d6a2b",
    "title": "Cardinal Sturla: People are returning to church after Pope’s visit to Uruguay",
@@ -31234,6 +33522,36 @@
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273216_w_550_367_556_317.jpg?v=20261222155433",
    "imageCredit": "The Christian Post",
    "alsoReportedBy": []
+  },
+  {
+   "id": "8839cf0e8e",
+   "slug": "gottesdienst-unter-gps-kontrolle-china-will-religioses-leben-offenbar-8839cf0e8e",
+   "title": "Gottesdienst unter GPS-Kontrolle? / China will religiöses Leben offenbar künftig per App überwachen",
+   "summary": "Der gläserne Gläubige wird im chinesischen Überwachungssystem bald Realität. Standortbestätigungen werden dann üblich. Besonders Geistliche stehen im Visier einer neuen digitalen Anwendung. Diese fordert auch zur Denunzierung auf.",
+   "url": "https://www.domradio.de/artikel/china-will-religioeses-leben-offenbar-kuenftig-app-ueberwachen",
+   "canonical": "https://domradio.de/artikel/china-will-religioeses-leben-offenbar-kuenftig-app-ueberwachen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T13:36:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/190118-93-000034.jpg?itok=lbK4ADD8",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "8402febbcf",
@@ -31366,6 +33684,36 @@
    "lang": "es"
   },
   {
+   "id": "250c6862ef",
+   "slug": "krieg-aufrustung-und-klimawandel-freiburger-erzbischof-burger-sieht-250c6862ef",
+   "title": "Krieg, Aufrüstung und Klimawandel / Freiburger Erzbischof Burger sieht Jugend durch Krisen verunsichert",
+   "summary": "Auf eine gute Zukunft zu hoffen, fällt derzeit vielen jungen Menschen schwer. Der Freiburger Erzbischof Stephan Burger lädt an Weihnachten zu mehr Gottvertrauen ein und ruft dennoch dazu auf, den Mut nicht zu verlieren.",
+   "url": "https://www.domradio.de/artikel/freiburger-erzbischof-burger-sieht-jugend-durch-krisen-verunsichert",
+   "canonical": "https://domradio.de/artikel/freiburger-erzbischof-burger-sieht-jugend-durch-krisen-verunsichert",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T13:08:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/180925-93-000031.jpg?itok=fMVUVO85",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "48e03446db",
    "slug": "a-book-for-men-and-the-consolation-of-israel-48e03446db",
    "title": "A book for men, and the consolation of Israel",
@@ -31492,35 +33840,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "fbb49070b2",
-   "slug": "jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health-fbb49070b2",
-   "title": "Jimmy Lai reportedly hospitalised as concerns grow over his health",
-   "summary": "The 79-year-old British Catholic, serving a 20-year prison sentence in Hong Kong, is reportedly receiving hospital treatment. Campaigners have repeatedly raised concerns about his deteriorating health and conditions of detention",
-   "url": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
-   "canonical": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Corrie Douglas-Young",
-   "date": "2026-12-22T13:00:00.000Z",
-   "firstSeen": "2026-12-22T13:59:09.415Z",
-   "country": "Hong Kong",
-   "countries": [
-    "Hong Kong"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/jimmy-lai-hospital.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
    "id": "d61a64ed32",
    "slug": "la-navidad-y-la-historia-d61a64ed32",
    "title": "La Navidad y la historia",
@@ -31581,6 +33900,35 @@
    "lang": "fr"
   },
   {
+   "id": "fbb49070b2",
+   "slug": "jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health-fbb49070b2",
+   "title": "Jimmy Lai reportedly hospitalised as concerns grow over his health",
+   "summary": "The 79-year-old British Catholic, serving a 20-year prison sentence in Hong Kong, is reportedly receiving hospital treatment. Campaigners have repeatedly raised concerns about his deteriorating health and conditions of detention",
+   "url": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
+   "canonical": "https://thecatholicherald.com/article/jimmy-lai-reportedly-hospitalised-as-concerns-grow-over-his-health",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-22T13:00:00.000Z",
+   "firstSeen": "2026-12-22T13:59:09.415Z",
+   "country": "Hong Kong",
+   "countries": [
+    "Hong Kong"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/jimmy-lai-hospital.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
    "id": "bf877946d3",
    "slug": "family-carries-on-a-legacy-of-service-by-canning-meat-together-bf877946d3",
    "title": "Family carries on a legacy of service by canning meat together",
@@ -31606,6 +33954,96 @@
    "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/mcc-MeatCanning_HarleysvilleMRC_Juju_2026-15.jpg",
    "imageCredit": "Anabaptist World",
    "alsoReportedBy": []
+  },
+  {
+   "id": "94f49d4641",
+   "slug": "die-ki-kann-nicht-lieben-oder-umarmen-bischof-kramer-rat-zur-94f49d4641",
+   "title": "\"Die KI kann nicht lieben oder umarmen\" / Bischof Krämer rät zur Vertiefung der eigenen Menschlichkeit",
+   "summary": "\"Was macht den Menschen eigentlich aus?\" , fragt der Rottenburger Bischof mit Blick auf die dramatischen Entwicklungen der Künstlichen Intelligenz. Gott komme nicht als Superintelligenz auf die Welt, sondern als Kind.",
+   "url": "https://www.domradio.de/artikel/bischof-kraemer-raet-zur-vertiefung-der-eigenen-menschlichkeit",
+   "canonical": "https://domradio.de/artikel/bischof-kraemer-raet-zur-vertiefung-der-eigenen-menschlichkeit",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T12:42:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/260129-0916-000145.jpg?itok=tjq1CB_u",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "302461dc81",
+   "slug": "kardinalswurde-durch-papst-franziskus-papst-leo-xiv-ernennt-302461dc81",
+   "title": "Kardinalswürde durch Papst Franziskus / Papst Leo XIV. ernennt Erzbischof für größtes Bistum Brasiliens",
+   "summary": "Das Erzbistum São Paulo ist eines der größten der Welt. Die Erzbischöfe dort sind meist auch Kardinäle. Das wird trotz eines Personalwechsels auch in Zukunft so sein. Denn der Nachfolger dort, Sérgio da Rocha, ist bereits Kardinal.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-ernennt-erzbischof-fuer-groesstes-bistum-brasiliens",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-ernennt-erzbischof-fuer-groesstes-bistum-brasiliens",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T12:40:30.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2735612821.jpg?itok=84GVBwOK",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "8ee29d48f0",
+   "slug": "klare-regeln-fur-katholikentag-katholikenkomitee-plant-keine-8ee29d48f0",
+   "title": "Klare Regeln für Katholikentag / Katholikenkomitee plant keine Gesprächskanäle zur AfD",
+   "summary": "Die Präsidentin des Zentralkomitees der deutschen Katholiken zeigt klare Kante zur AfD. Zum Katholikentag 2028 sollen keine Vertreter der rechtsextremistischen Partei eingeladen werden. Aber nicht nur dort grenzt man sich ab.",
+   "url": "https://www.domradio.de/artikel/katholikenkomitee-plant-keine-gespraechskanaele-zur-afd",
+   "canonical": "https://domradio.de/artikel/katholikenkomitee-plant-keine-gespraechskanaele-zur-afd",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T12:39:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/181123-93-000120.jpg?itok=l6NNhMPo",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "04ee46de2e",
@@ -31934,6 +34372,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "1e72b892b4",
+   "slug": "nach-ankundigung-des-nuntius-bischofskonferenz-in-portugal-halt-sich-1e72b892b4",
+   "title": "Nach Ankündigung des Nuntius / Bischofskonferenz in Portugal hält sich zu Papstreise bedeckt",
+   "summary": "Die Anzeichen verdichten sich, dass Papst Leo XIV. im kommenden Sommer nach Portugal reist und dort Lissabon und Fátima besucht. Die dortige Bischofskonferenz will jedoch keine Berichte bestätigen, wonach ein Besuch feststehe.",
+   "url": "https://www.domradio.de/artikel/bischofskonferenz-portugal-haelt-sich-zu-papstreise-bedeckt",
+   "canonical": "https://domradio.de/artikel/bischofskonferenz-portugal-haelt-sich-zu-papstreise-bedeckt",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T11:17:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Portugal",
+   "countries": [
+    "Portugal"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_1825613120.jpg?itok=JqDHdoLf",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "435f30acd3",
    "slug": "the-earliest-christmas-images-were-painted-in-a-tomb-435f30acd3",
    "title": "The earliest Christmas images were painted in a tomb",
@@ -32055,6 +34523,37 @@
    "imageCredit": "Vatican News (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
+  },
+  {
+   "id": "02c52da8e1",
+   "slug": "humanitare-hilfe-fur-das-notleidende-volk-us-bischofe-kritisieren-02c52da8e1",
+   "title": "Humanitäre Hilfe für das notleidende Volk / US-Bischöfe kritisieren Trumps Kuba-Politik",
+   "summary": "Die katholische Kirche in den USA hält nichts von Donald Trumps aggressivem Kurs gegen das kubanische Regime. Das Schicksal der Zivilbevölkerung müsse im Vordergrund stehen, heißt es in einem Appell der Bischöfe.",
+   "url": "https://www.domradio.de/artikel/us-bischoefe-kritisieren-trumps-kuba-politik",
+   "canonical": "https://domradio.de/artikel/us-bischoefe-kritisieren-trumps-kuba-politik",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T11:06:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Lage%20in%20Kuba.jpg?itok=k0zIXClY",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "1579099ca7",
@@ -32282,6 +34781,96 @@
    "alsoReportedBy": []
   },
   {
+   "id": "80b17a9783",
+   "slug": "so-feierten-monche-im-mittelalter-weihnachten-warum-es-einst-den-80b17a9783",
+   "title": "So feierten Mönche im Mittelalter Weihnachten / Warum es einst den päpstlichen Butterbrief gab",
+   "summary": "Wie feierten Mönche im Mittelalter Weihnachten? Ingo Grabowsky vom Kloster Dalheim erzählt von Fastentagen, warmen Füßen und festlichen Mahlzeiten und erklärt, warum Christstollen einst eine päpstliche Sondergenehmigung brauchten.",
+   "url": "https://www.domradio.de/artikel/warum-es-einst-den-paepstlichen-butterbrief-gab",
+   "canonical": "https://domradio.de/artikel/warum-es-einst-den-paepstlichen-butterbrief-gab",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T10:52:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/bildcollage_fliessend_1920x1080.jpg?itok=LA2G2C_M",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "b8d1ae3594",
+   "slug": "bahnhofe-sollen-orte-fur-alle-bleiben-caritas-und-diakonie-lehnen-b8d1ae3594",
+   "title": "Bahnhöfe sollen Orte für alle bleiben / Caritas und Diakonie lehnen Zugangsschranken an Bahnhöfen ab",
+   "summary": "Bundesverkehrsminister Steffen Bilger zeigt sich offen für Tests von Zugangsschranken im Fernverkehr der Bahn. Andere Länder machen es vor. Doch die großen Sozialverbände Caritas und Diakonie äußern sich kritisch.",
+   "url": "https://www.domradio.de/artikel/caritas-und-diakonie-lehnen-zugangsschranken-bahnhoefen-ab",
+   "canonical": "https://domradio.de/artikel/caritas-und-diakonie-lehnen-zugangsschranken-bahnhoefen-ab",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T10:51:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2237185577.jpg?itok=kzTjc4R_",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "e1fd2aed28",
+   "slug": "magisches-treffen-papst-leo-scherzt-mit-formel-1-champion-antonelli-e1fd2aed28",
+   "title": "\"Magisches\" Treffen / Papst Leo scherzt mit Formel-1-Champion Antonelli über \"sein\" Chicago",
+   "summary": "Bei einer seiner ersten Audienzen hat Papst Leo XIV. den italienischen Tennisstar Jannik Sinner empfangen. Seither hatte er jede Menge Radrennfahrer, Fußballer und weitere Sportlegenden zu Gast. Nun kam ein Formel-1-Champion hinzu.",
+   "url": "https://www.domradio.de/artikel/papst-leo-scherzt-mit-formel-1-champion-antonelli-ueber-sein-chicago",
+   "canonical": "https://domradio.de/artikel/papst-leo-scherzt-mit-formel-1-champion-antonelli-ueber-sein-chicago",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T10:49:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261221-0916-000107.jpg?itok=MUQvoCZO",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "4221e88361",
    "slug": "imprisoned-catholic-campaigner-jimmy-lai-reportedly-rushed-to-hospital-4221e88361",
    "title": "Imprisoned Catholic campaigner Jimmy Lai reportedly rushed to hospital",
@@ -32338,6 +34927,36 @@
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F22%2Fjordan-gives-christmas-an-extra-day-of-celebration",
    "imageCredit": "Aleteia",
    "alsoReportedBy": []
+  },
+  {
+   "id": "b5ce9da0ba",
+   "slug": "solidaritat-mit-den-schwachen-leiter-des-bistums-speyer-will-mit-b5ce9da0ba",
+   "title": "Solidarität mit den Schwachen / Leiter des Bistums Speyer will mit Weihnachtsbotschaft aufrütteln",
+   "summary": "In seiner ersten Weihnachtsbotschaft ruft der Leiter des Bistums Speyer, Markus Magin, zu Solidarität und Gemeinsinn auf. Zugleich mahnt er, Polarisierungen zu überwinden und Schwache stärker in den Blick zu nehmen.",
+   "url": "https://www.domradio.de/artikel/leiter-des-bistums-speyer-will-mit-weihnachtsbotschaft-aufruetteln",
+   "canonical": "https://domradio.de/artikel/leiter-des-bistums-speyer-will-mit-weihnachtsbotschaft-aufruetteln",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T10:47:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2196609047.jpg?itok=HosSgzca",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "2a3fd4b2a4",
@@ -32843,6 +35462,36 @@
    "lang": "es"
   },
   {
+   "id": "3924c80c11",
+   "slug": "ein-landwirt-hat-keine-depressionen-katholisches-landvolk-berat-3924c80c11",
+   "title": "\"Ein Landwirt hat keine Depressionen\" / Katholisches Landvolk berät Landwirte bei psychischen Belastungen",
+   "summary": "Bürokratie, Geldsorgen, familiäre Konflikte – auf Landwirten lastet ein enormer Druck, einige zerbrechen daran. Eine Landwirtin hat das in der eigenen Familie erlebt. Nun will sie zeigen, dass Hilfe keine Schwäche ist.",
+   "url": "https://www.domradio.de/artikel/katholisches-landvolk-beraet-landwirte-bei-psychischen-belastungen",
+   "canonical": "https://domradio.de/artikel/katholisches-landvolk-beraet-landwirte-bei-psychischen-belastungen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T08:44:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Landvolk1.jpg?itok=igCBGVzb",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "b0a6a87e90",
    "slug": "ecumenical-patriarch-at-the-church-of-saint-demetrios-in-sarmas-k-b0a6a87e90",
    "title": "Ecumenical Patriarch at the Church of Saint Demetrios in Sarmaşık",
@@ -33020,6 +35669,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "7f2bd79971",
+   "slug": "volkischer-nationalismus-und-christentum-sind-unvereinbar-sternsinger-7f2bd79971",
+   "title": "\"Völkischer Nationalismus und Christentum sind unvereinbar\" / Sternsinger kommen nicht in Staatskanzlei von AfD-Landesregierung",
+   "summary": "Mit der neuen Regierung kommt es zu einem Bruch mit einer alten Tradition. Die AfD stellt in Sachsen-Anhalt erstmals einen Ministerpräsidenten. Die Kirche setzt ein Zeichen und stoppt den Sternsinger-Besuch in der Staatskanzlei.",
+   "url": "https://www.domradio.de/artikel/sternsinger-kommen-nicht-staatskanzlei-von-afd-landesregierung",
+   "canonical": "https://domradio.de/artikel/sternsinger-kommen-nicht-staatskanzlei-von-afd-landesregierung",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T07:59:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/230214-0916-000287.jpg?itok=fWieenrD",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "175f3b3520",
    "slug": "la-virgen-del-pilerio-en-la-basilica-de-san-pedro-en-el-tiempo-de-175f3b3520",
    "title": "La Virgen del Pilerio en la basílica de San Pedro en el tiempo de Navidad",
@@ -33050,6 +35729,36 @@
    "imageCredit": "Vatican News (Español)",
    "alsoReportedBy": [],
    "lang": "es"
+  },
+  {
+   "id": "bb61be1f91",
+   "slug": "christen-in-deutschland-unter-druck-erzbischof-koch-warnt-vor-bb61be1f91",
+   "title": "Christen in Deutschland unter Druck? / Erzbischof Koch warnt vor wachsender Ablehnung des Christentums",
+   "summary": "Christen werden in Berlin immer mehr zur Minderheit. Erzbischof Heiner Koch sieht die Kirchen aber noch ausreichend durch den Staat geschützt. Zudem äußerte er sich zur Kirchensteuer und zum Verhältnis der Kirche zur Linken und AfD.",
+   "url": "https://www.domradio.de/artikel/erzbischof-koch-warnt-vor-wachsender-ablehnung-des-christentums",
+   "canonical": "https://domradio.de/artikel/erzbischof-koch-warnt-vor-wachsender-ablehnung-des-christentums",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T07:16:22.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/erzbischof-heiner-koch_5.jpg?itok=_5HNk4dC",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "a4f64cd108",
@@ -33658,6 +36367,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "7b35a5ee87",
+   "slug": "schwierige-lage-fur-christen-in-syrien-katholische-bischofe-bekunden-7b35a5ee87",
+   "title": "Schwierige Lage für Christen in Syrien / Katholische Bischöfe bekunden Solidarität mit verfolgten Christen",
+   "summary": "Egal ob in China, im Iran oder in Syrien, in diesen und vielen weiteren Ländern müssen Christen fürchten, verfolgt zu werden. Am Stephanustag erinnert die Kirche an ihr Schicksal.",
+   "url": "https://www.domradio.de/artikel/katholische-bischoefe-bekunden-solidaritaet-mit-verfolgten-christen",
+   "canonical": "https://domradio.de/artikel/katholische-bischoefe-bekunden-solidaritaet-mit-verfolgten-christen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T04:15:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Syria",
+   "countries": [
+    "Syria"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/190322-93-000090.jpg?itok=q04dOiUV",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "4608405b6e",
    "slug": "in-the-footsteps-of-john-the-baptist-an-ancient-religion-keeps-the-4608405b6e",
    "title": "In the Footsteps of John the Baptist, an Ancient Religion Keeps the Faith",
@@ -33685,6 +36424,36 @@
    "image": "https://i.natgeofe.com/n/9660315d-b254-40e5-a79d-d1e05bd4fc2b/NGS-99074S-23_03172025_000013335_16x9.jpg?w=1200",
    "imageCredit": "National Geographic",
    "alsoReportedBy": []
+  },
+  {
+   "id": "4967aefec9",
+   "slug": "glaube-und-kirche-im-wandel-was-eine-australische-studie-uber-4967aefec9",
+   "title": "Glaube und Kirche im Wandel? / Was eine australische Studie über Messbesuche aussagt",
+   "summary": "Warum bleiben viele australische Katholiken der Sonntagsmesse fern? Eine jüngst vorgelegte Studie gibt Einblicke in ihre Beweggründe und Erwartungen an die Kirche. Welche Chancen ergeben sich daraus für das kirchliche Leben?",
+   "url": "https://www.domradio.de/artikel/was-eine-australische-studie-ueber-messbesuche-aussagt",
+   "canonical": "https://domradio.de/artikel/was-eine-australische-studie-ueber-messbesuche-aussagt",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-22T04:00:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/200616-093-000100.jpg?itok=OT42JcMa",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "8ef32dade7",
@@ -33821,10 +36590,8 @@
    "author": "Ángel Morillo",
    "date": "2026-12-22T03:03:09.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Colombia",
-   "countries": [
-    "Colombia"
-   ],
+   "country": "South America",
+   "countries": [],
    "region": "south-america",
    "category": "leaders",
    "categories": [
@@ -35781,9 +38548,9 @@
    "author": "Elena Magariños",
    "date": "2026-12-21T17:16:27.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Vatican City",
+   "country": "Italy",
    "countries": [
-    "Vatican City"
+    "Italy"
    ],
    "region": "europe",
    "category": "leaders",
@@ -35885,35 +38652,6 @@
    "lang": "fr"
   },
   {
-   "id": "54566e9696",
-   "slug": "only-christian-family-attacked-in-jharkhands-village-whats-behind-the-54566e9696",
-   "title": "Only Christian Family Attacked In Jharkhand's Village: What’s Behind The Rise In Attacks During Christmas",
-   "summary": "From a pre-Christmas gathering in Jharkhand to a fresh FIR in West Bengal, why Christian groups are asking authorities for protection.",
-   "url": "https://www.outlookindia.com/national/only-christian-family-attacked-in-jharkhands-village-whats-behind-the-rise-in-attacks-during-christmas",
-   "canonical": "https://outlookindia.com/national/only-christian-family-attacked-in-jharkhands-village-whats-behind-the-rise-in-attacks-during-christmas",
-   "publisher": "Outlook India",
-   "publisherHome": "https://outlookindia.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-21T16:54:00.000Z",
-   "firstSeen": "2026-12-22T12:10:42.299Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "5c705a7234",
    "slug": "en-mexico-adveniat-junto-a-las-mujeres-victimas-de-la-trata-5c705a7234",
    "title": "En México, Adveniat junto a las mujeres víctimas de la trata",
@@ -35944,6 +38682,35 @@
    "imageCredit": "Vatican News (Español)",
    "alsoReportedBy": [],
    "lang": "es"
+  },
+  {
+   "id": "54566e9696",
+   "slug": "only-christian-family-attacked-in-jharkhands-village-whats-behind-the-54566e9696",
+   "title": "Only Christian Family Attacked In Jharkhand's Village: What’s Behind The Rise In Attacks During Christmas",
+   "summary": "From a pre-Christmas gathering in Jharkhand to a fresh FIR in West Bengal, why Christian groups are asking authorities for protection.",
+   "url": "https://www.outlookindia.com/national/only-christian-family-attacked-in-jharkhands-village-whats-behind-the-rise-in-attacks-during-christmas",
+   "canonical": "https://outlookindia.com/national/only-christian-family-attacked-in-jharkhands-village-whats-behind-the-rise-in-attacks-during-christmas",
+   "publisher": "Outlook India",
+   "publisherHome": "https://outlookindia.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-21T16:54:00.000Z",
+   "firstSeen": "2026-12-22T12:10:42.299Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
   },
   {
    "id": "8b6e93d2d6",
@@ -36275,6 +39042,36 @@
    ]
   },
   {
+   "id": "d7de916f25",
+   "slug": "weihnachten-aus-der-sicht-der-hirten-das-weihnachtsoratorium-von-d7de916f25",
+   "title": "Weihnachten aus der Sicht der Hirten / Das Weihnachtsoratorium von Homilius setzt auf eigene Klänge",
+   "summary": "Nicht nur Johann Sebastian Bach hat ein Weihnachtsoratorium geschrieben. Auch sein Zeitgenosse Gottfried August Homilius vertonte die Geburt Jesu. Er erzählt sie auf ganz eigene Weise und aus einer besonderen Perspektive.",
+   "url": "https://www.domradio.de/artikel/das-weihnachtsoratorium-von-homilius-setzt-auf-eigene-klaenge",
+   "canonical": "https://domradio.de/artikel/das-weihnachtsoratorium-von-homilius-setzt-auf-eigene-klaenge",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T16:20:29.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Krippenfresko%20in%20der%20Franziskaner-Kapelle%20auf%20den%20Hirtenfeldern%20in%20Bait%20Sahur%2C%20nahe%20Bethlehem.jpg?itok=6eEv0r26",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "e8e9ec0110",
    "slug": "la-curie-romaine-un-lieu-de-communion-dans-un-monde-divise-e8e9ec0110",
    "title": "La Curie romaine, un lieu de communion dans un monde divisé",
@@ -36486,6 +39283,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "3a83bbf2da",
+   "slug": "gelobet-seist-du-jesu-christ-warum-barockmusik-so-gut-zu-weihnachten-3a83bbf2da",
+   "title": "\"Gelobet seist du, Jesu Christ\" / Warum Barockmusik so gut zu Weihnachten passt",
+   "summary": "Gottesdienste mit Pauken und Trompeten, dazu möglichst viele Sänger und Instrumente: Im 18. Jahrhundert wurden die weihnachtlichen Gottesdienste aufwändig gestaltet. Besonders Johann Sebastian Bach schuf tolle Werke zu Weihnachten.",
+   "url": "https://www.domradio.de/artikel/warum-barockmusik-so-gut-zu-weihnachten-passt",
+   "canonical": "https://domradio.de/artikel/warum-barockmusik-so-gut-zu-weihnachten-passt",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T15:47:33.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_591363716.jpg?itok=uoKk2viU",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "65021a3be4",
    "slug": "1-10-27-issue-online-65021a3be4",
    "title": "1/10/27 Issue Online",
@@ -36527,9 +39354,9 @@
    "author": "",
    "date": "2026-12-21T15:41:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Vatican City",
+   "country": "Italy",
    "countries": [
-    "Vatican City"
+    "Italy"
    ],
    "region": "europe",
    "category": "humanitarian",
@@ -36781,6 +39608,66 @@
    ]
   },
   {
+   "id": "79f5147324",
+   "slug": "eine-wirkliche-heilige-nacht-kolner-weihbischof-puff-feiert-79f5147324",
+   "title": "\"Eine wirkliche Heilige Nacht\" / Kölner Weihbischof Puff feiert Weihnachten mit Obdachlosen",
+   "summary": "In der Kölner Obdachlosen-Seelsorge Gubbio verbringt Weihbischof Ansgar Puff oft Zeit mit Menschen, die auf der Straße leben. Auch Heiligabend will er dort sein. Es gehe darum, die Menschen nicht nur zu versorgen, sondern wahrzunehmen.",
+   "url": "https://www.domradio.de/artikel/koelner-weihbischof-puff-feiert-weihnachten-mit-obdachlosen",
+   "canonical": "https://domradio.de/artikel/koelner-weihbischof-puff-feiert-weihnachten-mit-obdachlosen",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T15:16:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/obdachloser-weihnachten.jpg?itok=jVd5zWw1",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "6991cf226f",
+   "slug": "harterer-umgang-bei-auslanderbehorde-nrw-ministerin-will-bei-6991cf226f",
+   "title": "Härterer Umgang bei Ausländerbehörde? / NRW-Ministerin will bei Kirchenasyl Lösung durch Dialog",
+   "summary": "Der Versuch, eine Familie aus dem Kirchenasyl heraus abzuschieben, sorgt in Nordrhein-Westfalen für Diskussionen. Das Land weist Vorwürfe zurück, den Ausländerbehörden neuerdings eine härtere Gangart zu ermöglichen.",
+   "url": "https://www.domradio.de/artikel/nrw-ministerin-will-bei-kirchenasyl-loesung-durch-dialog",
+   "canonical": "https://domradio.de/artikel/nrw-ministerin-will-bei-kirchenasyl-loesung-durch-dialog",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T15:15:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/240819-0916-000073.jpg?itok=DU_NJmgw",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "0658defbbc",
    "slug": "v-ux-du-pape-douze-ans-apres-les-maladies-de-la-curie-de-francois-le-0658defbbc",
    "title": "Vœux du pape : douze ans après les « maladies de la Curie » de François, le diagnostic tout en douceur de Léon XIV",
@@ -37006,6 +39893,36 @@
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-22t075558_1797922618.jpg/640",
    "imageCredit": "ACI Africa",
    "alsoReportedBy": []
+  },
+  {
+   "id": "efe0eb2623",
+   "slug": "wie-selbstverstandlich-ist-uns-unsere-freiheit-eine-berliner-wohnung-efe0eb2623",
+   "title": "Wie selbstverständlich ist uns unsere Freiheit? / Eine Berliner Wohnung wird zum Schauplatz deutscher Geschichte",
+   "summary": "Gehen, wohin man will. Schreiben, was man denkt. Glauben, was man glaubt. Das Computerspiel \"The Berlin Apartment\" macht erlebbar, was Freiheit bedeutet und erzählt deutsche Geschichte durch eine einzige Wohnungstür.",
+   "url": "https://www.domradio.de/artikel/eine-berliner-wohnung-wird-zum-schauplatz-deutscher-geschichte",
+   "canonical": "https://domradio.de/artikel/eine-berliner-wohnung-wird-zum-schauplatz-deutscher-geschichte",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T14:51:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2460959691.jpg?itok=CrwaHxag",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "1deb755c33",
@@ -37531,6 +40448,36 @@
    ]
   },
   {
+   "id": "318159aed3",
+   "slug": "wir-arbeiten-alle-im-boot-des-petrus-papst-gibt-tipps-fur-318159aed3",
+   "title": "Wir arbeiten alle \"im Boot des Petrus\" / Papst gibt Tipps für Arbeitszufriedenheit an Vatikan-Angestellte",
+   "summary": "Hunderte Männer und Frauen arbeiten in allen möglichen Abteilungen und Einrichtungen im Vatikanstaat. Für sie und ihre Familien hat der Papst herzliche Worte zu Weihnachten inklusive Tipps, damit es am Arbeitsplatz klappt.",
+   "url": "https://www.domradio.de/artikel/papst-gibt-tipps-fuer-arbeitszufriedenheit-vatikan-angestellte",
+   "canonical": "https://domradio.de/artikel/papst-gibt-tipps-fuer-arbeitszufriedenheit-vatikan-angestellte",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T13:02:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/250524-0916-000005.jpg?itok=XAir5L2-",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "bc8e4e95de",
    "slug": "fraternity-and-gods-plan-with-bishop-james-wall-bc8e4e95de",
    "title": "Fraternity and God’s plan, with Bishop James Wall",
@@ -37558,6 +40505,36 @@
    "image": "https://substackcdn.com/image/fetch/$s_!or2V!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F228602910%2F50141744-ba91-40c0-8ece-720e3b89153d%2Ftranscoded-1796838779.png",
    "imageCredit": "The Pillar",
    "alsoReportedBy": []
+  },
+  {
+   "id": "cd96969a6f",
+   "slug": "brief-an-das-christkind-siebenjahriger-joseph-ratzinger-wunschte-sich-cd96969a6f",
+   "title": "Brief an das Christkind / Siebenjähriger Joseph Ratzinger wünschte sich ein Messgewand",
+   "summary": "In der Familie Ratzinger wurden einst Tannenzapfen und Moos im Wald für die Krippe gesucht. Und natürlich schrieben die Kinder ans Christkind. Ein solcher Brief des späteren Papstes ist bald öffentlich zu sehen.",
+   "url": "https://www.domradio.de/artikel/siebenjaehriger-joseph-ratzinger-wuenschte-sich-ein-messgewand",
+   "canonical": "https://domradio.de/artikel/siebenjaehriger-joseph-ratzinger-wuenschte-sich-ein-messgewand",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T13:01:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/230904-0916-000053.jpg?itok=XtBCLhiu",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "46993aa71f",
@@ -37604,9 +40581,9 @@
    "country": "International",
    "countries": [],
    "region": "global",
-   "category": "missions",
+   "category": "church-news",
    "categories": [
-    "missions"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -37844,6 +40821,36 @@
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/09/270914_w_550_391.jpg?v=20261221120229",
    "imageCredit": "The Christian Post",
    "alsoReportedBy": []
+  },
+  {
+   "id": "382417d9ef",
+   "slug": "appell-an-mitarbeiter-papst-drangt-kirchen-regierung-zu-starkerer-382417d9ef",
+   "title": "Appell an Mitarbeiter / Papst drängt Kirchen-Regierung zu stärkerer Missbrauchsbekämpfung",
+   "summary": "Es ist Tradition, dass der Papst kurz vor Weihnachten zu den engsten Mitarbeiterinnen und Mitarbeitern seiner \"Regierung\" spricht. Leo XIV. tat dies nun zum zweiten Mal. Er formulierte einen besonderen Appell im Kampf gegen Missbrauch.",
+   "url": "https://www.domradio.de/artikel/papst-draengt-kirchen-regierung-zu-staerkerer-missbrauchsbekaempfung",
+   "canonical": "https://domradio.de/artikel/papst-draengt-kirchen-regierung-zu-staerkerer-missbrauchsbekaempfung",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-21T12:04:00.000Z",
+   "firstSeen": "2026-12-27T21:29:58.451Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/261118-0916-000033.jpg?itok=qPqx1iIQ",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
   },
   {
    "id": "3ac633cc46",
@@ -40798,9 +43805,9 @@
     "Cuba"
    ],
    "region": "europe",
-   "category": "humanitarian",
+   "category": "church-news",
    "categories": [
-    "humanitarian"
+    "church-news"
    ],
    "sections": [],
    "image": "https://i.la-croix.com/x/2026/12/20/2618909-le-pape-leon-xiv-s-est-adresse-a-la-foule-depuis-l.jpg",
@@ -43377,11 +46384,11 @@
    "author": "",
    "date": "2026-12-19T12:31:00.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Vatican City",
+   "country": "United States",
    "countries": [
-    "Vatican City"
+    "United States"
    ],
-   "region": "europe",
+   "region": "north-america",
    "category": "church-news",
    "categories": [
     "church-news"
@@ -44296,9 +47303,9 @@
    "author": "Mikael Corre, envoyé spécial permanent à Rome",
    "date": "2026-12-19T08:00:06.000Z",
    "firstSeen": "2026-12-27T21:24:30.381Z",
-   "country": "Italy",
+   "country": "France",
    "countries": [
-    "Italy"
+    "France"
    ],
    "region": "europe",
    "category": "leaders",
@@ -60247,33 +63254,6 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T0800-SERBIA-BLAST-1832517-1024x682.jpg",
    "imageCredit": "OSV News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a75ea3a4c7",
-   "slug": "spiritan-superior-general-calls-for-whatsapp-code-of-conduct-warns-a75ea3a4c7",
-   "title": "Spiritan Superior General Calls for WhatsApp Code of Conduct, Warns against Divisions in Christmas Message",
-   "summary": "The Superior General of the Congregation of the Holy Spirit (CSSp.)",
-   "url": "https://www.aciafrica.org/news/26037/spiritan-superior-general-calls-for-whatsapp-code-of-conduct-warns-against-divisions-in-christmas-message",
-   "canonical": "https://aciafrica.org/news/26037/spiritan-superior-general-calls-for-whatsapp-code-of-conduct-warns-against-divisions-in-christmas-message",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T14:35:00.000Z",
-   "firstSeen": "2026-12-16T09:34:38.391Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t090903_1797410513.jpg/640",
-   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   }
  ]
