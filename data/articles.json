@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-27T12:58:11.832Z",
+ "updated": "2026-12-27T13:17:22.240Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "2f41f3310a",
+   "slug": "patriarch-of-georgia-in-the-presence-of-ilia-ii-there-was-always-joy-2f41f3310a",
+   "title": "Patriarch of Georgia: In the presence of Ilia II, there was always joy, comfort and God’s grace",
+   "summary": "Patriarch Shio III of Georgia held a memorial service for his late predecessor, Patriarch Ilia II, on Friday, December 25, 2026, at Sioni Patriarchal Cathedral in Tbilisi, joined by members of the Holy Synod and other clergy.",
+   "url": "https://orthodoxtimes.com/patriarch-of-georgia-in-the-presence-of-ilia-ii-there-was-always-joy-comfort-and-gods-grace/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-georgia-in-the-presence-of-ilia-ii-there-was-always-joy-comfort-and-gods-grace",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-27T13:07:10.000Z",
+   "firstSeen": "2026-12-27T13:17:22.240Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/georgias-mnimonsino.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b770f04d8f",
+   "slug": "the-christian-message-at-the-heart-of-a-christmas-carol-b770f04d8f",
+   "title": "The Christian message at the heart of ‘A Christmas Carol’",
+   "summary": "Beneath the ghosts, songs and festive adaptations, ‘A Christmas Carol’ offers a powerful reminder that nobody is beyond the reach of redemption",
+   "url": "https://thecatholicherald.com/article/the-christian-message-at-the-heart-of-a-christmas-carol",
+   "canonical": "https://thecatholicherald.com/article/the-christian-message-at-the-heart-of-a-christmas-carol",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Christine Rousselle",
+   "date": "2026-12-27T13:00:00.000Z",
+   "firstSeen": "2026-12-27T13:17:22.240Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/advent-2026-40050.jpg",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
   {
    "id": "3f222ee8c8",
    "slug": "who-were-all-the-caesars-in-the-new-testament-3f222ee8c8",
@@ -29,6 +87,66 @@
    "sections": [],
    "image": "https://www.christiantoday.com/media/original/thumbnail/14/58/145882.jpg",
    "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b9a3dd189f",
+   "slug": "pope-encourages-taize-youth-to-be-witnesses-to-hope-and-peace-b9a3dd189f",
+   "title": "Pope encourages Taizé youth to be witnesses to hope and peace",
+   "summary": "Ahead of Taizé’s 49th European Youth Meeting in Łódź, Poland, Pope Leo XIV invites the faithful to pray for the participants and, in a message, encourages young people to bear witness to Christ in their everyday lives.",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-27T12:02:00.000Z",
+   "firstSeen": "2026-12-27T13:17:22.240Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/settembre/10/taize-lodz-2026-z-logo-lodz-pd.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cb7141f2dd",
+   "slug": "how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-cb7141f2dd",
+   "title": "How far did the Holy Family travel to escape Herod? An expert traces their journey",
+   "summary": "“Coptic Christians have identified some 25 places where they believe Mary, Joseph, and Jesus stayed during their sojourn in Egypt,” an expert explained.",
+   "url": "https://www.ewtnnews.com/world/europe/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
+   "canonical": "https://ewtnnews.com/world/europe/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Nicolás de Cárdenas",
+   "date": "2026-12-27T12:00:00.000Z",
+   "firstSeen": "2026-12-27T13:17:22.240Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/92f1ab90-9aeb-4cd6-a4d3-1d46e1ddec29?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -45468,140 +45586,6 @@
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t175423_1797404689.jpg/640",
    "imageCredit": "ACI Africa",
    "alsoReportedBy": []
-  },
-  {
-   "id": "a72fdfefb0",
-   "slug": "the-annunciation-and-the-davidic-covenant-a72fdfefb0",
-   "title": "The Annunciation and the Davidic covenant",
-   "summary": "Fourth Sunday of Advent, Year B",
-   "url": "https://www.pillarcatholic.com/p/the-annunciation-and-the-davidic",
-   "canonical": "https://pillarcatholic.com/p/the-annunciation-and-the-davidic",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "JD Flynn",
-   "date": "2026-12-15T13:02:56.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!kaDX!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F229345481%2Fd5e53084-c33b-4380-ac32-42cd096d7fb0%2Ftranscoded-1797283843.png",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b2d1662929",
-   "slug": "catholic-bishops-in-africa-urge-women-youth-to-take-lead-in-b2d1662929",
-   "title": "Catholic Bishops in Africa Urge Women, Youth to Take Lead in Protecting Continent’s “common home”",
-   "summary": "Members of the Symposium of Episcopal Conferences of Africa and Madagascar (SECAM) have called for stronger participation of women and young people in environmental preservation, biodiversity conservation and ecosystem restoration across Africa.",
-   "url": "https://www.aciafrica.org/news/26029/catholic-bishops-in-africa-urge-women-youth-to-take-lead-in-protecting-continents-common-home",
-   "canonical": "https://aciafrica.org/news/26029/catholic-bishops-in-africa-urge-women-youth-to-take-lead-in-protecting-continents-common-home",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T13:00:00.000Z",
-   "firstSeen": "2026-12-16T07:45:24.470Z",
-   "country": "Madagascar",
-   "countries": [
-    "Madagascar"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t174711_1797404526.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": [
-    {
-     "publisher": "EWTN News (Catholic News Agency)",
-     "url": "https://www.ewtnnews.com/world/africa/africa-s-bishops-urge-women-youth-to-take-lead-in-protecting-continent-s-common-home",
-     "canonical": "https://ewtnnews.com/world/africa/africa-s-bishops-urge-women-youth-to-take-lead-in-protecting-continent-s-common-home",
-     "date": "2026-12-17T12:00:00.000Z"
-    },
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/17/africas-bishops-urge-women-youth-to-take-lead-in-protecting-continents-common-home/",
-     "canonical": "https://catholicworldreport.com/2026/12/17/africas-bishops-urge-women-youth-to-take-lead-in-protecting-continents-common-home",
-     "date": "2026-12-17T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "b3bafb37ba",
-   "slug": "more-revealed-on-murder-of-father-przemys-aw-marek-szewczyk-in-b3bafb37ba",
-   "title": "More revealed on murder of Father Przemysław Marek Szewczyk in Cameroon",
-   "summary": "resh details have emerged on how Polish priest Father Przemysław Marek Szewczyk was killed in Cameroon’s economic capital, Douala.",
-   "url": "https://cruxnow.com/church-in-africa/2026/12/more-info-on-murdered-polish-priest-in-cameroon/",
-   "canonical": "https://cruxnow.com/church-in-africa/2026/12/more-info-on-murdered-polish-priest-in-cameroon",
-   "publisher": "Crux",
-   "publisherHome": "https://cruxnow.com",
-   "sourceId": "crux",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Ngala Killian Chimtom",
-   "date": "2026-12-15T12:51:44.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Cameroon",
-   "countries": [
-    "Cameroon"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/cameroon-ap-photo.png?fit=1024%2C686&ssl=1",
-   "imageCredit": "Crux",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "02a311d673",
-   "slug": "organization-of-american-states-recognizes-significance-of-christmas-02a311d673",
-   "title": "Organization of American States recognizes significance of Christmas amid Christian persecution",
-   "summary": "A resolution noted “the profound spiritual significance of Christmas” for Christians and expressed “solidarity with Christians who are persecuted or otherwise mistreated because of their faith.” ...",
-   "url": "https://www.ewtnnews.com/world/us/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution",
-   "canonical": "https://ewtnnews.com/world/us/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution",
-   "publisher": "EWTN News",
-   "publisherHome": "https://ewtnnews.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T12:47:00.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/6e6f6b23-12cd-4f8e-8a7d-59c4feb994a8?f=auto",
-   "imageCredit": "EWTN",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/15/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution/",
-     "canonical": "https://catholicworldreport.com/2026/12/15/organization-of-american-states-recognizes-significance-of-christmas-amid-christian-persecution",
-     "date": "2026-12-15T20:47:07.000Z"
-    }
-   ]
   }
  ]
 }
