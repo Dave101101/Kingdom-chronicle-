@@ -1,33 +1,4 @@
 {
- "12-15": {
-  "fetched": "2026-12-15T22:23:04.304Z",
-  "events": [
-   {
-    "year": 687,
-    "text": "Pope Sergius I is elected as a compromise between antipopes Paschal and Theodore.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Sergius_I",
-    "page": "Pope Sergius I"
-   },
-   {
-    "year": 1778,
-    "text": "American Revolutionary War: British and French fleets clash in the Battle of St. Lucia.",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Great_Britain",
-    "page": "Kingdom of Great Britain"
-   },
-   {
-    "year": 1905,
-    "text": "The Pushkin House is established in Saint Petersburg, Russia, to preserve the cultural heritage of Alexander Pushkin.",
-    "url": "https://en.wikipedia.org/wiki/Pushkin_House",
-    "page": "Pushkin House"
-   },
-   {
-    "year": 2010,
-    "text": "A boat carrying 90 asylum seekers crashes into rocks off the coast of Christmas Island, Australia, killing 48 people.",
-    "url": "https://en.wikipedia.org/wiki/2010_Christmas_Island_boat_disaster",
-    "page": "2010 Christmas Island boat disaster"
-   }
-  ]
- },
  "12-16": {
   "fetched": "2026-12-16T22:43:17.361Z",
   "events": [
@@ -456,7 +427,7 @@
   ]
  },
  "12-27": {
-  "fetched": "2026-12-25T00:45:14.506Z",
+  "fetched": "2026-12-27T01:30:48.122Z",
   "events": [
    {
     "year": 1655,
@@ -498,6 +469,23 @@
     "text": "Edward the Confessor's Romanesque monastic church at Westminster Abbey is consecrated.",
     "url": "https://en.wikipedia.org/wiki/Westminster_Abbey",
     "page": "Westminster Abbey"
+   }
+  ]
+ },
+ "12-29": {
+  "fetched": "2026-12-27T01:30:48.122Z",
+  "events": [
+   {
+    "year": 1170,
+    "text": "Thomas Becket, Archbishop of Canterbury, is assassinated inside Canterbury Cathedral by followers of King Henry II; he subsequently becomes a saint and martyr in the Anglican Communion and the Catholic Church.",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Becket",
+    "page": "Thomas Becket"
+   },
+   {
+    "year": 1972,
+    "text": "Eastern Air Lines Flight 401 (a Lockheed L-1011 TriStar) crashes in the Florida Everglades on approach to Miami International Airport, Florida, killing 101 of the 176 people on board.",
+    "url": "https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401",
+    "page": "Eastern Air Lines Flight 401"
    }
   ]
  }

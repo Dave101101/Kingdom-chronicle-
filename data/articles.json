@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-26T23:40:26.690Z",
+ "updated": "2026-12-27T01:28:53.347Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "9d16b1e807",
+   "slug": "the-holy-family-were-refugees-father-jim-martin-9d16b1e807",
+   "title": "The Holy Family Were Refugees: Father Jim Martin",
+   "summary": "The best-selling author of \"Jesus: A Pilgrimage\" joins Rev. Paul Brandeis Raushenbush to reclaim empathy as a core Christian value",
+   "url": "https://religionnews.com/2026/12/26/the-holy-family-were-refugees-father-jim-martin/",
+   "canonical": "https://religionnews.com/2026/12/26/the-holy-family-were-refugees-father-jim-martin",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Ray Kirstein",
+   "date": "2026-12-27T00:08:38.000Z",
+   "firstSeen": "2026-12-27T01:28:53.347Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
   {
    "id": "538265f068",
    "slug": "grief-fear-and-uncertainty-as-islamists-target-catholics-in-mozambique-538265f068",
@@ -61,6 +88,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "f106d8b81d",
+   "slug": "maldives-says-christmas-ban-was-issued-without-required-approval-f106d8b81d",
+   "title": "Maldives says Christmas ban was issued without required approval",
+   "summary": "The ministry of Islamic affairs blamed ministerial transition, but the statement does not say the Dec. 21 circular calling for a crackdown on Christmas was withdrawn.",
+   "url": "https://www.ewtnnews.com/world/asia-pacific/maldives-says-christmas-ban-was-issued-without-required-approval",
+   "canonical": "https://ewtnnews.com/world/asia-pacific/maldives-says-christmas-ban-was-issued-without-required-approval",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "EWTN News Staff",
+   "date": "2026-12-26T23:04:25.000Z",
+   "firstSeen": "2026-12-27T01:28:53.347Z",
+   "country": "Maldives",
+   "countries": [
+    "Maldives"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/9b98bfe0-b351-457a-a520-e23093e0835d?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
    "id": "c787e5d035",
    "slug": "archbishop-makgoba-uses-final-christmas-sermon-to-warn-of-a-gangster-c787e5d035",
    "title": "Archbishop Makgoba uses final Christmas sermon to warn of a ‘gangster state’ in South Africa",
@@ -116,7 +172,20 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/8405bf87-8084-4c2a-94cc-c4cbc4a20ad9?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/mobs-attack-christians-celebrating-christmas-in-indias-west-bengal/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/mobs-attack-christians-celebrating-christmas-in-indias-west-bengal",
+     "date": "2026-12-26T22:26:41.000Z"
+    },
+    {
+     "publisher": "National Catholic Register",
+     "url": "https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi",
+     "canonical": "https://ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi",
+     "date": "2026-12-26T16:47:00.000Z"
+    }
+   ]
   },
   {
    "id": "3639ea577a",
@@ -293,6 +362,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "86edbe13ba",
+   "slug": "pope-leo-planning-historic-visit-to-uk-in-2027-after-king-charles-and-86edbe13ba",
+   "title": "Pope Leo 'planning historic visit to UK' in 2027 after King Charles and Queen Camilla's prayers with pontiff",
+   "summary": "It would be the first papal visit to the UK since 2010 and only the second-ever official state visit by the pope, after King Charles became the first head of the Church of England to be seen praying w ...",
+   "url": "https://www.mirror.co.uk/news/uk-news/pope-leo-visiting-uk-charles-38015171",
+   "canonical": "https://mirror.co.uk/news/uk-news/pope-leo-visiting-uk-charles-38015171",
+   "publisher": "The Mirror",
+   "publisherHome": "https://mirror.co.uk",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-26T17:08:00.000Z",
+   "firstSeen": "2026-12-27T01:28:53.347Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://i2-prod.mirror.co.uk/article37816169.ece/ALTERNATES/s1200d/3_King-Charles-III-And-Queen-Camilla-State-Visit-To-The-Holy-See-Day-Two.jpg",
+   "imageCredit": "The Mirror",
+   "alsoReportedBy": []
+  },
+  {
    "id": "e37b448711",
    "slug": "harry-potter-fans-should-be-troubled-by-hbos-treatment-of-st-joan-of-e37b448711",
    "title": "Harry Potter fans should be troubled by HBO’s treatment of St Joan of Arc",
@@ -435,6 +533,35 @@
    "sections": [],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/alexandreias-xmas-2026-1-820x1024.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c677da4b7d",
+   "slug": "year-in-review-the-storms-that-couldnt-sink-nigerian-church-c677da4b7d",
+   "title": "Year in review: The storms that couldn’t sink Nigerian Church",
+   "summary": "The Church in 2026 will be ending the year with a raging controversy that appears to shake its very foundation and calls for deeper ...",
+   "url": "https://businessday.ng/life/article/year-in-review-the-storms-that-couldnt-sink-nigerian-church/",
+   "canonical": "https://businessday.ng/life/article/year-in-review-the-storms-that-couldnt-sink-nigerian-church",
+   "publisher": "Business Day",
+   "publisherHome": "https://businessday.ng",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-26T15:22:00.000Z",
+   "firstSeen": "2026-12-27T01:28:53.347Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.businessday.ng/2023/08/Why-Americans-dont-go-to-church-.jpg",
+   "imageCredit": "Business Day",
    "alsoReportedBy": []
   },
   {
@@ -1115,7 +1242,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283209724.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Independent Catholic News",
+     "url": "https://www.indcatholicnews.com/news/56603",
+     "canonical": "https://indcatholicnews.com/news/56603",
+     "date": "2026-12-26T14:33:00.000Z"
+    }
+   ]
   },
   {
    "id": "526bbd2450",
@@ -1240,6 +1374,37 @@
      "date": "2026-12-26T11:00:00.000Z"
     }
    ]
+  },
+  {
+   "id": "ef878f1c6d",
+   "slug": "pope-leo-set-for-historic-uk-state-visit-as-buckingham-palace-makes-ef878f1c6d",
+   "title": "Pope Leo set for historic UK state visit – as Buckingham Palace makes ‘informal’ approach after King prayed with Pontiff",
+   "summary": "POPE Leo could make a historic state visit to Britain next year as Buckingham Palace draws up plans to welcome the leader of the Catholic Church. Palace officials have made an ...",
+   "url": "https://www.the-sun.com/news/17499415/pope-leo-uk-visit-buckingham-palace/",
+   "canonical": "https://the-sun.com/news/17499415/pope-leo-uk-visit-buckingham-palace",
+   "publisher": "The US Sun",
+   "publisherHome": "https://the-sun.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-26T10:38:00.000Z",
+   "firstSeen": "2026-12-27T01:28:53.347Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://www.the-sun.com/wp-content/uploads/sites/6/2026/12/newspress-collage-xczrebgar-1798327117297.jpg?quality=90&strip=all&1798310385&w=1920&h=1080&crop=1",
+   "imageCredit": "The US Sun",
+   "alsoReportedBy": []
   },
   {
    "id": "c4de21430b",
@@ -1415,6 +1580,35 @@
    "sections": [],
    "image": "",
    "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f9af6f7bc7",
+   "slug": "church-vandalized-christians-threatened-near-damascus-ahead-of-f9af6f7bc7",
+   "title": "Church Vandalized, Christians Threatened Near Damascus Ahead of Christmas",
+   "summary": "DAMASCUS] Christians in the town of Jdeidet Artouz, near Damascus, celebrated Christmas amid heightened security measures after the Greek Orthodox Church of St. George was vandalized and sectarian and ...",
+   "url": "https://themedialine.org/news/church-vandalized-christians-threatened-near-damascus-ahead-of-christmas/",
+   "canonical": "https://themedialine.org/news/church-vandalized-christians-threatened-near-damascus-ahead-of-christmas",
+   "publisher": "The Media Line",
+   "publisherHome": "https://themedialine.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-26T08:35:00.000Z",
+   "firstSeen": "2026-12-27T01:28:53.347Z",
+   "country": "Syria",
+   "countries": [
+    "Syria"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://themedialine.org/wp-content/uploads/2026/12/church-vandalized-1-e1798302869384.jpeg",
+   "imageCredit": "The Media Line",
    "alsoReportedBy": []
   },
   {
@@ -45427,180 +45621,6 @@
    "sections": [],
    "image": "https://static.ffx.io/images/$zoom_0.2163%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_50/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/f60386c7ad3958da16b5abc36888f4c1d1cc195d",
    "imageCredit": "Australian Financial Review",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3031db324b",
-   "slug": "us-catholics-must-push-their-bishops-for-net-zero-emissions-3031db324b",
-   "title": "US Catholics must push their bishops for net-zero emissions",
-   "summary": "Catholic scholar Dan DiLeo shares insights from his book Climate Justice: A Diocesan Response and Guide to help everyday Catholics advocate for creation care in their dioceses.",
-   "url": "https://www.ncronline.org/opinion/us-catholics-must-push-their-bishops-net-zero-emissions",
-   "canonical": "https://ncronline.org/opinion/us-catholics-must-push-their-bishops-net-zero-emissions",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Daniel R. DiLeo",
-   "date": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T10:49:30.857Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "16972ac1f7",
-   "slug": "pope-francis-friends-in-argentina-say-his-diary-reflects-his-defining-16972ac1f7",
-   "title": "Pope Francis' friends in Argentina say his diary reflects his defining traits",
-   "summary": "While some parts of Pope Francis' recently published private diary attracted international attention, those who had known him well since his years in Buenos Aires were not surprised by any of it.",
-   "url": "https://www.ncronline.org/news/pope-francis-friends-argentina-say-his-diary-reflects-his-defining-traits",
-   "canonical": "https://ncronline.org/news/pope-francis-friends-argentina-say-his-diary-reflects-his-defining-traits",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Eduardo Campos Lima",
-   "date": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T10:49:30.857Z",
-   "country": "Argentina",
-   "countries": [
-    "Argentina"
-   ],
-   "region": "south-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a526a0c5cb",
-   "slug": "the-leo-chronicles-not-the-end-a526a0c5cb",
-   "title": "The Leo Chronicles: Not the end",
-   "summary": "The Leo Chronicles: Leo XIV may be pope for another 10 years.",
-   "url": "https://www.ncronline.org/vatican/leo-chronicles/leo-chronicles-not-end",
-   "canonical": "https://ncronline.org/vatican/leo-chronicles/leo-chronicles-not-end",
-   "publisher": "National Catholic Reporter",
-   "publisherHome": "https://www.ncronline.org",
-   "sourceId": "ncr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Pat Marrin",
-   "date": "2026-12-15T09:00:00.000Z",
-   "firstSeen": "2026-12-15T10:49:30.857Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c8bc2883be",
-   "slug": "are-there-really-9-ranks-of-angels-c8bc2883be",
-   "title": "Are there really 9 ranks of angels?",
-   "summary": "Scripture gives us seraphim, cherubim, an archangel and chief princes. Paul adds thrones, dominions, rulers and authorities. So how did Christians come to speak of nine orders of angels?",
-   "url": "https://www.christianpost.com/voices/are-there-really-9-ranks-of-angels.html",
-   "canonical": "https://christianpost.com/voices/are-there-really-9-ranks-of-angels.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Jamie Strickler",
-   "date": "2026-12-15T08:56:10.000Z",
-   "firstSeen": "2026-12-15T10:49:30.857Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273124_w_550_368.jpg?v=20261215045909",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "81dacdb8d1",
-   "slug": "memory-of-hieromartyr-eleutherius-and-his-mother-anthia-81dacdb8d1",
-   "title": "Memory of Hieromartyr Eleutherius and his mother Anthia",
-   "summary": "The Church commemorates Hieromartyr Eleutherius and his mother Anthia. Saint Eleutherius came from Rome. His mother, Anthia, was catechized in the Christian faith by Paul the Apostle and raised her son according to the teachings of the Holy Gospel and the tradition of the Church.",
-   "url": "https://orthodoxtimes.com/memory-of-hieromartyr-eleutherius-and-his-mother-anthia-3/",
-   "canonical": "https://orthodoxtimes.com/memory-of-hieromartyr-eleutherius-and-his-mother-anthia-3",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-15T08:54:58.000Z",
-   "firstSeen": "2026-12-15T09:01:37.764Z",
-   "country": "Italy",
-   "countries": [
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/front-1.png",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "7f0bfa86db",
-   "slug": "our-nation-is-bleeding-sudanese-catholic-bishop-urges-fighters-to-lay-7f0bfa86db",
-   "title": "“Our nation is bleeding”: Sudanese Catholic Bishop Urges Fighters to Lay Down Arms in Christmas Message",
-   "summary": "In his 2026 Christmas message shared with ACI Africa, the Bishop of Sudan’s Catholic Diocese of El Obeid has appealed to those carrying arms to lay down their weapons and to political and military leaders to negotiate an end to a war that has driven families from their homes and left some Sudanese eating animal fodder.",
-   "url": "https://www.aciafrica.org/news/25989/our-nation-is-bleeding-sudanese-catholic-bishop-urges-fighters-to-lay-down-arms-in-christmas-message",
-   "canonical": "https://aciafrica.org/news/25989/our-nation-is-bleeding-sudanese-catholic-bishop-urges-fighters-to-lay-down-arms-in-christmas-message",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T08:52:00.000Z",
-   "firstSeen": "2026-12-15T09:01:37.764Z",
-   "country": "Sudan",
-   "countries": [
-    "Sudan"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/news/25989/logo-globe-default.png",
-   "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   }
  ]
