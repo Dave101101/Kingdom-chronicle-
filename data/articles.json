@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:28:53.347Z",
+ "updated": "2026-12-27T03:17:02.776Z",
  "count": 1500,
  "articles": [
   {
@@ -114,7 +114,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/9b98bfe0-b351-457a-a520-e23093e0835d?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/26/maldives-says-christmas-ban-was-issued-without-required-approval/",
+     "canonical": "https://catholicworldreport.com/2026/12/26/maldives-says-christmas-ban-was-issued-without-required-approval",
+     "date": "2026-12-26T23:04:25.000Z"
+    }
+   ]
   },
   {
    "id": "c787e5d035",
@@ -6599,6 +6606,35 @@
      "date": "2026-12-25T12:13:49.000Z"
     }
    ]
+  },
+  {
+   "id": "b3a1a792e6",
+   "slug": "pope-leo-xiv-warns-of-artificial-intelligence-dangers-in-christmas-b3a1a792e6",
+   "title": "Pope Leo XIV warns of artificial intelligence dangers in Christmas sermon",
+   "summary": "Fox News correspondent Rich Edson reports on Pope Leo XIV's Christmas Day warning about the \"complex and urgent\" challenges posed by artificial intelligence, delivered to thousands of worshippers at ...",
+   "url": "https://www.foxnews.com/video/6410204508112",
+   "canonical": "https://foxnews.com/video/6410204508112",
+   "publisher": "Fox News",
+   "publisherHome": "https://foxnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-24T17:23:00.000Z",
+   "firstSeen": "2026-12-27T03:17:02.776Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/4db7fa98-efe9-49b3-967e-895d9e9a4545/534fb4f9-40bb-419b-9304-577ae5978e72/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+   "imageCredit": "Fox News",
+   "alsoReportedBy": []
   },
   {
    "id": "afdc58d57b",
@@ -45593,35 +45629,6 @@
      "date": "2026-12-14T16:00:00.000Z"
     }
    ]
-  },
-  {
-   "id": "a7585bf9ac",
-   "slug": "government-agrees-to-revised-christian-brothers-scheme-a7585bf9ac",
-   "title": "Government agrees to revised Christian Brothers scheme",
-   "summary": "Major creditors had no objection to a revised scheme in which the former Christian Brothers schools will assume the religious order’s legal debts, a court has heard.",
-   "url": "https://www.afr.com/politics/federal/government-agrees-to-revised-christian-brothers-scheme-20261215-p61moa",
-   "canonical": "https://afr.com/politics/federal/government-agrees-to-revised-christian-brothers-scheme-20261215-p61moa",
-   "publisher": "Australian Financial Review",
-   "publisherHome": "https://afr.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T09:06:00.000Z",
-   "firstSeen": "2026-12-19T23:06:39.421Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "https://static.ffx.io/images/$zoom_0.2163%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_50/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/f60386c7ad3958da16b5abc36888f4c1d1cc195d",
-   "imageCredit": "Australian Financial Review",
-   "alsoReportedBy": []
   }
  ]
 }
