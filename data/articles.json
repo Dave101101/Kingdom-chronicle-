@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-27T23:18:16.854Z",
- "count": 2076,
+ "updated": "2026-12-27T23:54:54.754Z",
+ "count": 2077,
  "articles": [
+  {
+   "id": "05eb59a3f5",
+   "slug": "la-iglesia-de-paraguay-llamo-a-sostener-a-las-familias-en-tiempos-05eb59a3f5",
+   "title": "La Iglesia de Paraguay llamó a sostener a las familias en tiempos difíciles",
+   "summary": "La pastoral familiar y vida de la Conferencia Episcopal Paraguaya (CEP), dirigió hoy un mensaje a las familias del país con motivo del Día de la Sagrada Familia de Nazaret.",
+   "url": "https://www.vidanuevadigital.com/2026/12/28/la-iglesia-de-paraguay-llamo-a-sostener-a-las-familias-en-tiempos-dificiles/",
+   "canonical": "https://vidanuevadigital.com/2026/12/28/la-iglesia-de-paraguay-llamo-a-sostener-a-las-familias-en-tiempos-dificiles",
+   "publisher": "Vida Nueva",
+   "publisherHome": "https://www.vidanuevadigital.com",
+   "sourceId": "vidanueva",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Roxana Alfieri",
+   "date": "2026-12-27T23:29:23.000Z",
+   "firstSeen": "2026-12-27T23:54:54.754Z",
+   "country": "Paraguay",
+   "countries": [
+    "Paraguay"
+   ],
+   "region": "south-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.vidanuevadigital.com/wp-content/uploads/2021/12/sagrada-familia-e1735051231601.jpg",
+   "imageCredit": "Vida Nueva",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
   {
    "id": "f17315bb37",
    "slug": "los-nuevos-inocentes-203-millones-de-ninos-necesitaran-ayuda-f17315bb37",
@@ -82,9 +112,9 @@
     "Cuba"
    ],
    "region": "north-america",
-   "category": "government",
+   "category": "church-news",
    "categories": [
-    "government"
+    "church-news"
    ],
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2024/04/Cuba-church-worship-copy.jpg?fit=150%2C150&ssl=1",
