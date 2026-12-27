@@ -113,3 +113,10 @@ test('stories from French, German, Spanish and Portuguese outlets are placed and
   assert.equal(relevance({ title: 'El papa León XIV visita Turquía', kind: 'christian', lang: 'es' }).keep, true);
   assert.equal(summarize('La misa se celebró en Aparecida. La entrada Misa en Aparecida se publicó primero en Vida Nueva.', 'x'), 'La misa se celebró en Aparecida.');
 });
+
+test('"the Saviour" in Spanish and Portuguese is not the country El Salvador', () => {
+  assert.equal(detectPlace({ title: 'Natal na noite do povo cubano', summary: 'Cuba celebra o nascimento do Salvador.', lang: 'pt' }).country, 'Cuba');
+  assert.equal(detectPlace({ title: 'El Salvador ha nacido para todos', lang: 'es' }).country, 'International');
+  assert.equal(detectPlace({ title: 'Obispos de El Salvador piden diálogo', lang: 'es' }).country, 'El Salvador');
+  assert.equal(detectPlace({ title: 'El Salvador bans gangs, church reacts', lang: 'en' }).country, 'El Salvador');
+});

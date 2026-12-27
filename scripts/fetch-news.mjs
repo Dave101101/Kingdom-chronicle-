@@ -144,7 +144,7 @@ function buildArticle(it, now, enrichMeta) {
   let date = known || now;
   if (date > new Date(now.getTime() + 2 * 36e5)) date = now;
   const canonical = canonicalUrl(it.url);
-  const place = detectPlace({ title, summary: cleanDescription(description).slice(0, 600), hintCountry: src.hintCountry, hintRegion: src.hintRegion, homeCountry: src.homeCountry || src.focusCountry, focusCountry: src.focusCountry });
+  const place = detectPlace({ title, summary: cleanDescription(description).slice(0, 600), hintCountry: src.hintCountry, hintRegion: src.hintRegion, homeCountry: src.homeCountry || src.focusCountry, focusCountry: src.focusCountry, lang: src.lang || 'en' });
   const { category, categories } = categorize({ title, summary: cleanDescription(description), source: src });
   const sections = sectionsFor({ title, summary, url: it.url, source: src, categories });
   const image = it.image || enrichMeta?.image || '';
@@ -253,7 +253,7 @@ async function main() {
   const stored = archive.articles.map((a) => {
     const src = sourceById.get(a.sourceId) || { kind: a.kind };
     const summary = /<|&lt;|&#/.test(a.summary) ? summarize(a.summary, a.title) : a.summary;
-    const place = detectPlace({ title: a.title, summary, homeCountry: src.homeCountry || src.focusCountry, focusCountry: src.focusCountry });
+    const place = detectPlace({ title: a.title, summary, homeCountry: src.homeCountry || src.focusCountry, focusCountry: src.focusCountry, lang: src.lang || 'en' });
     const keepPlace = place.region === 'global' && a.region !== 'global'; // search hints are not stored; keep earlier result
     const { category, categories } = categorize({ title: a.title, summary, source: src });
     const sections = sectionsFor({ title: a.title, summary, url: a.url, source: src, categories });

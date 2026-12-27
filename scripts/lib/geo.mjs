@@ -293,7 +293,12 @@ function scan(text, weight, scores, regionScores) {
  * @returns {{country: string, region: string, countries: string[]}}
  *   country is 'International' (region 'global') when nothing can be determined.
  */
-export function detectPlace({ title = '', summary = '', hintCountry, hintRegion, homeCountry, focusCountry } = {}) {
+const SAVIOUR = [
+  /\b(?:el|o|del|do|nuestro|nosso|un|um|al|ao|nuestra|divino|divin)\s+Salvador\b/gu,
+  /(?<!\b(?:en|de|desde|para|em|a|in|of) )\b(?:El|O) Salvador(?=\s+\p{Ll})/gu,
+];
+export function detectPlace({ title = '', summary = '', hintCountry, hintRegion, homeCountry, focusCountry, lang = 'en' } = {}) {
+  if (lang === 'es' || lang === 'pt') for (const re of SAVIOUR) { title = title.replace(re, ' '); summary = summary.replace(re, ' '); }
   const scores = new Map();
   const regionScores = new Map();
   scan(title, 3, scores, regionScores);
@@ -369,6 +374,11 @@ const EXTRA_ALIASES = {
   'Italy': ['italiano', 'italiana', 'italien', 'italienne', 'italienisch', 'Roma', 'Rome', 'Rom', 'Milán', 'Milão', 'Asís', 'Assis', 'Assise'],
   'Ukraine': ['ucraniano', 'ucraniana', 'ukrainien', 'ukrainienne', 'ukrainisch', 'Kiev', 'Kyiv', 'Kiew'],
   'Russia': ['ruso', 'russo', 'russe', 'russisch', 'Moscú', 'Moscou', 'Moskau'],
+  'Democratic Republic of the Congo': ['DR Kongo', 'Kongo', 'RD Congo', 'RDC', 'R.D. Congo', 'República Democrática del Congo', 'République démocratique du Congo', 'Demokratische Republik Kongo'],
+  'Nigeria': ['nigeriano', 'nigeriana', 'nigérian', 'nigérianne', 'nigerianisch', 'Nigéria'],
+  'India': ['Índia', 'Inde', 'Indien', 'indio', 'indiano', 'indien'],
+  'China': ['Chine', 'chino', 'chinês', 'chinois', 'chinesisch'],
+  'Cuba': ['cubano', 'cubana', 'cubanos', 'cubain', 'kubanisch', 'Kuba', 'La Habana', 'Havane'],
 };
 const LANG_REGIONS = [
   ['América Latina', 'south-america'], ['Latinoamérica', 'south-america'], ['Amérique latine', 'south-america'], ['Lateinamerika', 'south-america'],

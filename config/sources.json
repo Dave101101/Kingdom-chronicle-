@@ -522,7 +522,7 @@
     {
       "id": "domradio",
       "name": "DOMRADIO.DE",
-      "url": "https://www.domradio.de/rss-feeds/domradio-rss",
+      "url": "https://www.domradio.de/rss.xml",
       "homepage": "https://www.domradio.de",
       "kind": "christian",
       "tier": 2,
