@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-27T11:10:09.446Z",
+ "updated": "2026-12-27T12:58:11.832Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "3f222ee8c8",
+   "slug": "who-were-all-the-caesars-in-the-new-testament-3f222ee8c8",
+   "title": "Who were all the Caesars in the New Testament?",
+   "summary": "We’ve just celebrated Christmas with its usual flurry of Nativity plays, starting when Caesar Augustus called for a census. But did you know there were different Roman rulers called Caesar who formed part of the background history of Jesus and the New Testament?",
+   "url": "https://www.christiantoday.com/news/who-were-all-the-caesars-in-the-new-testament",
+   "canonical": "https://christiantoday.com/news/who-were-all-the-caesars-in-the-new-testament",
+   "publisher": "Christian Today",
+   "publisherHome": "https://www.christiantoday.com",
+   "sourceId": "christiantoday",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-27T12:27:00.000Z",
+   "firstSeen": "2026-12-27T12:58:11.832Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiantoday.com/media/original/thumbnail/14/58/145882.jpg",
+   "imageCredit": "Christian Today",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "18d4f910da",
+   "slug": "archbishop-of-australia-the-true-measure-of-our-spiritual-maturity-is-18d4f910da",
+   "title": "Archbishop of Australia: The true measure of our spiritual maturity is how much we forgive",
+   "summary": "With due ecclesiastical splendour, the Great Festal Vespers for the Feast of the Holy Glorious Protomartyr and Archdeacon Stephen were celebrated on the afternoon of Saturday, 26 December, at the church of St Stephanos in the Sydney suburb of Hurlstone Park.",
+   "url": "https://orthodoxtimes.com/archbishop-of-australia-the-true-measure-of-our-spiritual-maturity-is-how-much-we-forgive/",
+   "canonical": "https://orthodoxtimes.com/archbishop-of-australia-the-true-measure-of-our-spiritual-maturity-is-how-much-we-forgive",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-27T11:30:08.000Z",
+   "firstSeen": "2026-12-27T12:58:11.832Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/st-stephanos-3-1024x684.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5991ef8cc5",
+   "slug": "pope-at-angelus-our-homes-are-privileged-places-of-gods-presence-5991ef8cc5",
+   "title": "Pope at Angelus: ‘Our homes are privileged places of God’s presence'",
+   "summary": "On the feast of the Holy Family, Pope Leo XIV urges all of us to “reflect on the importance of living our faith within our families, and on the responsibility this entails for each of us.”",
+   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html",
+   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-27T11:10:00.000Z",
+   "firstSeen": "2026-12-27T12:58:11.832Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/27/2026-12-27-angelus/1798369312241.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
   {
    "id": "28adf55450",
    "slug": "st-francis-witness-of-peace-offers-hope-to-a-divided-world-as-jubilee-28adf55450",
@@ -27,6 +116,35 @@
    "sections": [],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/IMG_4194-copia-1024x683.jpg",
    "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a2e35c6f13",
+   "slug": "carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross-a2e35c6f13",
+   "title": "Carmelites in Singapore close double jubilee for St. John of the Cross",
+   "summary": "A priest formed in Singapore’s Carmelite community said the Spanish mystic-saint has a lesson for Catholics in affluent Singapore and Asia: Wealth must not hold the heart.",
+   "url": "https://www.ewtnnews.com/world/asia-pacific/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross",
+   "canonical": "https://ewtnnews.com/world/asia-pacific/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Benedict Tang",
+   "date": "2026-12-27T11:00:00.000Z",
+   "firstSeen": "2026-12-27T12:58:11.832Z",
+   "country": "Singapore",
+   "countries": [
+    "Singapore"
+   ],
+   "region": "asia",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/14493b73-8b1c-4524-80ba-d7cc542be40e?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
    "alsoReportedBy": []
   },
   {
@@ -398,6 +516,35 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273224_w_550_367_579_355.jpg?v=20261227001711",
    "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3b1e14aa3c",
+   "slug": "odukoya-prays-for-christians-in-troubled-states-warns-against-3b1e14aa3c",
+   "title": "Odukoya prays for Christians in troubled states, warns against transactional faith",
+   "summary": "By Olayinka Latona The Senior Pastor of Fountain of Life Church, Pastor Jimmy Odukoya, has called for prayers for Christians facing insecurity in parts of Nigeria, urging believers to remain steadfast ...",
+   "url": "https://www.vanguardngr.com/2026/12/odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith",
+   "canonical": "https://vanguardngr.com/2026/12/odukoya-prays-for-christians-in-troubled-states-warns-against-transactional-faith",
+   "publisher": "Vanguard",
+   "publisherHome": "https://vanguardngr.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-27T03:29:00.000Z",
+   "firstSeen": "2026-12-27T12:58:11.832Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45455,152 +45602,6 @@
      "date": "2026-12-15T20:47:07.000Z"
     }
    ]
-  },
-  {
-   "id": "2c45dcf58c",
-   "slug": "priesthood-is-not-a-career-catholic-archbishop-in-angola-tells-new-2c45dcf58c",
-   "title": "“Priesthood is not a career”: Catholic Archbishop in Angola Tells New Priests",
-   "summary": "Archbishop Filomeno do Nascimento Vieira Dias of Angola’s Archdiocese of Luanda has challenged 10 Deacons he ordained to take up the priestly ministry as a mission of self-giving, service and sacrifice.",
-   "url": "https://www.aciafrica.org/news/26021/priesthood-is-not-a-career-catholic-archbishop-in-angola-tells-new-priests",
-   "canonical": "https://aciafrica.org/news/26021/priesthood-is-not-a-career-catholic-archbishop-in-angola-tells-new-priests",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T12:46:00.000Z",
-   "firstSeen": "2026-12-16T07:45:24.470Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t181444_1797403655.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "16ff5d2152",
-   "slug": "english-village-launches-restoration-fund-after-fire-guts-13th-16ff5d2152",
-   "title": "English village launches restoration fund after fire guts 13th-century church: 'This loss is felt keenly'",
-   "summary": "A small English village outside Oxford has launched a fund to restore its 13th-century church after it went up in flames over the weekend.",
-   "url": "https://www.christianpost.com/news/english-village-launches-fund-after-fire-guts-historic-church.html",
-   "canonical": "https://christianpost.com/news/english-village-launches-fund-after-fire-guts-historic-church.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Jon Brown",
-   "date": "2026-12-15T12:32:59.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "history"
-   ],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273119_w_550_309.jpg?v=20261215073422",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "4450a3fbfb",
-   "slug": "bishops-endorse-romano-film-about-abducted-filipino-priest-4450a3fbfb",
-   "title": "Bishops endorse ‘Romano,’ film about abducted Filipino priest",
-   "summary": "A new film about a missionary priest abducted 41 years ago has drawn the support of Catholic Church leaders",
-   "url": "https://cbcpnews.net/cbcpnews/bishops-endorse-romano-film-about-abducted-filipino-priest/",
-   "canonical": "https://cbcpnews.net/cbcpnews/bishops-endorse-romano-film-about-abducted-filipino-priest",
-   "publisher": "CBCP News",
-   "publisherHome": "https://cbcpnews.net",
-   "sourceId": "cbcp",
-   "kind": "official",
-   "tier": 2,
-   "author": "Roy Lagarde",
-   "date": "2026-12-15T12:15:32.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Philippines",
-   "countries": [
-    "Philippines"
-   ],
-   "region": "asia",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/Romano1.jpg",
-   "imageCredit": "CBCP News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "23990893ab",
-   "slug": "7-faith-filled-christmas-movies-specials-to-watch-this-holiday-season-23990893ab",
-   "title": "7 faith-filled Christmas movies, specials to watch this holiday season",
-   "summary": "From biblical epics exploring the birth of Jesus Christ to heartwarming stories of redemption, forgiveness and the transformative power of faith, here are seven Christmas movies and specials to watch this holiday season.",
-   "url": "https://www.christianpost.com/news/7-faith-filled-christmas-movies-and-specials-to-watch.html",
-   "canonical": "https://christianpost.com/news/7-faith-filled-christmas-movies-and-specials-to-watch.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leah MarieAnn Klett",
-   "date": "2026-12-15T11:58:20.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272927_w_550_384.jpg?v=20261215065849",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d75a453be3",
-   "slug": "popes-secretary-of-state-speaks-with-iran-leader-d75a453be3",
-   "title": "Pope’s Secretary of State speaks with Iran leader",
-   "summary": "Nearly 10 months after the first U. S. strikes on Iran, Cardinal Secretary of State Pietro Parolin spoke by phone with Iranian President Masoud Pezeshkian on December 14, 2026, the Holy See reported.",
-   "url": "https://aleteia.org/2026/12/15/popes-secretary-of-state-speaks-with-iran-leader/",
-   "canonical": "https://aleteia.org/2026/12/15/popes-secretary-of-state-speaks-with-iran-leader",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "I.Media",
-   "date": "2026-12-15T11:57:14.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Iran",
-   "countries": [
-    "Iran",
-    "Vatican City"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Fpopes-secretary-of-state-speaks-with-iran-leader",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
   }
  ]
 }
