@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-27T05:45:31.882Z",
+ "updated": "2026-12-27T07:33:45.557Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "f14dd41261",
+   "slug": "christmas-is-for-everyone-archbishop-fisher-tells-sydney-f14dd41261",
+   "title": "Christmas is for everyone, Archbishop Fisher tells Sydney",
+   "summary": "Archbishop Anthony Fisher OP urged Catholics to overcome divisions and embrace the message that Christmas is for everyone.",
+   "url": "https://catholicweekly.com.au/christmas-is-for-everyone-archbishop-fisher-tells-sydney/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-is-for-everyone-archbishop-fisher-tells-sydney",
+   "canonical": "https://catholicweekly.com.au/christmas-is-for-everyone-archbishop-fisher-tells-sydney",
+   "publisher": "The Catholic Weekly",
+   "publisherHome": "https://www.catholicweekly.com.au",
+   "sourceId": "catholicweekly",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Staff Writers",
+   "date": "2026-12-27T05:38:18.000Z",
+   "firstSeen": "2026-12-27T07:33:45.557Z",
+   "country": "Australia",
+   "countries": [
+    "Australia"
+   ],
+   "region": "oceania",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/2026-12-25-00-45-27-0536_websize.jpg",
+   "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
   {
    "id": "a4e67a24cb",
    "slug": "rome-the-eternal-city-fell-in-410-what-this-teaches-us-about-gods-a4e67a24cb",
@@ -1302,6 +1331,12 @@
      "url": "https://www.catholicworldreport.com/2026/12/26/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion/",
      "canonical": "https://catholicworldreport.com/2026/12/26/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
      "date": "2026-12-26T14:33:55.000Z"
+    },
+    {
+     "publisher": "ACI Africa",
+     "url": "https://www.aciafrica.org/news/26223/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
+     "canonical": "https://aciafrica.org/news/26223/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
+     "date": "2026-12-26T11:33:00.000Z"
     }
    ]
   },
@@ -1429,6 +1464,12 @@
      "url": "https://www.indcatholicnews.com/news/56603",
      "canonical": "https://indcatholicnews.com/news/56603",
      "date": "2026-12-26T14:33:00.000Z"
+    },
+    {
+     "publisher": "Herald Malaysia",
+     "url": "https://www.heraldmalaysia.com/news/pope-prays-for-perseverance-for-christians-facing-persecution-hostility/94072/1",
+     "canonical": "https://heraldmalaysia.com/news/pope-prays-for-perseverance-for-christians-facing-persecution-hostility/94072/1",
+     "date": "2026-12-26T16:00:00.000Z"
     }
    ]
   },
@@ -1846,7 +1887,14 @@
    "sections": [],
    "image": "https://independent.ng/wp-content/uploads/2026/12/IMG-20261226-WA00351.jpg",
    "imageCredit": "Independent Newspaper Nigeria",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Leadership",
+     "url": "https://leadership.ng/northern-christian-leaders-mourn-nca-secretary-general-bishop-naga/",
+     "canonical": "https://leadership.ng/northern-christian-leaders-mourn-nca-secretary-general-bishop-naga",
+     "date": "2026-12-26T23:17:00.000Z"
+    }
+   ]
   },
   {
    "id": "48af4af349",
@@ -45587,33 +45635,6 @@
    "sections": [],
    "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-92.jpg",
    "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ade581f5b1",
-   "slug": "addicted-to-control-an-advent-invitation-to-surrender-ade581f5b1",
-   "title": "Addicted to control? An Advent invitation to surrender",
-   "summary": "Once in a while you hear a story of transformation — of a life turned upside down, inside out, and then put back together again — that takes your breath away.",
-   "url": "https://aleteia.org/2026/12/15/addicted-to-control-an-advent-invitation-to-surrender/",
-   "canonical": "https://aleteia.org/2026/12/15/addicted-to-control-an-advent-invitation-to-surrender",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Soren and Ever Johnson",
-   "date": "2026-12-15T10:07:59.000Z",
-   "firstSeen": "2026-12-15T11:27:16.784Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Faddicted-to-control-an-advent-invitation-to-surrender",
-   "imageCredit": "Aleteia",
    "alsoReportedBy": []
   }
  ]
