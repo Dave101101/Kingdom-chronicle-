@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:43:09.853Z",
+ "updated": "2026-12-27T18:52:47.809Z",
  "count": 1500,
  "articles": [
   {
@@ -31588,35 +31588,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "ced45363a3",
-   "slug": "christian-today-india-ced45363a3",
-   "title": "Christian Today India",
-   "summary": "India's Karnataka state has approved a new law aimed at curbing hate speech and hate crimes, a move welcomed by church leaders and human rights advocates who say it offers stronger protection for ...",
-   "url": "https://www.christianpost.com/by/christian-today-india",
-   "canonical": "https://christianpost.com/by/christian-today-india",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://christianpost.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-18T16:00:00.000Z",
-   "firstSeen": "2026-12-20T14:33:04.281Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "f36d82c0fc",
    "slug": "seven-u-s-senators-introduce-a-resolution-against-the-persecution-of-f36d82c0fc",
    "title": "Seven U.S. senators introduce a resolution against the persecution of Christians",
@@ -31643,6 +31614,35 @@
    "sections": [],
    "image": "https://infovaticana.com/wp-content/uploads/2026/12/Portada-19-dic-3293284.jpg",
    "imageCredit": "InfoVaticana",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ced45363a3",
+   "slug": "christian-today-india-ced45363a3",
+   "title": "Christian Today India",
+   "summary": "India's Karnataka state has approved a new law aimed at curbing hate speech and hate crimes, a move welcomed by church leaders and human rights advocates who say it offers stronger protection for ...",
+   "url": "https://www.christianpost.com/by/christian-today-india",
+   "canonical": "https://christianpost.com/by/christian-today-india",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://christianpost.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-18T16:00:00.000Z",
+   "firstSeen": "2026-12-20T14:33:04.281Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
