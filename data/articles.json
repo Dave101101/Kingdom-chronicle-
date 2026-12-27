@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-27T09:21:43.284Z",
+ "updated": "2026-12-27T11:10:09.446Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "28adf55450",
+   "slug": "st-francis-witness-of-peace-offers-hope-to-a-divided-world-as-jubilee-28adf55450",
+   "title": "St. Francis’ witness of peace offers hope to a divided world as Jubilee Year’s end draws near, friar says",
+   "summary": "In this time of conflict and war, the Franciscan friar noted, St. Francis' \"witness of peace and peacemaking is impossible to ignore.\" The post St.",
+   "url": "https://www.osvnews.com/st-francis-witness-of-peace-offers-hope-to-a-divided-world-as-jubilee-years-end-draws-near/?utm_source=rss&utm_medium=rss&utm_campaign=st-francis-witness-of-peace-offers-hope-to-a-divided-world-as-jubilee-years-end-draws-near",
+   "canonical": "https://osvnews.com/st-francis-witness-of-peace-offers-hope-to-a-divided-world-as-jubilee-years-end-draws-near",
+   "publisher": "OSV News",
+   "publisherHome": "https://www.osvnews.com",
+   "sourceId": "osv",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Junno Arocho Esteves",
+   "date": "2026-12-27T11:00:00.000Z",
+   "firstSeen": "2026-12-27T11:10:09.446Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/IMG_4194-copia-1024x683.jpg",
+   "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "9815dd070f",
+   "slug": "serbian-orthodox-church-raises-over-450-000-for-victims-of-baric-9815dd070f",
+   "title": "Serbian Orthodox Church raises over €450,000 for victims of Barič explosions",
+   "summary": "The Serbian Orthodox Church has raised more than €450,000 to support residents of Barič, southwest of Belgrade, following a series of powerful explosions at the Prva Iskra explosives factory.",
+   "url": "https://orthodoxtimes.com/serbian-orthodox-church-raises-over-e450000-for-victims-of-baric-explosions/",
+   "canonical": "https://orthodoxtimes.com/serbian-orthodox-church-raises-over-e450000-for-victims-of-baric-explosions",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-27T10:12:32.000Z",
+   "firstSeen": "2026-12-27T11:10:09.446Z",
+   "country": "Serbia",
+   "countries": [
+    "Serbia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/hram.png",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "dbae7dc7ec",
+   "slug": "holy-people-who-had-trouble-with-their-families-dbae7dc7ec",
+   "title": "Holy people who had trouble with their families",
+   "summary": "The annual feast of the Holy Family reminds us of the faith, hope, love, trust, and mutual kindness that existed in the home of Jesus, Mary, and Joseph. Every Christian should pray that their own",
+   "url": "https://www.catholicworldreport.com/2026/12/27/holy-people-who-had-trouble-with-their-families/",
+   "canonical": "https://catholicworldreport.com/2026/12/27/holy-people-who-had-trouble-with-their-families",
+   "publisher": "Catholic World Report",
+   "publisherHome": "https://www.catholicworldreport.com",
+   "sourceId": "cwr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Dawn Beutner",
+   "date": "2026-12-27T10:00:17.000Z",
+   "firstSeen": "2026-12-27T11:10:09.446Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.catholicworldreport.com/wp-content/uploads/2023/04/Franceschini_StCatherineSiena_wiki-150x150.jpg",
+   "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
   {
    "id": "e9170705f9",
    "slug": "the-holy-family-points-the-human-family-to-the-heavenly-family-e9170705f9",
@@ -703,10 +786,9 @@
     "Mozambique"
    ],
    "region": "africa",
-   "category": "persecution",
+   "category": "government",
    "categories": [
-    "persecution",
-    "humanitarian"
+    "government"
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-27t085442_1798358517.jpg/640",
@@ -733,9 +815,8 @@
     "South Africa"
    ],
    "region": "africa",
-   "category": "humanitarian",
+   "category": "leaders",
    "categories": [
-    "humanitarian",
     "leaders"
    ],
    "sections": [],
@@ -45519,103 +45600,6 @@
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Fpopes-secretary-of-state-speaks-with-iran-leader",
    "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "9e4a4a1bd2",
-   "slug": "russia-and-ukraine-agree-to-christmas-ceasefires-9e4a4a1bd2",
-   "title": "Russia and Ukraine agree to Christmas ceasefires",
-   "summary": "Russia’s Defense Ministry said on Monday, December 14, that it will observe a ceasefire with Ukraine from 00:01 Moscow time on December 24 until 00:01 on December 26, to coincide with Western Christmas, Reuters reported.",
-   "url": "https://aleteia.org/2026/12/15/russia-and-ukraine-agree-to-christmas-ceasefires/",
-   "canonical": "https://aleteia.org/2026/12/15/russia-and-ukraine-agree-to-christmas-ceasefires",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Daniel Esparza",
-   "date": "2026-12-15T11:48:36.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Russia",
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Frussia-and-ukraine-agree-to-christmas-ceasefires",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": [
-    {
-     "publisher": "The Catholic Herald",
-     "url": "https://thecatholicherald.com/article/russia-and-ukraine-announce-christmas-and-new-year-ceasefires-amid-continued-attacks",
-     "canonical": "https://thecatholicherald.com/article/russia-and-ukraine-announce-christmas-and-new-year-ceasefires-amid-continued-attacks",
-     "date": "2026-12-16T07:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "29a913f106",
-   "slug": "pope-leo-and-john-of-the-cross-the-importance-of-silence-29a913f106",
-   "title": "Pope Leo and John of the Cross: the importance of silence",
-   "summary": "On Monday evening, December 14, at the close of a Christmas concert in the Paul VI Hall, Pope Leo XIV turned from Bach to a Spanish poet. He recalled St.",
-   "url": "https://aleteia.org/2026/12/15/pope-leo-and-john-of-the-cross-the-importance-of-silence/",
-   "canonical": "https://aleteia.org/2026/12/15/pope-leo-and-john-of-the-cross-the-importance-of-silence",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Daniel Esparza",
-   "date": "2026-12-15T11:32:36.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F15%2Fpope-leo-and-john-of-the-cross-the-importance-of-silence",
-   "imageCredit": "Aleteia",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8fc9079e15",
-   "slug": "pope-leo-meets-the-masters-of-silence-at-the-vatican-8fc9079e15",
-   "title": "Pope Leo meets the “masters of silence” at the Vatican",
-   "summary": "On Monday morning, December 14, Pope Leo XIV received in the Clementine Hall a gathering of artists, writers, poets, philosophers, and representatives of religious traditions, organized by the Dicastery for Culture and Education around a single theme: silence.",
-   "url": "https://aleteia.org/2026/12/15/pope-leo-meets-the-masters-of-silence-at-the-vatican/",
-   "canonical": "https://aleteia.org/2026/12/15/pope-leo-meets-the-masters-of-silence-at-the-vatican",
-   "publisher": "Aleteia",
-   "publisherHome": "https://aleteia.org",
-   "sourceId": "aleteia",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Daniel Esparza",
-   "date": "2026-12-15T11:30:02.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]
