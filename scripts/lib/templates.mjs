@@ -235,7 +235,7 @@ ${footer()}
 
   function card(a, { variant = 'std', summary: withSummary = true, image = true, eager = false } = {}) {
     const s = summary(a);
-    return `<article class="card card-${variant}"${tr(a) ? ' lang="' + L.code + '"' : ' lang="en"'}>
+    return `<article class="card card-${variant}" lang="${tr(a) ? L.code : a.lang || 'en'}">
   ${image ? `<a class="card-media" href="${articleUrl(a)}" tabindex="-1" aria-hidden="true">${media(a, { size: variant === 'lead' ? 'lg' : 'md', eager })}</a>` : ''}
   <div class="card-body">
     ${kicker(a)}
@@ -272,12 +272,31 @@ ${footer()}
     return `<div class="grid grid-${opts.cols || 3}">${items.map((a) => card(a, opts)).join('')}</div>`;
   }
 
+  /** Share links. Plain links only: no third-party scripts, no tracking. */
+  function shareBar(path, text) {
+    const url = site.url + u(path);
+    const e = encodeURIComponent;
+    const links = [
+      ['whatsapp', `https://wa.me/?text=${e(`${text} ${url}`)}`],
+      ['facebook', `https://www.facebook.com/sharer/sharer.php?u=${e(url)}`],
+      ['x', `https://twitter.com/intent/tweet?text=${e(text)}&url=${e(url)}`],
+      ['telegram', `https://t.me/share/url?url=${e(url)}&text=${e(text)}`],
+      ['email', `mailto:?subject=${e(text)}&body=${e(`${text}\n\n${url}`)}`],
+    ];
+    return `<div class="share-bar" data-share-url="${esc(url)}" data-share-text="${esc(text)}">
+  <span class="share-label">${esc(L.t('share.title'))}</span>
+  ${links.map(([k, href]) => `<a class="share-btn share-${k}" href="${esc(href)}"${k === 'email' ? '' : ' target="_blank" rel="noopener"'}>${esc(L.t(`share.${k}`))}</a>`).join('')}
+  <button class="share-btn share-copy" type="button" data-copied="${esc(L.t('share.copied'))}">${esc(L.t('share.copy'))}</button>
+  <button class="share-btn share-native" type="button" hidden>${esc(L.t('share.more'))}</button>
+</div>`;
+  }
+
   function chips(list) {
     return `<ul class="chips">${list.map(({ href, label, count, current }) => `<li><a href="${href}"${current ? ' aria-current="page"' : ''}>${esc(label)}${count != null ? `<span class="count">${count}</span>` : ''}</a></li>`).join('')}</ul>`;
   }
 
   return {
     L, u, esc, time, layout, media, kicker, byline, card, listItem, sectionHead, pageHead, emptyState, grid, chips,
-    articleUrl, countryUrl, categoryUrl, sectionUrl, title, summary, tr, placeName,
+    articleUrl, countryUrl, categoryUrl, sectionUrl, title, summary, tr, placeName, shareBar,
   };
 }

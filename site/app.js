@@ -89,6 +89,22 @@
   var today = document.querySelector('[data-today]');
   if (today) today.textContent = new Date().toLocaleDateString(LOCALE, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
+  // Share bars: copy link, and the device's own share sheet where available
+  document.querySelectorAll('.share-bar').forEach(function (bar) {
+    var url = bar.getAttribute('data-share-url'), text = bar.getAttribute('data-share-text');
+    var copy = bar.querySelector('.share-copy'), native = bar.querySelector('.share-native');
+    if (copy) copy.addEventListener('click', function () {
+      var label = copy.textContent;
+      var done = function () { copy.textContent = copy.getAttribute('data-copied'); setTimeout(function () { copy.textContent = label; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt('', url); });
+      else window.prompt('', url);
+    });
+    if (native && navigator.share) {
+      native.hidden = false;
+      native.addEventListener('click', function () { navigator.share({ title: text, text: text, url: url }).catch(function () { /* cancelled */ }); });
+    }
+  });
+
   // Scroll reveal for page sections
   if ('IntersectionObserver' in window && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
     var targets = document.querySelectorAll('main .band, main .grid > *, main .river > li, main .topic-grid > li, main .study-block, main .day');

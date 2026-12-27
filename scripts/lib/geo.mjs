@@ -300,7 +300,7 @@ export function detectPlace({ title = '', summary = '', hintCountry, hintRegion,
   scan(summary, 1, scores, regionScores);
   const bump = (c, n) => { if (regionOfCountry(c)) scores.set(c, (scores.get(c) || 0) + n); };
   // A papal headline with no other place named is Vatican news.
-  if (/\b(Pope|Pontiff|Holy Father)\b/.test(title)) bump('Vatican City', 1.5);
+  if (/\b(Pope|Pontiff|Holy Father|Papa|Pape|Papst|Santo Padre|Saint-Père|Heilige Vater)\b/.test(title)) bump('Vatican City', 1.5);
   // Single-country monitors (e.g. a desk covering Iran) report on that country unless the headline says otherwise.
   if (focusCountry && scores.size) bump(focusCountry, 2);
 
@@ -344,3 +344,57 @@ export const COUNTRY_ISO = {
   'New Zealand': 'NZ', 'Papua New Guinea': 'PG', Fiji: 'FJ', Samoa: 'WS', Tonga: 'TO', Vanuatu: 'VU', 'Solomon Islands': 'SB', Kiribati: 'KI', Tuvalu: 'TV',
   Nauru: 'NR', Micronesia: 'FM', 'Marshall Islands': 'MH', Palau: 'PW',
 };
+
+// ---------------------------------------------------------------- other languages
+// Country names in French, German, Spanish and Portuguese (from the standard Intl.DisplayNames
+// tables), plus common regional phrases, so stories from non-English outlets are placed too.
+const EXTRA_ALIASES = {
+  'Vatican City': ['Vaticano', 'Santa Sede', 'Saint-Siège', 'Vatikan', 'Heiliger Stuhl', 'Cidade do Vaticano', 'Ciudad del Vaticano'],
+  'United States': ['EE.UU.', 'EEUU', 'EUA', 'USA', 'États-Unis', 'Etats-Unis', 'Estados Unidos', 'Vereinigte Staaten', 'estadounidense', 'norte-americano', 'américain', 'amerikanisch'],
+  'United Kingdom': ['Reino Unido', 'Royaume-Uni', 'Großbritannien', 'Inglaterra', 'Angleterre', 'England'],
+  'Holy Land': ['Tierra Santa', 'Terra Santa', 'Terre sainte', 'Heiliges Land', 'Jerusalén', 'Jérusalem'],
+  'Brazil': ['brasileiro', 'brasileira', 'brasileiros', 'Brasília', 'São Paulo', 'Rio de Janeiro', 'Minas Gerais', 'Bahia', 'Pernambuco', 'Paraná', 'Amazônia', 'Belo Horizonte', 'Fortaleza', 'Recife', 'Manaus', 'Porto Alegre', 'Curitiba', 'Aparecida'],
+  'Portugal': ['português', 'portuguesa', 'portugueses', 'Lisboa', 'Fátima', 'Braga', 'Coimbra', 'Madeira', 'Açores'],
+  'Spain': ['español', 'española', 'españoles', 'Madrid', 'Barcelona', 'Sevilla', 'Valencia', 'Toledo', 'Cataluña', 'Andalucía'],
+  'Mexico': ['mexicano', 'mexicana', 'Ciudad de México', 'Guadalajara'],
+  'Argentina': ['argentino', 'argentina', 'Buenos Aires'],
+  'Colombia': ['colombiano', 'colombiana', 'Bogotá'],
+  'Peru': ['peruano', 'peruana', 'Lima'],
+  'Venezuela': ['venezolano', 'venezolana', 'Caracas'],
+  'Nicaragua': ['nicaragüense', 'Managua'],
+  'France': ['français', 'française', 'Paris', 'Lyon', 'Marseille', 'Lourdes', 'Bretagne', 'Normandie', 'Notre-Dame'],
+  'Germany': ['deutsch', 'deutsche', 'deutschen', 'Deutschland', 'Köln', 'München', 'Berlin', 'Hamburg', 'Bayern', 'Freiburg', 'Limburg', 'Mainz', 'Trier', 'Aachen', 'Paderborn', 'Fulda', 'Würzburg', 'Regensburg'],
+  'Austria': ['österreichisch', 'Österreich', 'Wien', 'Salzburg'],
+  'Switzerland': ['Schweiz', 'Suisse', 'suisse', 'Genf', 'Genève', 'Zürich'],
+  'Italy': ['italiano', 'italiana', 'italien', 'italienne', 'italienisch', 'Roma', 'Rome', 'Rom', 'Milán', 'Milão', 'Asís', 'Assis', 'Assise'],
+  'Ukraine': ['ucraniano', 'ucraniana', 'ukrainien', 'ukrainienne', 'ukrainisch', 'Kiev', 'Kyiv', 'Kiew'],
+  'Russia': ['ruso', 'russo', 'russe', 'russisch', 'Moscú', 'Moscou', 'Moskau'],
+};
+const LANG_REGIONS = [
+  ['América Latina', 'south-america'], ['Latinoamérica', 'south-america'], ['Amérique latine', 'south-america'], ['Lateinamerika', 'south-america'],
+  ['Sudamérica', 'south-america'], ['América do Sul', 'south-america'], ['Südamerika', 'south-america'], ['Amérique du Sud', 'south-america'],
+  ['Centroamérica', 'north-america'], ['América Central', 'north-america'], ['Caribe', 'north-america'], ['Caraïbes', 'north-america'], ['Karibik', 'north-america'],
+  ['África', 'africa'], ['Afrique', 'africa'], ['Afrika', 'africa'], ['africano', 'africa'], ['africain', 'africa'], ['afrikanisch', 'africa'],
+  ['Europa', 'europe'], ['europeo', 'europe'], ['europeu', 'europe'], ['européen', 'europe'], ['europäisch', 'europe'],
+  ['Oriente Medio', 'asia'], ['Oriente Médio', 'asia'], ['Médio Oriente', 'asia'], ['Moyen-Orient', 'asia'], ['Nahen Osten', 'asia'], ['Naher Osten', 'asia'],
+  ['Ásia', 'asia'], ['Asie', 'asia'], ['Asien', 'asia'], ['Oceanía', 'oceania'], ['Oceânia', 'oceania'], ['Océanie', 'oceania'], ['Ozeanien', 'oceania'],
+];
+{
+  const names = (lang) => { try { return new Intl.DisplayNames([lang], { type: 'region' }); } catch { return null; } };
+  const tables = ['fr', 'de', 'es', 'pt'].map(names).filter(Boolean);
+  const english = new Set(MATCHERS.map((m) => m.re.source));
+  const add = (alias, country, region) => {
+    if (!alias || alias.length < 3) return;
+    const re = new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(alias)}(?![\\p{L}\\p{N}])`, 'gu');
+    if (english.has(re.source)) return;
+    english.add(re.source);
+    MATCHERS.push({ re, country, region, len: alias.length });
+  };
+  for (const [name, region] of COUNTRIES) {
+    const iso = COUNTRY_ISO[name];
+    if (iso) for (const t of tables) { const n = t.of(iso); if (n && n !== iso && n !== 'Georgia') add(n, name, region); }
+    for (const a of EXTRA_ALIASES[name] || []) add(a, name, region);
+  }
+  for (const [alias, region] of LANG_REGIONS) add(alias, null, region);
+  MATCHERS.sort((a, b) => b.len - a.len);
+}

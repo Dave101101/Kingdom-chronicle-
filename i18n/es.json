@@ -455,5 +455,16 @@
     "prophecy_d": "Lo que enseña la Biblia y cómo lo interpretan las tradiciones.",
     "events": "Acontecimientos bíblicos",
     "events_d": "De la Creación a la Iglesia primitiva."
+  },
+  "share": {
+    "title": "Compartir",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "x": "X",
+    "telegram": "Telegram",
+    "email": "Correo",
+    "copy": "Copiar enlace",
+    "copied": "Enlace copiado",
+    "more": "Más…"
   }
 }

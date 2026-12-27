@@ -58,61 +58,70 @@ async function main() {
     assetVersion: assetHash.digest('hex').slice(0, 8),
   };
 
-  // ---- shared, language-independent derived data ---------------------------------
-  const all = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
-  for (const a of all) {
+  // ---- derived data -----------------------------------------------------------------
+  // English-language stories appear in every edition (machine-translated where available);
+  // stories from French, German, Spanish and Portuguese outlets appear only in their own edition.
+  const everything = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
+  for (const a of everything) {
     a._imp = importance(a, now);
     a._trend = trending(a, now);
     a.tr = translations.items?.[a.id] || null;
   }
-  const within = (h) => all.filter((a) => !a.undated && now - new Date(a.date) <= h * HOUR);
-  const byImportance = (list) => [...list].sort((a, b) => b._imp - a._imp);
-  const recent48 = within(48).length >= 8 ? within(48) : all.slice(0, 60);
-  const ticker = (within(12).length >= 5 ? within(12) : all.filter((a) => !a.undated)).slice(0, 12);
-  const trendingList = all.filter((a) => a._trend > 0).sort((a, b) => b._trend - a._trend).slice(0, 20);
-  const inCat = (slug) => all.filter((a) => (a.categories || [a.category]).includes(slug));
-  const inSection = (slug) => all.filter((a) => (a.sections || []).includes(slug));
-  const inRegion = (r) => all.filter((a) => a.region === r);
-  const reportsList = (() => {
-    const explicit = inSection('special-reports');
-    const wide = within(24 * 7).filter((a) => coverage(a) >= 3).sort((a, b) => coverage(b) - coverage(a));
-    const seen = new Set();
-    return [...explicit, ...wide].filter((a) => !seen.has(a.id) && seen.add(a.id));
-  })();
-  const countryCounts = new Map();
-  for (const a of all) if (a.region !== 'global' && !Object.values(REGIONS).includes(a.country)) countryCounts.set(a.country, (countryCounts.get(a.country) || 0) + 1);
-  const tokenCache = new Map(all.map((a) => [a.id, new Set(tokens(`${a.title} ${a.summary}`))]));
-  const relatedMap = new Map(all.map((a) => [a.id, relatedTo(a, all, tokenCache).slice(0, 4)]));
+  // Related stories are computed once over every story, then filtered per edition.
+  const tokenCache = new Map(everything.map((a) => [a.id, new Set(tokens(`${a.title} ${a.summary}`))]));
+  const relatedAll = new Map(everything.map((a) => [a.id, relatedTo(a, everything, tokenCache).slice(0, 10)]));
+  const deriveFor = (code) => {
+    const all = everything.filter((a) => !a.lang || a.lang === 'en' || a.lang === code);
+    const within = (h) => all.filter((a) => !a.undated && now - new Date(a.date) <= h * HOUR);
+    const byImportance = (list) => [...list].sort((a, b) => b._imp - a._imp);
+    const recent48 = within(48).length >= 8 ? within(48) : all.slice(0, 60);
+    const ticker = (within(12).length >= 5 ? within(12) : all.filter((a) => !a.undated)).slice(0, 12);
+    const trendingList = all.filter((a) => a._trend > 0).sort((a, b) => b._trend - a._trend).slice(0, 20);
+    const inCat = (slug) => all.filter((a) => (a.categories || [a.category]).includes(slug));
+    const inSection = (slug) => all.filter((a) => (a.sections || []).includes(slug));
+    const inRegion = (r) => all.filter((a) => a.region === r);
+    const reportsList = (() => {
+      const explicit = inSection('special-reports');
+      const wide = within(24 * 7).filter((a) => coverage(a) >= 3).sort((a, b) => coverage(b) - coverage(a));
+      const seen = new Set();
+      return [...explicit, ...wide].filter((a) => !seen.has(a.id) && seen.add(a.id));
+    })();
+    const countryCounts = new Map();
+    for (const a of all) if (a.region !== 'global' && !Object.values(REGIONS).includes(a.country)) countryCounts.set(a.country, (countryCounts.get(a.country) || 0) + 1);
+    const visible = new Set(all.map((a) => a.id));
+    const relatedMap = new Map(all.map((a) => [a.id, (relatedAll.get(a.id) || []).filter((o) => visible.has(o.id)).slice(0, 4)]));
 
-  // Home-page selection is the same story set in every language.
-  const homeSel = (() => {
-    const used = new Set();
-    const take = (list, n, { requireImage = false } = {}) => {
-      const out = [];
-      for (const a of list) {
-        if (out.length >= n) break;
-        if (used.has(a.id) || (requireImage && !a.image)) continue;
-        used.add(a.id);
-        out.push(a);
-      }
-      return out;
-    };
-    const lead = take(byImportance(recent48), 1, { requireImage: true });
-    if (!lead.length) lead.push(...take(byImportance(recent48), 1));
-    const secondary = take(byImportance(recent48), 4, { requireImage: true });
-    const topList = take(byImportance(recent48), 6);
-    const latest = all.filter((a) => !used.has(a.id)).slice(0, 10);
-    latest.forEach((a) => used.add(a.id));
-    return {
-      lead, secondary, topList, latest,
-      persecution: take(inCat('persecution'), 4), freedom: take(inCat('religious-freedom'), 4),
-      trend: trendingList.slice(0, 6),
-      regions: Object.keys(REGIONS).map((r) => ({ r, items: take(inRegion(r), 3) })),
-      reports: take(reportsList, 3),
-      catBlocks: ['church-news', 'leaders', 'missions', 'humanitarian', 'government', 'events', 'education', 'global'].map((slug) => ({ slug, items: take(inCat(slug), 4) })).filter((b) => b.items.length),
-      opinion: take(inSection('opinion'), 4), globalChurch: take(inSection('global-church'), 5), historyNews: take(inSection('history'), 3),
-    };
-  })();
+    // Home-page selection for this edition.
+    const homeSel = (() => {
+      const used = new Set();
+      const take = (list, n, { requireImage = false } = {}) => {
+        const out = [];
+        for (const a of list) {
+          if (out.length >= n) break;
+          if (used.has(a.id) || (requireImage && !a.image)) continue;
+          used.add(a.id);
+          out.push(a);
+        }
+        return out;
+      };
+      const lead = take(byImportance(recent48), 1, { requireImage: true });
+      if (!lead.length) lead.push(...take(byImportance(recent48), 1));
+      const secondary = take(byImportance(recent48), 4, { requireImage: true });
+      const topList = take(byImportance(recent48), 6);
+      const latest = all.filter((a) => !used.has(a.id)).slice(0, 10);
+      latest.forEach((a) => used.add(a.id));
+      return {
+        lead, secondary, topList, latest,
+        persecution: take(inCat('persecution'), 4), freedom: take(inCat('religious-freedom'), 4),
+        trend: trendingList.slice(0, 6),
+        regions: Object.keys(REGIONS).map((r) => ({ r, items: take(inRegion(r), 3) })),
+        reports: take(reportsList, 3),
+        catBlocks: ['church-news', 'leaders', 'missions', 'humanitarian', 'government', 'events', 'education', 'global'].map((slug) => ({ slug, items: take(inCat(slug), 4) })).filter((b) => b.items.length),
+        opinion: take(inSection('opinion'), 4), globalChurch: take(inSection('global-church'), 5), historyNews: take(inSection('history'), 3),
+      };
+    })();
+    return { all, within, byImportance, recent48, ticker, trendingList, inCat, inSection, inRegion, reportsList, countryCounts, relatedMap, homeSel };
+  };
 
   const study = await prepareStudy(ROOT);
   await write('data/bible-books.json', JSON.stringify(study.booksPublic));
@@ -124,6 +133,7 @@ async function main() {
     const L = getLocale(code);
     const T = makeTemplates(L, site);
     const { u, t } = { u: L.url, t: L.t };
+    const { all, within, recent48, ticker, trendingList, inCat, inSection, inRegion, reportsList, countryCounts, relatedMap, homeSel } = deriveFor(code);
     const page = async (p, html) => { sitemap.push(u(p)); await write(u(p).replace(/^\//, '') + (p.endsWith('/') ? 'index.html' : ''), html); };
     const common = { ticker };
     const cname = (c) => L.country(c);
@@ -245,7 +255,7 @@ ${s.catBlocks.map(({ slug, items }) => `<section class="wrap band cat-block">${T
       const mt = T.tr(a);
       const head = T.title(a);
       const dek = T.summary(a);
-      const body = `<article class="story wrap" lang="${mt ? code : 'en'}">
+      const body = `<article class="story wrap" lang="${mt ? code : a.lang || 'en'}">
   <header class="story-head">
     ${T.kicker(a)}
     <h1 class="story-title">${esc(head)}</h1>
@@ -263,8 +273,9 @@ ${s.catBlocks.map(({ slug, items }) => `<section class="wrap band cat-block">${T
       ${a.image ? `<figure class="story-figure">${T.media(a, { size: 'xl', eager: true })}<figcaption>${esc(t('article.image_credit', { pub: a.imageCredit || a.publisher }))}</figcaption></figure>` : ''}
       <div class="read-original">
         <a class="btn btn-primary" href="${esc(a.url)}" rel="noopener" target="_blank">${esc(t('article.read_full', { pub: a.publisher }))} ${ICON.ext}</a>
-        <p class="fine">${esc(t('article.summary_note', { pub: a.publisher }))}${code !== 'en' ? ` ${esc(t('article.original_lang', { lang: L.langName('en') }))}.` : ''}</p>
+        <p class="fine">${esc(t('article.summary_note', { pub: a.publisher }))}${code !== 'en' && !a.lang ? ` ${esc(t('article.original_lang', { lang: L.langName('en') }))}.` : ''}</p>
       </div>
+      ${T.shareBar(paths.article(a), head)}
       ${others.length ? `<section class="coverage" aria-labelledby="h-cov"><h2 id="h-cov" class="rail-title">${esc(t('article.also_reported'))}</h2><ul>${others.map((o) => `<li><a href="${esc(o.url)}" rel="noopener" target="_blank">${esc(o.publisher)} ${ICON.ext}</a>${o.date ? ` <span class="muted">${T.time(o.date)}</span>` : ''}</li>`).join('')}</ul></section>` : ''}
       ${related.length ? `<section class="related">${T.sectionHead(t('article.related'), null)}<div class="grid grid-2">${related.map((r) => T.card(r, { summary: false })).join('')}</div></section>` : ''}
     </div>
@@ -276,7 +287,7 @@ ${s.catBlocks.map(({ slug, items }) => `<section class="wrap band cat-block">${T
   </div>
 </article>`;
       await page(paths.article(a), T.layout({ ...common, path: paths.article(a), title: head, description: dek || `${head} — ${t('article.reported_by_label', { pub: a.publisher })}`, image: a.image, type: 'article', body, bodyClass: 'article',
-        jsonLd: { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: truncate(head, 110), description: dek || undefined, inLanguage: mt ? code : 'en', datePublished: a.undated ? undefined : a.date, image: a.image ? [a.image] : undefined,
+        jsonLd: { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: truncate(head, 110), description: dek || undefined, inLanguage: mt ? code : a.lang || 'en', datePublished: a.undated ? undefined : a.date, image: a.image ? [a.image] : undefined,
           isBasedOn: a.url, publisher: { '@type': 'Organization', name: a.publisher }, mainEntityOfPage: `${site.url}${T.articleUrl(a)}`, contentLocation: a.region === 'global' ? undefined : { '@type': 'Place', name: a.country } } }));
     }
 
@@ -349,13 +360,13 @@ ${all.slice(0, 60).map((a) => `<item><title>${x(T.title(a))}</title><link>${site
     }, null, 1));
   }
   await write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
-  console.log(`Built ${all.length} articles × ${ONLY.length} languages, ${countryCounts.size} countries, ${fileCount} files in ${((Date.now() - t0) / 1000).toFixed(1)}s → dist/ (${site.url})`);
+  console.log(`Built ${everything.length} stories (${everything.filter((a) => a.lang).length} native-language) × ${ONLY.length} languages, ${fileCount} files in ${((Date.now() - t0) / 1000).toFixed(1)}s → dist/ (${site.url})`);
 }
 
 // ---------------------------------------------------------------- page helpers
 function riverItem(T, a) {
   const s = T.summary(a);
-  return `<article class="river-item"${T.tr(a) ? '' : ' lang="en"'}><div class="river-time">${a.undated ? '' : T.time(a.date)}</div><div class="river-body">${T.kicker(a)}<h3 class="headline sm"><a href="${T.articleUrl(a)}">${esc(T.title(a))}</a></h3>${s ? `<p class="dek">${esc(truncate(s, 200))}</p>` : ''}${T.byline(a)}</div>${a.image ? `<a class="river-thumb" href="${T.articleUrl(a)}" tabindex="-1" aria-hidden="true">${T.media(a, { size: 'sm' })}</a>` : ''}</article>`;
+  return `<article class="river-item"${T.tr(a) ? '' : ` lang="${a.lang || 'en'}"`}><div class="river-time">${a.undated ? '' : T.time(a.date)}</div><div class="river-body">${T.kicker(a)}<h3 class="headline sm"><a href="${T.articleUrl(a)}">${esc(T.title(a))}</a></h3>${s ? `<p class="dek">${esc(truncate(s, 200))}</p>` : ''}${T.byline(a)}</div>${a.image ? `<a class="river-thumb" href="${T.articleUrl(a)}" tabindex="-1" aria-hidden="true">${T.media(a, { size: 'sm' })}</a>` : ''}</article>`;
 }
 function dayGroups(L, T, list) {
   if (!list.length) return T.emptyState();
@@ -446,7 +457,7 @@ function sourcesPage(L, T, sources, meta, all, study) {
     const seen = new Set();
     const rows = sources.feeds.filter((f) => f.kind === k && !seen.has(f.name) && seen.add(f.name)).map((f) => {
       const st = status.get(f.id);
-      return `<li><a href="${esc(f.homepage)}" rel="noopener" target="_blank">${esc(f.name)}</a> <span class="muted">${esc(t('ui.stories_n', { n: counts.get(f.name) || 0 }))}${st && !st.ok ? ` · ${esc(t('sources.unavailable'))}` : ''}</span></li>`;
+      return `<li><a href="${esc(f.homepage)}" rel="noopener" target="_blank">${esc(f.name)}</a>${f.lang ? ` <span class="lang-chip">${esc(f.lang.toUpperCase())}</span>` : ''} <span class="muted">${esc(t('ui.stories_n', { n: counts.get(f.name) || 0 }))}${st && !st.ok ? ` · ${esc(t('sources.unavailable'))}` : ''}</span></li>`;
     }).join('');
     return `<section class="band"><h2 class="section-title">${esc(t(`sources.${k}`))}</h2><ul class="source-list">${rows}</ul></section>`;
   }).join('');

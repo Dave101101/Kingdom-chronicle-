@@ -44,6 +44,7 @@ Vercel (on every commit)
 - Interface dictionaries: `i18n/{en,fr,de,es,pt}.json` (tests enforce identical keys and placeholders). English is served at `/`, other languages under `/fr/`, `/de/`, `/es/`, `/pt/`.
 - A flag language menu sits in the main navigation; the choice is remembered (`localStorage`). First-time visitors are offered their browser language.
 - Country names are localized with the standard `Intl.DisplayNames` API.
+- **Native-language news**: feeds marked with `lang` in `config/sources.json` (Vatican News, La Croix, EWTN Noticias, CNBB, DOMRADIO.DE and others) appear in their own language edition only, in the original language, with their own archive quota (`KC_MAX_NATIVE`, default 500 per language).
 - **News** keeps its original language. Headlines and summaries are machine-translated with open-source Opus-MT models (`tools/translate/`, run in GitHub Actions) and are always labelled as machine translation, with the original one click away.
 - **Bible texts** are never machine-translated. Each language uses published public-domain translations.
 

@@ -190,6 +190,12 @@
     var r = selectionRef();
     copyText('“' + selectedText() + '” — ' + r.label + ' (' + TR[state.t].abbr + ')', el.copy);
   });
+  var wa = document.getElementById('b-wa');
+  if (wa) wa.addEventListener('click', function () {
+    var r = selectionRef();
+    var text = '“' + selectedText() + '” — ' + r.label + ' (' + TR[state.t].abbr + ')\n' + shareUrl(r.code);
+    window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
   el.share.addEventListener('click', function () {
     var r = selectionRef();
     var text = '“' + selectedText() + '” — ' + r.label + ' (' + TR[state.t].abbr + ')';

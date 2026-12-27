@@ -19,7 +19,8 @@ const DATA = path.join(ROOT, 'data');
 const DAY = 864e5;
 const MAX_AGE_DAYS = Number(process.env.KC_MAX_AGE_DAYS || 10); // ignore items older than this when first discovered
 const KEEP_DAYS = Number(process.env.KC_KEEP_DAYS || 30); // archive window (every story is published in five languages)
-const MAX_ARTICLES = Number(process.env.KC_MAX_ARTICLES || 1500);
+const MAX_ARTICLES = Number(process.env.KC_MAX_ARTICLES || 1500); // English-language stories
+const MAX_NATIVE = Number(process.env.KC_MAX_NATIVE || 500); // stories per other language (fr, de, es, pt)
 const ENRICH_LIMIT = Number(process.env.KC_ENRICH_LIMIT || 260);
 const SKIP_GDELT = process.env.KC_SKIP_GDELT === '1';
 
@@ -172,6 +173,7 @@ function buildArticle(it, now, enrichMeta) {
     image,
     imageCredit: image ? it.publisher : '',
     alsoReportedBy: [],
+    ...(src.lang && src.lang !== 'en' ? { lang: src.lang } : {}), // original language of a non-English outlet
     ...(known ? {} : { undated: true }), // publisher gave no date: shown as "first seen", never ranked as fresh
   };
 }
@@ -215,7 +217,7 @@ async function main() {
     if (known.has(canonical) || seenNow.has(canonical)) { stats.known++; continue; }
     const d = parseDate(it.date);
     if (d && now - d > MAX_AGE_DAYS * DAY) { stats.old++; continue; }
-    const rel = relevance({ title: it.title, summary: cleanDescription(it.description).slice(0, 800), kind: it.source.kind });
+    const rel = relevance({ title: it.title, summary: cleanDescription(it.description).slice(0, 800), kind: it.source.kind, lang: it.source.lang || 'en' });
     if (!rel.keep) { stats.offTopic++; continue; }
     seenNow.add(canonical);
     candidates.push(it);
@@ -261,9 +263,13 @@ async function main() {
   const cutoff = now.getTime() - KEEP_DAYS * DAY;
   merged = merged
     .filter((a) => new Date(a.date).getTime() >= cutoff)
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
-    .slice(0, MAX_ARTICLES)
+    .sort((a, b) => new Date(b.date) - new Date(a.date));
+  // Each language keeps its own quota, so native-language outlets never push English stories out.
+  const perLang = {};
+  merged = merged
+    .filter((a) => { const l = a.lang || 'en'; perLang[l] = (perLang[l] || 0) + 1; return perLang[l] <= (l === 'en' ? MAX_ARTICLES : MAX_NATIVE); })
     .map(({ stored: _s, ...a }) => a);
+  log(`Stories per language: ${JSON.stringify(Object.fromEntries(Object.entries(perLang).map(([l, n]) => [l, Math.min(n, l === 'en' ? MAX_ARTICLES : MAX_NATIVE)])))}`);
 
   const added = merged.filter((a) => !archive.articles.some((o) => o.id === a.id)).length;
   log(`Archive after merge: ${merged.length} stories (${added} new headlines, ${fresh.length - added} merged as additional coverage)`);

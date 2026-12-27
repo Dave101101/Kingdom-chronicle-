@@ -1,5 +1,5 @@
 {
-  "_comment": "Kingdom Chronicle news sources. kind: christian = dedicated Christian newsroom; official = church body or Christian organisation; advocacy = persecution / religious-freedom monitor; general = general news search (stricter relevance filter). tier: 1 = highest editorial priority when duplicates are merged. homeCountry is only used when a story names no place at all and the outlet is local in focus. Add or remove feeds here; failures are logged and skipped.",
+  "_comment": "Kingdom Chronicle news sources. kind: christian = dedicated Christian newsroom; official = church body or Christian organisation; advocacy = persecution / religious-freedom monitor; general = general news search (stricter relevance filter). tier: 1 = highest editorial priority when duplicates are merged. homeCountry is only used when a story names no place at all and the outlet is local in focus. Add or remove feeds here; failures are logged and skipped. lang (default en) marks feeds published in French, German, Spanish or Portuguese: their stories appear in that language edition of the site, in the original language.",
   "feeds": [
     {
       "id": "ct",
@@ -126,8 +126,8 @@
     {
       "id": "catholicweekly",
       "name": "The Catholic Weekly",
-      "url": "https://www.catholicweekly.com.au/feed/",
-      "homepage": "https://www.catholicweekly.com.au",
+      "url": "https://catholicweekly.com.au/feed/",
+      "homepage": "https://catholicweekly.com.au",
       "kind": "christian",
       "tier": 3,
       "homeCountry": "Australia"
@@ -153,14 +153,6 @@
       "name": "Anabaptist World",
       "url": "https://anabaptistworld.org/feed/",
       "homepage": "https://anabaptistworld.org",
-      "kind": "christian",
-      "tier": 3
-    },
-    {
-      "id": "adventistreview",
-      "name": "Adventist Review",
-      "url": "https://adventistreview.org/feed/",
-      "homepage": "https://adventistreview.org",
       "kind": "christian",
       "tier": 3
     },
@@ -234,14 +226,6 @@
       "name": "Vatican News",
       "url": "https://www.vaticannews.va/en.rss.xml",
       "homepage": "https://www.vaticannews.va",
-      "kind": "official",
-      "tier": 1
-    },
-    {
-      "id": "fides",
-      "name": "Agenzia Fides",
-      "url": "https://www.fides.org/en/news/rss",
-      "homepage": "https://www.fides.org",
       "kind": "official",
       "tier": 1
     },
@@ -375,6 +359,184 @@
       "homepage": "https://www.opendoors.org.au",
       "kind": "advocacy",
       "tier": 2
+    },
+    {
+      "id": "vaticannews-es",
+      "name": "Vatican News (Español)",
+      "url": "https://www.vaticannews.va/es.rss.xml",
+      "homepage": "https://www.vaticannews.va/es.html",
+      "kind": "official",
+      "tier": 1,
+      "lang": "es"
+    },
+    {
+      "id": "ewtn-es",
+      "name": "EWTN Noticias (ACI Prensa)",
+      "url": "https://www.ewtnnews.com/es/rss",
+      "homepage": "https://www.ewtnnews.com/es",
+      "kind": "christian",
+      "tier": 1,
+      "lang": "es"
+    },
+    {
+      "id": "aleteia-es",
+      "name": "Aleteia (Español)",
+      "url": "https://es.aleteia.org/feed/",
+      "homepage": "https://es.aleteia.org",
+      "kind": "christian",
+      "tier": 3,
+      "lang": "es"
+    },
+    {
+      "id": "zenit-es",
+      "name": "ZENIT (Español)",
+      "url": "https://es.zenit.org/feed/",
+      "homepage": "https://es.zenit.org",
+      "kind": "christian",
+      "tier": 2,
+      "lang": "es"
+    },
+    {
+      "id": "vidanueva",
+      "name": "Vida Nueva",
+      "url": "https://www.vidanuevadigital.com/feed/",
+      "homepage": "https://www.vidanuevadigital.com",
+      "kind": "christian",
+      "tier": 2,
+      "lang": "es"
+    },
+    {
+      "id": "vaticannews-pt",
+      "name": "Vatican News (Português)",
+      "url": "https://www.vaticannews.va/pt.rss.xml",
+      "homepage": "https://www.vaticannews.va/pt.html",
+      "kind": "official",
+      "tier": 1,
+      "lang": "pt"
+    },
+    {
+      "id": "cnbb",
+      "name": "CNBB",
+      "url": "https://www.cnbb.org.br/feed/",
+      "homepage": "https://www.cnbb.org.br",
+      "kind": "official",
+      "tier": 1,
+      "lang": "pt",
+      "homeCountry": "Brazil"
+    },
+    {
+      "id": "cancaonova",
+      "name": "Canção Nova Notícias",
+      "url": "https://noticias.cancaonova.com/feed/",
+      "homepage": "https://noticias.cancaonova.com",
+      "kind": "christian",
+      "tier": 2,
+      "lang": "pt",
+      "homeCountry": "Brazil"
+    },
+    {
+      "id": "gospelprime",
+      "name": "Gospel Prime",
+      "url": "https://gospelprime.com.br/feed/",
+      "homepage": "https://gospelprime.com.br",
+      "kind": "christian",
+      "tier": 2,
+      "lang": "pt",
+      "homeCountry": "Brazil"
+    },
+    {
+      "id": "ecclesia",
+      "name": "Agência Ecclesia",
+      "url": "https://agencia.ecclesia.pt/portal/feed/",
+      "homepage": "https://agencia.ecclesia.pt",
+      "kind": "official",
+      "tier": 2,
+      "lang": "pt",
+      "homeCountry": "Portugal"
+    },
+    {
+      "id": "aleteia-pt",
+      "name": "Aleteia (Português)",
+      "url": "https://pt.aleteia.org/feed/",
+      "homepage": "https://pt.aleteia.org",
+      "kind": "christian",
+      "tier": 3,
+      "lang": "pt"
+    },
+    {
+      "id": "vaticannews-fr",
+      "name": "Vatican News (Français)",
+      "url": "https://www.vaticannews.va/fr.rss.xml",
+      "homepage": "https://www.vaticannews.va/fr.html",
+      "kind": "official",
+      "tier": 1,
+      "lang": "fr"
+    },
+    {
+      "id": "lacroix",
+      "name": "La Croix",
+      "url": "https://www.la-croix.com/feeds/rss/religion.xml",
+      "homepage": "https://www.la-croix.com",
+      "kind": "christian",
+      "tier": 1,
+      "lang": "fr",
+      "homeCountry": "France"
+    },
+    {
+      "id": "reforme",
+      "name": "Réforme",
+      "url": "https://www.reforme.net/feed/",
+      "homepage": "https://www.reforme.net",
+      "kind": "christian",
+      "tier": 2,
+      "lang": "fr",
+      "homeCountry": "France"
+    },
+    {
+      "id": "aleteia-fr",
+      "name": "Aleteia (Français)",
+      "url": "https://fr.aleteia.org/feed/",
+      "homepage": "https://fr.aleteia.org",
+      "kind": "christian",
+      "tier": 3,
+      "lang": "fr"
+    },
+    {
+      "id": "zenit-fr",
+      "name": "ZENIT (Français)",
+      "url": "https://fr.zenit.org/feed/",
+      "homepage": "https://fr.zenit.org",
+      "kind": "christian",
+      "tier": 2,
+      "lang": "fr"
+    },
+    {
+      "id": "vaticannews-de",
+      "name": "Vatican News (Deutsch)",
+      "url": "https://www.vaticannews.va/de.rss.xml",
+      "homepage": "https://www.vaticannews.va/de.html",
+      "kind": "official",
+      "tier": 1,
+      "lang": "de"
+    },
+    {
+      "id": "domradio",
+      "name": "DOMRADIO.DE",
+      "url": "https://www.domradio.de/rss-feeds/domradio-rss",
+      "homepage": "https://www.domradio.de",
+      "kind": "christian",
+      "tier": 2,
+      "lang": "de",
+      "homeCountry": "Germany"
+    },
+    {
+      "id": "kircheinnot",
+      "name": "Kirche in Not",
+      "url": "https://www.kirche-in-not.de/feed/",
+      "homepage": "https://www.kirche-in-not.de",
+      "kind": "advocacy",
+      "tier": 2,
+      "lang": "de"
     }
   ],
   "bing": {

@@ -455,5 +455,16 @@
     "prophecy_d": "What the Bible teaches and how traditions interpret it.",
     "events": "Biblical Events",
     "events_d": "From Creation to the early Church."
+  },
+  "share": {
+    "title": "Share",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "x": "X",
+    "telegram": "Telegram",
+    "email": "Email",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "more": "More…"
   }
 }

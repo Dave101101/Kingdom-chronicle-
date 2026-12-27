@@ -162,6 +162,7 @@ export async function buildStudyPages({ L, T, site, study, page, common }) {
     <div class="verse-bar" id="b-verse-bar" hidden role="toolbar">
       <span id="b-verse-ref"></span>
       <button class="btn btn-sm" type="button" id="b-copy">${esc(t('bible.copy'))}</button>
+      <button class="btn btn-sm" type="button" id="b-wa">WhatsApp</button>
       <button class="btn btn-sm btn-primary" type="button" id="b-share">${esc(t('bible.share'))}</button>
     </div>
     <nav class="chapter-nav" aria-label="${esc(t('bible.chapters'))}"><button class="btn" type="button" id="b-prev2">‹ ${esc(t('bible.prev'))}</button><button class="btn" type="button" id="b-next2">${esc(t('bible.next'))} ›</button></nav>
@@ -241,7 +242,7 @@ ${x.history?.length ? `<section class="study-block history-note"><h2>${esc(t('ev
     <p class="story-dek">${esc(x.summary)}</p>
   </header>
   <div class="story-grid">
-    <div class="story-main prose-study">${main}</div>
+    <div class="story-main prose-study">${main}${T.shareBar(`${base}${x.slug}/`, x.title)}</div>
     <aside class="story-rail">
       <h2 class="rail-title">${esc(t('prophecy.references'))}</h2>
       <ul class="ref-list">${refs.map((r) => `<li>${refLink(r)}</li>`).join('')}</ul>

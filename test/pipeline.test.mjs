@@ -47,7 +47,7 @@ test('categorisation', () => {
   assert.equal(categorize({ title: 'Bible translation reaches unreached language group' }).category, 'missions');
   assert.equal(categorize({ title: 'Seminary launches theological education programme for students' }).category, 'education');
   assert.equal(categorize({ title: 'Christian charity sends relief to flood victims' }).category, 'humanitarian');
-  assert.equal(categorize({ title: 'Parish celebrates its patron' }).category, 'church-news');
+  assert.equal(categorize({ title: 'New parish hall opens in village' }).category, 'church-news');
   assert.ok(sectionsFor({ title: 'Opinion: Why the church must listen', url: 'https://x.org/news' }).includes('opinion'));
   assert.ok(sectionsFor({ title: 'Archaeologists find ancient church dating to fourth century', url: 'https://x.org/a' }).includes('history'));
 });
@@ -98,4 +98,18 @@ test('location heuristics for papal news and single-country monitors', () => {
 test('Drupal feed markup and repeated headlines are removed from summaries', () => {
   const d = '&lt;span&gt;Global Prayer for Peace&lt;/span&gt; &lt;span&gt;&lt;a title="View user profile." href="/user/1"&gt;albin&lt;/a&gt;&lt;/span&gt; &lt;time datetime="2026-12-01T10:00:00Z"&gt;Tue&lt;/time&gt; &lt;p&gt;Churches around the world will pray for peace in Ukraine this Sunday.&lt;/p&gt;';
   assert.equal(summarize(d, 'Global Prayer for Peace'), 'Churches around the world will pray for peace in Ukraine this Sunday.');
+});
+
+test('stories from French, German, Spanish and Portuguese outlets are placed and categorised', () => {
+  assert.equal(detectPlace({ title: 'CNBB divulga nota sobre eleições no Brasil' }).country, 'Brazil');
+  assert.equal(detectPlace({ title: 'Les évêques de France réunis à Lourdes' }).country, 'France');
+  assert.equal(detectPlace({ title: 'Bischöfe in Deutschland beraten' }).country, 'Germany');
+  assert.equal(detectPlace({ title: 'La Iglesia en América Latina ante la migración' }).region, 'south-america');
+  assert.equal(detectPlace({ title: 'Georgia pastor arrested' }).country, 'United States');
+  assert.equal(categorize({ title: 'El papa nombra nuevo obispo de Córdoba' }).category, 'leaders');
+  assert.equal(categorize({ title: 'Cáritas distribuye ayuda humanitaria a refugiados' }).category, 'humanitarian');
+  assert.equal(categorize({ title: 'China Sentences Pastor to 6½ Years' }).category, 'persecution');
+  assert.equal(relevance({ title: 'Evangelio del día: martes 29', kind: 'christian', lang: 'es' }).keep, false);
+  assert.equal(relevance({ title: 'El papa León XIV visita Turquía', kind: 'christian', lang: 'es' }).keep, true);
+  assert.equal(summarize('La misa se celebró en Aparecida. La entrada Misa en Aparecida se publicó primero en Vida Nueva.', 'x'), 'La misa se celebró en Aparecida.');
 });

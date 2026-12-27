@@ -63,7 +63,8 @@ async function main() {
   const ids = new Set(articles.map((a) => a.id));
   for (const id of Object.keys(store.items)) if (!ids.has(id)) delete store.items[id];
 
-  const ordered = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
+  // Only English stories are machine-translated; native-language stories are shown in their own edition.
+  const ordered = [...articles].filter((a) => !a.lang || a.lang === 'en').sort((a, b) => new Date(b.date) - new Date(a.date));
   let total = 0;
   for (const lang of Object.keys(MODELS)) {
     if (Date.now() > deadline) break;

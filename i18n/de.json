@@ -455,5 +455,16 @@
     "prophecy_d": "Was die Bibel lehrt und wie Traditionen es auslegen.",
     "events": "Biblische Ereignisse",
     "events_d": "Von der Schöpfung bis zur Urkirche."
+  },
+  "share": {
+    "title": "Teilen",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "x": "X",
+    "telegram": "Telegram",
+    "email": "E-Mail",
+    "copy": "Link kopieren",
+    "copied": "Link kopiert",
+    "more": "Mehr…"
   }
 }

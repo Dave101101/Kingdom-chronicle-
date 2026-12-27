@@ -38,6 +38,8 @@ const WEAK = [/\bfaith\b/i, /\breligio(n|us)\b/i, /\bprayer\b/i, /\bpersecution\
 
 // Non-news items common in Christian feeds.
 const NOT_NEWS = [
+  /\b(evangelio|evangelho|[ée]vangile) (del|do|du) d[ií]a|\b(santo|saint) (del|do|du) (d[ií]a|jour)|tagesevangelium|lecturas del d[ií]a|liturgia di[áa]ria|lectures du jour|meditaci[oó]n del d[ií]a/i,
+  /^(homil[ií]a|hom[ée]lie|predigt)\b/i,
   /\b(daily|today'?s) (reading|readings|mass|devotional|gospel|meditation|prayer)\b/i, /\bsaint of the day\b/i, /\bgospel of the day\b/i,
   /\bword of the day\b/i, /\bprayer of the day\b/i, /^(podcast|episode|ep\.)\b/i, /\bpodcast:/i, /\bwebinar\b/i, /\bsponsored\b/i,
   /\bcrossword\b/i, /\bquiz\b/i, /\bhoroscope/i, /\bcoupon/i, /\bgiveaway\b/i, /\b(black friday|cyber monday) deals?\b/i, /^homily\b/i,
@@ -63,7 +65,11 @@ function count(res, text) {
  * Dedicated Christian / church / advocacy sources only need to look like news;
  * general news searches need clear Christian terms, including one in the headline.
  */
-export function relevance({ title = '', summary = '', kind = 'christian' }) {
+export function relevance({ title = '', summary = '', kind = 'christian', lang = 'en' }) {
+  if (lang !== 'en' && kind !== 'general') {
+    if (NOT_NEWS.some((re) => re.test(title))) return { keep: false, reason: 'not-news', score: 0 };
+    return { keep: title.length >= 12, reason: 'ok', score: 1 };
+  }
   const full = `${title}\n${summary}`;
   if (NOT_NEWS.some((re) => re.test(title))) return { keep: false, reason: 'not-news', score: 0 };
   let t = title, s = summary;
@@ -142,6 +148,61 @@ const RULES = {
   ],
 };
 
+
+// Additional English signals found by reviewing what fell into "Church News", and the main
+// signals in French, German, Spanish and Portuguese for stories from non-English outlets.
+const L = (src, w) => [new RegExp(src, 'iu'), w];
+const EXTRA_RULES = {
+  persecution: [
+    L('\\bsentenc(e|es|ed|ing)\\b', 3), L('\\b(jails|jailing|imprisons|detains|abducts|kidnaps)\\b', 3), L('\\bcaptive(s)?\\b', 3), L('\\bhostage(s)?\\b', 3),
+    L('\\b(church|churches) (attacked|burned|bombed|demolished|vandali[sz]ed|closed)\\b', 4), L('\\bdemolish(ed|es)?\\b', 2),
+    L('persecu(ci[oó]n|ção|tion|tad|tados|idos|tés)|verfolg', 4), L('m[aá]rtir|martyr|märtyr', 3), L('asesinad|assassinad|tu[ée]s?\\b|getötet|ermordet', 3),
+    L('secuestr|sequestr|enlev[ée]|entführ', 3), L('atentado|attentat|anschlag|ataque|attaque|angriff', 2), L('yihad|djihad|dschihad|islamista|islamiste', 3),
+    L('encarcelad|preso\\b|presos\\b|emprisonn|inhaftiert|verhaftet|detenid|detid', 3), L('blasfemia|blasphème|blasphemie', 3),
+  ],
+  'religious-freedom': [
+    L('\\brestrictions?\\b', 2), L('\\b(rights lawyer|human rights)\\b', 3), L('\\bbans?\\b.*\\b(church|worship|prayer|bible|christian)', 3), L('\\bconversion law', 4),
+    L('libertad religiosa|liberdade religiosa|libert[ée] religieuse|religionsfreiheit|libertad de culto|liberdade de culto', 5),
+    L('objeci[oó]n de conciencia|objeção de consciência|libert[ée] de conscience|gewissensfreiheit', 4), L('discrimina', 2), L('derechos humanos|direitos humanos|droits de l.homme|menschenrechte', 3),
+  ],
+  leaders: [
+    L('\\b(appoints|elects|names|installs|ordains|consecrates)\\b', 2), L('\\b(funeral|dies|died)\\b', 2), L('\\bnew (bishop|archbishop|leader|president|moderator|pastor)\\b', 3),
+    L('\\bpapa\\b|\\bpape\\b|\\bpapst', 3), L('obisp|bispo|[ée]v[êe]que|bisch[oö]f', 2), L('cardenal|cardeal|kardinal', 2), L('patriarca|patriarche', 3),
+    L('nombrad|nomead|nomm[ée]|ernannt|elegid|eleito|[ée]lu\\b|gewählt', 2), L('falleci|faleceu|morreu|d[ée]c[ée]d|gestorben|verstorben|funeral|funérailles|beerdigung', 3),
+  ],
+  missions: [
+    L('\\b(outreach|evangeli[sz]e|evangelistic|bible distribution|new believers|conversions?)\\b', 3), L('\\bmission (trip|field|agency|society)\\b', 4),
+    L('misioner|mission[áa]ri|missionnaire|missionar', 3), L('evangeliza|[ée]vang[ée]lis|evangelisier', 3), L('bautism|batism|bapt[êe]me|taufe', 2),
+  ],
+  events: [
+    L('\\b(christmas|easter|advent|lent) (mass|service|services|liturgy|celebration|celebrations|concert|vigil|procession|festival|market)\\b', 4),
+    L('\\bcelebrat(ed|es)\\b', 2), L('\\b(feast|liturgy|procession|vigil|pilgrims?|ordination|enthronement|consecration)\\b', 2),
+    L('congreso|congresso|congr[èe]s|kongress', 3), L('encuentro|encontro|rencontre|treffen|jornada', 2), L('peregrinaci|peregrinaç|p[èe]lerinage|wallfahrt|pilger', 3),
+    L('s[ií]nodo|synode|synodal', 2), L('jubileo|jubileu|jubil[ée]|jubiläum', 3), L('celebra|c[ée]l[ée]br|feier|gottesdienst|missa\\b|misa\\b|messe\\b', 2),
+  ],
+  education: [
+    L('escuela|escola|[ée]cole|schule', 3), L('universidad|universidade|universit[ée]|universität|hochschule', 3), L('seminario|seminário|s[ée]minaire|priesterseminar', 4),
+    L('estudiantes|estudantes|[ée]tudiants|studenten|alumnos|alunos|[ée]l[èe]ves|schüler', 2), L('educaci[oó]n|educaç|[ée]ducation|bildung', 3), L('catequesis|catequese|cat[ée]ch[èe]se|katechese', 3),
+  ],
+  humanitarian: [
+    L('\\b(warming cent(er|re)s?|food bank|soup kitchen|shelter|homeless)\\b', 3), L('\\b(gifts? (for|to) (children|families)|toy drive|winter coats)\\b', 3),
+    L('humanit[áa]ri', 5), L('\\bayuda\\b|\\bajuda\\b|\\baide\\b|\\bhilfe\\b', 2), L('refugiad|r[ée]fugi[ée]|flüchtling|desplazad|deslocad|d[ée]plac[ée]', 3),
+    L('hambre|\\bfome\\b|\\bfaim\\b|hungersnot', 3), L('terremoto|s[ée]isme|erdbeben|inundaci|inundaç|inondation|überschwemmung|hurac[aá]n|furac', 3),
+    L('c[áa]ritas', 4), L('pobreza|pauvret[ée]|armut|pobres\\b|pauvres\\b|arme\\b', 2), L('migrant|inmigrant|imigrant|migration', 2),
+  ],
+  government: [
+    L('\\b(pentagon|military|army|troops|governor|gov\\.|proclamation|prime minister|pm\\b|white house|president trump|lawmakers|congressman|senator|supreme court)\\b', 3),
+    L('\\b(declares?|orders|signs|vetoes|passes) (a |an |the )?(law|bill|holiday|holidays|decree|order|ban)\\b', 3), L('\\bofficial (holiday|holidays|ban)\\b', 3), L('\\b(election|campaign|vote)\\b', 2),
+    L('gobierno|governo|gouvernement|regierung', 3), L('parlamento|parlement|bundestag|congreso nacional', 3), L('\\bley\\b|\\blei\\b|\\bloi\\b|gesetz', 2),
+    L('tribunal|gericht|corte suprema|supremo', 2), L('elecciones|eleições|[ée]lections|\\bwahl', 3), L('presidente|pr[ée]sident|bundeskanzler|ministro|ministre|minister', 2), L('pol[ií]tic|politique|politik', 3),
+  ],
+  global: [
+    L('\\b(statistics|census|survey finds|study finds|report finds|trend|trends|year in review|in review)\\b', 3),
+    L('mundial|mondial|weltweit', 3), L('encuesta|pesquisa|sondage|umfrage', 3), L('estudio|estudo|[ée]tude|studie|informe|relatório|rapport|bericht', 2), L('ecum[ée]ni|œcum[ée]ni|ökumen', 3),
+  ],
+};
+for (const [cat, rules] of Object.entries(EXTRA_RULES)) RULES[cat].push(...rules);
+
 const PRIORITY = ['persecution', 'religious-freedom', 'humanitarian', 'missions', 'government', 'education', 'events', 'leaders', 'global'];
 
 export function categorize({ title = '', summary = '', source = {} }) {
@@ -164,7 +225,10 @@ export function categorize({ title = '', summary = '', source = {} }) {
 }
 
 const OPINION_URL = /\/(opinion|opinions|commentary|column|columns|columnists?|editorials?|views|perspectives?|blogs?|analysis|voices|essays?)\//i;
-const OPINION_TITLE = /^(opinion|commentary|column|editorial|analysis|perspective|viewpoint|guest column|letter)\s*[:|–—-]/i;
+const OPINION_TITLE = /^(opinion|commentary|column|editorial|analysis|perspective|viewpoint|guest column|letter|opini[oó]n|opini[aã]o|tribune|kommentar|meinung|editorial)\s*[:|–—-]/i;
+// Reflections and argument pieces: letters to the editor, "why…" essays, devotional reflections.
+const OPINION_HINTS = [/\bletter to the editor\b/i, /^why (must|should|do|does|did|we|i|christians|the church)\b/i, /^(\d+ )?reasons? (why|to)\b/i, /\b(reflection|meditation|devotional)\b/i,
+  /^if you(['’]re| are)\b/i, /\b(we|you) (must|need to|should)\b/i, /\bis wrong\b/i, /^in defen[cs]e of\b/i, /^the case (for|against)\b/i];
 const HISTORY = [/\bhistor(y|ic|ical|ian)\b/i, /\banniversar(y|ies)\b/i, /\bcentur(y|ies)\b/i, /\bcentenary|bicentenary|millennium\b/i, /\bancient\b/i,
   /\barchaeolog/i, /\bmanuscripts?\b/i, /\bdead sea scrolls\b/i, /\breformation\b/i, /\bnicaea|nicene\b/i, /\bearly church\b/i, /\bheritage\b/i,
   /\brelics?\b/i, /\b\d{2,4}(th|st|nd|rd)? (years|anniversary)\b/i, /\bchurch fathers\b/i, /\bmedieval\b/i];
@@ -178,9 +242,9 @@ const REPORT = [/\bspecial report\b/i, /\binvestigat(ion|ive|es|ing)\b/i, /\bin-
 export function sectionsFor({ title = '', summary = '', url = '', source = {}, categories = [] }) {
   const out = new Set();
   if (source.section) out.add(source.section);
-  if (OPINION_URL.test(url) || OPINION_TITLE.test(title)) out.add('opinion');
+  if (OPINION_URL.test(url) || OPINION_TITLE.test(title) || OPINION_HINTS.some((re) => re.test(title))) out.add('opinion');
   const historyHits = HISTORY.filter((re) => re.test(title)).length * 2 + HISTORY.filter((re) => re.test(summary)).length;
-  if (historyHits >= 3) out.add('history');
+  if (historyHits >= 2) out.add('history');
   if (source.kind === 'official' || GLOBAL_CHURCH.some((re) => re.test(title)) || (categories.includes('global') && GLOBAL_CHURCH.some((re) => re.test(summary)))) out.add('global-church');
   if (REPORT.some((re) => re.test(title))) out.add('special-reports');
   return [...out];
