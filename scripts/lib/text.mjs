@@ -42,6 +42,7 @@ export function cleanTitle(title = '') {
 const BOILERPLATE = [
   /The post .{0,300}? appeared first on .{0,120}?\.?$/is,
   /(L[’']article|La entrada|O post|A entrada|Der Beitrag) .{0,300}? (est apparu en premier sur|se public[oó] primero en|apareceu primeiro em|erschien zuerst auf) .{0,120}?\.?$/is,
+  /^La noticia [\s\S]{0,320}? (?:se public[oó] primero|fue publicada originalmente|se public[oó]) en (?:[^|]{0,80}\|\s*)?Vida Nueva\s*/i,
   /^La noticia .{0,300}? (fue publicada|se public[oó]) (originalmente |primero )?en .{0,120}?\.\s*/is,
   /La noticia .{0,300}? (fue publicada|se public[oó]) (originalmente |primero )?en .{0,160}$/is,
   /\b(Leer m[aá]s|Seguir leyendo|Lire la suite|Weiterlesen|Leia mais|Ler mais|Continuar lendo|Continue a ler)\b.*$/is,

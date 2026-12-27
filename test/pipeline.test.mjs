@@ -120,3 +120,8 @@ test('"the Saviour" in Spanish and Portuguese is not the country El Salvador', (
   assert.equal(detectPlace({ title: 'Obispos de El Salvador piden diálogo', lang: 'es' }).country, 'El Salvador');
   assert.equal(detectPlace({ title: 'El Salvador bans gangs, church reacts', lang: 'en' }).country, 'El Salvador');
 });
+
+test('Vida Nueva publication notice is removed from summaries', () => {
+  const s = 'La noticia Sacerdote español es extraditado a México se publicó primero en Noticias religiosas de última hora | Vida Nueva La oficina de Comunicación informó que uno de sus sacerdotes fue extraditado a México.';
+  assert.equal(summarize(s, 'Sacerdote español es extraditado a México'), 'La oficina de Comunicación informó que uno de sus sacerdotes fue extraditado a México.');
+});
