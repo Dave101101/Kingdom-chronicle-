@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-27T18:52:47.809Z",
+ "updated": "2026-12-27T20:40:43.655Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "a907b0cc3b",
+   "slug": "god-gave-you-the-world-because-he-thought-you-might-like-it-a907b0cc3b",
+   "title": "God gave you the world because He thought you might like it",
+   "summary": "In the mystery of the Nativity, we discover not only the abundance of God’s love but the purpose for which we were created",
+   "url": "https://thecatholicherald.com/article/god-gave-you-the-world-because-he-thought-you-might-like-it",
+   "canonical": "https://thecatholicherald.com/article/god-gave-you-the-world-because-he-thought-you-might-like-it",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "David Hahn",
+   "date": "2026-12-27T20:00:21.000Z",
+   "firstSeen": "2026-12-27T20:40:43.655Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-27T131530.881.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
   {
    "id": "bcd723186c",
    "slug": "cardinal-pizzaballa-christmas-shows-the-importance-of-christians-in-bcd723186c",
@@ -237,7 +266,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/d202a07d-30c4-4fec-a79e-fc209abe3959?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/27/pope-leo-xiv-urges-families-to-live-out-their-faith/",
+     "canonical": "https://catholicworldreport.com/2026/12/27/pope-leo-xiv-urges-families-to-live-out-their-faith",
+     "date": "2026-12-27T15:21:20.000Z"
+    }
+   ]
   },
   {
    "id": "55c1bd3377",
@@ -480,6 +516,35 @@
      "date": "2026-12-27T12:00:00.000Z"
     }
    ]
+  },
+  {
+   "id": "5bd37168e9",
+   "slug": "father-alar-to-newsmax-christian-persecution-a-world-crisis-5bd37168e9",
+   "title": "Father Alar to Newsmax: Christian Persecution a World Crisis",
+   "summary": "Father Chris Alar, speaking Sunday on Newsmax, called for greater international intervention to protect persecuted Christians, particularly in Nigeria, where he said a Catholic priest associated with ...",
+   "url": "https://www.yahoo.com/news/world/articles/father-alar-newsmax-christian-persecution-193444501.html",
+   "canonical": "https://yahoo.com/news/world/articles/father-alar-newsmax-christian-persecution-193444501.html",
+   "publisher": "Yahoo News",
+   "publisherHome": "https://yahoo.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-27T11:34:00.000Z",
+   "firstSeen": "2026-12-27T20:40:43.655Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/b5fe11a4f8b4d670c805e74b255c17d686deb68995bbd9aa85a3ab9733b37ea3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnewsmax_809%2Fc26a5f5c915d713ad3f063ad90596f16.jpg",
+   "imageCredit": "Yahoo",
+   "alsoReportedBy": []
   },
   {
    "id": "18d4f910da",
@@ -895,6 +960,33 @@
    "sections": [],
    "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/2026-12-25-00-45-27-0536_websize.jpg",
    "imageCredit": "The Catholic Weekly",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3d4da6c3e9",
+   "slug": "christian-culture-mission-to-install-chair-and-officers-3d4da6c3e9",
+   "title": "Christian Culture Mission to Install Chair and Officers",
+   "summary": "The Christian Culture Mission, an incorporated association (adviser Rev. Cho Byeong-chang and standing representative Seo Jeong-hyeong, pictured ), is ...",
+   "url": "https://www.kmib.co.kr/en/article/20261227501260",
+   "canonical": "https://kmib.co.kr/en/article/20261227501260",
+   "publisher": "The Kukmin Daily",
+   "publisherHome": "https://kmib.co.kr",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-27T05:06:00.000Z",
+   "firstSeen": "2026-12-27T20:40:43.655Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/27/.cache/512/20261227501261.jpg",
+   "imageCredit": "KMIB",
    "alsoReportedBy": []
   },
   {
@@ -1723,6 +1815,35 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-26T161142.855.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "aa265074b6",
+   "slug": "britain-has-forgotten-its-christian-roots-aa265074b6",
+   "title": "Britain has forgotten its Christian roots",
+   "summary": "While politicians from a variety of backgrounds have published Merry Christmas messages on social media, there is a growing sense that much of the UK’s leadership has largely abandoned its Christian ...",
+   "url": "https://anglicanmainstream.org/article/britain-has-forgotten-its-christian-roots/",
+   "canonical": "https://anglicanmainstream.org/article/britain-has-forgotten-its-christian-roots",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-26T16:00:00.000Z",
+   "firstSeen": "2026-12-27T20:40:43.655Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45478,124 +45599,6 @@
    "sections": [],
    "image": "https://publisher-assets.ncregister.com/pb-ncregister/swp/hv9hms/media/20261215141236_5e66048dc2b6e49a0fd57d3ddede1bcf59ea55540f4b951b185d2dd14d67cdbe.jpg",
    "imageCredit": "National Catholic Register",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "72fd682770",
-   "slug": "we-are-all-builders-of-peace-catholic-archbishop-in-angola-urges-72fd682770",
-   "title": "“We are all builders of peace”: Catholic Archbishop in Angola Urges Christians to Reject Division",
-   "summary": "Archbishop Zeferino Zeca Martins of Angola’s Catholic Archdiocese of Huambo has challenged Christians to reject resentment, envy, revenge and other attitudes that fuel conflict and division, insisting that building peace and reconciliation must begin with personal transformation.",
-   "url": "https://www.aciafrica.org/news/26031/we-are-all-builders-of-peace-catholic-archbishop-in-angola-urges-christians-to-reject-division",
-   "canonical": "https://aciafrica.org/news/26031/we-are-all-builders-of-peace-catholic-archbishop-in-angola-urges-christians-to-reject-division",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T14:02:00.000Z",
-   "firstSeen": "2026-12-16T07:45:24.470Z",
-   "country": "Angola",
-   "countries": [
-    "Angola"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180903_1797404597.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "15635fee04",
-   "slug": "church-in-nigeria-closed-after-desecration-theft-of-tabernacle-15635fee04",
-   "title": "Church in Nigeria Closed after Desecration, Theft of Tabernacle",
-   "summary": "The Catholic Diocese of Lafia in Nigeria’s Nasarawa State has closed a church for public worship following the desecration of the sacred space and the theft of a tabernacle that contained the sacred species.",
-   "url": "https://www.aciafrica.org/news/26027/church-in-nigeria-closed-after-desecration-theft-of-tabernacle",
-   "canonical": "https://aciafrica.org/news/26027/church-in-nigeria-closed-after-desecration-theft-of-tabernacle",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T13:53:00.000Z",
-   "firstSeen": "2026-12-16T07:45:24.470Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-16t075930_1797404425.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f56962e8c1",
-   "slug": "justice-is-not-about-revenge-catholic-bishop-in-nigeria-calls-for-f56962e8c1",
-   "title": "“Justice is not about revenge”: Catholic Bishop in Nigeria Calls for Promotion of Reconciliation",
-   "summary": "Bishop Wilfred Chikpa Anagbe of Nigeria’s Catholic Diocese of Makurdi has called for justice as an essential part of the peace-building process in Benue State, distinguishing genuine justice from revenge.",
-   "url": "https://www.aciafrica.org/news/26025/justice-is-not-about-revenge-catholic-bishop-in-nigeria-calls-for-promotion-of-reconciliation",
-   "canonical": "https://aciafrica.org/news/26025/justice-is-not-about-revenge-catholic-bishop-in-nigeria-calls-for-promotion-of-reconciliation",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T13:51:00.000Z",
-   "firstSeen": "2026-12-16T07:45:24.470Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t174943_1797404000.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "635a6b9caa",
-   "slug": "africa-chad-appointment-of-coadjutor-archbishop-of-ndjamena-635a6b9caa",
-   "title": "AFRICA/CHAD - Appointment of coadjutor archbishop of N’Djaména",
-   "summary": "Vatican City - The Holy Father has appointed Bishop Martin Waïngue Bani of Doba as coadjutor archbishop of the archdiocese of N’Djaména, Chad. Bishop Martin Waïngue Bani was born on 12 February 1963 in Laï, Chad.",
-   "url": "https://www.fides.org/en/news/78552-AFRICA_CHAD_Appointment_of_coadjutor_archbishop_of_N_Djamena",
-   "canonical": "https://fides.org/en/news/78552-AFRICA_CHAD_Appointment_of_coadjutor_archbishop_of_N_Djamena",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T13:50:07.000Z",
-   "firstSeen": "2026-12-15T15:04:26.663Z",
-   "country": "Chad",
-   "countries": [
-    "Chad"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]
