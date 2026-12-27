@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-27T13:17:22.240Z",
+ "updated": "2026-12-27T15:05:43.929Z",
  "count": 1500,
  "articles": [
+  {
+   "id": "aae57f86d8",
+   "slug": "the-extraordinary-cathedral-built-from-178-trees-aae57f86d8",
+   "title": "The extraordinary cathedral built from 178 trees",
+   "summary": "Most cathedrals require an extraordinary amount of patience. Cologne Cathedral, for example, took an astonishing 632 years to complete, from 1248 to 1880, although work was interrupted for more than three centuries.",
+   "url": "https://aleteia.org/2026/12/27/the-extraordinary-cathedral-built-from-178-trees/",
+   "canonical": "https://aleteia.org/2026/12/27/the-extraordinary-cathedral-built-from-178-trees",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Cerith Gardiner",
+   "date": "2026-12-27T13:16:06.000Z",
+   "firstSeen": "2026-12-27T15:05:43.929Z",
+   "country": "Netherlands",
+   "countries": [
+    "Netherlands"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F27%2Fthe-extraordinary-cathedral-built-from-178-trees",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a162faf69e",
+   "slug": "survival-a-christmas-of-distress-in-cuba-a162faf69e",
+   "title": "Survival: a Christmas of distress in Cuba",
+   "summary": "Empty tables, homes deprived of electricity, and a population overcome by discouragement. In Cuba, Christmas carried a particularly painful tone this year, against a backdrop of growing tension with the United States.",
+   "url": "https://aleteia.org/2026/12/27/survival-a-christmas-of-distress-in-cuba/",
+   "canonical": "https://aleteia.org/2026/12/27/survival-a-christmas-of-distress-in-cuba",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Martin Dousse",
+   "date": "2026-12-27T13:09:04.000Z",
+   "firstSeen": "2026-12-27T15:05:43.929Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F27%2Fsurvival-a-christmas-of-distress-in-cuba",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
   {
    "id": "2f41f3310a",
    "slug": "patriarch-of-georgia-in-the-presence-of-ilia-ii-there-was-always-joy-2f41f3310a",
@@ -147,7 +205,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/92f1ab90-9aeb-4cd6-a4d3-1d46e1ddec29?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/27/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey/",
+     "canonical": "https://catholicworldreport.com/2026/12/27/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
+     "date": "2026-12-27T12:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "18d4f910da",
@@ -207,7 +272,14 @@
    ],
    "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/27/2026-12-27-angelus/1798369312241.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
    "imageCredit": "Vatican News",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Aleteia",
+     "url": "https://aleteia.org/2026/12/27/our-homes-are-places-of-gods-presence-pope-leo/",
+     "canonical": "https://aleteia.org/2026/12/27/our-homes-are-places-of-gods-presence-pope-leo",
+     "date": "2026-12-27T12:59:02.000Z"
+    }
+   ]
   },
   {
    "id": "28adf55450",
@@ -263,7 +335,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/14493b73-8b1c-4524-80ba-d7cc542be40e?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/27/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross/",
+     "canonical": "https://catholicworldreport.com/2026/12/27/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross",
+     "date": "2026-12-27T11:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "9815dd070f",
@@ -319,6 +398,37 @@
    "sections": [],
    "image": "https://www.catholicworldreport.com/wp-content/uploads/2023/04/Franceschini_StCatherineSiena_wiki-150x150.jpg",
    "imageCredit": "Catholic World Report",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "df3d0d223b",
+   "slug": "cbcp-office-to-host-2nd-natl-conference-on-postulation-work-df3d0d223b",
+   "title": "CBCP office to host 2nd nat’l conference on postulation work",
+   "summary": "The Catholic Church in the Philippines is preparing more priests, religious and Church workers to help promote causes of sainthood, including in dioceses that have yet to begin the process.",
+   "url": "https://cbcpnews.net/cbcpnews/cbcp-office-to-host-2nd-natl-conference-on-postulation-work/",
+   "canonical": "https://cbcpnews.net/cbcpnews/cbcp-office-to-host-2nd-natl-conference-on-postulation-work",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-27T09:40:40.000Z",
+   "firstSeen": "2026-12-27T15:05:43.929Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/Llamados-Poster-January-2027-scaled.jpg",
+   "imageCredit": "CBCP News",
    "alsoReportedBy": []
   },
   {
@@ -460,6 +570,35 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-27T001311.234.png",
    "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "840039ee64",
+   "slug": "intersociety-accuses-clerics-governors-of-failing-christians-840039ee64",
+   "title": "InterSociety accuses clerics, governors of failing Christians",
+   "summary": "The International Society for Civil Liberties and Rule of Law (Intersociety) has accused some Christian clerics and Christian political office holders in Nigeria of abandoning the defence of ...",
+   "url": "https://www.vanguardngr.com/2026/12/intersociety-accuses-clerics-governors-of-failing-christians/",
+   "canonical": "https://vanguardngr.com/2026/12/intersociety-accuses-clerics-governors-of-failing-christians",
+   "publisher": "Vanguard",
+   "publisherHome": "https://vanguardngr.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-27T05:56:00.000Z",
+   "firstSeen": "2026-12-27T15:05:43.929Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -45467,123 +45606,6 @@
    ],
    "sections": [],
    "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180551_1797402572.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "75cc01359c",
-   "slug": "spurgeons-colleges-former-site-becomes-global-headquarters-of-kharis-75cc01359c",
-   "title": "Spurgeon's College's former site becomes global headquarters of Kharis Ministries",
-   "summary": "An international church has acquired the former site of Spurgeon's College in south London, with plans to continue its historic legacy of training pastors and missionaries.",
-   "url": "https://www.christiandaily.com/news/spurgeon-s-college-s-former-site-becomes-global-headquarters-of-kharis-ministries",
-   "canonical": "https://christiandaily.com/news/spurgeon-s-college-s-former-site-becomes-global-headquarters-of-kharis-ministries",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-15T13:18:00.000Z",
-   "firstSeen": "2026-12-15T15:04:26.663Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "education",
-   "categories": [
-    "education",
-    "global"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4535.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "50cda22a36",
-   "slug": "more-than-500-myanmar-pastors-pledge-to-put-disciple-making-first-at-50cda22a36",
-   "title": "More than 500 Myanmar pastors pledge to put disciple-making first at national conference in Yangon",
-   "summary": "Pastors from across Myanmar, more than 500 in all, met in Yangon last week for a national conference on discipleship, as the Asia Evangelical Alliance carries its \"Disciple or Die\" campaign from regional forums into individual countries.",
-   "url": "https://www.christiandaily.com/news/500-pastors-meet-in-yangon-for-myanmar-discipleship-conference",
-   "canonical": "https://christiandaily.com/news/500-pastors-meet-in-yangon-for-myanmar-discipleship-conference",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-15T13:05:00.000Z",
-   "firstSeen": "2026-12-15T13:15:27.291Z",
-   "country": "Myanmar",
-   "countries": [
-    "Myanmar"
-   ],
-   "region": "asia",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4525.jpg",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "26eff12c62",
-   "slug": "kenyan-catholic-bishop-calls-for-protection-of-school-going-children-26eff12c62",
-   "title": "Kenyan Catholic Bishop Calls for Protection of School Going Children During Christmas Break",
-   "summary": "Bishop Mark Kadima Wamukoya of Kenya’s Catholic Diocese of Bungoma has cautioned against ‘fraudsters” out to mislead school going children while they are away for the Christmas break, noting that children must be kept safe until schools reopen.",
-   "url": "https://www.aciafrica.org/news/26035/kenyan-catholic-bishop-calls-for-protection-of-school-going-children-during-christmas-break",
-   "canonical": "https://aciafrica.org/news/26035/kenyan-catholic-bishop-calls-for-protection-of-school-going-children-during-christmas-break",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T13:04:00.000Z",
-   "firstSeen": "2026-12-16T07:45:24.470Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya"
-   ],
-   "region": "africa",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t180043_1797404793.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6faaed8f81",
-   "slug": "catholic-priests-consecrated-persons-in-nigeria-cautioned-against-6faaed8f81",
-   "title": "Catholic Priests, Consecrated Persons in Nigeria Cautioned against Rivalry, Told to Prioritize Evangelization",
-   "summary": "The Vicar General of the Claretian Missionaries has called on diocesan and religious priests in Nigeria to stop unnecessary rivalry, selfishness and divisions, urging them to place the mission of evangelisation above personal interests.",
-   "url": "https://www.aciafrica.org/news/26033/catholic-priests-consecrated-persons-in-nigeria-cautioned-against-rivalry-told-to-prioritize-evangelization",
-   "canonical": "https://aciafrica.org/news/26033/catholic-priests-consecrated-persons-in-nigeria-cautioned-against-rivalry-told-to-prioritize-evangelization",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T13:03:00.000Z",
-   "firstSeen": "2026-12-16T07:45:24.470Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t175423_1797404689.jpg/640",
    "imageCredit": "ACI Africa",
    "alsoReportedBy": []
   }
