@@ -1,7 +1,624 @@
 {
- "updated": "2026-12-28T13:50:07.128Z",
- "count": 2146,
+ "updated": "2026-12-28T15:38:59.892Z",
+ "count": 2168,
  "articles": [
+  {
+   "id": "6726c17a06",
+   "slug": "patriarch-of-serbia-congratulates-newly-elected-president-radomir-6726c17a06",
+   "title": "Patriarch of Serbia congratulates newly elected President Radomir Saičić",
+   "summary": "Patriarch Porfirije of Serbia has sent a congratulatory message to Radomir Saičić on his election as President of the Republic of Serbia.",
+   "url": "https://orthodoxtimes.com/patriarch-of-serbia-congratulates-newly-elected-president-radomir-saicic/",
+   "canonical": "https://orthodoxtimes.com/patriarch-of-serbia-congratulates-newly-elected-president-radomir-saicic",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-28T15:31:50.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Serbia",
+   "countries": [
+    "Serbia"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/11/serbia-porfirije.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "cedcab567b",
+   "slug": "ich-wunsche-allen-dass-sie-licht-im-dunkeln-sehen-wie-die-kirche-nach-cedcab567b",
+   "title": "\"Ich wünsche allen, dass sie Licht im Dunkeln sehen\" / Wie die Kirche nach dem Hauseinsturz in Leverkusen Betroffenen hilft",
+   "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen-Alkenrath sind Notfallseelsorger im Einsatz. Leverkusens Stadtdechant Heinz-Peter Teller berichtet von seinen Gesprächen mit Betroffenen und der Suche nach Unterkünften.",
+   "url": "https://www.domradio.de/artikel/wie-die-kirche-nach-dem-hauseinsturz-leverkusen-betroffenen-hilft",
+   "canonical": "https://domradio.de/artikel/wie-die-kirche-nach-dem-hauseinsturz-leverkusen-betroffenen-hilft",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T15:20:04.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/W2ohnhaus%20in%20Leverkusen%20eingest%C3%BCrzt.jpg?itok=C5_NyEES",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "a51f39b62f",
+   "slug": "dass-sich-widerspruch-und-gesprach-nicht-ausschlie-en-passauer-a51f39b62f",
+   "title": "\"Dass sich Widerspruch und Gespräch nicht ausschließen\" / Passauer Bischof Oster stellt Aussagen zur Brandmauer nach links klar",
+   "summary": "Der Passauer Bischof Stefan Oster sieht seine Aussagen zur Brandmauer nach links missverstanden. Er habe keine neue Brandmauer gefordert, sondern wolle trotz unterschiedlicher Positionen mit beiden Seiten im Gespräch bleiben.",
+   "url": "https://www.domradio.de/artikel/passauer-bischof-oster-stellt-aussagen-zur-brandmauer-nach-links-klar",
+   "canonical": "https://domradio.de/artikel/passauer-bischof-oster-stellt-aussagen-zur-brandmauer-nach-links-klar",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T15:14:33.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/20250620_104849.jpg?itok=fvCgRPJq",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "ddb9ea8ce9",
+   "slug": "zur-gabenbereitung-am-papstaltar-sternsinger-aus-heiligenstadt-feiern-ddb9ea8ce9",
+   "title": "Zur Gabenbereitung am Papstaltar / Sternsinger aus Heiligenstadt feiern Neujahrsmesse mit Papst Leo XIV.",
+   "summary": "Vier Sternsinger aus dem Bistum Erfurt vertreten Deutschland bei der Neujahrsmesse im Petersdom. Bei der Gabenbereitung werden sie mit Papst Leo XIV. am Altar stehen. Weitere Gruppen bringen den Segen nach Berlin und Brüssel.",
+   "url": "https://www.domradio.de/artikel/sternsinger-aus-heiligenstadt-feiern-neujahrsmesse-mit-papst-leo-xiv",
+   "canonical": "https://domradio.de/artikel/sternsinger-aus-heiligenstadt-feiern-neujahrsmesse-mit-papst-leo-xiv",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T15:11:22.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/010126-007.jpeg?itok=XXqy3wsO",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "ef86e90aad",
+   "slug": "islamists-behead-34-christians-in-mozambique-as-attacks-mount-bishop-ef86e90aad",
+   "title": "Islamists behead 34 Christians in Mozambique as attacks mount: bishop",
+   "summary": "Militants from the Mozambican branch of the Islamic State group beheaded 34 men they seized from a Catholic chapel in northern Mozambique, according to a Catholic bishop. The attack is the latest in a series of beheadings of Christians in the region this month.",
+   "url": "https://www.christianpost.com/news/islamists-behead-34-christians-in-mozambique-as-attacks-mount.html",
+   "canonical": "https://christianpost.com/news/islamists-behead-34-christians-in-mozambique-as-attacks-mount.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Anugrah Kumar",
+   "date": "2026-12-28T15:09:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273258_w_550_367.jpg?v=20261228101022",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "34d61eda72",
+   "slug": "igreja-sociedade-pergunta-quem-es-tu-inspira-carta-do-prior-de-taize-34d61eda72",
+   "title": "Igreja/Sociedade: Pergunta «Quem és tu?» inspira carta do prior de Taizé para 2027",
+   "summary": "Irmão Matthew explica que a identidade também se descobre «nas relações com Deus, com os outros e com a criação» Taizé, França, 28 dez 2026 (Eccleia) – O prior da Comunidade de Taizé (França) pergunta ‘Quem és tu?’",
+   "url": "https://agencia.ecclesia.pt/portal/igreja-sociedade-pergunta-quem-es-tu-inspira-carta-do-prior-de-taize-para-2027/",
+   "canonical": "https://agencia.ecclesia.pt/portal/igreja-sociedade-pergunta-quem-es-tu-inspira-carta-do-prior-de-taize-para-2027",
+   "publisher": "Agência Ecclesia",
+   "publisherHome": "https://agencia.ecclesia.pt",
+   "sourceId": "ecclesia",
+   "kind": "official",
+   "tier": 2,
+   "author": "Carlos Borges",
+   "date": "2026-12-28T14:54:23.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://agencia.ecclesia.pt/portal/wp-content/uploads/2025/12/Taize_irmao-Matthew_Foto-Tamino-Petelinsek.jpg",
+   "imageCredit": "Agência Ecclesia",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "2e0474d0d5",
+   "slug": "mozambique-mas-de-30-muertos-en-ataque-a-una-comunidad-cristiana-en-2e0474d0d5",
+   "title": "Mozambique: Mas de 30 muertos en ataque a una comunidad cristiana en Manlia",
+   "summary": "«Encontramos a 34 hombres decapitados, pero desconocemos el paradero de los demás. Esto es lo que está ocurriendo.",
+   "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/mozambique-30-muertosataque-a-una-comunidad-cristiana-en-manlia.html",
+   "canonical": "https://vaticannews.va/es/iglesia/news/2026-12/mozambique-30-muertosataque-a-una-comunidad-cristiana-en-manlia.html",
+   "publisher": "Vatican News (Español)",
+   "publisherHome": "https://www.vaticannews.va/es.html",
+   "sourceId": "vaticannews-es",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T14:53:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/22/23/1797977563365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "fce3fce869",
+   "slug": "como-tener-exito-en-un-trabajo-que-parece-no-tener-sentido-fce3fce869",
+   "title": "Cómo tener éxito en un trabajo que parece no tener sentido",
+   "summary": "Cuando comienza un nuevo año, es natural que reflexionemos sobre nuestra carrera. Tal vez anheles un cambio: un nuevo comienzo en un puesto que te entusiasme y te represente un reto.",
+   "url": "https://es.aleteia.org/2026/12/28/como-tener-exito-en-un-trabajo-que-parece-no-tener-sentido/",
+   "canonical": "https://es.aleteia.org/2026/12/28/como-tener-exito-en-un-trabajo-que-parece-no-tener-sentido",
+   "publisher": "Aleteia (Español)",
+   "publisherHome": "https://es.aleteia.org",
+   "sourceId": "aleteia-es",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Cerith Gardiner",
+   "date": "2026-12-28T14:45:10.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=es&slug=2026%2F12%2F28%2Fcomo-tener-exito-en-un-trabajo-que-parece-no-tener-sentido",
+   "imageCredit": "Aleteia (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "4933e7d35a",
+   "slug": "vaticano-el-papa-leon-xiv-sigue-con-atencion-la-situacion-en-cuba-4933e7d35a",
+   "title": "Vaticano: El Papa León XIV “sigue con atención” la situación en Cuba",
+   "summary": "La Santa Sede informó que León XIV sigue de cerca la situación en Cuba tras el ataque aéreo anunciado por Donald Trump, mientras el Gobierno cubano advirtió que responderá a cualquier agresión.",
+   "url": "https://www.ewtnnews.com/es/vaticano/vaticano-papa-leon-xiv-cuba",
+   "canonical": "https://ewtnnews.com/es/vaticano/vaticano-papa-leon-xiv-cuba",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Almudena Martínez-Bordiú",
+   "date": "2026-12-28T14:42:11.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City",
+    "Cuba"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/10d05d30-be32-4026-adb9-a962a113ef32?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "bfe5485a53",
+   "slug": "ucrania-bombardeio-russo-atinge-novamente-historica-igreja-de-kherson-bfe5485a53",
+   "title": "Ucrânia: bombardeio russo atinge novamente histórica igreja de Kherson",
+   "summary": "Um projétil atingiu nesta segunda-feira, 28 de dezembro, a igreja Greco-Sofia da Natividade da Santíssima Virgem Maria, danificando ícones e objetos litúrgicos. Construído no século XVIII, o templo, um dos mais antigos da cidade, já foi atingido diversas vezes desde o início da invasão russa em larga escala.",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-guerra-bombardeio-russo-igreja-kherson.html",
+   "canonical": "https://vaticannews.va/pt/igreja/news/2026-12/ucrania-guerra-bombardeio-russo-igreja-kherson.html",
+   "publisher": "Vatican News (Português)",
+   "publisherHome": "https://www.vaticannews.va/pt.html",
+   "sourceId": "vaticannews-pt",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T14:42:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2024/12/24/15/1735052001594.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Português)",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "0b0d11845b",
+   "slug": "cuba-vaticano-lembra-apelos-de-leao-xiv-e-bispos-catolicos-ao-dialogo-0b0d11845b",
+   "title": "Cuba: Vaticano lembra apelos de Leão XIV e bispos católicos ao diálogo, após ataque norte-americano",
+   "summary": "Presidente da Conferência Episcopal dos EUA tinha rejeitado cenário que provocasse «sofrimento indiscriminado à população civil» Cidade do Vaticano, 28 dez 2026 (Ecclesia) – Os órgãos de comunicação do Vaticano destacaram hoje os relatos em Havana e o colapso humanitário em Cuba, após o ataque aéreo norte-americano desta madrugada.",
+   "url": "https://agencia.ecclesia.pt/portal/cuba-vaticano-lembra-apelos-de-leao-xiv-e-bispos-catolicos-ao-dialogo-apos-ataque-norte-americano/",
+   "canonical": "https://agencia.ecclesia.pt/portal/cuba-vaticano-lembra-apelos-de-leao-xiv-e-bispos-catolicos-ao-dialogo-apos-ataque-norte-americano",
+   "publisher": "Agência Ecclesia",
+   "publisherHome": "https://agencia.ecclesia.pt",
+   "sourceId": "ecclesia",
+   "kind": "official",
+   "tier": 2,
+   "author": "Octávio Carmo",
+   "date": "2026-12-28T14:33:48.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Vatican City",
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://agencia.ecclesia.pt/portal/wp-content/uploads/2026/12/cuba_EPA.jpg",
+   "imageCredit": "Agência Ecclesia",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "e7b43d4a43",
+   "slug": "us-launches-military-strike-on-cuba-after-global-appeals-for-peace-e7b43d4a43",
+   "title": "US launches military strike on Cuba after global appeals for peace",
+   "summary": "The Vatican has not yet released a statement regarding the strikes against Cuba. However, the Holy See Press Office told journalists Dec. 28 that the \"situation is being followed closely.\"",
+   "url": "https://www.ncronline.org/news/us-launches-military-strike-cuba-after-global-appeals-peace",
+   "canonical": "https://ncronline.org/news/us-launches-military-strike-cuba-after-global-appeals-peace",
+   "publisher": "National Catholic Reporter",
+   "publisherHome": "https://www.ncronline.org",
+   "sourceId": "ncr",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Gina Christian, Junno Arocho Esteves, OSV News",
+   "date": "2026-12-28T14:21:27.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States",
+    "Vatican City"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government",
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "b2efad0cb1",
+   "slug": "quel-sera-notre-reveillon-b2efad0cb1",
+   "title": "Quel sera notre réveillon ?",
+   "summary": "Fête-t-on saint Sylvestre ? Pas vraiment. Ce pape du IVe siècle n’a pas laissé une trace majeure dans l’histoire pas plus que dans la légende dorée. On ne le prie guère aujourd’hui.",
+   "url": "https://fr.aleteia.org/2026/12/28/quel-sera-notre-reveillon/",
+   "canonical": "https://fr.aleteia.org/2026/12/28/quel-sera-notre-reveillon",
+   "publisher": "Aleteia (Français)",
+   "publisherHome": "https://fr.aleteia.org",
+   "sourceId": "aleteia-fr",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Jean-Étienne Rime",
+   "date": "2026-12-28T14:15:39.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F28%2Fquel-sera-notre-reveillon",
+   "imageCredit": "Aleteia (Français)",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "6f01ac5c46",
+   "slug": "blessing-from-the-father-christmas-2-year-b-6f01ac5c46",
+   "title": "Blessing from the Father (Christmas 2, Year B)",
+   "summary": "When nothing is going right, hope can be found in the One who has authority over all of creation and is good to his word to love us.",
+   "url": "https://livingchurch.org/scripture/sundays-readings/blessing-from-the-father-christmas-2-year-b/",
+   "canonical": "https://livingchurch.org/scripture/sundays-readings/blessing-from-the-father-christmas-2-year-b",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Chuck Alley",
+   "date": "2026-12-28T14:14:51.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/960px-Nativity_MET_DP144434-e1798467110585.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1890fd8324",
+   "slug": "fusillade-dans-un-temple-en-californie-qui-sont-les-sikhs-damerique-1890fd8324",
+   "title": "Fusillade dans un temple en Californie : qui sont les sikhs d’Amérique du Nord ?",
+   "summary": "Six personnes ont été hospitalisées après une fusillade, dimanche 27 décembre, ciblant un temple sikh en Californie. Le mobile reste inconnu, mais le drame ravive l’inquiétude d’une communauté qui compte environ un million de fidèles aux États-Unis et au Canada.",
+   "url": "https://www.la-croix.com/religion/fusillade-dans-un-temple-en-californie-qui-sont-les-sikhs-d-amerique-du-nord-20261228",
+   "canonical": "https://la-croix.com/religion/fusillade-dans-un-temple-en-californie-qui-sont-les-sikhs-d-amerique-du-nord-20261228",
+   "publisher": "La Croix",
+   "publisherHome": "https://www.la-croix.com",
+   "sourceId": "lacroix",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Léopold Desmadryl et Claire Lesegretain",
+   "date": "2026-12-28T14:11:18.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i.la-croix.com/x/2026/12/28/2623454-six-personnes-ont-ete-hospitalisees-et-un-suspect-.jpg",
+   "imageCredit": "La Croix",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "84b66f30fb",
+   "slug": "cardinal-urges-us-to-spare-cuban-people-as-airstrikes-draw-global-84b66f30fb",
+   "title": "Cardinal urges US to spare Cuban people as airstrikes draw global condemnation",
+   "summary": "A Philippine Church leader calls for compassion, humanitarian assistance and dialogue as escalating tensions threaten already struggling Cubans",
+   "url": "https://www.licas.news/2026/12/28/cardinal-urges-us-to-spare-cuban-people-as-airstrikes-draw-global-condemnation/",
+   "canonical": "https://licas.news/2026/12/28/cardinal-urges-us-to-spare-cuban-people-as-airstrikes-draw-global-condemnation",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mark Saludes",
+   "date": "2026-12-28T14:09:14.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian",
+    "global"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/AFP__20261228__E3HU8NQ__v3__HighRes__TopshotCubaUsPoliticsAttack-768x512.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bb5800deec",
+   "slug": "la-fundacion-juan-pablo-ii-premia-al-hospicio-de-vilna-bb5800deec",
+   "title": "La Fundación Juan Pablo II premia al hospicio de Vilna",
+   "summary": "La Fundación Vaticana anuncia que el Premio San Juan Pablo II 2026 ha sido otorgado al Hospicio del Beato Padre Michał Sopoćko en Vilna.",
+   "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/fundacion-juan-pablo-premia-al-hospicio-de-vilna.html",
+   "canonical": "https://vaticannews.va/es/vaticano/news/2026-12/fundacion-juan-pablo-premia-al-hospicio-de-vilna.html",
+   "publisher": "Vatican News (Español)",
+   "publisherHome": "https://www.vaticannews.va/es.html",
+   "sourceId": "vaticannews-es",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T14:04:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Puerto Rico",
+   "countries": [
+    "Puerto Rico"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-10.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "e351073c0e",
+   "slug": "sudan-reunion-del-consejo-de-seguridad-de-la-onu-por-las-tensiones-e351073c0e",
+   "title": "Sudán: reunión del Consejo de Seguridad de la ONU por las tensiones con Etiopía",
+   "summary": "Jartum acusa a Adís Abeba de apoyar a los paramilitares de las Fuerzas de Apoyo Rápido y retira a su embajador. Más de 6. 000 desplazados en las últimas semanas a lo largo de la frontera entre ambos países.",
+   "url": "https://www.vaticannews.va/es/mundo/news/2026-12/sudan-reunion-consejo-seguridad-onu-tensiones-etiopia.html",
+   "canonical": "https://vaticannews.va/es/mundo/news/2026-12/sudan-reunion-consejo-seguridad-onu-tensiones-etiopia.html",
+   "publisher": "Vatican News (Español)",
+   "publisherHome": "https://www.vaticannews.va/es.html",
+   "sourceId": "vaticannews-es",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T14:02:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Ethiopia",
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/08/1798444311365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "ac98bccd5a",
+   "slug": "wcc-condemns-us-attack-against-cuba-calls-for-prayer-for-peace-ac98bccd5a",
+   "title": "WCC condemns US attack against Cuba, calls for prayer for peace",
+   "summary": "World Council of Churches (WCC) general secretary Rev. Prof. Dr Jerry Pillay expressed deep concern regarding military strikes by the United States of America against Cuba.",
+   "url": "https://www.oikoumene.org/news/wcc-condemns-us-attack-against-cuba-calls-for-prayer-for-peace",
+   "canonical": "https://oikoumene.org/news/wcc-condemns-us-attack-against-cuba-calls-for-prayer-for-peace",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:58:33.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "global",
+   "categories": [
+    "global",
+    "government",
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/cuba_hawkey_20051030_022.jpg?itok=gcAcAJ5x",
+   "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "c63c6ce68e",
+   "slug": "over-100-catholic-churches-deconsecrated-in-two-years-in-germany-c63c6ce68e",
+   "title": "Over 100 Catholic churches deconsecrated in two years in Germany",
+   "summary": "In 2024 and 2025, more than 100 Catholic churches in Germany were deconsecrated as the Church there continues to battle dwindling practice of the faith.",
+   "url": "https://cruxnow.com/church-in-europe/2026/12/over-100-catholic-churches-deconsecrated-in-two-years-in-germany/",
+   "canonical": "https://cruxnow.com/church-in-europe/2026/12/over-100-catholic-churches-deconsecrated-in-two-years-in-germany",
+   "publisher": "Crux",
+   "publisherHome": "https://cruxnow.com",
+   "sourceId": "crux",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Crux Now Staff",
+   "date": "2026-12-28T13:57:29.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/cruxnow.com/wp-content/uploads/2026/12/ap-german-church.png?fit=1024%2C478&ssl=1",
+   "imageCredit": "Crux",
+   "alsoReportedBy": []
+  },
   {
    "id": "598fac3b7e",
    "slug": "ausgeweihnachtet-warum-weihnachten-auch-noch-nach-den-feiertagen-598fac3b7e",
@@ -31,6 +648,38 @@
    "imageCredit": "DOMRADIO.DE",
    "alsoReportedBy": [],
    "lang": "de"
+  },
+  {
+   "id": "bccc0b2273",
+   "slug": "a-noite-de-explosoes-em-havana-e-o-temor-de-uma-escalada-bccc0b2273",
+   "title": "A noite de explosões em Havana e o temor de uma escalada",
+   "summary": "O testemunho, a partir da capital cubana, de Paola Larghi, representante do Comitê Internacional para o Desenvolvimento dos Povos (Cisp). Em um país que já enfrenta uma profunda crise econômica, os apagões ultrapassam vinte horas por dia e faltam água e medicamentos.",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/cuba-estados-unidos-trump-eua-ataque-dezembro-havana-guerra.html",
+   "canonical": "https://vaticannews.va/pt/mundo/news/2026-12/cuba-estados-unidos-trump-eua-ataque-dezembro-havana-guerra.html",
+   "publisher": "Vatican News (Português)",
+   "publisherHome": "https://www.vaticannews.va/pt.html",
+   "sourceId": "vaticannews-pt",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:48:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/14/1798465916100.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Português)",
+   "alsoReportedBy": [],
+   "lang": "pt"
   },
   {
    "id": "95eb0e614e",
@@ -89,6 +738,163 @@
    "sections": [],
    "image": "https://www.licas.news/wp-content/uploads/2026/12/journalist-on-the-alter-due-their-ambition-to-take-photos-of-the-visiting-East-Java-Governor-to-Christ-the-King-Church-during-Christmas-vigil-mass-768x489.png",
    "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "6b2a082027",
+   "slug": "sacerdote-en-cuba-tras-ataque-de-estados-unidos-la-primera-bomba-6b2a082027",
+   "title": "Sacerdote en Cuba tras ataque de Estados Unidos: “La primera bomba parecía un trueno”",
+   "summary": "El P. Yosvany Carvajal describió desde La Habana a la Cadena COPE cómo vivió el ataque realizado por los EE. UU. en la madrugada del 28 de diciembre de 2026: \"La primera bomba parecía un trueno\".",
+   "url": "https://www.ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos",
+   "canonical": "https://ewtnnews.com/es/mundo/america/sacerdote-cuba-ataque-estados-unidos",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Nicolás de Cárdenas",
+   "date": "2026-12-28T13:39:59.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/3357ef38-c217-4e64-8703-df610d19d21a?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "5cbe51bbf7",
+   "slug": "homeless-jesus-nachteinsatz-unter-den-kolonnaden-5cbe51bbf7",
+   "title": "Homeless Jesus: Nachteinsatz unter den Kolonnaden",
+   "summary": "„Denn ich war hungrig und ihr habt mir zu essen gegeben\", heißt es im Evangelium. Jede Woche versorgen junge Menschen gemeinsam mit dem Malteserorden Bedürftige mit Essen und Trinken – doch im Mittelpunkt steht das persönliche Miteinander.",
+   "url": "https://www.vaticannews.va/de/vatikan/news/2026-12/homeless-jesus-nachteinsatz-unter-den-kollonaden-malteser.html",
+   "canonical": "https://vaticannews.va/de/vatikan/news/2026-12/homeless-jesus-nachteinsatz-unter-den-kollonaden-malteser.html",
+   "publisher": "Vatican News (Deutsch)",
+   "publisherHome": "https://www.vaticannews.va/de.html",
+   "sourceId": "vaticannews-de",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:39:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/img-4048aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Deutsch)",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "dfc0b48e69",
+   "slug": "au-mozambique-attaque-djihadiste-mortelle-contre-la-communaute-dfc0b48e69",
+   "title": "Au Mozambique, attaque djihadiste mortelle contre la communauté chrétienne de Manlia",
+   "summary": "«Nous avons retrouvé 34 hommes décapités, mais nous ignorons ce qu’il est advenu des autres. Voilà ce qui se passe. Nous vivons cette situation depuis neuf ans», a dénoncé Mgr António Juliasse ce dimanche 27 décembre dans son homélie pour la fête de la Sainte Famille.",
+   "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/mozambique-attaque-djihadiste-contre-la-communaute-manlia.html",
+   "canonical": "https://vaticannews.va/fr/eglise/news/2026-12/mozambique-attaque-djihadiste-contre-la-communaute-manlia.html",
+   "publisher": "Vatican News (Français)",
+   "publisherHome": "https://www.vaticannews.va/fr.html",
+   "sourceId": "vaticannews-fr",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:36:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/22/23/1797977563365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Français)",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "18790da30f",
+   "slug": "etats-unis-cuba-apres-les-frappes-a-la-havane-lescalade-redoutee-18790da30f",
+   "title": "États-Unis–Cuba : après les frappes à La Havane, l’escalade redoutée",
+   "summary": "Donald Trump a annoncé lundi que les États-Unis avaient mené une frappe visant à éliminer un « important programme de drones » à Cuba, et mis en garde le gouvernement communiste contre toute riposte.",
+   "url": "https://fr.aleteia.org/2026/12/28/etats-unis-cuba-apres-les-frappes-a-la-havane-lescalade-redoutee/",
+   "canonical": "https://fr.aleteia.org/2026/12/28/etats-unis-cuba-apres-les-frappes-a-la-havane-lescalade-redoutee",
+   "publisher": "Aleteia (Français)",
+   "publisherHome": "https://fr.aleteia.org",
+   "sourceId": "aleteia-fr",
+   "kind": "christian",
+   "tier": 3,
+   "author": "La rédaction d'Aleteia",
+   "date": "2026-12-28T13:32:17.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F28%2Fetats-unis-cuba-apres-les-frappes-a-la-havane-lescalade-redoutee",
+   "imageCredit": "Aleteia (Français)",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "95afcd46e0",
+   "slug": "us-raid-targets-military-facility-and-naval-shipyard-in-cuba-95afcd46e0",
+   "title": "US raid targets military facility and naval shipyard in Cuba",
+   "summary": "The United States launches a strike on a military facility and naval shipyard in the port of Havana, targeting what Washington describes as Cuba’s offensive drone and missile program.",
+   "url": "https://www.vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html",
+   "canonical": "https://vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:31:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "government"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/14/1798462920698.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
    "alsoReportedBy": []
   },
   {
@@ -216,6 +1022,72 @@
    "lang": "de"
   },
   {
+   "id": "3152eb0d40",
+   "slug": "inicia-en-odz-el-encuentro-de-taize-con-9-mil-jovenes-de-toda-europa-3152eb0d40",
+   "title": "Inicia en Łódź el encuentro de Taizé con 9 mil jóvenes de toda Europa",
+   "summary": "Ha comenzado en Polonia la 49ª edición del encuentro de oración y comunión. Participan 58 parroquias y están presentes 500 voluntarios que han rezado juntos y repartido comidas acompañados por el arzobispo Krajewski.",
+   "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/lodz-encuentro-taize-9-mil-jovenes-europa.html",
+   "canonical": "https://vaticannews.va/es/iglesia/news/2026-12/lodz-encuentro-taize-9-mil-jovenes-europa.html",
+   "publisher": "Vatican News (Español)",
+   "publisherHome": "https://www.vaticannews.va/es.html",
+   "sourceId": "vaticannews-es",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:10:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Poland",
+   "countries": [
+    "Poland"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-08.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "9a1906f147",
+   "slug": "le-saint-siege-suit-de-pres-la-situation-a-cuba-apres-lattaque-des-9a1906f147",
+   "title": "Le Saint-Siège suit de près la situation à Cuba, après l'attaque des États-Unis",
+   "summary": "Le président américain revendiqué «un succès total» ce lundi 28 décembre après un raid de son pays contre une installation militaire et un chantier naval dans le port de La Havane.",
+   "url": "https://www.vaticannews.va/fr/monde/news/2026-12/attaques-des-etats-unis-sur-cuba-eglise-la-havane.html",
+   "canonical": "https://vaticannews.va/fr/monde/news/2026-12/attaques-des-etats-unis-sur-cuba-eglise-la-havane.html",
+   "publisher": "Vatican News (Français)",
+   "publisherHome": "https://www.vaticannews.va/fr.html",
+   "sourceId": "vaticannews-fr",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:05:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States",
+    "Vatican City"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/11/1798452434779.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Français)",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
    "id": "a9e23e09db",
    "slug": "priestly-formation-and-evangelization-with-cardinal-thomas-collins-a9e23e09db",
    "title": "Priestly formation and evangelization, with Cardinal Thomas Collins",
@@ -301,6 +1173,38 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/b2355af3-8372-49f2-a5d7-b90dd011b839?f=auto",
    "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "8830e1f647",
+   "slug": "ataque-de-ee-uu-a-cuba-incursion-contra-una-instalacion-militar-8830e1f647",
+   "title": "Ataque de EE. UU. a Cuba: Incursión contra una instalación militar",
+   "summary": "La operación, llevada a cabo durante la noche, tuvo como objetivo el puerto de La Habana y dejó una persona herida. Trump: «Éxito total». Díaz-Canel: ataque «injustificado». La Santa Sede sigue con atención la situación en Cuba.",
+   "url": "https://www.vaticannews.va/es/mundo/news/2026-12/ataque-de-eeuu-a-cuba-incursion-contra-instalacion-militar.html",
+   "canonical": "https://vaticannews.va/es/mundo/news/2026-12/ataque-de-eeuu-a-cuba-incursion-contra-instalacion-militar.html",
+   "publisher": "Vatican News (Español)",
+   "publisherHome": "https://www.vaticannews.va/es.html",
+   "sourceId": "vaticannews-es",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:00:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/13/1798462615218.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Español)",
    "alsoReportedBy": [],
    "lang": "es"
   },
@@ -666,6 +1570,38 @@
    "alsoReportedBy": []
   },
   {
+   "id": "6b1fe73f66",
+   "slug": "rd-congo-casos-de-ebola-superam-14-mil-6b1fe73f66",
+   "title": "RD Congo: casos de Ebola superam 14 mil",
+   "summary": "Mais de 7 mil pessoas morreram desde o início da epidemia, a segunda mais letal já registrada. No leste do país, os confrontos armados e as agressões contra profissionais de saúde dificultam os esforços para conter a propagação do vírus.",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/rs-congo-ebola-supera-14-mil-casos.html",
+   "canonical": "https://vaticannews.va/pt/mundo/news/2026-12/rs-congo-ebola-supera-14-mil-casos.html",
+   "publisher": "Vatican News (Português)",
+   "publisherHome": "https://www.vaticannews.va/pt.html",
+   "sourceId": "vaticannews-pt",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T12:12:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/25/13/1798201612902.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Português)",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
    "id": "326c34a08e",
    "slug": "rdc-para-o-cardeal-ambongo-governar-e-prever-e-antecipar-326c34a08e",
    "title": "RDC: para o cardeal Ambongo, “governar é prever e antecipar”",
@@ -804,9 +1740,9 @@
    "country": "International",
    "countries": [],
    "region": "global",
-   "category": "events",
+   "category": "leaders",
    "categories": [
-    "events"
+    "leaders"
    ],
    "sections": [
     "history"
@@ -842,7 +1778,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/SEEK26_C_Applegate-80_uuqo3j?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/28/thousands-of-catholics-to-gather-in-san-antonio-and-columbus-ohio-for-seek-2027/",
+     "canonical": "https://catholicworldreport.com/2026/12/28/thousands-of-catholics-to-gather-in-san-antonio-and-columbus-ohio-for-seek-2027",
+     "date": "2026-12-28T12:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "d764096b7c",
@@ -1542,7 +2485,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/0697427b-4370-40b4-8af1-429f4fd41c5a?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/28/nashville-catholic-school-spearheads-student-farm-in-the-spirit-of-laudato-si/",
+     "canonical": "https://catholicworldreport.com/2026/12/28/nashville-catholic-school-spearheads-student-farm-in-the-spirit-of-laudato-si",
+     "date": "2026-12-28T11:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "08b10f0b87",
@@ -2589,7 +3539,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/images/massacre-of-the-innocents?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/28/meet-the-holy-innocents-the-infant-martyrs-who-died-for-baby-jesus-2/",
+     "canonical": "https://catholicworldreport.com/2026/12/28/meet-the-holy-innocents-the-infant-martyrs-who-died-for-baby-jesus-2",
+     "date": "2026-12-28T09:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "2e51d642fd",
@@ -3035,6 +3992,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "79bcc0f7a7",
+   "slug": "christianity-under-threat-in-nigeria-intersociety-accuses-clerics-79bcc0f7a7",
+   "title": "Christianity under threat in Nigeria, InterSociety accuses clerics, govs of complicity",
+   "summary": "Says many Christian leaders ‘ve abandoned faith defence for politics, money …Names Bishops Anagbe, Onah as exceptions, urges Christian laity to rise By Steve Oko UMUAHIA – The International Society ...",
+   "url": "https://www.vanguardngr.com/2026/12/christianity-under-threat-in-nigeria-intersociety-accuses-clerics-govs-of-complicity/",
+   "canonical": "https://vanguardngr.com/2026/12/christianity-under-threat-in-nigeria-intersociety-accuses-clerics-govs-of-complicity",
+   "publisher": "Vanguard",
+   "publisherHome": "https://vanguardngr.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T05:55:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
    "id": "1844070ec9",
    "slug": "whos-analyzing-the-data-for-your-churchs-growth-and-health-1844070ec9",
    "title": "Who’s analyzing the data for your church’s growth and health?",
@@ -3194,6 +4180,65 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/1000w_q95.jpg.jpg?fit=150%2C64&ssl=1",
    "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "41f3267b2d",
+   "slug": "pope-leo-adopts-chow-chow-puppy-called-max-41f3267b2d",
+   "title": "Pope Leo adopts chow chow puppy called Max",
+   "summary": "A year and a half after the Vatican announced “habemus papam”, it now seems to be a case of “habemus canem” for Pope Leo XIV.",
+   "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/pope-leo-adopts-chow-chow-131109224.html",
+   "canonical": "https://yahoo.com/lifestyle/pets-animals/articles/pope-leo-adopts-chow-chow-131109224.html",
+   "publisher": "Yahoo Life",
+   "publisherHome": "https://yahoo.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T05:11:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://s.yimg.com/lo/mysterio/api/1a8be724cf772ed2d7736a843136b967720a0eb4510aae7a7e8ababc329549dc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F33ae6fc9b585abf0c0f10f4944235970.jpg",
+   "imageCredit": "Yahoo",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3573fb2b8c",
+   "slug": "pope-leo-reportedly-receives-puppy-from-peru-3573fb2b8c",
+   "title": "Pope Leo reportedly receives puppy from Peru",
+   "summary": "Pope Leo XIV has reportedly welcomed Max, a cream-colored chow chow puppy gifted by Catholics in Peru, into his Vatican household. Nuns help care for the playful dog, whose presence may require an ...",
+   "url": "https://ijr.com/discover/world-2026-12-27-pope-leo-reportedly-receives-puppy-peru-f4975d90",
+   "canonical": "https://ijr.com/discover/world-2026-12-27-pope-leo-reportedly-receives-puppy-peru-f4975d90",
+   "publisher": "Independent Journal Review",
+   "publisherHome": "https://ijr.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T05:11:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Peru",
+   "countries": [
+    "Peru",
+    "Vatican City"
+   ],
+   "region": "south-america",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -3494,6 +4539,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "65de867bd0",
+   "slug": "pope-leos-new-chow-chow-puppy-max-melts-hearts-65de867bd0",
+   "title": "Pope Leo’s New Chow Chow Puppy, Max, Melts Hearts",
+   "summary": "The Pope ’s new companion is a Chow Chow named Max, part of an ancient Chinese breed known for their fluffy white fur and distinctive mane-like appearance around their head and shoulders.",
+   "url": "https://www.newsweek.com/pope-leo-new-chow-chow-puppy-max-melts-hearts-12879787",
+   "canonical": "https://newsweek.com/pope-leo-new-chow-chow-puppy-max-melts-hearts-12879787",
+   "publisher": "Newsweek",
+   "publisherHome": "https://newsweek.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T04:05:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-3-2-Split-Screen-8-2.png?w=1200&crop=1",
+   "imageCredit": "Newsweek",
+   "alsoReportedBy": []
+  },
+  {
    "id": "0293728797",
    "slug": "new-zealands-archbishops-set-christmas-against-a-hard-year-at-home-0293728797",
    "title": "New Zealand’s archbishops set Christmas against a hard year at home and in the Pacific",
@@ -3582,6 +4656,38 @@
    "alsoReportedBy": []
   },
   {
+   "id": "84c7e5807f",
+   "slug": "pope-leo-xiv-puts-truth-at-the-heart-of-christian-unity-84c7e5807f",
+   "title": "Pope Leo XIV Puts Truth at the Heart of Christian Unity",
+   "summary": "On Nov. 30, the feast of St. Andrew, a Vatican delegation read a message from Pope Leo XIV at the close of the Divine Liturgy at the Phanar. Full communion, the Pope wrote to Ecumenical Patriarch ...",
+   "url": "https://www.ncregister.com/commentaries/solzhenitsyn-pope-leo-catholic-orthodox-unity",
+   "canonical": "https://ncregister.com/commentaries/solzhenitsyn-pope-leo-catholic-orthodox-unity",
+   "publisher": "National Catholic Register",
+   "publisherHome": "https://ncregister.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T02:59:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "global",
+   "categories": [
+    "global",
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://publisher-assets.ncregister.com/pb-ncregister/swp/hv9hms/media/20261216171240_b8574553ce327d4ca3d35ca84c9c9cfad7bc34f04eb6bdc2c266ff54c358569a.jpg",
+   "imageCredit": "National Catholic Register",
+   "alsoReportedBy": []
+  },
+  {
    "id": "e80672dd2d",
    "slug": "archbishop-of-dublin-sets-le-brocquys-human-child-beside-the-christ-e80672dd2d",
    "title": "Archbishop of Dublin sets le Brocquy’s “Human Child” beside the Christ child",
@@ -3664,6 +4770,35 @@
    "sections": [],
    "image": "https://anglican.ink/wp-content/uploads/2025/04/Nestor-Poltic.webp",
    "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bc6b9f7a99",
+   "slug": "dozens-of-christians-were-killed-by-islamic-terrorists-in-mozambique-bc6b9f7a99",
+   "title": "Dozens of Christians Were Killed by Islamic Terrorists in Mozambique",
+   "summary": "HORRIFYING: 34 Christians, including children and the elderly, were brutally BEHEADED inside a church by an Islamic terrorist group in Mozambique. Christians are the most persecuted religious group in ...",
+   "url": "https://townhall.com/news/amy-curtis/2026/12/28/christians-killed-in-mozambique-n2688759",
+   "canonical": "https://townhall.com/news/amy-curtis/2026/12/28/christians-killed-in-mozambique-n2688759",
+   "publisher": "townhall.com",
+   "publisherHome": "https://townhall.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T00:30:00.000Z",
+   "firstSeen": "2026-12-28T15:38:59.892Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://media.townhall.com/cdn/hodl/2026/211/ba9fed06-4e9c-4b29-8fe5-c4152b5759f9-1200x630.jpg",
+   "imageCredit": "Townhall",
    "alsoReportedBy": []
   },
   {
@@ -3820,6 +4955,12 @@
      "url": "https://www.ncregister.com/cna/ewtn-news-xxvii-vietnam-invites-pope",
      "canonical": "https://ncregister.com/cna/ewtn-news-xxvii-vietnam-invites-pope",
      "date": "2026-12-27T17:54:00.000Z"
+    },
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/27/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control/",
+     "canonical": "https://catholicworldreport.com/2026/12/27/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control",
+     "date": "2026-12-27T22:45:15.000Z"
     }
    ]
   },
@@ -3880,7 +5021,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/7f15a2a6-9173-4662-a68d-9c2c85995c21?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/27/faces-of-mary-and-jesus-torn-off-statue-outside-church-in-france/",
+     "canonical": "https://catholicworldreport.com/2026/12/27/faces-of-mary-and-jesus-torn-off-statue-outside-church-in-france",
+     "date": "2026-12-27T22:11:50.000Z"
+    }
+   ]
   },
   {
    "id": "aae8a49604",
@@ -64963,455 +66111,6 @@
      "url": "https://www.newsobserver.com/news/nation-world/world/article318588173.html",
      "canonical": "https://newsobserver.com/news/nation-world/world/article318588173.html",
      "date": "2026-12-16T05:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "395d28960f",
-   "slug": "bill-gothard-dies-at-92-395d28960f",
-   "title": "Bill Gothard dies at 92",
-   "summary": "Bill Gothard, whose seminars shaped evangelical family culture before his fall from grace, died Dec. 15 at age 92. Gothard, who never married, was considered an evangelical expert on families and parenting in the 1970s and ’80s, holding massive seminars...",
-   "url": "https://baptistnews.com/article/bill-gothard-dies-at-92/",
-   "canonical": "https://baptistnews.com/article/bill-gothard-dies-at-92",
-   "publisher": "Baptist News Global",
-   "publisherHome": "https://baptistnews.com",
-   "sourceId": "bng",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Mark Wingfield",
-   "date": "2026-12-16T02:52:52.000Z",
-   "firstSeen": "2026-12-16T03:46:28.321Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2023/06/Screenshot-2023-06-06-at-11.16.30-PM.png?fit=150%2C150&ssl=1",
-   "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5c9e572256",
-   "slug": "rights-groups-urge-pakistan-province-to-pass-sanitation-workers-bill-5c9e572256",
-   "title": "Rights groups urge Pakistan province to pass sanitation workers’ bill",
-   "summary": "Amnesty International and eight other organizations on Thursday (Dec. 10) urged Pakistan's Punjab province to quickly pass a bill that would set binding safety standards for sanitation workers and ban discrimination based on religion, caste and inherited occupation.",
-   "url": "https://www.christiandaily.com/news/rights-groups-urge-pakistan-province-to-pass-sanitation-workers-bill",
-   "canonical": "https://christiandaily.com/news/rights-groups-urge-pakistan-province-to-pass-sanitation-workers-bill",
-   "publisher": "Christian Daily International",
-   "publisherHome": "https://www.christiandaily.com",
-   "sourceId": "christiandaily",
-   "kind": "christian",
-   "tier": 2,
-   "author": "",
-   "date": "2026-12-16T02:52:00.000Z",
-   "firstSeen": "2026-12-16T03:46:28.321Z",
-   "country": "Pakistan",
-   "countries": [
-    "Pakistan"
-   ],
-   "region": "asia",
-   "category": "religious-freedom",
-   "categories": [
-    "religious-freedom"
-   ],
-   "sections": [],
-   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4539.png",
-   "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "3f480b281a",
-   "slug": "the-archbishop-of-canterbury-shares-an-advent-message-for-the-3f480b281a",
-   "title": "The Archbishop of Canterbury shares an Advent message for the Anglican Communion",
-   "summary": "The Archbishop of Canterbury, Sarah Mullally, has shared an Advent message for the Anglican Communion, giving thanks for the gift of the global Anglican family and its faithful witness around the ...",
-   "url": "https://www.anglicannews.org/news/2026/12/the-archbishop-of-canterbury-shares-an-advent-message-for-the-anglican-communion.aspx",
-   "canonical": "https://anglicannews.org/news/2026/12/the-archbishop-of-canterbury-shares-an-advent-message-for-the-anglican-communion.aspx",
-   "publisher": "Anglican Communion News Service",
-   "publisherHome": "https://anglicannews.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-16T01:47:00.000Z",
-   "firstSeen": "2026-12-16T15:02:02.608Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://anglican.ink/wp-content/uploads/2026/11/featured-crop-17.jpg",
-   "imageCredit": "Anglican Ink",
-   "alsoReportedBy": [
-    {
-     "publisher": "Anglican Ink",
-     "url": "https://anglican.ink/2026/12/18/archbishop-of-canterburys-advent-message-to-the-anglican-communion/",
-     "canonical": "https://anglican.ink/2026/12/18/archbishop-of-canterburys-advent-message-to-the-anglican-communion",
-     "date": "2026-12-18T15:59:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "4ee13467b5",
-   "slug": "the-mother-and-child-and-the-great-sign-of-advent-4ee13467b5",
-   "title": "The Mother and Child and the Great Sign of Advent",
-   "summary": "During Advent, the world turns its attention to a tender and moving sign of the Mother and Child. This is the great sign of salvation prophesied by Isaiah: Therefore the Lord himself will give you",
-   "url": "https://www.catholicworldreport.com/2026/12/15/the-mother-and-child-and-the-great-sign-of-advent/",
-   "canonical": "https://catholicworldreport.com/2026/12/15/the-mother-and-child-and-the-great-sign-of-advent",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Dr. R. Jared Staudt",
-   "date": "2026-12-16T00:51:04.000Z",
-   "firstSeen": "2026-12-16T01:57:54.400Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2026/12/Regina-Angelorum-detail-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c773fd4cca",
-   "slug": "no-nigerian-pastor-qualified-to-run-ministry-daddy-freeze-c773fd4cca",
-   "title": "No Nigerian pastor qualified to run ministry - Daddy Freeze",
-   "summary": "Media personality, Daddy Freeze has weighed in on the controversy surrounding the founder of Harvesters International Christian Centre, Pastor ...",
-   "url": "https://dailypost.ng/2026/12/16/no-nigerian-pastor-qualified-to-run-ministry-daddy-freeze/",
-   "canonical": "https://dailypost.ng/2026/12/16/no-nigerian-pastor-qualified-to-run-ministry-daddy-freeze",
-   "publisher": "Daily Post Nigeria",
-   "publisherHome": "https://dailypost.ng",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-16T00:49:00.000Z",
-   "firstSeen": "2026-12-16T09:34:38.391Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://dailypost.ng/cms-api/media/file/Daddy%20Freeze.jpeg",
-   "imageCredit": "Daily Post Nigeria",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ce26a65024",
-   "slug": "church-in-nigeria-faces-sea-of-troubles-over-moral-accountability-ce26a65024",
-   "title": "Church In Nigeria Faces Sea Of Troubles Over Moral Accountability",
-   "summary": "The Nigerian church is facing growing concerns over moral bankruptcy, declining public confidence and institutional accountability, as controversies surrounding prominent religious leaders, ...",
-   "url": "https://independent.ng/church-in-nigeria-faces-sea-of-troubles-over-moral-accountability/",
-   "canonical": "https://independent.ng/church-in-nigeria-faces-sea-of-troubles-over-moral-accountability",
-   "publisher": "Independent Newspaper Nigeria",
-   "publisherHome": "https://independent.ng",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-16T00:47:00.000Z",
-   "firstSeen": "2026-12-16T09:34:38.391Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://independent.ng/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-08.49.26.jpeg",
-   "imageCredit": "Independent Newspaper Nigeria",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "03f50464f0",
-   "slug": "christmas-begins-at-home-03f50464f0",
-   "title": "Christmas begins at home",
-   "summary": "From Iraqi hymns to a stunning front-yard nativity, six Sydney households tell how they keep Christ at the heart of Christmas.",
-   "url": "https://catholicweekly.com.au/christmas-in-sydney/?utm_source=rss&utm_medium=rss&utm_campaign=christmas-in-sydney",
-   "canonical": "https://catholicweekly.com.au/christmas-in-sydney",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Elizabeth Nunes",
-   "date": "2026-12-16T00:31:03.000Z",
-   "firstSeen": "2026-12-16T01:57:54.400Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2026/12/GT10546-scaled.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "dff88bab41",
-   "slug": "bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-dff88bab41",
-   "title": "Bishop Walkowiak bans use of kneelers for receiving Communion in Grand Rapids Diocese",
-   "summary": "Catholics cannot be denied Communion if they continue to kneel, but parishes will not be allowed to accommodate the practice by setting up kneelers.",
-   "url": "https://www.ewtnnews.com/world/us/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese",
-   "canonical": "https://ewtnnews.com/world/us/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Tyler Arnold",
-   "date": "2026-12-15T23:26:00.000Z",
-   "firstSeen": "2026-12-16T01:57:54.400Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/SEEKFortWorth1010226_n8nxix?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/15/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese/",
-     "canonical": "https://catholicworldreport.com/2026/12/15/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese",
-     "date": "2026-12-15T23:26:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "5fee63ceaf",
-   "slug": "philippa-martyr-taking-a-moment-with-mary-5fee63ceaf",
-   "title": "Philippa Martyr: Taking a moment with Mary",
-   "summary": "Take your current weariness and the aching merry-go-round in your head and stop just for a moment, says Philippa Martyr",
-   "url": "https://catholicweekly.com.au/philippa-martyr-taking-a-moment-with-mary/?utm_source=rss&utm_medium=rss&utm_campaign=philippa-martyr-taking-a-moment-with-mary",
-   "canonical": "https://catholicweekly.com.au/philippa-martyr-taking-a-moment-with-mary",
-   "publisher": "The Catholic Weekly",
-   "publisherHome": "https://www.catholicweekly.com.au",
-   "sourceId": "catholicweekly",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Dr Philippa Martyr",
-   "date": "2026-12-15T23:19:26.000Z",
-   "firstSeen": "2026-12-16T00:09:37.532Z",
-   "country": "Australia",
-   "countries": [
-    "Australia"
-   ],
-   "region": "oceania",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://catholicweekly.com.au/wp-content/uploads/2024/11/1024px-The_Annunciation_MET_DT404-e1776234316245.jpg",
-   "imageCredit": "The Catholic Weekly",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c7c1a36a50",
-   "slug": "with-ortega-wavering-could-change-come-for-church-in-nicaragua-c7c1a36a50",
-   "title": "With Ortega wavering, could change come for Church in Nicaragua?",
-   "summary": "Speculation in Nicaragua is spreading as dictator Daniel Ortega has almost disappeared from the public eye, and local media reports that he is hospitalized and in precarious health.",
-   "url": "https://www.pillarcatholic.com/p/with-ortega-wavering-could-change",
-   "canonical": "https://pillarcatholic.com/p/with-ortega-wavering-could-change",
-   "publisher": "The Pillar",
-   "publisherHome": "https://www.pillarcatholic.com",
-   "sourceId": "pillar",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Edgar Beltrán",
-   "date": "2026-12-15T23:00:33.000Z",
-   "firstSeen": "2026-12-16T00:09:37.532Z",
-   "country": "Nicaragua",
-   "countries": [
-    "Nicaragua"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://substackcdn.com/image/fetch/$s_!Gkj7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fb99847-7117-475f-80e5-1a44d9354cec_1024x662.jpeg",
-   "imageCredit": "The Pillar",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c72efa9f6b",
-   "slug": "pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-c72efa9f6b",
-   "title": "Pope Leo orders apostolic visitation of Diocese of Las Cruces in New Mexico",
-   "summary": "Pope Leo XIV has ordered an apostolic visitation of the Diocese of Las Cruces, New Mexico, Bishop Peter Baldacchino announced in a Dec. 10 letter to faithful. The post Pope Leo orders apostolic visitation of Diocese of Las Cruces in New Mexico first appeared on OSV News .",
-   "url": "https://www.osvnews.com/pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-mexico",
-   "canonical": "https://osvnews.com/pope-leo-orders-apostolic-visitation-of-diocese-of-las-cruces-in-new-mexico",
-   "publisher": "OSV News",
-   "publisherHome": "https://www.osvnews.com",
-   "sourceId": "osv",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Gina Christian",
-   "date": "2026-12-15T22:54:13.000Z",
-   "firstSeen": "2026-12-16T00:09:37.532Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261215T1700-LAS-CRUCES-APOSTOLIC-VISITATION-1832469-682x1024.jpg",
-   "imageCredit": "OSV News",
-   "alsoReportedBy": [
-    {
-     "publisher": "National Catholic Reporter",
-     "url": "https://www.ncronline.org/news/pope-leo-orders-apostolic-visitation-diocese-las-cruces-new-mexico",
-     "canonical": "https://ncronline.org/news/pope-leo-orders-apostolic-visitation-diocese-las-cruces-new-mexico",
-     "date": "2026-12-16T18:13:58.000Z"
-    },
-    {
-     "publisher": "Albuquerque Journal",
-     "url": "https://www.abqjournal.com/news/pope-orders-evaluation-of-las-cruces-diocese/3182514",
-     "canonical": "https://abqjournal.com/news/pope-orders-evaluation-of-las-cruces-diocese/3182514",
-     "date": "2026-12-16T08:37:00.000Z"
-    },
-    {
-     "publisher": "KRWG Public Media",
-     "url": "https://www.krwg.org/krwg-news/2026-12-17/vatican-orders-apostolic-visitation-to-diocese-of-las-cruces",
-     "canonical": "https://krwg.org/krwg-news/2026-12-17/vatican-orders-apostolic-visitation-to-diocese-of-las-cruces",
-     "date": "2026-12-17T05:24:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "bcf8827f81",
-   "slug": "california-judge-to-fine-christian-charities-1-million-for-abortion-bcf8827f81",
-   "title": "California judge to fine Christian charities $1 million for abortion pill reversals",
-   "summary": "A tentative California ruling looks to fine Christian charities RealOption and Heartbeat International for offering abortion pill reversal options to women.",
-   "url": "https://www.ewtnnews.com/world/us/california-judge-to-fine-christian-charities-usd1-million-for-abortion-pill-reversals",
-   "canonical": "https://ewtnnews.com/world/us/california-judge-to-fine-christian-charities-usd1-million-for-abortion-pill-reversals",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kate Quiñones",
-   "date": "2026-12-15T22:46:00.000Z",
-   "firstSeen": "2026-12-16T01:57:54.400Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/2de9db98-68f5-45e8-9324-89278fb9e2a4?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/15/california-judge-to-fine-christian-charities-1-million-for-abortion-pill-reversals/",
-     "canonical": "https://catholicworldreport.com/2026/12/15/california-judge-to-fine-christian-charities-1-million-for-abortion-pill-reversals",
-     "date": "2026-12-15T22:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "2dd5fff254",
-   "slug": "new-catholic-group-seeks-to-unite-pro-life-and-environmental-causes-2dd5fff254",
-   "title": "New Catholic group seeks to unite pro-life and environmental causes",
-   "summary": "Founded by two Catholics with backgrounds in the pro-life movement and environmental policy, Vita et Terra plans to launch a parish toolkit and podcast to encourage greater care for creation",
-   "url": "https://thecatholicherald.com/article/new-catholic-group-seeks-to-unite-pro-life-and-environmental-causes",
-   "canonical": "https://thecatholicherald.com/article/new-catholic-group-seeks-to-unite-pro-life-and-environmental-causes",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Christine Rousselle",
-   "date": "2026-12-15T22:10:05.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Screenshot%202026-12-15%20at%205.09.11%E2%80%AFPM.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "19af47ff68",
-   "slug": "japans-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit-19af47ff68",
-   "title": "Japan’s bishops report 1 abuse allegation in latest safeguarding audit",
-   "summary": "The allegation concerned an incident more than 20 years old, and the accused is dead, the conference’s Safeguarding Committee said.",
-   "url": "https://www.ewtnnews.com/world/asia-pacific/japan-s-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit",
-   "canonical": "https://ewtnnews.com/world/asia-pacific/japan-s-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "EWTN News Staff",
-   "date": "2026-12-15T22:06:54.000Z",
-   "firstSeen": "2026-12-16T00:09:37.532Z",
-   "country": "Japan",
-   "countries": [
-    "Japan"
-   ],
-   "region": "asia",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/images/Tokyo%20cathedral%20Sira%20Anamwong%20Shutterstock?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/15/japans-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit/",
-     "canonical": "https://catholicworldreport.com/2026/12/15/japans-bishops-report-1-abuse-allegation-in-latest-safeguarding-audit",
-     "date": "2026-12-15T22:06:54.000Z"
     }
    ]
   }
