@@ -1,7 +1,419 @@
 {
- "updated": "2026-12-28T19:01:17.503Z",
- "count": 2198,
+ "updated": "2026-12-28T20:50:52.374Z",
+ "count": 2202,
  "articles": [
+  {
+   "id": "c67f60aa6f",
+   "slug": "exiled-nicaraguan-bishop-priests-celebrate-christmas-in-rome-c67f60aa6f",
+   "title": "Exiled Nicaraguan bishop, priests celebrate Christmas in Rome",
+   "summary": "Exiled bishops and priests \"find ourselves outside our homeland because of the religious persecution taking place in Nicaragua under the Ortega-Murillo dictatorship.\"",
+   "url": "https://www.ewtnnews.com/world/americas/exiled-nicaraguan-bishop-priests-celebrate-christmas-in-rome",
+   "canonical": "https://ewtnnews.com/world/americas/exiled-nicaraguan-bishop-priests-celebrate-christmas-in-rome",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Walter Sánchez Silva",
+   "date": "2026-12-28T20:10:24.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "Nicaragua",
+   "countries": [
+    "Nicaragua",
+    "Italy"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "events"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/e6dd5211-050f-467c-aa20-279f140535de?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d52594729a",
+   "slug": "caritas-cuba-hace-un-primer-balance-tras-ataques-de-estados-unidos-d52594729a",
+   "title": "Cáritas Cuba hace un primer balance tras ataques de Estados Unidos",
+   "summary": "Tras la operación militar estadounidense realizada este 28 de diciembre en una instalación militar de La Habana, capital de Cuba, la Cáritas de este país presentó un primer balance.",
+   "url": "https://www.vidanuevadigital.com/2026/12/28/caritas-cuba-hace-un-primer-balance-tras-ataques-de-estados-unidos-en-cuba/",
+   "canonical": "https://vidanuevadigital.com/2026/12/28/caritas-cuba-hace-un-primer-balance-tras-ataques-de-estados-unidos-en-cuba",
+   "publisher": "Vida Nueva",
+   "publisherHome": "https://www.vidanuevadigital.com",
+   "sourceId": "vidanueva",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Ángel Morillo",
+   "date": "2026-12-28T20:07:15.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://www.vidanuevadigital.com/wp-content/uploads/2026/12/cuba-2.png",
+   "imageCredit": "Vida Nueva",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "4f7dfad8c3",
+   "slug": "a-jesus-challenge-for-2027-4f7dfad8c3",
+   "title": "A Jesus challenge for 2027",
+   "summary": "As one year draws to an end and the dawn of a new year rises it’s a good time to reflect upon how we are growing and maturing in Christ.",
+   "url": "https://www.christiandaily.com/news/a-jesus-challenge-for-2027",
+   "canonical": "https://christiandaily.com/news/a-jesus-challenge-for-2027",
+   "publisher": "Christian Daily International",
+   "publisherHome": "https://www.christiandaily.com",
+   "sourceId": "christiandaily",
+   "kind": "christian",
+   "tier": 2,
+   "author": "",
+   "date": "2026-12-28T20:00:00.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4563.jpg",
+   "imageCredit": "Christian Daily International",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7b4bc203d3",
+   "slug": "que-ocurre-si-un-sacerdote-no-puede-continuar-con-la-misa-7b4bc203d3",
+   "title": "¿Qué ocurre si un sacerdote no puede continuar con la Misa?",
+   "summary": "La trágica historia de un sacerdote que falleció durante una Misa plantea la cuestión de qué ocurre en tales circunstancias.",
+   "url": "https://es.aleteia.org/2026/12/28/que-ocurre-si-un-sacerdote-no-puede-continuar-con-la-misa/",
+   "canonical": "https://es.aleteia.org/2026/12/28/que-ocurre-si-un-sacerdote-no-puede-continuar-con-la-misa",
+   "publisher": "Aleteia (Español)",
+   "publisherHome": "https://es.aleteia.org",
+   "sourceId": "aleteia-es",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Greg Kandra",
+   "date": "2026-12-28T19:42:53.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=es&slug=2026%2F12%2F28%2Fque-ocurre-si-un-sacerdote-no-puede-continuar-con-la-misa",
+   "imageCredit": "Aleteia (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "e068518a53",
+   "slug": "an-open-letter-on-the-united-states-military-strikes-on-cuba-e068518a53",
+   "title": "An open letter on the United States military strikes on Cuba",
+   "summary": "To our sisters and brothers in the churches of Cuba, to the Government of the United States of America, and to churches and people of goodwill everywhere . Dear Siblings, dear friends, Nine months ago we were in Havana together.",
+   "url": "https://www.oikoumene.org/resources/documents/an-open-letter-on-the-united-states-military-strikes-on-cuba",
+   "canonical": "https://oikoumene.org/resources/documents/an-open-letter-on-the-united-states-military-strikes-on-cuba",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T19:30:54.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government",
+    "global",
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2ee68fe6f4",
+   "slug": "leaders-of-faith-based-groups-churches-send-open-letter-on-us-2ee68fe6f4",
+   "title": "Leaders of faith-based groups, churches send open letter on US military strikes on Cuba",
+   "summary": "Leaders of seven faith-based groups and churches—including Rev. Prof. Dr Jerry Pillay general secretary, World Council of Churches; Rev. Philip Vinod Peacock, general secretary, World Communion of Reformed Churches; Rt Rev.",
+   "url": "https://www.oikoumene.org/news/leaders-of-faith-based-groups-churches-send-open-letter-on-us-military-strikes-on-cuba",
+   "canonical": "https://oikoumene.org/news/leaders-of-faith-based-groups-churches-send-open-letter-on-us-military-strikes-on-cuba",
+   "publisher": "World Council of Churches",
+   "publisherHome": "https://www.oikoumene.org",
+   "sourceId": "wcc",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T19:26:54.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "United States",
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government",
+    "global"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/cuba_hawkey_20160123_113.jpg?itok=3VUPvFiG",
+   "imageCredit": "World Council of Churches",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7a089d1975",
+   "slug": "king-charless-christmas-speech-calls-for-compassion-in-an-age-of-7a089d1975",
+   "title": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
+   "summary": "While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year.",
+   "url": "https://religionnews.com/2026/12/28/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances/",
+   "canonical": "https://religionnews.com/2026/12/28/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Pan Pylas, Sylvia Hui",
+   "date": "2026-12-28T19:23:40.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "7b7b64a67e",
+   "slug": "thousands-gather-for-christmas-in-bethlehem-with-cautious-hope-7b7b64a67e",
+   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+   "summary": "Under a soaring Christmas tree decorated in red and gold, many Palestinians said that they felt a renewed sense of hope that the worst fighting in Gaza is over after years of war.",
+   "url": "https://religionnews.com/2026/12/28/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/",
+   "canonical": "https://religionnews.com/2026/12/28/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope",
+   "publisher": "Religion News Service",
+   "publisherHome": "https://religionnews.com",
+   "sourceId": "rns",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Melanie Lidman",
+   "date": "2026-12-28T19:22:17.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "bca4248f30",
+   "slug": "obispos-de-cuba-piden-a-washington-y-la-habana-evitar-mayor-bca4248f30",
+   "title": "Obispos de Cuba piden a Washington y La Habana evitar mayor sufrimiento del pueblo cubano",
+   "summary": "La Conferencia de Obispos Católicos de Cuba hizo un llamado al gobierno de su país y al de Estados Unidos a poner el bienestar del pueblo cubano por encima de cualquier otra consideración y a evitar acciones que incrementen la confrontación entre ambas naciones.",
+   "url": "https://www.vidanuevadigital.com/2026/12/28/obispos-de-cuba-piden-a-washington-y-habana-evitar-mayor-sufrimiento-pueblo-cubano/",
+   "canonical": "https://vidanuevadigital.com/2026/12/28/obispos-de-cuba-piden-a-washington-y-habana-evitar-mayor-sufrimiento-pueblo-cubano",
+   "publisher": "Vida Nueva",
+   "publisherHome": "https://www.vidanuevadigital.com",
+   "sourceId": "vidanueva",
+   "kind": "christian",
+   "tier": 2,
+   "author": "ralcantara",
+   "date": "2026-12-28T19:18:50.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.vidanuevadigital.com/wp-content/uploads/2025/11/obispos-de-cuba.jpg",
+   "imageCredit": "Vida Nueva",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "3e976b3f66",
+   "slug": "mozambique-new-massacre-as-34-christians-beheaded-in-niassa-3e976b3f66",
+   "title": "Mozambique: New massacre as 34 Christians beheaded in Niassa",
+   "summary": "The victims belong to a group which was abducted from a church on December 20. The Bishop of Lichinga says the world cannot sit back and watch innocent people being massacred.",
+   "url": "https://www.churchinneed.org/mozambique-new-massacre-as-34-christians-beheaded-in-niassa/",
+   "canonical": "https://churchinneed.org/mozambique-new-massacre-as-34-christians-beheaded-in-niassa",
+   "publisher": "Aid to the Church in Need",
+   "publisherHome": "https://www.churchinneed.org",
+   "sourceId": "acn",
+   "kind": "advocacy",
+   "tier": 2,
+   "author": "ACN Staff",
+   "date": "2026-12-28T19:13:56.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "Mozambique",
+   "countries": [
+    "Mozambique"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-74.png",
+   "imageCredit": "Aid to the Church in Need",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5c3bec3bd7",
+   "slug": "jets-rookie-cade-klubnik-points-to-jesus-after-rout-of-patriots-god-5c3bec3bd7",
+   "title": "Jets Rookie Cade Klubnik Points to Jesus after Rout of Patriots: ‘God Is on the Throne’",
+   "summary": "Rookie quarterback Cade Klubnik delivered a stellar performance to lead the New York Jets to a dominant victory over the New England Patriots while boldly attributing his success to his Christian faith.",
+   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/jets-rookie-cade-klubnik-points-to-jesus-after-rout-of-patriots-god-is-on-the-throne.html",
+   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/jets-rookie-cade-klubnik-points-to-jesus-after-rout-of-patriots-god-is-on-the-throne.html",
+   "publisher": "Crosswalk Headlines",
+   "publisherHome": "https://www.crosswalk.com/headlines/",
+   "sourceId": "crosswalk",
+   "kind": "christian",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T19:08:00.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/28/117230/117230-jets_source_file.jpg",
+   "imageCredit": "Crosswalk Headlines",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "42f3a99d7f",
+   "slug": "catholic-bishops-of-cuba-u-s-call-for-prioritizing-the-well-being-of-42f3a99d7f",
+   "title": "Catholic bishops of Cuba, U.S. call for prioritizing the well-being of the Cuban people",
+   "summary": "Following the attack on Havana, the bishops conferences of both countries called for prayers for peace and expressed their concern for the situation of the most vulnerable.",
+   "url": "https://www.ewtnnews.com/world/americas/bishops-of-cuba-and-the-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people-following",
+   "canonical": "https://ewtnnews.com/world/americas/bishops-of-cuba-and-the-u-s-call-for-prioritizing-the-well-being-of-the-cuban-people-following",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "David Ramos",
+   "date": "2026-12-28T18:51:16.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba"
+   ],
+   "region": "north-america",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/748e3b81-1736-46de-9dbf-1c86cc0c18ed?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5498f151c8",
+   "slug": "brindar-sin-alcohol-como-decir-que-no-en-ano-nuevo-5498f151c8",
+   "title": "Brindar sin alcohol: cómo decir que no en Año Nuevo",
+   "summary": "Faltan unos segundos para las doce. Alguien te acerca una copa y dice: «Ándale, solo una, es Año Nuevo». Sonríes, pero por dentro sabes que esa «solo una» no es poca cosa: puede poner en riesgo tu salud o meses de esfuerzo en sobriedad.",
+   "url": "https://es.aleteia.org/2026/12/28/brindar-sin-alcohol-como-decir-que-no-en-ano-nuevo/",
+   "canonical": "https://es.aleteia.org/2026/12/28/brindar-sin-alcohol-como-decir-que-no-en-ano-nuevo",
+   "publisher": "Aleteia (Español)",
+   "publisherHome": "https://es.aleteia.org",
+   "sourceId": "aleteia-es",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Karen Hutch",
+   "date": "2026-12-28T18:50:55.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=es&slug=2026%2F12%2F28%2Fbrindar-sin-alcohol-como-decir-que-no-en-ano-nuevo",
+   "imageCredit": "Aleteia (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "10e7102317",
+   "slug": "washington-school-district-allows-father-to-opt-child-out-of-lgbt-10e7102317",
+   "title": "Washington school district allows father to opt child out of LGBT lessons after lawsuit",
+   "summary": "A Washington school district has reached a settlement with a Christian parent who filed a lawsuit over his son’s forced participation in LGBT-related programming contrary to his religious beliefs in what attorneys for the plaintiff are characterizing as a victory for parental rights.",
+   "url": "https://www.christianpost.com/news/washington-school-allows-father-to-opt-child-out-of-lgbt-lessons.html",
+   "canonical": "https://christianpost.com/news/washington-school-allows-father-to-opt-child-out-of-lgbt-lessons.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Ryan Foley",
+   "date": "2026-12-28T18:49:58.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273264_w_550_369_599_161.jpg?v=20261228135411",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
   {
    "id": "56d8943c8d",
    "slug": "northern-irish-prelate-hits-back-at-bishop-barrons-criticism-of-irish-56d8943c8d",
@@ -106,7 +518,8 @@
    "firstSeen": "2026-12-28T19:01:17.503Z",
    "country": "Cuba",
    "countries": [
-    "Cuba"
+    "Cuba",
+    "United States"
    ],
    "region": "north-america",
    "category": "persecution",
@@ -666,7 +1079,14 @@
    "sections": [],
    "image": "https://www.christiandaily.com/media/original/thumbnail/0/45/4551.png",
    "imageCredit": "Christian Daily International",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "The Christian Post",
+     "url": "https://www.christianpost.com/news/kenyan-dj-takes-the-gospel-to-the-streets.html",
+     "canonical": "https://christianpost.com/news/kenyan-dj-takes-the-gospel-to-the-streets.html",
+     "date": "2026-12-28T19:26:00.000Z"
+    }
+   ]
   },
   {
    "id": "f40ed0a62f",
@@ -975,7 +1395,14 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2020/08/AP-LOGO.png?fit=209%2C241&ssl=1",
    "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Religion News Service",
+     "url": "https://religionnews.com/2026/12/28/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics/",
+     "canonical": "https://religionnews.com/2026/12/28/incoming-democrats-muslims-sikhs-jains-and-more-raise-religious-diversity-in-us-politics",
+     "date": "2026-12-28T19:20:18.000Z"
+    }
+   ]
   },
   {
    "id": "8cb0321daf",
@@ -3281,6 +3708,35 @@
    ],
    "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/956293179_2405481220253512_3164574340777256895_n.jpg",
    "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0128f1a58f",
+   "slug": "palos-heights-church-fosters-connection-with-partner-parish-in-south-0128f1a58f",
+   "title": "Palos Heights church fosters connection with partner parish in South Africa",
+   "summary": "Members of Good Shepherd Lutheran Church in Palos Heights recently visited their partners at Jubilate Parish in Kagiso, South Africa.",
+   "url": "https://www.chicagotribune.com/2026/12/28/good-sheherd-south-africa-trip/",
+   "canonical": "https://chicagotribune.com/2026/12/28/good-sheherd-south-africa-trip",
+   "publisher": "Chicago Tribune",
+   "publisherHome": "https://chicagotribune.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T12:01:00.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "South Africa",
+   "countries": [
+    "South Africa"
+   ],
+   "region": "africa",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.chicagotribune.com/wp-content/uploads/2026/12/DST-L-palos-lutheran-partnership-1229-04.jpg?w=2912&h=2198",
+   "imageCredit": "Chicago Tribune",
    "alsoReportedBy": []
   },
   {
@@ -6162,6 +6618,35 @@
      "date": "2026-12-28T12:00:42.000Z"
     }
    ]
+  },
+  {
+   "id": "93a68bc34c",
+   "slug": "grandmother-89-flees-christian-village-in-nigeria-with-three-93a68bc34c",
+   "title": "Grandmother, 89, Flees Christian Village in Nigeria With Three Grandchildren After Gunmen Kidnap Their Father",
+   "summary": "Hannatu Jummai Emmanuel, 89, has left Kurmin Wali, a Christian farming village in Nigeria's Kaduna State, with three grandchildren whose father was kidnapped.",
+   "url": "https://www.thegatewaypundit.com/2026/12/grandmother-89-flees-christian-village-nigeria-three-grandchildren/",
+   "canonical": "https://thegatewaypundit.com/2026/12/grandmother-89-flees-christian-village-nigeria-three-grandchildren",
+   "publisher": "The Gateway Pundit",
+   "publisherHome": "https://thegatewaypundit.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T05:00:00.000Z",
+   "firstSeen": "2026-12-28T20:50:52.374Z",
+   "country": "Nigeria",
+   "countries": [
+    "Nigeria"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.thegatewaypundit.com/wp-content/uploads/2026/12/victims_and_armed_men-1200x630.jpg",
+   "imageCredit": "The Gateway Pundit",
+   "alsoReportedBy": []
   },
   {
    "id": "2522c054da",
@@ -11543,7 +12028,14 @@
    "sections": [],
    "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/GettyImages-163215181.jpg",
    "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Religion News Service",
+     "url": "https://religionnews.com/2026/12/28/cardinal-justin-rigali-former-archbishop-of-st-louis-and-philadelphia-died-at-age-91/",
+     "canonical": "https://religionnews.com/2026/12/28/cardinal-justin-rigali-former-archbishop-of-st-louis-and-philadelphia-died-at-age-91",
+     "date": "2026-12-28T19:43:18.000Z"
+    }
+   ]
   },
   {
    "id": "a65cf04ee3",
@@ -19437,6 +19929,12 @@
      "url": "https://cruxnow.com/church-in-the-middle-east/2026/12/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession/",
      "canonical": "https://cruxnow.com/church-in-the-middle-east/2026/12/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession",
      "date": "2026-12-27T22:08:15.000Z"
+    },
+    {
+     "publisher": "Religion News Service",
+     "url": "https://religionnews.com/2026/12/28/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession/",
+     "canonical": "https://religionnews.com/2026/12/28/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession",
+     "date": "2026-12-28T19:44:31.000Z"
     }
    ]
   },
@@ -20826,6 +21324,12 @@
      "url": "https://www.bostonglobe.com/2026/12/25/wires/pope-leo-xiv-laments-suffering-children-ukraine-gaza-sudan-christmas-message/",
      "canonical": "https://bostonglobe.com/2026/12/25/wires/pope-leo-xiv-laments-suffering-children-ukraine-gaza-sudan-christmas-message",
      "date": "2026-12-25T12:21:00.000Z"
+    },
+    {
+     "publisher": "Religion News Service",
+     "url": "https://religionnews.com/2026/12/28/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message/",
+     "canonical": "https://religionnews.com/2026/12/28/pope-leo-xiv-laments-suffering-of-children-in-ukraine-gaza-and-sudan-in-christmas-message",
+     "date": "2026-12-28T19:42:55.000Z"
     }
    ]
   },
@@ -66611,389 +67115,6 @@
    ],
    "image": "",
    "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "eb83224ef4",
-   "slug": "maohi-protestant-church-urges-moving-forward-with-legislation-eb83224ef4",
-   "title": "Māòhi Protestant Church urges moving forward with legislation recognising Pacific victims of French nuclear testing",
-   "summary": "The Māòhi Protestant Church welcomed the passage of landmark legislation by the French National Assembly recognising Pacific victims of French nuclear testing and improving provisions for their compensation. The legislative development marks a significant milestone in the Māòhi people ’ s decades-long struggle for nuclear justice.",
-   "url": "https://www.oikoumene.org/news/maohi-protestant-church-urges-moving-forward-with-legislation-recognising-pacific-victims-of-french-nuclear-testing",
-   "canonical": "https://oikoumene.org/news/maohi-protestant-church-urges-moving-forward-with-legislation-recognising-pacific-victims-of-french-nuclear-testing",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-16T10:27:27.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "France",
-   "countries": [
-    "France"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/Samoa-2010-Peter%20Williams-15446.jpg?itok=TROoMg1K",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "c8af4b52ff",
-   "slug": "patriarch-of-bulgaria-visited-hospitalised-children-ahead-of-christmas-c8af4b52ff",
-   "title": "Patriarch of Bulgaria visited hospitalised children ahead of Christmas",
-   "summary": "Just a few days before the glorious Feast of the Nativity of Christ, on 15 December, Patriarch Daniel of Bulgaria and Metropolitan of Sofia visited the N. I. Pirogov University Hospital for Active Treatment and Emergency Medicine.",
-   "url": "https://orthodoxtimes.com/patriarch-of-bulgaria-visited-hospitalised-children-ahead-of-christmas/",
-   "canonical": "https://orthodoxtimes.com/patriarch-of-bulgaria-visited-hospitalised-children-ahead-of-christmas",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-16T10:16:28.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Bulgaria",
-   "countries": [
-    "Bulgaria"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/2-105.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ddd1f302a5",
-   "slug": "the-word-of-god-in-asia-celebrating-60-years-of-dei-verbum-and-the-ddd1f302a5",
-   "title": "The Word of God in Asia: Celebrating 60 years of Dei Verbum and the journey towards Synodality",
-   "summary": "Three Asian regions of the Catholic Biblical Federation meet online to mark the 60th anniversary of Dei Verbum and reflect on its connection with synodality.",
-   "url": "https://www.fides.org/en/news/78554-The_Word_of_God_in_Asia_Celebrating_60_years_of_Dei_Verbum_and_the_journey_towards_Synodality",
-   "canonical": "https://fides.org/en/news/78554-The_Word_of_God_in_Asia_Celebrating_60_years_of_Dei_Verbum_and_the_journey_towards_Synodality",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-16T10:14:46.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Asia",
-   "countries": [],
-   "region": "asia",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [
-    "history",
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23135.jpg",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "34d675d939",
-   "slug": "wcc-jc2033-explore-collaboration-towards-the-2000th-anniversary-of-34d675d939",
-   "title": "WCC, JC2033 explore collaboration towards the 2000th anniversary of Christ’s resurrection",
-   "summary": "On 15 December, World Council of Churches (WCC) general secretary Rev. Prof. Dr Jerry Pillay received a delegation from JC2033 at the Ecumenical Centre in Geneva to explore opportunities for collaboration towards the commemoration of the 2000th anniversary of the resurrection of Jesus Christ in 2033.",
-   "url": "https://www.oikoumene.org/news/wcc-jc2033-explore-collaboration-towards-the-2000th-anniversary-of-christs-resurrection",
-   "canonical": "https://oikoumene.org/news/wcc-jc2033-explore-collaboration-towards-the-2000th-anniversary-of-christs-resurrection",
-   "publisher": "World Council of Churches",
-   "publisherHome": "https://www.oikoumene.org",
-   "sourceId": "wcc",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-16T10:03:04.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Switzerland",
-   "countries": [
-    "Switzerland"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "history",
-    "global-church"
-   ],
-   "image": "https://www.oikoumene.org/sites/default/files/styles/max_1200x1200/public/2026-12/JC2023-Dec2026.jpeg?itok=XxvDDxko",
-   "imageCredit": "World Council of Churches",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "59c9c82b18",
-   "slug": "why-christians-love-angel-studios-zero-a-d-despite-its-flaws-59c9c82b18",
-   "title": "Why Christians Love Angel Studios’ ‘Zero A.D.’ Despite Its Flaws",
-   "summary": "(REVIEW) Angel Studios’ “Zero A. D. : The Birth of Christ” topped the box office, demonstrating the growing influence of faith-based films. Despite stunning visuals and a reverent approach to the Nativity, the movie struggles with character development and storytelling.",
-   "url": "https://religionunplugged.com/news/why-christians-love-angel-studios-zero-ad-despite-its-flaws",
-   "canonical": "https://religionunplugged.com/news/why-christians-love-angel-studios-zero-ad-despite-its-flaws",
-   "publisher": "Religion Unplugged",
-   "publisherHome": "https://religionunplugged.com",
-   "sourceId": "religionunplugged",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Joseph Holmes",
-   "date": "2026-12-16T10:00:00.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797259637338-5Z1HEKAGXIIHD47L835O/Zero+AD+.png?format=1500w",
-   "imageCredit": "Religion Unplugged",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "395029e545",
-   "slug": "the-cost-of-service-in-nicaragua-an-interview-with-exile-salvador-395029e545",
-   "title": "The cost of service in Nicaragua: An interview with exile Salvador Alfonso Paguaga Altamirano.",
-   "summary": "‘Our arrest was meant to silence us and to make people believe that the church was living a normal life...'",
-   "url": "https://www.csw.org.uk/blog/the-cost-of-service-in-nicaragua-an-interview-with-exile-salvador-alfonso-paguaga-altamirano/",
-   "canonical": "https://csw.org.uk/blog/the-cost-of-service-in-nicaragua-an-interview-with-exile-salvador-alfonso-paguaga-altamirano",
-   "publisher": "Christian Solidarity Worldwide",
-   "publisherHome": "https://www.csw.org.uk",
-   "sourceId": "csw",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "Ellis Heasley",
-   "date": "2026-12-16T09:58:26.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Nicaragua",
-   "countries": [
-    "Nicaragua",
-    "El Salvador"
-   ],
-   "region": "north-america",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [
-    "opinion"
-   ],
-   "image": "https://www.csw.org.uk/wp-content/uploads/2026/12/Protestas_en_Managua_Nicaragua_de_2018_1.jpg",
-   "imageCredit": "Christian Solidarity Worldwide",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b4d395a305",
-   "slug": "pope-leo-xiv-prays-for-victims-of-earthquake-in-china-b4d395a305",
-   "title": "Pope Leo XIV prays for victims of earthquake in China",
-   "summary": "Pope Leo XIV appeals for prayers for the dozens of victims and thousands of people affected by an earthquake in China’s Gansu Province and neighbouring Ningxia region.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-prayers-earthquake-china.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-prayers-earthquake-china.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-16T09:56:00.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "China",
-   "countries": [
-    "China"
-   ],
-   "region": "asia",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian",
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/15/06/1797311530034.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": [
-    {
-     "publisher": "Aleteia",
-     "url": "https://aleteia.org/2026/12/16/pope-prays-for-victims-of-china-earthquake/",
-     "canonical": "https://aleteia.org/2026/12/16/pope-prays-for-victims-of-china-earthquake",
-     "date": "2026-12-16T12:39:04.000Z"
-    }
-   ]
-  },
-  {
-   "id": "055f4bea3d",
-   "slug": "archbishop-of-america-honored-russian-priest-defrocked-for-speaking-055f4bea3d",
-   "title": "Archbishop of America honored Russian priest defrocked for speaking out for peace",
-   "summary": "Joyful children’s voices and Christmas carols filled Sts. Constantine and Helen Greek Orthodox Cathedral in Brooklyn on Sunday, December 13. The Divine Liturgy was celebrated by parish priest and Protopresbyter of the Ecumenical Throne Fr.",
-   "url": "https://orthodoxtimes.com/archbishop-of-america-honored-russian-priest-defrocked-for-speaking-out-for-peace/",
-   "canonical": "https://orthodoxtimes.com/archbishop-of-america-honored-russian-priest-defrocked-for-speaking-out-for-peace",
-   "publisher": "Orthodox Times",
-   "publisherHome": "https://orthodoxtimes.com",
-   "sourceId": "orthodoxtimes",
-   "kind": "christian",
-   "tier": 2,
-   "author": "NewsRoom",
-   "date": "2026-12-16T09:45:12.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Russia",
-   "countries": [
-    "Russia",
-    "United States"
-   ],
-   "region": "europe",
-   "category": "events",
-   "categories": [
-    "events",
-    "global"
-   ],
-   "sections": [],
-   "image": "https://www.orthodoxtimes.gr/wp-content/uploads/2026/12/1-113.jpg",
-   "imageCredit": "Orthodox Times",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8525556c08",
-   "slug": "weaponizing-wickedness-in-germany-8525556c08",
-   "title": "Weaponizing wickedness in Germany",
-   "summary": "The extraordinary public response to Pope Leo XIV’s evangelically rich papal pilgrimages of recent months—to Spain, France, and Latin America—will, I hope, have encouraged the Holy Father as he faces grave challenges in the days",
-   "url": "https://www.catholicworldreport.com/2026/12/16/weaponizing-wickedness-in-germany/",
-   "canonical": "https://catholicworldreport.com/2026/12/16/weaponizing-wickedness-in-germany",
-   "publisher": "Catholic World Report",
-   "publisherHome": "https://www.catholicworldreport.com",
-   "sourceId": "cwr",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Carl E. Olson",
-   "date": "2026-12-16T09:37:43.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Germany",
-   "countries": [
-    "Germany"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.catholicworldreport.com/wp-content/uploads/2023/03/batzingetcsynodalpath2022_cna-150x150.jpg",
-   "imageCredit": "Catholic World Report",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "81f053c594",
-   "slug": "key-vatican-theologian-question-of-female-deacons-far-from-over-81f053c594",
-   "title": "Key Vatican theologian: Question of female deacons ‘far from over’",
-   "summary": "In making his argument, Mgr Coda did not address the numerous Vatican and papal pronouncements rejecting admitting women to Holy Orders",
-   "url": "https://thecatholicherald.com/article/key-vatican-theologian-question-of-female-deacons-far-from-over",
-   "canonical": "https://thecatholicherald.com/article/key-vatican-theologian-question-of-female-deacons-far-from-over",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Haynes",
-   "date": "2026-12-16T09:31:00.000Z",
-   "firstSeen": "2026-12-16T09:34:38.391Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/coda%20francis.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e815c84268",
-   "slug": "pope-at-audience-common-easter-date-would-be-significant-step-towards-e815c84268",
-   "title": "Pope at Audience: Common Easter date would be significant step towards unity",
-   "summary": "At his weekly General Audience, Pope Leo XIV invites Catholics to rediscover the traditions of the Eastern Churches, and renews the call for a common date for the celebration of Easter.",
-   "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html",
-   "canonical": "https://vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-16T09:27:00.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/16/2026-12-16-udienza-generale/1797415020889.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": [
-    {
-     "publisher": "LiCAS.news",
-     "url": "https://www.licas.news/2026/12/17/pope-at-audience-common-easter-date-would-be-significant-step-towards-unity/",
-     "canonical": "https://licas.news/2026/12/17/pope-at-audience-common-easter-date-would-be-significant-step-towards-unity",
-     "date": "2026-12-17T09:27:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "e562896b12",
-   "slug": "kazakh-ambassador-timur-primbetov-to-the-holy-see-spiritual-diplomacy-e562896b12",
-   "title": "Kazakh Ambassador Timur Primbetov to the Holy See: “Spiritual diplomacy fosters dialogue and peaceful conflict resolution”",
-   "summary": "by Paolo Affatato Vatican City – “Even amid global instability, countries can maintain an independent foreign policy, build constructive relations with international partners and help strengthen peace and security worldwide,” said Timur Primbetov, Kazakhstan’s Ambassador to the Holy See, in an interview with Fides News Agency, marking the…",
-   "url": "https://www.fides.org/en/news/78553-Kazakh_Ambassador_Timur_Primbetov_to_the_Holy_See_Spiritual_diplomacy_fosters_dialogue_and_peaceful_conflict_resolution",
-   "canonical": "https://fides.org/en/news/78553-Kazakh_Ambassador_Timur_Primbetov_to_the_Holy_See_Spiritual_diplomacy_fosters_dialogue_and_peaceful_conflict_resolution",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-16T09:21:49.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City",
-    "Kazakhstan"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23136.JPG",
-   "imageCredit": "Agenzia Fides",
    "alsoReportedBy": []
   }
  ]
