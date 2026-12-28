@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-27T23:54:54.754Z",
- "count": 2077,
+ "updated": "2026-12-28T01:42:59.040Z",
+ "count": 2078,
  "articles": [
+  {
+   "id": "e87c3d3baf",
+   "slug": "philippine-primate-calls-impeachment-outcome-a-sign-of-hope-in-e87c3d3baf",
+   "title": "Philippine primate calls impeachment outcome a ‘sign of hope’ in Christmas message",
+   "summary": "The Prime Bishop of the Episcopal Church in the Philippines, the Most Rev. Nestor D. Poltic, has described the outcome of impeachment proceedings against the country’s vice president as a “sign of hope” in his Christmas 2026 message, citing the importance of accountability and justice.",
+   "url": "https://anglican.ink/2026/12/27/philippine-primate-calls-impeachment-outcome-a-sign-of-hope-in-christmas-message/",
+   "canonical": "https://anglican.ink/2026/12/27/philippine-primate-calls-impeachment-outcome-a-sign-of-hope-in-christmas-message",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "George Conger",
+   "date": "2026-12-28T01:09:03.000Z",
+   "firstSeen": "2026-12-28T01:42:59.040Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2025/04/Nestor-Poltic.webp",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e00a984104",
+   "slug": "el-bautismo-de-navidad-que-cambio-el-curso-de-la-historia-de-francia-e00a984104",
+   "title": "El bautismo de Navidad que cambió el curso de la historia de Francia",
+   "summary": "El 25 de diciembre marcó el aniversario bautismal del primer rey de Francia, Clodoveo I, Rey de los Francos, quien se convirtió a la fe católica después de casarse con una princesa católica.",
+   "url": "https://www.ewtnnews.com/es/mundo/bautismo-navidad-cambio-historia-francia",
+   "canonical": "https://ewtnnews.com/es/mundo/bautismo-navidad-cambio-historia-francia",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Mélanie Niemiec",
+   "date": "2026-12-28T00:20:00.000Z",
+   "firstSeen": "2026-12-28T01:42:59.040Z",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "region": "europe",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/71a72bf8-9097-4f27-a5f5-ca1d96b3228c?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "4b5561a861",
+   "slug": "cbcp-pastoral-letter-for-the-new-year-2027-4b5561a861",
+   "title": "CBCP Pastoral Letter for the New Year 2027",
+   "summary": "As we begin another year, the Church invites us to contemplate Mary as Mother of God.",
+   "url": "https://cbcpnews.net/cbcpnews/cbcp-pastoral-letter-for-the-new-year-2027/",
+   "canonical": "https://cbcpnews.net/cbcpnews/cbcp-pastoral-letter-for-the-new-year-2027",
+   "publisher": "CBCP News",
+   "publisherHome": "https://cbcpnews.net",
+   "sourceId": "cbcp",
+   "kind": "official",
+   "tier": 2,
+   "author": "Roy Lagarde",
+   "date": "2026-12-28T00:00:39.000Z",
+   "firstSeen": "2026-12-28T01:42:59.040Z",
+   "country": "Philippines",
+   "countries": [
+    "Philippines"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/12/New-Year-2027-scaled.jpg",
+   "imageCredit": "CBCP News",
+   "alsoReportedBy": []
+  },
   {
    "id": "05eb59a3f5",
    "slug": "la-iglesia-de-paraguay-llamo-a-sostener-a-las-familias-en-tiempos-05eb59a3f5",
@@ -568,6 +658,35 @@
    "imageCredit": "EWTN Noticias (ACI Prensa)",
    "alsoReportedBy": [],
    "lang": "es"
+  },
+  {
+   "id": "f655be93fb",
+   "slug": "mid-east-tensions-fuel-fears-of-christians-in-bethlehem-for-their-f655be93fb",
+   "title": "Mid-East tensions fuel fears of Christians in Bethlehem for their future",
+   "summary": "Bethlehem is revered worldwide as the birthplace of Jesus Christ, but with the worsening security conditions across the Middle East, pilgrims remain scarce, and many of the dwindling number of local ...",
+   "url": "https://www.ecumenicalnews.com/article/mid-east-tensions-fuel-fears-of-christians-in-bethlehem-for-their-future/61447.htm",
+   "canonical": "https://ecumenicalnews.com/article/mid-east-tensions-fuel-fears-of-christians-in-bethlehem-for-their-future/61447.htm",
+   "publisher": "Ecumenical News",
+   "publisherHome": "https://ecumenicalnews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-27T16:03:00.000Z",
+   "firstSeen": "2026-12-28T01:42:59.040Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ecumenicalnews.com/full/19736/israeli-settlements.jpg",
+   "imageCredit": "Ecumenical News",
+   "alsoReportedBy": []
   },
   {
    "id": "70c1f18e1f",
@@ -63256,95 +63375,6 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273118_w_550_307.jpg?v=20261215102945",
    "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6facb8cc81",
-   "slug": "there-is-a-place-role-for-everyone-family-day-at-kenyas-oldest-inland-6facb8cc81",
-   "title": "“There is a place, role for everyone”: Family Day at Kenya’s Oldest Inland Catholic Parish Highlights Lay Service",
-   "summary": "The Parish Moderator of St.",
-   "url": "https://www.aciafrica.org/news/26001/there-is-a-place-role-for-everyone-family-day-at-kenyas-oldest-inland-catholic-parish-highlights-lay-service",
-   "canonical": "https://aciafrica.org/news/26001/there-is-a-place-role-for-everyone-family-day-at-kenyas-oldest-inland-catholic-parish-highlights-lay-service",
-   "publisher": "ACI Africa",
-   "publisherHome": "https://www.aciafrica.org",
-   "sourceId": "aciafrica",
-   "kind": "christian",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T15:17:00.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "Kenya",
-   "countries": [
-    "Kenya"
-   ],
-   "region": "africa",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://www.aciafrica.org/images/aci-africa_nick_if20-south-africa-2026-12-15t162254_1797348437.jpg/640",
-   "imageCredit": "ACI Africa",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "b35420289e",
-   "slug": "world-peace-day-cooperation-as-an-antidote-to-the-logic-of-domination-b35420289e",
-   "title": "World Peace Day: Cooperation as an antidote to the logic of domination",
-   "summary": "Presenting Pope Leo XIV’s Message for the 60th World Day of Peace, speakers warn against the threats posed by AI, the arms race and disinformation, calling for greater international cooperation to safeguard peace and human dignity.",
-   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/world-peace-day-pope-message-cooperation-domination-logic-press.html",
-   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/world-peace-day-pope-message-cooperation-domination-logic-press.html",
-   "publisher": "Vatican News",
-   "publisherHome": "https://www.vaticannews.va",
-   "sourceId": "vaticannews",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T15:12:00.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/whatsapp-image-2026-12-15-at-12-02-59aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2713b61188",
-   "slug": "archbishop-of-canterburys-ecumenical-christmas-letter-for-2026-2713b61188",
-   "title": "Archbishop of Canterbury’s ecumenical Christmas letter for 2026",
-   "summary": "[Episcopal News Service] Archbishop of Canterbury Sarah Mullally on Dec. 15 issued the following letter to heads of Christian churches for Christmas 2026.",
-   "url": "https://episcopalnewsservice.org/2026/12/15/archbishop-of-canterburys-ecumenical-christmas-letter-for-2026/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/15/archbishop-of-canterburys-ecumenical-christmas-letter-for-2026",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "Shireen Korkzan",
-   "date": "2026-12-15T15:09:48.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2024/05/ENS_placeholder_2024.jpg?fit=600%2C400&ssl=1",
-   "imageCredit": "Episcopal News Service",
    "alsoReportedBy": []
   }
  ]

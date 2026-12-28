@@ -1,27 +1,4 @@
 {
- "12-16": {
-  "fetched": "2026-12-16T22:43:17.361Z",
-  "events": [
-   {
-    "year": 882,
-    "text": "Pope John VIII is murdered by members of his entourage.",
-    "url": "https://en.wikipedia.org/wiki/Pope_John_VIII",
-    "page": "Pope John VIII"
-   },
-   {
-    "year": 1968,
-    "text": "Second Vatican Council: Official revocation of the Edict of Expulsion of Jews from Spain.",
-    "url": "https://en.wikipedia.org/wiki/Second_Vatican_Council",
-    "page": "Second Vatican Council"
-   },
-   {
-    "year": 2024,
-    "text": "The Abundant Life Christian School shooting in Madison, Wisconsin, United States, takes place, resulting in the death of three people.",
-    "url": "https://en.wikipedia.org/wiki/2024_Abundant_Life_Christian_School_shooting",
-    "page": "2024 Abundant Life Christian School shooting"
-   }
-  ]
- },
  "12-17": {
   "fetched": "2026-12-17T23:40:29.071Z",
   "events": [
@@ -456,7 +433,7 @@
   ]
  },
  "12-28": {
-  "fetched": "2026-12-26T00:01:18.308Z",
+  "fetched": "2026-12-28T01:44:56.621Z",
   "events": [
    {
     "year": 418,
@@ -486,6 +463,41 @@
     "text": "Eastern Air Lines Flight 401 (a Lockheed L-1011 TriStar) crashes in the Florida Everglades on approach to Miami International Airport, Florida, killing 101 of the 176 people on board.",
     "url": "https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401",
     "page": "Eastern Air Lines Flight 401"
+   }
+  ]
+ },
+ "12-30": {
+  "fetched": "2026-12-28T01:44:56.621Z",
+  "events": [
+   {
+    "year": 1148,
+    "text": "A multinational Christian force under Ramon Berenguer IV of Barcelona captures Tortosa from the Almoravids after a siege lasting half a year.",
+    "url": "https://en.wikipedia.org/wiki/Ramon_Berenguer_IV_of_Barcelona",
+    "page": "Ramon Berenguer IV of Barcelona"
+   },
+   {
+    "year": 1702,
+    "text": "Queen Anne's War: James Moore, Governor of the Province of Carolina, abandons the Siege of St. Augustine.",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_St._Augustine_(1702)",
+    "page": "Siege of St. Augustine (1702)"
+   },
+   {
+    "year": 1816,
+    "text": "The Treaty of St. Louis between the United States and the united Ottawa, Ojibwa, and Potawatomi Indian tribes is proclaimed.",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Louis_(1816)",
+    "page": "Treaty of St. Louis (1816)"
+   },
+   {
+    "year": 1825,
+    "text": "The Treaty of St. Louis between the United States and the Shawnee Nation is proclaimed.",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_St._Louis_(1825)",
+    "page": "Treaty of St. Louis (1825)"
+   },
+   {
+    "year": 1993,
+    "text": "Israel establishes diplomatic relations with Vatican City and also upgrades to full diplomatic relations with Ireland.",
+    "url": "https://en.wikipedia.org/wiki/Holy_See",
+    "page": "Holy See"
    }
   ]
  }
