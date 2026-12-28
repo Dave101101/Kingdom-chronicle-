@@ -1,7 +1,909 @@
 {
- "updated": "2026-12-28T12:00:41.342Z",
- "count": 2124,
+ "updated": "2026-12-28T13:50:07.128Z",
+ "count": 2146,
  "articles": [
+  {
+   "id": "598fac3b7e",
+   "slug": "ausgeweihnachtet-warum-weihnachten-auch-noch-nach-den-feiertagen-598fac3b7e",
+   "title": "Ausgeweihnachtet? / Warum Weihnachten auch noch nach den Feiertagen weitergeht",
+   "summary": "Nach den Feiertagen fragen sich manche, ob es sich nun ausgeweihnachtet hat und der Baum weg kann. Die Liturgie sieht das anders: Weihnachten dauert länger und in der Weihnachtsoktav feiert die Kirche Märtyrer und Apostel.",
+   "url": "https://www.domradio.de/artikel/warum-weihnachten-auch-noch-nach-den-feiertagen-weitergeht",
+   "canonical": "https://domradio.de/artikel/warum-weihnachten-auch-noch-nach-den-feiertagen-weitergeht",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T13:49:35.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Weihnachtsbaeume_im_84618025.jpg?itok=9gQm_lQx",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "95eb0e614e",
+   "slug": "scottish-episcopal-church-college-of-bishops-statement-on-the-95eb0e614e",
+   "title": "Scottish Episcopal Church College of Bishops statement on the situation of the Palestinian community",
+   "summary": "The Primus of the Scottish Episcopal Church, Bishop Mark Strange, has recently returned from a visit to Jerusalem and the Occupied West Bank, taking part in a pilgrimage and fact-finding visit organised by the Anglican Alliance alongside participants from across the Anglican Communion.",
+   "url": "https://anglican.ink/2026/12/28/scottish-episcopal-church-college-of-bishops-statement-on-the-situation-of-the-palestinian-community/",
+   "canonical": "https://anglican.ink/2026/12/28/scottish-episcopal-church-college-of-bishops-statement-on-the-situation-of-the-palestinian-community",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Anon",
+   "date": "2026-12-28T13:44:10.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Palestine",
+   "countries": [
+    "Palestine",
+    "United Kingdom"
+   ],
+   "region": "asia",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2023/11/Scottish-Episcopal-Church-shield.png",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "78a592cb8f",
+   "slug": "catholics-criticize-political-speeches-during-christmas-masses-in-78a592cb8f",
+   "title": "Catholics criticize political speeches during Christmas Masses in Indonesia",
+   "summary": "Calls for clearer guidelines emerge as worshippers question political messaging, lengthy speeches and media activities during religious celebrations",
+   "url": "https://www.licas.news/2026/12/28/catholics-criticize-political-speeches-during-christmas-masses-in-indonesia/",
+   "canonical": "https://licas.news/2026/12/28/catholics-criticize-political-speeches-during-christmas-masses-in-indonesia",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Mathias Hariyadi",
+   "date": "2026-12-28T13:42:16.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Indonesia",
+   "countries": [
+    "Indonesia"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/journalist-on-the-alter-due-their-ambition-to-take-photos-of-the-visiting-East-Java-Governor-to-Christ-the-King-Church-during-Christmas-vigil-mass-768x489.png",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "8a21fa3b29",
+   "slug": "defending-dignity-at-sea-a-lifelong-mission-against-human-trafficking-8a21fa3b29",
+   "title": "Defending dignity at sea: A lifelong mission against human trafficking",
+   "summary": "A Catholic maritime advocate reflects on the challenges of combating exploitation, protecting migrant workers and sustaining frontline solidarity",
+   "url": "https://www.licas.news/2026/12/28/defending-dignity-at-sea-a-lifelong-mission-against-human-trafficking/",
+   "canonical": "https://licas.news/2026/12/28/defending-dignity-at-sea-a-lifelong-mission-against-human-trafficking",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Chainarong Monthienvichienchai",
+   "date": "2026-12-28T13:29:31.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/2-18-768x576.jpg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ce9077bb0e",
+   "slug": "dziwisz-wurdigt-johannes-paul-ii-als-papst-der-familien-ce9077bb0e",
+   "title": "Dziwisz würdigt Johannes Paul II. als „Papst der Familien“",
+   "summary": "Die Verantwortung von Kirche und Politik für den Schutz von Ehe und Familie steht im Mittelpunkt der Messe, die Kardinal Stanisław Dziwisz in der Geburtsstadt von Karol Wojtyła gefeiert hat.",
+   "url": "https://www.vaticannews.va/de/vatikan/news/2026-12/polen-vatikan-dziwisz-wuerdigt-johannes-paul-ii-papst-familie.html",
+   "canonical": "https://vaticannews.va/de/vatikan/news/2026-12/polen-vatikan-dziwisz-wuerdigt-johannes-paul-ii-papst-familie.html",
+   "publisher": "Vatican News (Deutsch)",
+   "publisherHome": "https://www.vaticannews.va/de.html",
+   "sourceId": "vaticannews-de",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:21:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-26.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Deutsch)",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "6365aa388b",
+   "slug": "usa-greifen-kuba-an-6365aa388b",
+   "title": "USA greifen Kuba an",
+   "summary": "Die USA haben Kuba mit Kampfflugzeugen angegriffen. Papst Leo XIV. hatte bereits vor mehreren Monaten alle Verantwortlichen angesichts der Spannungen aufgefordert, „einen aufrichtigen und wirksamen Dialog zu fördern“, um Gewalt und Leid zu vermeiden.",
+   "url": "https://www.vaticannews.va/de/welt/news/2026-12/usa-greifen-kuba-an.html",
+   "canonical": "https://vaticannews.va/de/welt/news/2026-12/usa-greifen-kuba-an.html",
+   "publisher": "Vatican News (Deutsch)",
+   "publisherHome": "https://www.vaticannews.va/de.html",
+   "sourceId": "vaticannews-de",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:19:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/11/1798452434779.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Deutsch)",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "09c8b0844d",
+   "slug": "litauen-hospiz-in-vilnius-erhalt-johannes-paul-ii-preis-09c8b0844d",
+   "title": "Litauen: Hospiz in Vilnius erhält Johannes-Paul-II.-Preis",
+   "summary": "Die Auszeichnung einer Palliativ- und Hospizeinrichtung für die Begleitung schwerkranker Menschen und ihrer Familien steht im Mittelpunkt des Preises des Heiligen Johannes Paul II. für das Jahr 2026.",
+   "url": "https://www.vaticannews.va/de/welt/news/2026-12/litauen-hospiz-in-vilnius-erhaelt-johannes-paul-ii-preis.html",
+   "canonical": "https://vaticannews.va/de/welt/news/2026-12/litauen-hospiz-in-vilnius-erhaelt-johannes-paul-ii-preis.html",
+   "publisher": "Vatican News (Deutsch)",
+   "publisherHome": "https://www.vaticannews.va/de.html",
+   "sourceId": "vaticannews-de",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T13:14:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Lithuania",
+   "countries": [
+    "Lithuania"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-10.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Deutsch)",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "a9e23e09db",
+   "slug": "priestly-formation-and-evangelization-with-cardinal-thomas-collins-a9e23e09db",
+   "title": "Priestly formation and evangelization, with Cardinal Thomas Collins",
+   "summary": "JD is joined by Archbishop Emeritus Cardinal Thomas Collins of Toronto.",
+   "url": "https://www.pillarcatholic.com/p/priestly-formation-and-evangelization",
+   "canonical": "https://pillarcatholic.com/p/priestly-formation-and-evangelization",
+   "publisher": "The Pillar",
+   "publisherHome": "https://www.pillarcatholic.com",
+   "sourceId": "pillar",
+   "kind": "christian",
+   "tier": 2,
+   "author": "JD Flynn",
+   "date": "2026-12-28T13:02:14.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Canada",
+   "countries": [
+    "Canada"
+   ],
+   "region": "north-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://substackcdn.com/image/fetch/$s_!k0sw!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F229494554%2F6d52efc8-7040-4ae6-bb3d-bf03e98d9c9d%2Ftranscoded-1797543248.png",
+   "imageCredit": "The Pillar",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e505f681b2",
+   "slug": "auf-den-hund-gekommen-chow-chow-welpe-max-zieht-in-den-haushalt-von-e505f681b2",
+   "title": "Auf den Hund gekommen / Chow-Chow-Welpe Max zieht in den Haushalt von Papst Leo XIV. ein",
+   "summary": "Ein Hundewelpe namens Max ist in den Apostolischen Palast eingezogen. Laut Vatikanischem Presseamt gehört er den Ordensschwestern im päpstlichen Haushalt. Dabei ist die Tierhaltung in vatikaneigenen Wohnungen seit 1976 verboten.",
+   "url": "https://www.domradio.de/artikel/chow-chow-welpe-max-zieht-den-haushalt-von-papst-leo-xiv-ein",
+   "canonical": "https://domradio.de/artikel/chow-chow-welpe-max-zieht-den-haushalt-von-papst-leo-xiv-ein",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T13:01:59.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_2465788287.jpg?itok=rEh-JSTx",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "29eb1a7682",
+   "slug": "marcos-pereda-experto-en-tierra-santa-sin-los-cristianos-los-santos-29eb1a7682",
+   "title": "Marcos Pereda, experto en Tierra Santa: Sin los cristianos, los Santos Lugares serán museos",
+   "summary": "Marcos Pereda alerta con su novela Huellas perdidas que, sin la presencia de cristianos, los Santos Lugares se convertirán en museos “en el mejor de los casos”.",
+   "url": "https://www.ewtnnews.com/es/mundo/espana/cristianos-santos-lugares-seran-museos",
+   "canonical": "https://ewtnnews.com/es/mundo/espana/cristianos-santos-lugares-seran-museos",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Nicolás de Cárdenas",
+   "date": "2026-12-28T13:01:40.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Holy Land",
+   "countries": [
+    "Holy Land"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/b2355af3-8372-49f2-a5d7-b90dd011b839?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "406c520d87",
+   "slug": "we-get-the-message-406c520d87",
+   "title": "We get the message",
+   "summary": "Stories of Mennonite Disaster Service help me hear the invitation to share the good news in the coming year.",
+   "url": "https://anabaptistworld.org/we-get-the-message/",
+   "canonical": "https://anabaptistworld.org/we-get-the-message",
+   "publisher": "Anabaptist World",
+   "publisherHome": "https://anabaptistworld.org",
+   "sourceId": "anabaptistworld",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Kevin King",
+   "date": "2026-12-28T12:48:21.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://d1j7svwn1w6x2c.cloudfront.net/wp-content/uploads/2026/12/mds-georgia-family.jpg",
+   "imageCredit": "Anabaptist World",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "61a7ac5f00",
+   "slug": "ataque-dos-eua-a-cuba-atinge-instalacao-militar-e-estaleiro-naval-61a7ac5f00",
+   "title": "Ataque dos EUA a Cuba atinge instalação militar e estaleiro naval",
+   "summary": "A operação militar iniciada durante a madrugada teve como alvo o porto de Havana, deixando uma pessoa ferida. Trump: “Sucesso total”. Díaz-Canel: ataque “injustificado”; Cuba “não adquiriu nem desenvolveu armas ofensivas” para atacar o território norte-americano e não o fará “no futuro”.",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ataque-eua-cuba.html",
+   "canonical": "https://vaticannews.va/pt/mundo/news/2026-12/ataque-eua-cuba.html",
+   "publisher": "Vatican News (Português)",
+   "publisherHome": "https://www.vaticannews.va/pt.html",
+   "sourceId": "vaticannews-pt",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T12:44:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/28/11/1798452434779.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Português)",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "f048ff2a6e",
+   "slug": "hoy-celebramos-a-los-santos-inocentes-los-ninos-asesinados-a-causa-de-f048ff2a6e",
+   "title": "Hoy celebramos a los Santos Inocentes, los niños asesinados a causa de Cristo, el Mesías",
+   "summary": "Cada 28 de diciembre la Iglesia Católica celebra la fiesta de los Santos Inocentes, aquellos niños que murieron asesinados por órdenes del rey Herodes.",
+   "url": "https://www.ewtnnews.com/es/mundo/cada-28-de-diciembre-se-celebra-a-los-santos-inocentes-los-ninos-sacrificados-por-cristo",
+   "canonical": "https://ewtnnews.com/es/mundo/cada-28-de-diciembre-se-celebra-a-los-santos-inocentes-los-ninos-sacrificados-por-cristo",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Rubén León",
+   "date": "2026-12-28T12:38:39.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/2ea6087c-e17d-4f35-8b02-384bf9322b8d?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "6e1b6d7a33",
+   "slug": "des-defis-photo-pour-ralentir-6e1b6d7a33",
+   "title": "Des défis photo pour ralentir",
+   "summary": "Le photographe Joost Joossen signe un livre-défi accessible à tous, qui invite à ralentir et à poser un regard neuf sur le quotidien.",
+   "url": "https://www.reforme.net/culture/des-defis-photo-pour-ralentir/",
+   "canonical": "https://reforme.net/culture/des-defis-photo-pour-ralentir",
+   "publisher": "Réforme",
+   "publisherHome": "https://www.reforme.net",
+   "sourceId": "reforme",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Alice Papin",
+   "date": "2026-12-28T12:30:25.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.reforme.net/wp-content/uploads/2026/12/unephotoparjour_lifestyle_web.jpg",
+   "imageCredit": "Réforme",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "bca9f8379e",
+   "slug": "el-papa-leon-xiv-tiene-un-perro-conoce-a-max-el-chow-chow-que-vive-en-bca9f8379e",
+   "title": "¿El Papa León XIV tiene un perro? Conoce a Max, el chow chow que vive en el Palacio Apostólico",
+   "summary": "Max es el nombre del nuevo amigo de cuatro patas del Papa y de los habitantes del Palacio Apostólico: un cachorro de chow chow, una de las razas caninas más antiguas del mundo de origen chino.",
+   "url": "https://www.ewtnnews.com/es/vaticano/max-chow-chow-palacio-apostolico",
+   "canonical": "https://ewtnnews.com/es/vaticano/max-chow-chow-palacio-apostolico",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Almudena Martínez-Bordiú",
+   "date": "2026-12-28T12:30:05.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/12dc8dce-679b-4d16-81ef-e54563ddc2f8?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "293e5c0fc5",
+   "slug": "ich-werde-nicht-mude-um-wunder-zu-beten-warum-das-videospiel-roki-zum-293e5c0fc5",
+   "title": "\"Ich werde nicht müde, um Wunder zu beten\" / Warum das Videospiel \"Röki\" zum Nachdenken über Wunder anregt",
+   "summary": "Muss man ein Wunder gesehen haben, um daran zu glauben? Gemeindepädagoge Ruben Ullrich vom Projekt \"Faith and Pixels\" nimmt das Videospiel \"Röki\" zum Anlass, über biblische Wunder und das Gebet für Frieden zu sprechen.",
+   "url": "https://www.domradio.de/artikel/warum-das-videospiel-roeki-zum-nachdenken-ueber-wunder-anregt",
+   "canonical": "https://domradio.de/artikel/warum-das-videospiel-roeki-zum-nachdenken-ueber-wunder-anregt",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T12:29:56.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/R%C3%B6ki_Screenshot_1-3.jpg?itok=q7UEdyqo",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "dd2a39f31c",
+   "slug": "natal-dos-desaparecidos-quando-belem-esta-no-mexico-dd2a39f31c",
+   "title": "Natal dos desaparecidos, quando Belém está no México",
+   "summary": "No país latino-americano, pelo menos 130 mil pessoas desapareceram. Viajando com a organização católica alemã Adveniat, conhecemos Javier e Tránsito, dois professores cujos filhos foram mortos por traficantes de drogas.",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristao.html",
+   "canonical": "https://vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristao.html",
+   "publisher": "Vatican News (Português)",
+   "publisherHome": "https://www.vaticannews.va/pt.html",
+   "sourceId": "vaticannews-pt",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T12:28:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Mexico",
+   "countries": [
+    "Mexico"
+   ],
+   "region": "north-america",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/05/zu-m-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Português)",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "1d2855f349",
+   "slug": "is-the-coventry-carol-a-christmas-song-1d2855f349",
+   "title": "Is the Coventry Carol a Christmas Song?",
+   "summary": "Whenever people ask for my favorite Christmas Carol, I used to enthusiastically respond how much I love “Lullay, Lully,” by Philip Stopford. I thought it was very beautiful. I still do.",
+   "url": "https://aleteia.org/2026/12/28/is-the-coventry-carol-a-christmas-song/",
+   "canonical": "https://aleteia.org/2026/12/28/is-the-coventry-carol-a-christmas-song",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Fr. Michael Rennier",
+   "date": "2026-12-28T12:27:48.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F28%2Fis-the-coventry-carol-a-christmas-song",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5a46d437e9",
+   "slug": "la-sencillez-signo-de-dios-5a46d437e9",
+   "title": "La sencillez, signo de Dios",
+   "summary": "En colaboración con la Biblioteca Apostólica Vaticana, para vivir el tiempo de Navidad, Vatican News propone durante las fiestas una obra maestra de las colecciones pontificias acompañada de las palabras de los Papas.",
+   "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-sencillez-signo-de-dios.html",
+   "canonical": "https://vaticannews.va/es/vaticano/news/2026-12/la-sencillez-signo-de-dios.html",
+   "publisher": "Vatican News (Español)",
+   "publisherHome": "https://www.vaticannews.va/es.html",
+   "sourceId": "vaticannews-es",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T12:24:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/stampe-iv-175-fa-0001r-2.jpeg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Español)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "a891134605",
+   "slug": "allein-das-recht-des-starkeren-adveniat-verurteilt-us-angriff-auf-a891134605",
+   "title": "\"Allein das Recht des Stärkeren\" / Adveniat verurteilt US-Angriff auf Kuba als Bruch des Völkerrechts",
+   "summary": "Adveniat-Hauptgeschäftsführer Martin Maier warnt vor den Folgen des US-Angriffs auf Kuba für die von Armut betroffene Bevölkerung. Er fordert Europa und die internationale Gemeinschaft auf, ihren Warnungen Taten folgen zu lassen.",
+   "url": "https://www.domradio.de/artikel/adveniat-verurteilt-us-angriff-auf-kuba-als-bruch-des-voelkerrechts",
+   "canonical": "https://domradio.de/artikel/adveniat-verurteilt-us-angriff-auf-kuba-als-bruch-des-voelkerrechts",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T12:20:19.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Pro-Kuba-Demonstration%20in%20Mexiko.jpg?itok=YaklJONR",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "97de463292",
+   "slug": "papa-exorta-jovens-a-testemunhar-a-fe-em-jesus-no-dia-a-dia-97de463292",
+   "title": "Papa exorta jovens a testemunhar a fé em Jesus no dia a dia",
+   "summary": "Leão XIV enviou mensagem aos participantes do Encontro Europeu de Jovens de Taizé e os animou a serem testemunhas da esperança Continue lendo →",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-exorta-jovens-a-testemunhar-a-fe-em-jesus-no-dia-a-dia/",
+   "canonical": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-exorta-jovens-a-testemunhar-a-fe-em-jesus-no-dia-a-dia",
+   "publisher": "Canção Nova Notícias",
+   "publisherHome": "https://noticias.cancaonova.com",
+   "sourceId": "cancaonova",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Gabriel Fontana",
+   "date": "2026-12-28T12:17:58.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://img.cancaonova.com/cnimages/canais/uploads/sites/11/2026/12/papa-leao-xiv-concerto-com-os-pobres-5-dezembro-12-2026-_-foto-vatican-media-catholic-press-photoipa-agency.netsipa-usa-via-reuters-150x150.png",
+   "imageCredit": "Canção Nova Notícias",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "8960e52e9c",
+   "slug": "john-paul-ii-foundation-honors-vilnius-hospice-for-care-of-the-sick-8960e52e9c",
+   "title": "John Paul II Foundation honors Vilnius hospice for care of the sick",
+   "summary": "The John Paul II Vatican Foundation announces that the Blessed Father Michał Sopoćko Hospice in Vilnius, the only hospice center in Lithuania, established and run by Sr. Michaela Rak ZSJM, has been named the recipient of the 2026 Pope John Paul II Vatican Award.",
+   "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ohn-paul-ii-vatican-foundation-honors-vilnius-hospice-for-its.html",
+   "canonical": "https://vaticannews.va/en/vatican-city/news/2026-12/ohn-paul-ii-vatican-foundation-honors-vilnius-hospice-for-its.html",
+   "publisher": "Vatican News",
+   "publisherHome": "https://www.vaticannews.va",
+   "sourceId": "vaticannews",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T12:16:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Lithuania",
+   "countries": [
+    "Lithuania"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-09.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "326c34a08e",
+   "slug": "rdc-para-o-cardeal-ambongo-governar-e-prever-e-antecipar-326c34a08e",
+   "title": "RDC: para o cardeal Ambongo, “governar é prever e antecipar”",
+   "summary": "Após as devastadoras inundações e deslizamentos de terra que atingiram Kinshasa, o cardeal Fridolin Ambongo expressa sua profunda dor diante de uma tragédia humana recorrente.",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/rd-congo-cardeal-ambongo-inundacoes-deslizamentos-governanca.html",
+   "canonical": "https://vaticannews.va/pt/igreja/news/2026-12/rd-congo-cardeal-ambongo-inundacoes-deslizamentos-governanca.html",
+   "publisher": "Vatican News (Português)",
+   "publisherHome": "https://www.vaticannews.va/pt.html",
+   "sourceId": "vaticannews-pt",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T12:10:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "region": "africa",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/25/15/1798207913531.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Português)",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "d063f6f6ff",
+   "slug": "well-there-is-a-dog-in-the-vatican-but-d063f6f6ff",
+   "title": "Well, there is a dog in the Vatican, but …",
+   "summary": "No, “Max” is not Pope Leo XIV’s dog, the Holy See Press Office clarified when contacted by I. MEDIA on December 28, 2026.",
+   "url": "https://aleteia.org/2026/12/28/well-there-is-a-dog-in-the-vatican-but/",
+   "canonical": "https://aleteia.org/2026/12/28/well-there-is-a-dog-in-the-vatican-but",
+   "publisher": "Aleteia",
+   "publisherHome": "https://aleteia.org",
+   "sourceId": "aleteia",
+   "kind": "christian",
+   "tier": 3,
+   "author": "I.Media",
+   "date": "2026-12-28T12:09:50.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F28%2Fwell-there-is-a-dog-in-the-vatican-but",
+   "imageCredit": "Aleteia",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "5aab5a3562",
+   "slug": "max-asi-es-el-nuevo-perro-chow-chow-de-leon-xiv-5aab5a3562",
+   "title": "Max: así es el nuevo perro chow chow de León XIV",
+   "summary": "León XIV tiene un nuevo compañero de fatigas: Max. Es un cachorro de la raza chow chow, de origen chino y color blanco. Aunque el Vaticano no ha confirmado la noticia, el animal ya se ha podido ver en un vehículo de la comitiva papal.",
+   "url": "https://www.vidanuevadigital.com/2026/12/28/max-asi-es-el-nuevo-perro-chow-chow-de-leon-xiv/",
+   "canonical": "https://vidanuevadigital.com/2026/12/28/max-asi-es-el-nuevo-perro-chow-chow-de-leon-xiv",
+   "publisher": "Vida Nueva",
+   "publisherHome": "https://www.vidanuevadigital.com",
+   "sourceId": "vidanueva",
+   "kind": "christian",
+   "tier": 2,
+   "author": "José Beltrán",
+   "date": "2026-12-28T12:09:24.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.vidanuevadigital.com/wp-content/uploads/2026/12/max_perro_leon.jpg",
+   "imageCredit": "Vida Nueva",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
+   "id": "601dee88e5",
+   "slug": "encontro-europeu-de-jovens-de-taize-tem-inicio-com-foco-na-paz-601dee88e5",
+   "title": "Encontro Europeu de Jovens de Taizé tem início com foco na paz",
+   "summary": "Cerca de 9 mil jovens de toda a Europa reúnem-se na cidade polonesa de Łódź para o 49º Encontro Europeu de Jovens de Taizé, que inclui cinco dias de oração Continue lendo →",
+   "url": "https://noticias.cancaonova.com/igreja/encontro-europeu-de-jovens-de-taize-tem-inicio-com-foco-na-paz/",
+   "canonical": "https://noticias.cancaonova.com/igreja/encontro-europeu-de-jovens-de-taize-tem-inicio-com-foco-na-paz",
+   "publisher": "Canção Nova Notícias",
+   "publisherHome": "https://noticias.cancaonova.com",
+   "sourceId": "cancaonova",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Thiagocoutinho",
+   "date": "2026-12-28T12:08:20.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Europe",
+   "countries": [],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://img.cancaonova.com/cnimages/canais/uploads/sites/11/2026/12/encontro_taize-150x150.jpg",
+   "imageCredit": "Canção Nova Notícias",
+   "alsoReportedBy": [],
+   "lang": "pt"
+  },
+  {
+   "id": "57cfb212a0",
+   "slug": "twenty-seven-four-years-of-pastoral-leadership-of-the-metropolitan-57cfb212a0",
+   "title": "Twenty-seven four years of pastoral leadership of the Metropolitan Nifon of Târgovişte",
+   "summary": "Many believers and clerics came early in the morning, on December 26th 2026, to the historical Cathedral in Târgovişte, to be in communion with Archbishop and Metropolitan Nifon, on the occasion of the 27rd anniversary of his enthronement.",
+   "url": "https://orthodoxtimes.com/twenty-seven-four-years-of-pastoral-leadership-of-the-metropolitan-nifon-of-targoviste/",
+   "canonical": "https://orthodoxtimes.com/twenty-seven-four-years-of-pastoral-leadership-of-the-metropolitan-nifon-of-targoviste",
+   "publisher": "Orthodox Times",
+   "publisherHome": "https://orthodoxtimes.com",
+   "sourceId": "orthodoxtimes",
+   "kind": "christian",
+   "tier": 2,
+   "author": "NewsRoom",
+   "date": "2026-12-28T12:07:47.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [
+    "history"
+   ],
+   "image": "https://orthodoxtimes.com/wp-content/uploads/2026/12/956293179_2405481220253512_3164574340777256895_n.jpg",
+   "imageCredit": "Orthodox Times",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "ab18f0046a",
+   "slug": "thousands-of-catholics-to-gather-in-san-antonio-and-columbus-ohio-for-ab18f0046a",
+   "title": "Thousands of Catholics to gather in San Antonio and Columbus, Ohio, for SEEK 2027",
+   "summary": "The conference comes as conversions to Catholicism, especially among young men, continue to rise.",
+   "url": "https://www.ewtnnews.com/world/us/thousands-of-catholics-to-gather-in-san-antonio-and-columbus-ohio-for-seek-2027",
+   "canonical": "https://ewtnnews.com/world/us/thousands-of-catholics-to-gather-in-san-antonio-and-columbus-ohio-for-seek-2027",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Amira Abuzeid",
+   "date": "2026-12-28T12:00:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "missions",
+   "categories": [
+    "missions"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/SEEK26_C_Applegate-80_uuqo3j?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "d764096b7c",
+   "slug": "couple-cinq-questions-a-se-poser-avant-la-nouvelle-annee-d764096b7c",
+   "title": "Couple : cinq questions à se poser avant la nouvelle année",
+   "summary": "Avons-nous passé suffisamment de temps ensemble cette année ? Qu’aimerions-nous améliorer dans notre relation ? Quels sont nos projets pour l’année à venir ?",
+   "url": "https://fr.aleteia.org/2026/12/28/couple-cinq-questions-a-se-poser-avant-la-nouvelle-annee/",
+   "canonical": "https://fr.aleteia.org/2026/12/28/couple-cinq-questions-a-se-poser-avant-la-nouvelle-annee",
+   "publisher": "Aleteia (Français)",
+   "publisherHome": "https://fr.aleteia.org",
+   "sourceId": "aleteia-fr",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Anna Ashkova",
+   "date": "2026-12-28T12:00:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F28%2Fcouple-cinq-questions-a-se-poser-avant-la-nouvelle-annee",
+   "imageCredit": "Aleteia (Français)",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "76109f5296",
+   "slug": "au-soudan-les-etudiants-du-college-combonien-reviennent-a-khartoum-76109f5296",
+   "title": "Au Soudan, les étudiants du Collège combonien reviennent à Khartoum",
+   "summary": "Après un transfert à Port-Soudan en raison de la guerre des généraux en cours depuis avril 2023, les cours en présentiel reprennent à l’université des missionnaires comboniens dans la capitale soudanaise.",
+   "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/soudan-les-etudiants-du-college-combonien-reviennent-a-khartoum.html",
+   "canonical": "https://vaticannews.va/fr/eglise/news/2026-12/soudan-les-etudiants-du-college-combonien-reviennent-a-khartoum.html",
+   "publisher": "Vatican News (Français)",
+   "publisherHome": "https://www.vaticannews.va/fr.html",
+   "sourceId": "vaticannews-fr",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-28T11:55:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Sudan",
+   "countries": [
+    "Sudan"
+   ],
+   "region": "africa",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/jira-03.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Français)",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
   {
    "id": "e954178094",
    "slug": "patriarch-of-romania-god-shows-us-that-he-can-turn-evil-into-good-e954178094",
@@ -95,6 +997,37 @@
    "alsoReportedBy": []
   },
   {
+   "id": "360c884320",
+   "slug": "lo-ultimo-estados-unidos-lanza-ataque-a-cuba-360c884320",
+   "title": "LO ÚLTIMO: Estados Unidos lanza ataque a Cuba",
+   "summary": "Estados Unidos bombardeó el puerto de La Habana este lunes 28 de diciembre. Sigue aquí las últimas noticias y las reacciones al ataque contra Cuba.",
+   "url": "https://www.ewtnnews.com/es/mundo/america/estados-unidos-lanza-ataque-cuba",
+   "canonical": "https://ewtnnews.com/es/mundo/america/estados-unidos-lanza-ataque-cuba",
+   "publisher": "EWTN Noticias (ACI Prensa)",
+   "publisherHome": "https://www.ewtnnews.com/es",
+   "sourceId": "ewtn-es",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Redacción EWTN News Español",
+   "date": "2026-12-28T11:41:22.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Cuba",
+   "countries": [
+    "Cuba",
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/9c1be0be-c48b-4170-9b53-9f118cb407dc?f=auto",
+   "imageCredit": "EWTN Noticias (ACI Prensa)",
+   "alsoReportedBy": [],
+   "lang": "es"
+  },
+  {
    "id": "5b55ca9520",
    "slug": "mocambique-34-cristaos-decapitados-no-niassa-e-oito-mortos-na-noite-5b55ca9520",
    "title": "Moçambique: 34 cristãos decapitados no Niassa e oito mortos na noite de Natal",
@@ -186,6 +1119,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "fee7d75776",
+   "slug": "russia-strikes-kyiv-an-hour-after-christmas-ceasefire-ends-fee7d75776",
+   "title": "Russia strikes Kyiv an hour after Christmas ceasefire ends",
+   "summary": "Archbishop Visvaldas Kulbokas, the Apostolic Nuncio to Ukraine, describes celebrating Christmas with Catholic communities in Zaporizhzhia amid continued Russian bombardment",
+   "url": "https://thecatholicherald.com/article/russia-strikes-kyiv-an-hour-after-christmas-ceasefire-ends",
+   "canonical": "https://thecatholicherald.com/article/russia-strikes-kyiv-an-hour-after-christmas-ceasefire-ends",
+   "publisher": "The Catholic Herald",
+   "publisherHome": "https://thecatholicherald.com",
+   "sourceId": "catholicherald",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Corrie Douglas-Young",
+   "date": "2026-12-28T11:30:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Ukraine",
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/kyiv-attack-december.png",
+   "imageCredit": "The Catholic Herald",
+   "alsoReportedBy": []
+  },
+  {
    "id": "f8ddcdc389",
    "slug": "mexico-natal-dos-migrantes-as-portas-dos-estados-unidos-f8ddcdc389",
    "title": "México, Natal dos migrantes às portas dos Estados Unidos",
@@ -206,9 +1169,9 @@
     "Mexico"
    ],
    "region": "north-america",
-   "category": "missions",
+   "category": "humanitarian",
    "categories": [
-    "missions"
+    "humanitarian"
    ],
    "sections": [
     "global-church"
@@ -807,12 +1770,13 @@
    "firstSeen": "2026-12-28T12:00:41.342Z",
    "country": "Malta",
    "countries": [
-    "Malta"
+    "Malta",
+    "France"
    ],
    "region": "europe",
-   "category": "missions",
+   "category": "church-news",
    "categories": [
-    "missions"
+    "church-news"
    ],
    "sections": [],
    "image": "https://aleteia.org/api/og-image/?locale=en&slug=2026%2F12%2F28%2Fthe-story-of-the-maltese-pilgrimages-to-lourdes",
@@ -999,9 +1963,9 @@
     "Democratic Republic of the Congo"
    ],
    "region": "africa",
-   "category": "leaders",
+   "category": "church-news",
    "categories": [
-    "leaders"
+    "church-news"
    ],
    "sections": [
     "global-church"
@@ -1040,6 +2004,36 @@
    "imageCredit": "Aleteia (Português)",
    "alsoReportedBy": [],
    "lang": "pt"
+  },
+  {
+   "id": "8ca06f4d6f",
+   "slug": "dans-le-ciel-les-traces-du-sacre-8ca06f4d6f",
+   "title": "Dans le ciel, les traces du sacré",
+   "summary": "Selon Vitruve, le grand architecte ro­main du Ier siècle avant notre ère, les temples de Jupiter, du Ciel, du Soleil et de la Lune devaient être dépourvus de toiture, « parce que ces divinités se font connaître en plein jour et dans toute l’étendue de l’univers ».",
+   "url": "https://fr.aleteia.org/2026/12/28/dans-le-ciel-les-traces-du-sacre/",
+   "canonical": "https://fr.aleteia.org/2026/12/28/dans-le-ciel-les-traces-du-sacre",
+   "publisher": "Aleteia (Français)",
+   "publisherHome": "https://fr.aleteia.org",
+   "sourceId": "aleteia-fr",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Jean-Pierre Denis",
+   "date": "2026-12-28T10:00:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "Italy",
+   "countries": [
+    "Italy"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://aleteia.org/api/og-image/?locale=fr&slug=2026%2F12%2F28%2Fdans-le-ciel-les-traces-du-sacre",
+   "imageCredit": "Aleteia (Français)",
+   "alsoReportedBy": [],
+   "lang": "fr"
   },
   {
    "id": "8393137951",
@@ -1570,6 +2564,34 @@
    "lang": "de"
   },
   {
+   "id": "54af2b0835",
+   "slug": "meet-the-holy-innocents-the-infant-martyrs-who-died-for-baby-jesus-54af2b0835",
+   "title": "Meet the Holy Innocents: The ‘infant martyrs’ who died for baby Jesus",
+   "summary": "The Holy Innocents did not know Jesus, but they died in his place. Dec. 28 marks the feast of these baby boys who are, today, recognized as the first martyrs and pro-life patron saints.",
+   "url": "https://www.ewtnnews.com/world/us/holy-innocents-feast-day-baby-jesus",
+   "canonical": "https://ewtnnews.com/world/us/holy-innocents-feast-day-baby-jesus",
+   "publisher": "EWTN News (Catholic News Agency)",
+   "publisherHome": "https://www.ewtnnews.com",
+   "sourceId": "cna",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Katie Yoder",
+   "date": "2026-12-28T09:00:00.000Z",
+   "firstSeen": "2026-12-28T12:00:41.342Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "persecution",
+   "categories": [
+    "persecution",
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://cdn.ewtn.com/v1/images/massacre-of-the-innocents?f=auto",
+   "imageCredit": "EWTN News (Catholic News Agency)",
+   "alsoReportedBy": []
+  },
+  {
    "id": "2e51d642fd",
    "slug": "john-dear-shares-highlights-from-the-nonviolent-jesus-podcast-in-2026-2e51d642fd",
    "title": "John Dear shares highlights from 'The Nonviolent Jesus Podcast' in 2026",
@@ -1656,34 +2678,6 @@
    "imageCredit": "Aleteia (Français)",
    "alsoReportedBy": [],
    "lang": "fr"
-  },
-  {
-   "id": "54af2b0835",
-   "slug": "meet-the-holy-innocents-the-infant-martyrs-who-died-for-baby-jesus-54af2b0835",
-   "title": "Meet the Holy Innocents: The ‘infant martyrs’ who died for baby Jesus",
-   "summary": "The Holy Innocents did not know Jesus, but they died in his place. Dec. 28 marks the feast of these baby boys who are, today, recognized as the first martyrs and pro-life patron saints.",
-   "url": "https://www.ewtnnews.com/world/us/holy-innocents-feast-day-baby-jesus",
-   "canonical": "https://ewtnnews.com/world/us/holy-innocents-feast-day-baby-jesus",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Katie Yoder",
-   "date": "2026-12-28T09:00:00.000Z",
-   "firstSeen": "2026-12-28T12:00:41.342Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "persecution",
-   "categories": [
-    "persecution",
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/images/massacre-of-the-innocents?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
   },
   {
    "id": "afff4671da",
@@ -2203,6 +3197,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "c2351af3f6",
+   "slug": "chinas-christians-face-christmas-crackdown-amid-communist-party-c2351af3f6",
+   "title": "China’s Christians Face Christmas Crackdown Amid Communist Party Pressure",
+   "summary": "China’s Christians face a Christmas crackdown as authorities reportedly detain church members, restrict worship gatherings, and intensify Communist Party control.",
+   "url": "https://www.worthynews.com/120037-china-christians-christmas-crackdown",
+   "canonical": "https://worthynews.com/120037-china-christians-christmas-crackdown",
+   "publisher": "Worthy Christian News",
+   "publisherHome": "https://worthynews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T05:05:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "China",
+   "countries": [
+    "China"
+   ],
+   "region": "asia",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=109102&type=gif&hash=0bb90592626de701e2a90427624da429",
+   "imageCredit": "Worthy Christian News",
+   "alsoReportedBy": []
+  },
+  {
    "id": "e172e0c019",
    "slug": "iraqi-pm-urges-exiled-christians-to-return-pledging-security-and-e172e0c019",
    "title": "Iraqi PM urges exiled Christians to return, pledging security and property protection",
@@ -2289,6 +3312,35 @@
    "alsoReportedBy": []
   },
   {
+   "id": "9cabb97b4e",
+   "slug": "hindu-nationalists-disrupt-christmas-across-india-christians-assaulted-9cabb97b4e",
+   "title": "Hindu Nationalists Disrupt Christmas Across India; Christians Assaulted",
+   "summary": "Christians in India faced Christmas attacks and intimidation across six states, forcing some churches to cancel services amid growing religious intolerance.",
+   "url": "https://www.worthynews.com/120035-christians-india-christmas-attacks-hindu-nationalists",
+   "canonical": "https://worthynews.com/120035-christians-india-christmas-attacks-hindu-nationalists",
+   "publisher": "Worthy Christian News",
+   "publisherHome": "https://worthynews.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-28T05:01:00.000Z",
+   "firstSeen": "2026-12-28T13:50:07.128Z",
+   "country": "India",
+   "countries": [
+    "India"
+   ],
+   "region": "asia",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.worthynews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=109106&type=gif&hash=eb2f3628c1329645f1fe27a254c7e528",
+   "imageCredit": "Worthy Christian News",
+   "alsoReportedBy": []
+  },
+  {
    "id": "914887cc85",
    "slug": "the-christian-posts-top-10-news-stories-of-2026-part-1-914887cc85",
    "title": "The Christian Post's Top 10 news stories of 2026 (part 1)",
@@ -2315,7 +3367,14 @@
    "sections": [],
    "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273050_w_550_367.jpg?v=20261227235832",
    "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Religion News Service",
+     "url": "https://religionnews.com/2026/12/28/my-top-10-mormon-news-stories-of-2026/",
+     "canonical": "https://religionnews.com/2026/12/28/my-top-10-mormon-news-stories-of-2026",
+     "date": "2026-12-28T12:00:42.000Z"
+    }
+   ]
   },
   {
    "id": "2522c054da",
@@ -2971,7 +4030,14 @@
    ],
    "image": "https://cdn.ewtn.com/v1/71a72bf8-9097-4f27-a5f5-ca1d96b3228c?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "Catholic World Report",
+     "url": "https://www.catholicworldreport.com/2026/12/27/the-christmas-day-baptism-that-changed-the-course-of-french-history/",
+     "canonical": "https://catholicworldreport.com/2026/12/27/the-christmas-day-baptism-that-changed-the-course-of-french-history",
+     "date": "2026-12-27T21:00:00.000Z"
+    }
+   ]
   },
   {
    "id": "8c7197460c",
@@ -26862,6 +27928,38 @@
    "lang": "de"
   },
   {
+   "id": "f862812c27",
+   "slug": "neue-serie-homeless-jesus-f862812c27",
+   "title": "Neue Serie: Homeless Jesus",
+   "summary": "Obdachlosigkeit ist kein neues Thema und doch bleibt sie drängend aktuell, auch im Vatikan. Doch wie sieht konkrete Hilfe vor Ort aus? In dieser Beitragsreihe blicken wir hinter die Kulissen.",
+   "url": "https://www.vaticannews.va/de/vatikan/news/2026-12/beitragsreihe-homeless-jesus-obdachlosigkeit-in-rom.html",
+   "canonical": "https://vaticannews.va/de/vatikan/news/2026-12/beitragsreihe-homeless-jesus-obdachlosigkeit-in-rom.html",
+   "publisher": "Vatican News (Deutsch)",
+   "publisherHome": "https://www.vaticannews.va/de.html",
+   "sourceId": "vaticannews-de",
+   "kind": "official",
+   "tier": 1,
+   "author": "",
+   "date": "2026-12-23T16:00:00.000Z",
+   "firstSeen": "2026-12-28T12:00:41.342Z",
+   "country": "Vatican City",
+   "countries": [
+    "Vatican City"
+   ],
+   "region": "europe",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [
+    "global-church"
+   ],
+   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/09/10/Jezis-bezdomovec---socha-T.-Schmalza-na-nadvori-Apostolskej-charity-vo-Vatikane-foto-Jozef.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+   "imageCredit": "Vatican News (Deutsch)",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
    "id": "f236ef7eff",
    "slug": "south-korean-court-hands-unification-church-leader-28-month-jail-term-f236ef7eff",
    "title": "South Korean court hands Unification Church leader 28-month jail term",
@@ -27197,38 +28295,6 @@
    "image": "",
    "imageCredit": "",
    "alsoReportedBy": []
-  },
-  {
-   "id": "f862812c27",
-   "slug": "neue-serie-homeless-jesus-f862812c27",
-   "title": "Neue Serie: Homeless Jesus",
-   "summary": "Obdachlosigkeit ist kein neues Thema und doch bleibt sie drängend aktuell, auch im Vatikan. Doch wie sieht konkrete Hilfe vor Ort aus? In dieser Beitragsreihe blicken wir hinter die Kulissen.",
-   "url": "https://www.vaticannews.va/de/vatikan/news/2026-12/beitragsreihe-homeless-jesus-obdachlosigkeit-in-rom.html",
-   "canonical": "https://vaticannews.va/de/vatikan/news/2026-12/beitragsreihe-homeless-jesus-obdachlosigkeit-in-rom.html",
-   "publisher": "Vatican News (Deutsch)",
-   "publisherHome": "https://www.vaticannews.va/de.html",
-   "sourceId": "vaticannews-de",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-23T16:00:00.000Z",
-   "firstSeen": "2026-12-28T12:00:41.342Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "humanitarian",
-   "categories": [
-    "humanitarian"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/09/10/Jezis-bezdomovec---socha-T.-Schmalza-na-nadvori-Apostolskej-charity-vo-Vatikane-foto-Jozef.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-   "imageCredit": "Vatican News (Deutsch)",
-   "alsoReportedBy": [],
-   "lang": "de"
   },
   {
    "id": "50a1c07e63",
@@ -64348,377 +65414,6 @@
      "date": "2026-12-15T22:06:54.000Z"
     }
    ]
-  },
-  {
-   "id": "7c4e488a30",
-   "slug": "reading-the-bible-ecumenically-in-georgia-7c4e488a30",
-   "title": "Reading the Bible Ecumenically in Georgia",
-   "summary": "Walking with the Word, an initiative begun by two Episcopal dioceses and their UMC and ELCA counterparts, features prayers and readings throughout the year.",
-   "url": "https://livingchurch.org/news/news-episcopal-church/reading-the-bible-across-denominations-in-georgia/",
-   "canonical": "https://livingchurch.org/news/news-episcopal-church/reading-the-bible-across-denominations-in-georgia",
-   "publisher": "The Living Church",
-   "publisherHome": "https://livingchurch.org",
-   "sourceId": "livingchurch",
-   "kind": "christian",
-   "tier": 3,
-   "author": "Neva Rae Fox",
-   "date": "2026-12-15T21:52:37.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-3.44.50-PM-scaled-e1797371447797-1024x576.png",
-   "imageCredit": "The Living Church",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "77cb8789f8",
-   "slug": "singer-charlotte-church-sparks-controversy-after-changing-a-lyric-in-77cb8789f8",
-   "title": "Singer Charlotte Church Sparks Controversy After Changing a Lyric in ‘O Holy Night’",
-   "summary": "Singer Charlotte Church sparked intense social media backlash after altering a classic Christmas hymn's lyrics to replace the name of Christ during a televised performance.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/singer-charlotte-church-sparks-controversy-after-changing-a-lyric-in-o-holy-night.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/singer-charlotte-church-sparks-controversy-after-changing-a-lyric-in-o-holy-night.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T21:51:00.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/15/109630/109630-charlotte-church_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ab9e9cc3e8",
-   "slug": "new-study-to-explore-what-happens-to-faith-after-cancer-diagnosis-ab9e9cc3e8",
-   "title": "New study to explore what happens to faith after cancer diagnosis",
-   "summary": "With a growing population of Americans living with cancer, a new national study spearheaded by Barna Group and faith-based health system AdventHealth is set to explore what happens to the faith of believers diagnosed with the disease.",
-   "url": "https://www.christianpost.com/news/study-to-explore-what-happens-to-faith-after-cancer-diagnosis.html",
-   "canonical": "https://christianpost.com/news/study-to-explore-what-happens-to-faith-after-cancer-diagnosis.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leonardo Blair",
-   "date": "2026-12-15T21:47:00.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273117_w_550_368.jpg?v=20261215165420",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d0ef85098f",
-   "slug": "can-a-simpler-christmas-be-more-of-a-christ-centered-christmas-d0ef85098f",
-   "title": "Can a Simpler Christmas Be More of a Christ-Centered Christmas?",
-   "summary": "With many Americans cutting back on holiday spending, families may find themselves facing a Christmas that looks different from years past. But the humble circumstances of Jesus' birth remind us that the greatest treasures of Christmas have never depended on what we can afford.",
-   "url": "https://www.crosswalk.com/headlines/contributors/guest-commentary/simpler-christmas-be-more-christ-centered-christmas.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/guest-commentary/simpler-christmas-be-more-christ-centered-christmas.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T21:36:00.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/2022/12/08/28681/28681-istockgetty-images-plusudra-6_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6d8a6da31a",
-   "slug": "bill-gothard-iblp-founder-who-resigned-amid-harassment-allegations-6d8a6da31a",
-   "title": "Bill Gothard, IBLP founder who resigned amid harassment allegations, dies at 92",
-   "summary": "Bill Gothard, an influential Christian educator who was forced to resign from his organization over sexual harassment allegations, has died at age 92.",
-   "url": "https://www.christianpost.com/news/bill-gothard-iblp-founder-christian-educator-dies-at-92.html",
-   "canonical": "https://christianpost.com/news/bill-gothard-iblp-founder-christian-educator-dies-at-92.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Michael Gryboski",
-   "date": "2026-12-15T21:20:06.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273134_w_550_441_400_236.jpg?v=20261215165202",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "72599bdbd8",
-   "slug": "after-filling-the-sanctuary-how-do-church-members-grow-72599bdbd8",
-   "title": "After Filling the Sanctuary, How Do Church Members Grow?",
-   "summary": "At an urban church in Ansan, Gyeonggi Province, the Rev. Min Gyeong-bo worked to share the Gospel with more people and invite them to worship. He was ...",
-   "url": "https://www.kmib.co.kr/en/article/20261216502328",
-   "canonical": "https://kmib.co.kr/en/article/20261216502328",
-   "publisher": "The Kukmin Daily",
-   "publisherHome": "https://kmib.co.kr",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T21:20:00.000Z",
-   "firstSeen": "2026-12-16T11:23:19.998Z",
-   "country": "South Korea",
-   "countries": [
-    "South Korea"
-   ],
-   "region": "asia",
-   "category": "global",
-   "categories": [
-    "global"
-   ],
-   "sections": [],
-   "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216502325.png",
-   "imageCredit": "KMIB",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cc006b1cca",
-   "slug": "why-america-must-become-catholic-to-be-a-christian-nation-again-cc006b1cca",
-   "title": "Why America must become Catholic to be a Christian nation again",
-   "summary": "The Protestant consensus that once underpinned American society contained within it the seeds of its own destruction",
-   "url": "https://thecatholicherald.com/article/why-america-must-become-catholic-to-be-a-christian-nation-again",
-   "canonical": "https://thecatholicherald.com/article/why-america-must-become-catholic-to-be-a-christian-nation-again",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Patrick Neve",
-   "date": "2026-12-15T21:00:21.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/Open%20Graph%20-%202026-12-15T151030.750.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a25a160751",
-   "slug": "bill-gothard-disgraced-ministry-leader-and-subject-of-shiny-happy-a25a160751",
-   "title": "Bill Gothard, disgraced ministry leader and subject of ‘Shiny Happy People,’ dies at 92",
-   "summary": "(RNS) — After building a Christian homeschooling and education empire, Gothard resigned in 2014 in the wake of abuse allegations from over 30 individuals, including some minors, though he never faced criminal charges.",
-   "url": "https://religionnews.com/2026/12/15/bill-gothard-disgraced-ministry-leader-and-subject-of-shiny-happy-people-dies-at-92/",
-   "canonical": "https://religionnews.com/2026/12/15/bill-gothard-disgraced-ministry-leader-and-subject-of-shiny-happy-people-dies-at-92",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Kathryn Post, David Katibah",
-   "date": "2026-12-15T20:59:26.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders",
-    "education"
-   ],
-   "sections": [],
-   "image": "https://media.religionnews.com/uploads/2026/06/webRNS-Gothard-Umbrella1-261x369.jpg/",
-   "imageCredit": "Religion News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "f71b7de08b",
-   "slug": "the-chosen-christmas-special-dallas-jenkins-addresses-angel-f71b7de08b",
-   "title": "‘The Chosen’ Christmas special: Dallas Jenkins addresses angel controversy, Taye Diggs shares ‘holy’ moment",
-   "summary": "“The Chosen” creator Dallas Jenkins addresses controversy surrounding his depiction of angels and reflects on how career failure taught him to surrender to God, while actor Taye Diggs shares a spiritual experience filming the Christmas special “The Three Kings.”",
-   "url": "https://www.christianpost.com/news/the-chosen-christmas-special-dallas-jenkins-addresses-angels.html",
-   "canonical": "https://christianpost.com/news/the-chosen-christmas-special-dallas-jenkins-addresses-angels.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leah MarieAnn Klett",
-   "date": "2026-12-15T20:56:16.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273126_w_550_254.jpg?v=20261215155646",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "5284b8a17f",
-   "slug": "hindu-priest-invokes-ganesha-at-la-mayors-inauguration-prompts-5284b8a17f",
-   "title": "Hindu priest invokes Ganesha at LA mayor's inauguration, prompts backlash: 'Deuteronomic curse'",
-   "summary": "Hindu priest Pandit Prakashkumar Pandya recited Vedic mantras and invoked Ganesha during a multi-faith inauguration ceremony for Democratic Los Angeles Mayor Nithya Raman, prompting some to suggest the U.",
-   "url": "https://www.christianpost.com/news/hindu-priest-invokes-ganesha-at-los-angeles-mayors-inauguration.html",
-   "canonical": "https://christianpost.com/news/hindu-priest-invokes-ganesha-at-los-angeles-mayors-inauguration.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Jon Brown",
-   "date": "2026-12-15T20:56:01.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273130_w_550_309.jpg?v=20261215155725",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "a870313329",
-   "slug": "jennie-allen-says-revival-is-spreading-beyond-college-campuses-im-so-a870313329",
-   "title": "Jennie Allen Says Revival Is Spreading Beyond College Campuses: ‘I’m So Encouraged’",
-   "summary": "Author and speaker Jennie Allen shares inspiring observations that the current wave of spiritual awakening among college students is now expanding into local churches, prisons and communities worldwide.",
-   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/jennie-allen-says-revival-is-spreading-beyond-college-campuses-im-so-encouraged.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/jennie-allen-says-revival-is-spreading-beyond-college-campuses-im-so-encouraged.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T20:48:00.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/15/109598/109598-jennie-allen_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "ed2a2bbed1",
-   "slug": "pastor-philip-anthony-mitchell-says-nccu-robbed-students-of-absolute-ed2a2bbed1",
-   "title": "Pastor Philip Anthony Mitchell says NCCU robbed students of ‘absolute blessing’ of his axed address",
-   "summary": "Philip Anthony Mitchell, the lead pastor and founder of 2819 Church in Atlanta, Georgia, who was axed as North Carolina Central University’s fall commencement speaker following complaints from some students, says the school robbed graduates of a testimony he believes would have been an “absolute blessing.”",
-   "url": "https://www.christianpost.com/news/philip-anthony-mitchell-says-nccu-robbed-students-of-blessing.html",
-   "canonical": "https://christianpost.com/news/philip-anthony-mitchell-says-nccu-robbed-students-of-blessing.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Leonardo Blair",
-   "date": "2026-12-15T20:29:32.000Z",
-   "firstSeen": "2026-12-15T22:21:14.110Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273129_w_550_336.jpg?v=20261215153442",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2d19124fbe",
-   "slug": "holy-land-catholic-school-for-deaf-children-in-bethlehem-faces-2d19124fbe",
-   "title": "Holy Land: Catholic school for deaf children in Bethlehem faces permanent closure",
-   "summary": "The Pontifical Effetà Paul VI Institute, which has been serving children with hearing impairments for 55 years, the vast majority of whom are Muslim, has suspended its activities following a dispute over the wearing of the Islamic headscarf.",
-   "url": "https://www.churchinneed.org/holy-land-catholic-school-for-deaf-children-in-bethlehem-faces-permanent-closure/",
-   "canonical": "https://churchinneed.org/holy-land-catholic-school-for-deaf-children-in-bethlehem-faces-permanent-closure",
-   "publisher": "Aid to the Church in Need",
-   "publisherHome": "https://www.churchinneed.org",
-   "sourceId": "acn",
-   "kind": "advocacy",
-   "tier": 2,
-   "author": "ACN Staff",
-   "date": "2026-12-15T20:23:47.000Z",
-   "firstSeen": "2026-12-15T20:32:22.517Z",
-   "country": "Holy Land",
-   "countries": [
-    "Holy Land",
-    "Palestine"
-   ],
-   "region": "asia",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.churchinneed.org/wp-content/uploads/2026/12/News-Featured-Image_-600x450px-67.png",
-   "imageCredit": "Aid to the Church in Need",
-   "alsoReportedBy": []
   }
  ]
 }
