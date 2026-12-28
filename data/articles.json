@@ -1,7 +1,239 @@
 {
- "updated": "2026-12-28T03:31:03.698Z",
- "count": 2078,
+ "updated": "2026-12-28T05:19:31.767Z",
+ "count": 2082,
  "articles": [
+  {
+   "id": "e172e0c019",
+   "slug": "iraqi-pm-urges-exiled-christians-to-return-pledging-security-and-e172e0c019",
+   "title": "Iraqi PM urges exiled Christians to return, pledging security and property protection",
+   "summary": "Church leaders urge lasting peace and stronger legal safeguards as Iraq seeks to reverse decades of Christian emigration",
+   "url": "https://www.licas.news/2026/12/28/iraqi-pm-urges-exiled-christians-to-return-pledging-security-and-property-protection/",
+   "canonical": "https://licas.news/2026/12/28/iraqi-pm-urges-exiled-christians-to-return-pledging-security-and-property-protection",
+   "publisher": "LiCAS.news",
+   "publisherHome": "https://www.licas.news",
+   "sourceId": "licas",
+   "kind": "christian",
+   "tier": 2,
+   "author": "LiCAS.news",
+   "date": "2026-12-28T05:02:38.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "Iraq",
+   "countries": [
+    "Iraq"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://www.licas.news/wp-content/uploads/2026/12/1-4-768x478.jpeg",
+   "imageCredit": "LiCAS.news",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "e416dd7015",
+   "slug": "ai-generated-songs-are-flooding-christian-music-charts-should-e416dd7015",
+   "title": "AI-Generated Songs Are Flooding Christian Music Charts: Should Believers Care?",
+   "summary": "AI-generated songs are making significant inroads into Christian music, raising questions about authenticity, creativity and the role of technology in worship. As artificial intelligence increasingly shapes the genre, Christian musicians, industry leaders and listeners grapple with what makes music meaningful.",
+   "url": "https://religionunplugged.com/news/ai-generated-songs-are-flooding-christian-music-charts-should-believers-care",
+   "canonical": "https://religionunplugged.com/news/ai-generated-songs-are-flooding-christian-music-charts-should-believers-care",
+   "publisher": "Religion Unplugged",
+   "publisherHome": "https://religionunplugged.com",
+   "sourceId": "religionunplugged",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Andrew Edelblum",
+   "date": "2026-12-28T05:01:00.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "humanitarian",
+   "categories": [
+    "humanitarian"
+   ],
+   "sections": [],
+   "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797691681469-NDUZNJXIHGMQRQQGDKFY/unsplash-image-U3sOwViXhkY.jpg?format=1500w",
+   "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "2522c054da",
+   "slug": "la-main-bienveillante-de-dieu-commentaire-de-levangile-du-lundi-28-2522c054da",
+   "title": "La main bienveillante de Dieu. Commentaire de l’Évangile du lundi 28 décembre",
+   "summary": "Lundi de l’octave de Noël, fête des Saints Innocents (Mt 2, 13-18)",
+   "url": "https://www.la-croix.com/religion/la-main-bienveillante-de-dieu-commentaire-de-l-evangile-du-lundi-28-decembre-20261222",
+   "canonical": "https://la-croix.com/religion/la-main-bienveillante-de-dieu-commentaire-de-l-evangile-du-lundi-28-decembre-20261222",
+   "publisher": "La Croix",
+   "publisherHome": "https://www.la-croix.com",
+   "sourceId": "lacroix",
+   "kind": "christian",
+   "tier": 1,
+   "author": "Sœur Véronique Thiébaut, Religieuse de l’Assomption",
+   "date": "2026-12-28T04:48:00.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i.la-croix.com/x/2026/12/22/2620581-vitrail-19e-s.jpeg",
+   "imageCredit": "La Croix",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "1d6fe92727",
+   "slug": "a-strasbourg-leglise-protestante-saint-paul-a-ouvert-son-cafe-1d6fe92727",
+   "title": "À Strasbourg, l’église protestante Saint-Paul a ouvert son café",
+   "summary": "Lancé fin 2024 de façon éphémère à Strasbourg, le Café Saint-Paul a rouvert au début du mois de décembre de façon pérenne. Il permettra de récolter de l’argent pour financer des travaux dont a besoin l’église protestante.",
+   "url": "https://www.reforme.net/initiatives-2/a-strasbourg-leglise-protestante-saint-paul-a-ouvert-son-cafe/",
+   "canonical": "https://reforme.net/initiatives-2/a-strasbourg-leglise-protestante-saint-paul-a-ouvert-son-cafe",
+   "publisher": "Réforme",
+   "publisherHome": "https://www.reforme.net",
+   "sourceId": "reforme",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Cathy Gerig",
+   "date": "2026-12-28T04:45:00.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "France",
+   "countries": [
+    "France"
+   ],
+   "region": "europe",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://www.reforme.net/wp-content/uploads/2026/12/SaintpaulCafe.webp",
+   "imageCredit": "Réforme",
+   "alsoReportedBy": [],
+   "lang": "fr"
+  },
+  {
+   "id": "0e1a37054e",
+   "slug": "klima-des-friedens-und-der-geschwisterlichkeit-papst-leo-xiv-ruft-zum-0e1a37054e",
+   "title": "\"Klima des Friedens und der Geschwisterlichkeit\" / Papst Leo XIV. ruft zum Gebet für das Taizé-Treffen in Polen auf",
+   "summary": "Vom 28. Dezember bis zum 2. Januar kommen Tausende Jugendliche zum 49. ökumenischen Taizé-Treffen im polnischen Lodz zusammen. Papst Leo XIV. wünscht sich, dass die Begegnung die jungen Menschen in ihrem Glauben stärkt.",
+   "url": "https://www.domradio.de/artikel/papst-leo-xiv-ruft-zum-gebet-fuer-das-taize-treffen-polen-auf",
+   "canonical": "https://domradio.de/artikel/papst-leo-xiv-ruft-zum-gebet-fuer-das-taize-treffen-polen-auf",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T04:33:35.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "Poland",
+   "countries": [
+    "Poland"
+   ],
+   "region": "europe",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/Gauck_besucht_Europa_76452138.jpg?itok=DWyUoF08",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
+  {
+   "id": "7d08602abe",
+   "slug": "west-indies-bishops-press-climate-justice-and-church-renewal-in-7d08602abe",
+   "title": "West Indies bishops press climate justice and church renewal in Christmas messages",
+   "summary": "The Archbishop of the West Indies told Caribbean Anglicans this Christmas that the birth of Christ means “every human person is sacred, including and especially the poor, the stranger, the sick, the persecuted, the excluded and marginalized.”",
+   "url": "https://anglican.ink/2026/12/27/west-indies-bishops-press-climate-justice-and-church-renewal-in-christmas-messages/",
+   "canonical": "https://anglican.ink/2026/12/27/west-indies-bishops-press-climate-justice-and-church-renewal-in-christmas-messages",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "George Conger",
+   "date": "2026-12-28T04:05:57.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "North America",
+   "countries": [],
+   "region": "north-america",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2026/12/Phillip-Wright.png",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "0293728797",
+   "slug": "new-zealands-archbishops-set-christmas-against-a-hard-year-at-home-0293728797",
+   "title": "New Zealand’s archbishops set Christmas against a hard year at home and in the Pacific",
+   "summary": "The archbishops of the Anglican Church in Aotearoa, New Zealand and Polynesia have urged their church to “set one more place at the table” this Christmas, setting the Nativity against a year of deadly storms, wildfires, Pacific drought, rising prices and cyberattacks.",
+   "url": "https://anglican.ink/2026/12/27/new-zealands-archbishops-set-christmas-against-a-hard-year-at-home-and-in-the-pacific/",
+   "canonical": "https://anglican.ink/2026/12/27/new-zealands-archbishops-set-christmas-against-a-hard-year-at-home-and-in-the-pacific",
+   "publisher": "Anglican Ink",
+   "publisherHome": "https://anglican.ink",
+   "sourceId": "anglican-ink",
+   "kind": "christian",
+   "tier": 3,
+   "author": "George Conger",
+   "date": "2026-12-28T03:48:26.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "New Zealand",
+   "countries": [
+    "New Zealand"
+   ],
+   "region": "oceania",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://anglican.ink/wp-content/uploads/2023/10/ACANZP-logo.png",
+   "imageCredit": "Anglican Ink",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "f87863c626",
+   "slug": "in-unseren-gebeten-klagen-wir-niemanden-an-domkapitular-hofmann-f87863c626",
+   "title": "\"In unseren Gebeten klagen wir niemanden an\" / Domkapitular Hofmann feiert Messe zum Fest der Unschuldigen Kinder",
+   "summary": "Zum Fest der Unschuldigen Kinder feiert Domkapitular Markus Hofmann am 28. Dezember eine Messe im Kölner Dom. Er erklärt, wie die Kirche für den Schutz ungeborenen Lebens eintreten und zugleich Frauen unterstützen kann.",
+   "url": "https://www.domradio.de/artikel/domkapitular-hofmann-feiert-messe-zum-fest-der-unschuldigen-kinder",
+   "canonical": "https://domradio.de/artikel/domkapitular-hofmann-feiert-messe-zum-fest-der-unschuldigen-kinder",
+   "publisher": "DOMRADIO.DE",
+   "publisherHome": "https://www.domradio.de",
+   "sourceId": "domradio",
+   "kind": "christian",
+   "tier": 2,
+   "author": "info@domradio.de (DOMRADIO.DE)",
+   "date": "2026-12-28T03:42:47.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "Germany",
+   "countries": [
+    "Germany"
+   ],
+   "region": "europe",
+   "category": "events",
+   "categories": [
+    "events"
+   ],
+   "sections": [],
+   "image": "https://www.domradio.de/system/files/styles/metatag_og_image/private/image/shutterstock_1863927898.jpg?itok=7ZGFPpoD",
+   "imageCredit": "DOMRADIO.DE",
+   "alsoReportedBy": [],
+   "lang": "de"
+  },
   {
    "id": "f1afd00666",
    "slug": "overseas-permission-to-officiate-is-it-fit-for-purpose-f1afd00666",
@@ -264,7 +496,14 @@
    "sections": [],
    "image": "https://cdn.ewtn.com/v1/1eee2802-cbd6-445d-8c13-12b4ab016887?f=auto",
    "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": []
+   "alsoReportedBy": [
+    {
+     "publisher": "National Catholic Register",
+     "url": "https://www.ncregister.com/cna/ewtn-news-xxvii-vietnam-invites-pope",
+     "canonical": "https://ncregister.com/cna/ewtn-news-xxvii-vietnam-invites-pope",
+     "date": "2026-12-27T17:54:00.000Z"
+    }
+   ]
   },
   {
    "id": "6f11d9ca0d",
@@ -833,6 +1072,35 @@
    ],
    "image": "https://www.osvnews.com/wp-content/uploads/2026/12/20261222T1431-YEAR-END-2026-AI-MAGNIFICA-1832093-1024x682.jpg",
    "imageCredit": "OSV News",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "07100a9a99",
+   "slug": "adf-international-denounces-that-christians-in-egypt-face-prison-for-07100a9a99",
+   "title": "ADF International denounces that Christians in Egypt face prison for blasphemy and that a convert, Said Abdelrazek, faces the death penalty",
+   "summary": "ADF International recalls three cases of Christians imprisoned in Egypt for speaking about their faith, one of them a convert facing a possible death sentence.",
+   "url": "https://infovaticana.com/en/2026/12/28/adf-international-denounces-that-christians-in-egypt-face-prison-for-blasphemy-and-that-a-convert-said-abdelrazek-faces-the-death-penalty/",
+   "canonical": "https://infovaticana.com/en/2026/12/28/adf-international-denounces-that-christians-in-egypt-face-prison-for-blasphemy-and-that-a-convert-said-abdelrazek-faces-the-death-penalty",
+   "publisher": "INFOVATICANA",
+   "publisherHome": "https://infovaticana.com",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-27T16:00:00.000Z",
+   "firstSeen": "2026-12-28T05:19:31.767Z",
+   "country": "Egypt",
+   "countries": [
+    "Egypt"
+   ],
+   "region": "africa",
+   "category": "persecution",
+   "categories": [
+    "persecution"
+   ],
+   "sections": [],
+   "image": "https://infovaticana.com/wp-content/uploads/2022/02/Diseno-sin-titulo-2022-02-23T143230.915.png",
+   "imageCredit": "InfoVaticana",
    "alsoReportedBy": []
   },
   {
@@ -2661,6 +2929,12 @@
      "url": "https://aleteia.org/2026/12/27/our-homes-are-places-of-gods-presence-pope-leo/",
      "canonical": "https://aleteia.org/2026/12/27/our-homes-are-places-of-gods-presence-pope-leo",
      "date": "2026-12-27T12:59:02.000Z"
+    },
+    {
+     "publisher": "LiCAS.news",
+     "url": "https://www.licas.news/2026/12/28/pope-at-angelus-our-homes-are-privileged-places-of-gods-presence/",
+     "canonical": "https://licas.news/2026/12/28/pope-at-angelus-our-homes-are-privileged-places-of-gods-presence",
+     "date": "2026-12-28T04:51:38.000Z"
     }
    ]
   },
@@ -5322,35 +5596,6 @@
    "alsoReportedBy": []
   },
   {
-   "id": "aa265074b6",
-   "slug": "britain-has-forgotten-its-christian-roots-aa265074b6",
-   "title": "Britain has forgotten its Christian roots",
-   "summary": "While politicians from a variety of backgrounds have published Merry Christmas messages on social media, there is a growing sense that much of the UK’s leadership has largely abandoned its Christian ...",
-   "url": "https://anglicanmainstream.org/article/britain-has-forgotten-its-christian-roots/",
-   "canonical": "https://anglicanmainstream.org/article/britain-has-forgotten-its-christian-roots",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-26T16:00:00.000Z",
-   "firstSeen": "2026-12-27T20:40:43.655Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "government",
-   "categories": [
-    "government"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
    "id": "08a7c89192",
    "slug": "pope-leo-xiv-reportedly-gifted-a-puppy-named-max-08a7c89192",
    "title": "Pope Leo XIV reportedly gifted a puppy named Max",
@@ -5377,6 +5622,35 @@
    "sections": [],
    "image": "https://www.thebiglead.com/wp-content/uploads/2026/12/USA-TODAY-Network-567.jpg",
    "imageCredit": "The Big Lead",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "aa265074b6",
+   "slug": "britain-has-forgotten-its-christian-roots-aa265074b6",
+   "title": "Britain has forgotten its Christian roots",
+   "summary": "While politicians from a variety of backgrounds have published Merry Christmas messages on social media, there is a growing sense that much of the UK’s leadership has largely abandoned its Christian ...",
+   "url": "https://anglicanmainstream.org/article/britain-has-forgotten-its-christian-roots/",
+   "canonical": "https://anglicanmainstream.org/article/britain-has-forgotten-its-christian-roots",
+   "publisher": "Anglican Mainstream",
+   "publisherHome": "https://anglicanmainstream.org",
+   "sourceId": "bing",
+   "kind": "general",
+   "tier": 3,
+   "author": "",
+   "date": "2026-12-26T16:00:00.000Z",
+   "firstSeen": "2026-12-27T20:40:43.655Z",
+   "country": "United Kingdom",
+   "countries": [
+    "United Kingdom"
+   ],
+   "region": "europe",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "",
+   "imageCredit": "",
    "alsoReportedBy": []
   },
   {
@@ -63207,161 +63481,6 @@
    "image": "",
    "imageCredit": "",
    "alsoReportedBy": []
-  },
-  {
-   "id": "6c95725598",
-   "slug": "bible-memory-app-remember-me-turns-chatgpt-and-claude-into-a-6c95725598",
-   "title": "Bible memory app Remember Me turns ChatGPT and Claude into a Scripture coach",
-   "summary": "Remember Me (Poimena)",
-   "url": "https://religionnews.com/2026/12/15/bible-memory-app-remember-me-turns-chatgpt-and-claude-into-a-scripture-coach/",
-   "canonical": "https://religionnews.com/2026/12/15/bible-memory-app-remember-me-turns-chatgpt-and-claude-into-a-scripture-coach",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "RNS Press Release Distribution Service",
-   "date": "2026-12-15T15:52:28.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6837e78e52",
-   "slug": "propaganda-fide-a-study-day-in-rome-on-the-early-years-of-the-6837e78e52",
-   "title": "Propaganda Fide: A study day in Rome on the early years of the missionary Congregation",
-   "summary": "Rome – On Wednesday, 16 December 2026, the Dicastery for Evangelization will hold a study day on the early years of the Congregation of Propaganda Fide. The event will take place at the University of Notre Dame, Via Ostilia 15, Rome.",
-   "url": "https://www.fides.org/en/news/78551-Propaganda_Fide_A_study_day_in_Rome_on_the_early_years_of_the_missionary_Congregation",
-   "canonical": "https://fides.org/en/news/78551-Propaganda_Fide_A_study_day_in_Rome_on_the_early_years_of_the_missionary_Congregation",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T15:50:08.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "Italy",
-   "countries": [
-    "Italy"
-   ],
-   "region": "europe",
-   "category": "missions",
-   "categories": [
-    "missions"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23134.jpg",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "6b0e753af4",
-   "slug": "former-national-association-of-evangelicals-president-don-argue-dies-6b0e753af4",
-   "title": "Former National Association of Evangelicals President Don Argue dies at 87",
-   "summary": "Don Argue, former president of the National Association of Evangelicals (NAE), who helped secure passage of an influential religious freedom law and sought to foster racial unity among Evangelicals, died last Wednesday at 87.",
-   "url": "https://www.christianpost.com/news/former-national-association-of-evangelicals-president-dies.html",
-   "canonical": "https://christianpost.com/news/former-national-association-of-evangelicals-president-dies.html",
-   "publisher": "The Christian Post",
-   "publisherHome": "https://www.christianpost.com",
-   "sourceId": "christianpost",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Ryan Foley",
-   "date": "2026-12-15T15:48:00.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "leaders",
-   "categories": [
-    "leaders",
-    "government"
-   ],
-   "sections": [],
-   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273122_w_550_369_601_298.jpg?v=20261215105205",
-   "imageCredit": "The Christian Post",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "22bce8bdea",
-   "slug": "three-us-lawmakers-urge-trump-to-press-nigeria-on-persecution-of-22bce8bdea",
-   "title": "Three US lawmakers urge Trump to press Nigeria on persecution of Christians",
-   "summary": "A letter signed by three members of the House of Representatives calls for a timetable for reform, quarterly reviews and potential sanctions against those responsible for attacks",
-   "url": "https://thecatholicherald.com/article/three-us-lawmakers-urge-trump-to-press-nigeria-on-persecution-of-christians",
-   "canonical": "https://thecatholicherald.com/article/three-us-lawmakers-urge-trump-to-press-nigeria-on-persecution-of-christians",
-   "publisher": "The Catholic Herald",
-   "publisherHome": "https://thecatholicherald.com",
-   "sourceId": "catholicherald",
-   "kind": "christian",
-   "tier": 2,
-   "author": "Christine Rousselle",
-   "date": "2026-12-15T15:47:35.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria",
-    "United States"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution",
-    "government"
-   ],
-   "sections": [],
-   "image": "https://f6hp56awlr3sutv5.public.blob.vercel-storage.com/G20.png",
-   "imageCredit": "The Catholic Herald",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "edc64c4eda",
-   "slug": "indian-pastor-arrested-over-alleged-conversion-offer-as-a-state-moves-edc64c4eda",
-   "title": "Indian pastor arrested over alleged conversion offer as a state moves to repeal anti-conversion law",
-   "summary": "The Catholic bishops’ conference has asked Karnataka’s governor to sign a bill repealing the state’s 2022 law. The opposition Bharatiya Janata Party wants her to reject it.",
-   "url": "https://www.ewtnnews.com/world/asia-pacific/indian-pastor-arrested-over-alleged-conversion-offer-as-a-state-moves-to-repeal-anti-conversion",
-   "canonical": "https://ewtnnews.com/world/asia-pacific/indian-pastor-arrested-over-alleged-conversion-offer-as-a-state-moves-to-repeal-anti-conversion",
-   "publisher": "EWTN News (Catholic News Agency)",
-   "publisherHome": "https://www.ewtnnews.com",
-   "sourceId": "cna",
-   "kind": "christian",
-   "tier": 1,
-   "author": "EWTN News Staff",
-   "date": "2026-12-15T15:45:00.000Z",
-   "firstSeen": "2026-12-15T18:42:58.055Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "religious-freedom",
-   "categories": [
-    "religious-freedom",
-    "government",
-    "missions"
-   ],
-   "sections": [],
-   "image": "https://cdn.ewtn.com/v1/9a1f6787-a482-4f48-bd70-c221d0ad7627?f=auto",
-   "imageCredit": "EWTN News (Catholic News Agency)",
-   "alsoReportedBy": [
-    {
-     "publisher": "Catholic World Report",
-     "url": "https://www.catholicworldreport.com/2026/12/15/indian-pastor-arrested-over-alleged-conversion-offer-as-a-state-moves-to-repeal-anti-conversion-law/",
-     "canonical": "https://catholicworldreport.com/2026/12/15/indian-pastor-arrested-over-alleged-conversion-offer-as-a-state-moves-to-repeal-anti-conversion-law",
-     "date": "2026-12-15T15:45:00.000Z"
-    }
-   ]
   }
  ]
 }
