@@ -1,7 +1,198 @@
 {
- "updated": "2026-12-28T05:19:31.767Z",
+ "updated": "2026-12-28T06:33:33.231Z",
  "count": 2082,
  "articles": [
+  {
+   "id": "d02bfcffcb",
+   "slug": "bngs-15-most-read-news-articles-of-2026-d02bfcffcb",
+   "title": "BNG’s 15 most-read news articles of 2026",
+   "summary": "Baptist News Global’s 15 most-read news stories of 2026 revealed strong reader interest in subjects at the intersection of Christian nationalism and American culture and politics. Articles exposing the detrimental effect of Defense Secretary Pete Hegseth on the U.",
+   "url": "https://baptistnews.com/article/bngs-15-most-read-news-articles-of-2026/",
+   "canonical": "https://baptistnews.com/article/bngs-15-most-read-news-articles-of-2026",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Jeff Brumley",
+   "date": "2026-12-28T06:05:23.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "United States",
+   "countries": [
+    "United States"
+   ],
+   "region": "north-america",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2023/12/shutterstock_170753378.jpg?fit=150%2C150&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "1844070ec9",
+   "slug": "whos-analyzing-the-data-for-your-churchs-growth-and-health-1844070ec9",
+   "title": "Who’s analyzing the data for your church’s growth and health?",
+   "summary": "Your church has a treasure trove of information available to strengthen the congregation. But is anyone using it? If your church uses any form of database, you have access to powerful tools for pastoral care and church growth right at...",
+   "url": "https://baptistnews.com/article/whos-analyzing-the-data-for-your-churchs-growth-and-health/",
+   "canonical": "https://baptistnews.com/article/whos-analyzing-the-data-for-your-churchs-growth-and-health",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Mark Wingfield",
+   "date": "2026-12-28T05:54:15.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "global",
+   "categories": [
+    "global"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/lightstock_518911_medium_mark_wingfield.jpg?fit=150%2C64&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "774f8cea9e",
+   "slug": "is-your-ai-a-theological-flatterer-774f8cea9e",
+   "title": "Is your AI a theological flatterer?",
+   "summary": "If they ask AI a theological or religious question, I warn my college and seminary students that it builds an answer by vacuuming up digital data that is fairly white and leans in an evangelical direction.",
+   "url": "https://baptistnews.com/article/is-your-ai-a-theological-flatterer/",
+   "canonical": "https://baptistnews.com/article/is-your-ai-a-theological-flatterer",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Chris Caldwell",
+   "date": "2026-12-28T05:53:31.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/shutterstock_2546189797.jpg?fit=150%2C63&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "08217b5ee0",
+   "slug": "baptists-ought-to-be-concerned-about-who-controls-ai-08217b5ee0",
+   "title": "Baptists ought to be concerned about who controls AI",
+   "summary": "Recently, four state attorneys general filed suit in federal court in Providence, R. I. , asking a judge to put limits on the most powerful artificial intelligence systems. Whatever one thinks of the lawsuit, the venue is fitting.",
+   "url": "https://baptistnews.com/article/baptists-ought-to-be-concerned-about-who-controls-ai/",
+   "canonical": "https://baptistnews.com/article/baptists-ought-to-be-concerned-about-who-controls-ai",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Gary Abraham Bernstein",
+   "date": "2026-12-28T05:47:49.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/Roger-Williams-in-Blue-Pixel-Mosaic.jpg?fit=2200%2C922&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "a8e7ce63d3",
+   "slug": "christmas-for-the-grief-haunted-a8e7ce63d3",
+   "title": "Christmas for the Grief-Haunted",
+   "summary": "The Feast of the Holy Innocents reminds us that our grief does not exclude us from Christmas. The Christmas story is for all of us.",
+   "url": "https://livingchurch.org/covenant/holy-innocents-2/",
+   "canonical": "https://livingchurch.org/covenant/holy-innocents-2",
+   "publisher": "The Living Church",
+   "publisherHome": "https://livingchurch.org",
+   "sourceId": "livingchurch",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Jason Ingalls",
+   "date": "2026-12-28T05:37:29.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://du1vcq2i9949a.cloudfront.net/wp-content/uploads/2026/12/1920px-Cogniet_Leon_Massacre_des_innocents_studium_1824_Orlean_fot_Ivonna_Nowicka_fragm_a.jpg",
+   "imageCredit": "The Living Church",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3b582ab819",
+   "slug": "war-isnt-over-merely-because-we-want-it-3b582ab819",
+   "title": "War isn’t over merely because we want it",
+   "summary": "If you spent any time in public places during the holidays, you couldn’t escape the brain worm of certain Christmas songs. You know the ones. Some of us would sooner gouge our eardrums than be forced to hear “Last Christmas”...",
+   "url": "https://baptistnews.com/article/war-isnt-over-merely-because-we-want-it/",
+   "canonical": "https://baptistnews.com/article/war-isnt-over-merely-because-we-want-it",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "J. Basil Dannebohm",
+   "date": "2026-12-28T05:35:54.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "church-news",
+   "categories": [
+    "church-news"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/GettyImages-515044480.jpg?fit=150%2C63&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "3c9f2d081a",
+   "slug": "hegseth-names-christian-nationalist-to-lead-office-of-religious-3c9f2d081a",
+   "title": "Hegseth names Christian nationalist to lead Office of Religious Affairs",
+   "summary": "On Christmas Eve, Secretary of Defense Pete Hegseth formally named a director of his new Office of Religious Affairs “to fortify warfighter readiness.” Ryan Higgins already was serving as senior advisor to the Hegseth, who continues to call himself the...",
+   "url": "https://baptistnews.com/article/hegseth-names-christian-nationalist-to-lead-office-of-religious-affairs/",
+   "canonical": "https://baptistnews.com/article/hegseth-names-christian-nationalist-to-lead-office-of-religious-affairs",
+   "publisher": "Baptist News Global",
+   "publisherHome": "https://baptistnews.com",
+   "sourceId": "bng",
+   "kind": "christian",
+   "tier": 3,
+   "author": "Mark Wingfield",
+   "date": "2026-12-28T05:27:11.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "leaders",
+   "categories": [
+    "leaders"
+   ],
+   "sections": [],
+   "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2026/12/1000w_q95.jpg.jpg?fit=150%2C64&ssl=1",
+   "imageCredit": "Baptist News Global",
+   "alsoReportedBy": []
+  },
   {
    "id": "e172e0c019",
    "slug": "iraqi-pm-urges-exiled-christians-to-return-pledging-security-and-e172e0c019",
@@ -32,6 +223,36 @@
    "alsoReportedBy": []
   },
   {
+   "id": "37add4cc25",
+   "slug": "will-seminaries-exist-in-25-years-37add4cc25",
+   "title": "Will seminaries exist in 25 years?",
+   "summary": "Headlines about closures and campus sales tell only part of the story. More people are studying theology at accredited schools than at any time in decades, and the schools that thrive will meet those students where they already are.",
+   "url": "https://www.christianpost.com/voices/will-seminaries-exist-in-25-years.html",
+   "canonical": "https://christianpost.com/voices/will-seminaries-exist-in-25-years.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "Jeremy Roberts",
+   "date": "2026-12-28T05:02:03.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "International",
+   "countries": [],
+   "region": "global",
+   "category": "education",
+   "categories": [
+    "education"
+   ],
+   "sections": [
+    "opinion",
+    "history"
+   ],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273249_w_550_367_691_458.jpg?v=20261227235950",
+   "imageCredit": "The Christian Post",
+   "alsoReportedBy": []
+  },
+  {
    "id": "e416dd7015",
    "slug": "ai-generated-songs-are-flooding-christian-music-charts-should-e416dd7015",
    "title": "AI-Generated Songs Are Flooding Christian Music Charts: Should Believers Care?",
@@ -56,6 +277,35 @@
    "sections": [],
    "image": "https://images.squarespace-cdn.com/content/v1/586d154f03596e5605562ea7/1797691681469-NDUZNJXIHGMQRQQGDKFY/unsplash-image-U3sOwViXhkY.jpg?format=1500w",
    "imageCredit": "Religion Unplugged",
+   "alsoReportedBy": []
+  },
+  {
+   "id": "914887cc85",
+   "slug": "the-christian-posts-top-10-news-stories-of-2026-part-1-914887cc85",
+   "title": "The Christian Post's Top 10 news stories of 2026 (part 1)",
+   "summary": "The year 2026 gave Christians plenty to celebrate, debate and pray about, from the nation's 250th birthday to war with Iran and major rulings at the U. S. Supreme Court.",
+   "url": "https://www.christianpost.com/news/the-christian-posts-top-10-news-stories-of-2026-part-1.html",
+   "canonical": "https://christianpost.com/news/the-christian-posts-top-10-news-stories-of-2026-part-1.html",
+   "publisher": "The Christian Post",
+   "publisherHome": "https://www.christianpost.com",
+   "sourceId": "christianpost",
+   "kind": "christian",
+   "tier": 2,
+   "author": "CP Staff",
+   "date": "2026-12-28T05:00:43.000Z",
+   "firstSeen": "2026-12-28T06:33:33.231Z",
+   "country": "Iran",
+   "countries": [
+    "Iran"
+   ],
+   "region": "asia",
+   "category": "government",
+   "categories": [
+    "government"
+   ],
+   "sections": [],
+   "image": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273050_w_550_367.jpg?v=20261227235832",
+   "imageCredit": "The Christian Post",
    "alsoReportedBy": []
   },
   {
@@ -1353,6 +1603,12 @@
      "url": "https://www.aciafrica.org/news/26231/pope-leo-xiv-urges-families-to-live-out-their-faith",
      "canonical": "https://aciafrica.org/news/26231/pope-leo-xiv-urges-families-to-live-out-their-faith",
      "date": "2026-12-27T16:21:00.000Z"
+    },
+    {
+     "publisher": "CBCP News",
+     "url": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-urges-families-to-live-out-their-faith/",
+     "canonical": "https://cbcpnews.net/cbcpnews/pope-leo-xiv-urges-families-to-live-out-their-faith",
+     "date": "2026-12-28T05:38:53.000Z"
     }
    ]
   },
@@ -63219,267 +63475,6 @@
    "sections": [],
    "image": "https://i0.wp.com/baptistnews.com/wp-content/uploads/2025/01/Graphs-about-Religion.png?fit=150%2C150&ssl=1",
    "imageCredit": "Baptist News Global",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "1c1c1f272a",
-   "slug": "pretend-you-believe-then-build-the-room-1c1c1f272a",
-   "title": "Pretend You Believe, Then Build the Room",
-   "summary": "An entrepreneurial rabbi creates a community called The Kitchen. Because that's where you can experiment with the recipes. Like, how we think about God.",
-   "url": "https://religionnews.com/2026/12/15/mj-kushner/",
-   "canonical": "https://religionnews.com/2026/12/15/mj-kushner",
-   "publisher": "Religion News Service",
-   "publisherHome": "https://religionnews.com",
-   "sourceId": "rns",
-   "kind": "christian",
-   "tier": 1,
-   "author": "Jonathan Woodward, Jeffrey Salkin",
-   "date": "2026-12-15T16:12:15.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "0d4e73cfd6",
-   "slug": "hear-meryl-streep-as-aslan-for-the-first-time-in-netflixs-new-narnia-0d4e73cfd6",
-   "title": "Hear Meryl Streep as Aslan for the First Time in Netflix’s New ‘Narnia’ Trailer—Fans Are Divided",
-   "summary": "Netflix’s new trailer for “Narnia: The Magician’s Nephew” gives viewers their first opportunity to hear Meryl Streep as Aslan, sparking mixed reactions among fans of C. S. Lewis’ beloved Christian literary series.",
-   "url": "https://www.crosswalk.com/headlines/contributors/michael-foust/hear-meryl-streep-as-aslan-for-the-first-time-in-netflixs-new-narnia-trailerfans-are-divided.html",
-   "canonical": "https://crosswalk.com/headlines/contributors/michael-foust/hear-meryl-streep-as-aslan-for-the-first-time-in-netflixs-new-narnia-trailerfans-are-divided.html",
-   "publisher": "Crosswalk Headlines",
-   "publisherHome": "https://www.crosswalk.com/headlines/",
-   "sourceId": "crosswalk",
-   "kind": "christian",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T16:12:00.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "International",
-   "countries": [],
-   "region": "global",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/15/109483/109483-narnia_source_file.jpg",
-   "imageCredit": "Crosswalk Headlines",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "e0265903c1",
-   "slug": "georgia-diocese-receives-750-000-grant-to-restore-schoolhouse-founded-e0265903c1",
-   "title": "Georgia diocese receives $750,000 grant to restore schoolhouse founded by Deaconess Alexander",
-   "summary": "[Episcopal News Service] The Diocese of Georgia has secured a $750,000 grant to support the preservation of a key diocesan historic site, the rural schoolhouse that was founded by The Episcopal Church’s only Black deaconess, Anna Alexander.",
-   "url": "https://episcopalnewsservice.org/2026/12/15/georgia-diocese-receives-750000-grant-to-restore-schoolhouse-founded-by-deaconess-alexander/",
-   "canonical": "https://episcopalnewsservice.org/2026/12/15/georgia-diocese-receives-750000-grant-to-restore-schoolhouse-founded-by-deaconess-alexander",
-   "publisher": "Episcopal News Service",
-   "publisherHome": "https://www.episcopalnewsservice.org",
-   "sourceId": "episcopal",
-   "kind": "official",
-   "tier": 2,
-   "author": "David Paulsen",
-   "date": "2026-12-15T16:04:14.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "United States",
-   "countries": [
-    "United States"
-   ],
-   "region": "north-america",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://i0.wp.com/episcopalnewsservice.org/wp-content/uploads/2026/12/ENS_121526_GoodShepherd.jpeg?resize=700%2C466&ssl=1",
-   "imageCredit": "Episcopal News Service",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "0e439ed7d2",
-   "slug": "asia-india-arunachal-pradesh-first-catholic-priest-from-the-tangsa-0e439ed7d2",
-   "title": "ASIA/INDIA - Arunachal Pradesh: First Catholic priest from the Tangsa community, “A vocation awaited for generations”",
-   "summary": "by Paolo Affatato Miao – The Diocese of Miao, in the Indian state of Arunachal Pradesh, has celebrated an important moment in a story of faith that spans several generations: the ordination of the first priest from the Tangsa community, which began with just one Catholic family.",
-   "url": "https://www.fides.org/en/news/78547-ASIA_INDIA_Arunachal_Pradesh_First_Catholic_priest_from_the_Tangsa_community_A_vocation_awaited_for_generations",
-   "canonical": "https://fides.org/en/news/78547-ASIA_INDIA_Arunachal_Pradesh_First_Catholic_priest_from_the_Tangsa_community_A_vocation_awaited_for_generations",
-   "publisher": "Agenzia Fides",
-   "publisherHome": "https://www.fides.org",
-   "sourceId": "fides",
-   "kind": "official",
-   "tier": 1,
-   "author": "",
-   "date": "2026-12-15T16:01:55.000Z",
-   "firstSeen": "2026-12-15T16:54:04.027Z",
-   "country": "India",
-   "countries": [
-    "India"
-   ],
-   "region": "asia",
-   "category": "events",
-   "categories": [
-    "events"
-   ],
-   "sections": [
-    "global-church"
-   ],
-   "image": "https://www.fides.org/app/webroot/files/appendeds/231/primopiano_23125.JPG",
-   "imageCredit": "Agenzia Fides",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "cce5ad7902",
-   "slug": "pa-resolution-seeks-inclusion-of-christians-role-in-pakistan-movement-cce5ad7902",
-   "title": "PA resolution seeks inclusion of Christians’ role in Pakistan Movement in curriculum",
-   "summary": "LAHORE - A PML-N lawmaker has called for incorporating the contributions of the Christian community to the Pakistan Movement and the division of Punjab into ...",
-   "url": "https://www.nation.com.pk/16-Dec-2026/pa-resolution-seeks-inclusion-christians-role-pakistan-movement-curriculum",
-   "canonical": "https://nation.com.pk/16-Dec-2026/pa-resolution-seeks-inclusion-christians-role-pakistan-movement-curriculum",
-   "publisher": "The Nation",
-   "publisherHome": "https://nation.com.pk",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T16:00:00.000Z",
-   "firstSeen": "2026-12-16T01:57:54.400Z",
-   "country": "Pakistan",
-   "countries": [
-    "Pakistan"
-   ],
-   "region": "asia",
-   "category": "education",
-   "categories": [
-    "education"
-   ],
-   "sections": [],
-   "image": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
-   "imageCredit": "The Nation",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "8bb38e37f5",
-   "slug": "nearly-200-christians-killed-in-nigeria-during-coordinated-8bb38e37f5",
-   "title": "Nearly 200 Christians killed in Nigeria during coordinated Christmastime attacks",
-   "summary": "Diana Chandler Baptist Press / Religion Unplugged Terrorists killed more than 166 Nigerians in attacks targeting Christians, displaced thousands of residents and burned thousands of churches, homes ...",
-   "url": "https://theothercheek.com.au/nearly-200-christians-killed-in-nigeria-during-coordinated-christmastime-attacks/",
-   "canonical": "https://theothercheek.com.au/nearly-200-christians-killed-in-nigeria-during-coordinated-christmastime-attacks",
-   "publisher": "The Other Cheek",
-   "publisherHome": "https://theothercheek.com.au",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T16:00:00.000Z",
-   "firstSeen": "2026-12-16T03:46:28.321Z",
-   "country": "Nigeria",
-   "countries": [
-    "Nigeria"
-   ],
-   "region": "africa",
-   "category": "persecution",
-   "categories": [
-    "persecution"
-   ],
-   "sections": [],
-   "image": "https://theothercheek.com.au/wp-content/uploads/2026/12/Nigeria-Shelters-for-displaced-people-in-Benue-State.jpg",
-   "imageCredit": "The Other Cheek",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "2faaec0d78",
-   "slug": "pope-meets-with-talarico-who-said-there-are-six-sexes-and-compared-2faaec0d78",
-   "title": "Pope meets with Talarico, who said there are six sexes and compared Jesus to illegal immigrants",
-   "summary": "James Talarico called meeting and praying with Pope Leo XIV \"the highest honor\" and invited the pontiff to visit Texas, days after his Holy Family post.",
-   "url": "https://www.foxnews.com/politics/pope-meets-talarico-said-six-sexes-compared-jesus-illegal-immigrants",
-   "canonical": "https://foxnews.com/politics/pope-meets-talarico-said-six-sexes-compared-jesus-illegal-immigrants",
-   "publisher": "Fox News",
-   "publisherHome": "https://foxnews.com",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T16:00:00.000Z",
-   "firstSeen": "2026-12-17T19:00:20.448Z",
-   "country": "Vatican City",
-   "countries": [
-    "Vatican City"
-   ],
-   "region": "europe",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Talarico-Pope-Leo-1.jpg",
-   "imageCredit": "Fox News",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "022b14ef83",
-   "slug": "pope-heads-to-egypt-with-christians-in-retreat-across-middle-east-022b14ef83",
-   "title": "Pope heads to Egypt with Christians in retreat across Middle East",
-   "summary": "Pope Francis flies to Cairo on Friday, less than a month after church bombings killed 45 people in two Egyptian cities as part of a concerted campaign by Islamist militants to rid the Middle East of ...",
-   "url": "https://www.the-star.co.ke/sports/tennis/2017-04-27-pope-heads-to-egypt-with-christians-in-retreat-across-middle-east",
-   "canonical": "https://the-star.co.ke/sports/tennis/2017-04-27-pope-heads-to-egypt-with-christians-in-retreat-across-middle-east",
-   "publisher": "The Star",
-   "publisherHome": "https://the-star.co.ke",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T16:00:00.000Z",
-   "firstSeen": "2026-12-18T12:38:34.057Z",
-   "country": "Egypt",
-   "countries": [
-    "Egypt"
-   ],
-   "region": "africa",
-   "category": "leaders",
-   "categories": [
-    "leaders"
-   ],
-   "sections": [],
-   "image": "https://www.the-star.co.ke/assets/img/logo.webp",
-   "imageCredit": "The Star",
-   "alsoReportedBy": []
-  },
-  {
-   "id": "d1db0c3ff5",
-   "slug": "fewer-than-half-of-church-of-england-headquarters-staff-are-christian-d1db0c3ff5",
-   "title": "Fewer than half of Church of England headquarters staff are Christian",
-   "summary": "Fewer than half of the staff at the Church of England’s national headquarters are Christian, this Substack can reveal. Just 48 per cent of employees of the National Church Institutions, the bodies ...",
-   "url": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian/",
-   "canonical": "https://anglicanmainstream.org/article/fewer-than-half-of-church-of-england-headquarters-staff-are-christian",
-   "publisher": "Anglican Mainstream",
-   "publisherHome": "https://anglicanmainstream.org",
-   "sourceId": "bing",
-   "kind": "general",
-   "tier": 3,
-   "author": "",
-   "date": "2026-12-15T16:00:00.000Z",
-   "firstSeen": "2026-12-16T13:12:50.616Z",
-   "country": "United Kingdom",
-   "countries": [
-    "United Kingdom"
-   ],
-   "region": "europe",
-   "category": "church-news",
-   "categories": [
-    "church-news"
-   ],
-   "sections": [],
-   "image": "",
-   "imageCredit": "",
    "alsoReportedBy": []
   }
  ]
