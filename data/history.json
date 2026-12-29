@@ -1,45 +1,4 @@
 {
- "12-17": {
-  "fetched": "2026-12-17T23:40:29.071Z",
-  "events": [
-   {
-    "year": 283,
-    "text": "Election of pope Caius following the death of pope Eutychian some days prior.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Caius",
-    "page": "Pope Caius"
-   },
-   {
-    "year": 546,
-    "text": "Siege of Rome: The Ostrogoths under king Totila plunder the city, by bribing the Eastern Roman garrison.",
-    "url": "https://en.wikipedia.org/wiki/Totila",
-    "page": "Totila"
-   },
-   {
-    "year": 1538,
-    "text": "Pope Paul III excommunicates Henry VIII of England.",
-    "url": "https://en.wikipedia.org/wiki/Pope_Paul_III",
-    "page": "Pope Paul III"
-   },
-   {
-    "year": 1826,
-    "text": "The Old Church of Helsinki, designed by Carl Ludvig Engel, is consecrated by Dean Johan Borgström.",
-    "url": "https://en.wikipedia.org/wiki/Helsinki_Old_Church",
-    "page": "Helsinki Old Church"
-   },
-   {
-    "year": 1837,
-    "text": "A fire in the Winter Palace of Saint Petersburg kills 30 guards.",
-    "url": "https://en.wikipedia.org/wiki/Fire_in_the_Winter_Palace",
-    "page": "Fire in the Winter Palace"
-   },
-   {
-    "year": 1945,
-    "text": "Kurdistan flag day, the flag of Kurdistan is raised for the first time in Mahabad in eastern Kurdistan.",
-    "url": "https://en.wikipedia.org/wiki/Kurdistan",
-    "page": "Kurdistan"
-   }
-  ]
- },
  "12-18": {
   "fetched": "2026-12-18T23:45:11.535Z",
   "events": [
@@ -450,7 +409,7 @@
   ]
  },
  "12-29": {
-  "fetched": "2026-12-27T01:30:48.122Z",
+  "fetched": "2026-12-29T00:31:55.595Z",
   "events": [
    {
     "year": 1170,
@@ -498,6 +457,29 @@
     "text": "Israel establishes diplomatic relations with Vatican City and also upgrades to full diplomatic relations with Ireland.",
     "url": "https://en.wikipedia.org/wiki/Holy_See",
     "page": "Holy See"
+   }
+  ]
+ },
+ "12-31": {
+  "fetched": "2026-12-29T00:31:55.595Z",
+  "events": [
+   {
+    "year": 1229,
+    "text": "James I the Conqueror, King of Aragon, enters Medina Mayurqa (now known as Palma de Mallorca, Spain), thus consummating the Christian reconquest of the island of Mallorca.",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_Majorca",
+    "page": "Conquest of Majorca"
+   },
+   {
+    "year": 1995,
+    "text": "The final comic of Calvin and Hobbes is published.",
+    "url": "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
+    "page": "Calvin and Hobbes"
+   },
+   {
+    "year": 2010,
+    "text": "Tornadoes touch down in midwestern and southern United States, including Washington County, Arkansas; Greater St. Louis, Sunset Hills, Missouri, Illinois, and Oklahoma, with a few tornadoes in the early hours. A total of 36 tornadoes touched down, resulting in the deaths of nine people and $113 million in damages.",
+    "url": "https://en.wikipedia.org/wiki/Greater_St._Louis",
+    "page": "Greater St. Louis"
    }
   ]
  }
