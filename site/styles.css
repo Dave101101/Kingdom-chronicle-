@@ -711,3 +711,14 @@ main { animation: pagein .6s ease both; }
 .prose-study .share-bar { margin-top: 8px; }
 .lang-chip { display: inline-block; font: 700 10px var(--sans); letter-spacing: .08em; padding: 1px 6px; border-radius: 3px; background: var(--tint); color: var(--muted); vertical-align: 1px; }
 @media (max-width: 640px) { .share-label { flex-basis: 100%; } .share-btn { padding: 8px 12px; } }
+
+/* Space for the headline ticker, filled from the shared chrome file (no layout shift) */
+.ticker-slot { display: none; }
+.js .ticker-slot { display: block; height: 45px; background: var(--surface); border-bottom: 1px solid var(--rule); }
+body.reading-mode .ticker-slot { display: none; }
+@media print { .ticker-slot { display: none !important; } }
+/* Share buttons need JavaScript (links are built in the browser) */
+html:not(.js) .share-bar { display: none; }
+.rail-title a { color: inherit; text-decoration: none; }
+.rail-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.share-bar:empty { display: none; }

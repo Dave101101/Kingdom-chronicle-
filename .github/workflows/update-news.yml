@@ -2,17 +2,56 @@ name: Update news
 
 on:
   schedule:
-    # GitHub's scheduler often skips runs on free accounts, so each run also schedules the next one
-    # (job "schedule-next" below). This cron is the backup that restarts the cycle if it ever stops.
+    # Checked every two hours, because GitHub skips some scheduled runs. The "gate" job lets a
+    # scheduled run go ahead only when the last news update is at least 11 hours old, so the site
+    # updates (and Vercel redeploys) about twice a day. Manual runs always go ahead.
     - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
-  actions: write
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # Enough history to find the last "News update" commit (other commits may come after it).
+          fetch-depth: 200
+
+      - name: Decide whether to update now
+        id: check
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then
+            echo "Manual run: updating now."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          LAST=$(git log -1 --format=%ct --grep='^News update' HEAD)
+          if [ -z "$LAST" ]; then
+            echo "No recent news update found: updating now."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          AGE=$(( $(date +%s) - LAST ))
+          echo "Last news update was $(( AGE / 3600 ))h $(( AGE % 3600 / 60 ))m ago."
+          if [ "$AGE" -lt 39600 ]; then
+            echo "Less than 11 hours ago: skipping this scheduled run."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     # Only one update at a time; a second one waits its turn.
@@ -55,6 +94,7 @@ jobs:
         run: |
           npm test
           npm run build
+          npm run check-links
 
       - name: Commit updated news
         run: |
@@ -73,27 +113,3 @@ jobs:
             sleep $((i * 10))
           done
           exit 1
-
-  # Self-scheduling: wait, then start the next update. Free for public repositories, needs no token.
-  schedule-next:
-    needs: update
-    if: always()
-    runs-on: ubuntu-latest
-    timeout-minutes: 125
-    steps:
-      - name: Wait about two hours, then start the next update
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          RUN_NUMBER: ${{ github.run_number }}
-        run: |
-          sleep 6300
-          # If another update has started since this one (backup schedule or a manual run),
-          # let that one carry on the cycle so only one cycle ever exists.
-          NEWER=$(gh api "repos/$REPO/actions/workflows/update-news.yml/runs?per_page=10" --jq "[.workflow_runs[] | select(.run_number > $RUN_NUMBER)] | length")
-          if [ "$NEWER" -gt 0 ]; then
-            echo "A newer update run exists; it will schedule the next one."
-            exit 0
-          fi
-          gh api -X POST "repos/$REPO/actions/workflows/update-news.yml/dispatches" -f ref=main
-          echo "Next update started."

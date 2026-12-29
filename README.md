@@ -9,7 +9,7 @@ Live site: **https://kingdom-chronicle.vercel.app** (installable as an app, work
 ## How it works
 
 ```
-GitHub Actions (every 2 hours)
+GitHub Actions (about twice a day)
   └─ scripts/fetch-news.mjs
        ├─ 40+ RSS feeds (Christian newsrooms, church bodies, religious-freedom monitors)
        ├─ Bing News RSS searches covering every region
@@ -44,7 +44,7 @@ Vercel (on every commit)
 - Interface dictionaries: `i18n/{en,fr,de,es,pt}.json` (tests enforce identical keys and placeholders). English is served at `/`, other languages under `/fr/`, `/de/`, `/es/`, `/pt/`.
 - A flag language menu sits in the main navigation; the choice is remembered (`localStorage`). First-time visitors are offered their browser language.
 - Country names are localized with the standard `Intl.DisplayNames` API.
-- **Native-language news**: feeds marked with `lang` in `config/sources.json` (Vatican News, La Croix, EWTN Noticias, CNBB, DOMRADIO.DE and others) appear in their own language edition only, in the original language, with their own archive quota (`KC_MAX_NATIVE`, default 500 per language).
+- **Native-language news**: feeds marked with `lang` in `config/sources.json` (Vatican News, La Croix, EWTN Noticias, CNBB, DOMRADIO.DE and others) appear in their own language edition only, in the original language, with their own archive quota (`KC_MAX_NATIVE`, default 200 per language).
 - **News** keeps its original language. Headlines and summaries are machine-translated with open-source Opus-MT models (`tools/translate/`, run in GitHub Actions) and are always labelled as machine translation, with the original one click away.
 - **Bible texts** are never machine-translated. Each language uses published public-domain translations.
 
@@ -91,7 +91,7 @@ npm run dev     # build and preview at http://localhost:4173
 
 ## Automation (GitHub Actions)
 
-- `.github/workflows/update-news.yml` runs about every two hours. GitHub's scheduler often skips runs on free accounts, so after each update a `schedule-next` job waits about 1 h 50 min and starts the next run itself (no token needed; Actions minutes are free for public repositories). The cron schedule is a backup that restarts the cycle if it stops. It can also be started from the **Actions** tab (**Run workflow**). It collects news, translates it, runs the tests and a trial build, then commits `data/` only if something changed.
+- `.github/workflows/update-news.yml` updates the news about twice a day. Its schedule fires every two hours (GitHub skips some scheduled runs), and a small `gate` job lets a scheduled run go ahead only when the last "News update" commit is at least 11 hours old. Fewer updates mean fewer Vercel deployments and less deployment storage. Manual runs (Actions → Update news → Run workflow) always go ahead.
 - `.github/workflows/ci.yml` tests and builds every code change.
 - `.github/workflows/check-feeds.yml` checks that every feed (or candidate URLs you paste in) responds and parses.
 - `.github/workflows/update-bibles.yml` refreshes the public-domain Bible texts (rarely needed).
@@ -108,7 +108,7 @@ All sources are listed in [`config/sources.json`](config/sources.json):
 
 After each run, `data/meta.json` shows the status of every feed. Failing feeds are skipped automatically, and the [Sources page](/sources/) marks them as temporarily unavailable.
 
-Tunable environment variables for `npm run fetch`: `KC_KEEP_DAYS` (archive window, default 30), `KC_MAX_ARTICLES` (default 1500, whichever limit is reached first), `KC_MAX_AGE_DAYS` (ignore older items when first seen, default 10), `KC_ENRICH_LIMIT` (publisher pages checked per run, default 260), `KC_SKIP_GDELT=1`.
+Tunable environment variables for `npm run fetch`: `KC_KEEP_DAYS` (archive window, default 30), `KC_MAX_ARTICLES` (English-language stories, default 800, whichever limit is reached first), `KC_MAX_NATIVE` (stories per other language, default 200), `KC_MAX_AGE_DAYS` (ignore older items when first seen, default 10), `KC_ENRICH_LIMIT` (publisher pages checked per run, default 260), `KC_SKIP_GDELT=1`.
 
 ## Classification
 

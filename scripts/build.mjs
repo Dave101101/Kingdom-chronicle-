@@ -13,6 +13,7 @@ import { getLocale, LOCALE_CODES } from './lib/i18n.mjs';
 import { importance, trending, coverage } from './lib/rank.mjs';
 import { tokens, truncate } from './lib/text.mjs';
 import { prepareStudy, buildStudyPages } from './lib/study.mjs';
+import { applyCaps } from './lib/archive.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -21,10 +22,12 @@ const ONLY = process.env.KC_LOCALES ? process.env.KC_LOCALES.split(',') : LOCALE
 
 const readJson = async (f, fb) => { try { return JSON.parse(await readFile(f, 'utf8')); } catch { return fb; } };
 let fileCount = 0;
+// Pages contain no <pre> or <textarea>, so indentation between tags can be dropped safely.
+const compact = (html) => html.replace(/>[ \t]*\n\s*</g, '>\n<');
 async function write(rel, content) {
   const file = path.join(DIST, rel);
   await mkdir(path.dirname(file), { recursive: true });
-  await writeFile(file, content);
+  await writeFile(file, rel.endsWith('.html') ? compact(content) : content);
   fileCount++;
 }
 
@@ -61,7 +64,9 @@ async function main() {
   // ---- derived data -----------------------------------------------------------------
   // English-language stories appear in every edition (machine-translated where available);
   // stories from French, German, Spanish and Portuguese outlets appear only in their own edition.
-  const everything = [...articles].sort((a, b) => new Date(b.date) - new Date(a.date));
+  // The same per-language limits as the collector: only the newest stories get pages,
+  // so nothing outside the archive is ever linked or listed in the sitemap.
+  const everything = applyCaps(articles).kept;
   for (const a of everything) {
     a._imp = importance(a, now);
     a._trend = trending(a, now);
@@ -123,6 +128,17 @@ async function main() {
     return { all, within, byImportance, recent48, ticker, trendingList, inCat, inSection, inRegion, reportsList, countryCounts, relatedMap, homeSel };
   };
 
+  // Which editions have a page for each country (stories from native-language outlets appear in one edition only).
+  const countryEditions = new Map();
+  for (const code of LOCALE_CODES) {
+    for (const a of everything) {
+      if (a.lang && a.lang !== 'en' && a.lang !== code) continue;
+      if (a.region === 'global' || Object.values(REGIONS).includes(a.country)) continue;
+      if (!countryEditions.has(a.country)) countryEditions.set(a.country, new Set());
+      countryEditions.get(a.country).add(code);
+    }
+  }
+
   const study = await prepareStudy(ROOT);
   await write('data/bible-books.json', JSON.stringify(study.booksPublic));
   await study.copyBibleData(DIST);
@@ -135,6 +151,13 @@ async function main() {
     const { u, t } = { u: L.url, t: L.t };
     const { all, within, recent48, ticker, trendingList, inCat, inSection, inRegion, reportsList, countryCounts, relatedMap, homeSel } = deriveFor(code);
     const page = async (p, html) => { sitemap.push(u(p)); await write(u(p).replace(/^\//, '') + (p.endsWith('/') ? 'index.html' : ''), html); };
+    const RAIL = 5;
+    const rails = {};
+    for (const r of [...Object.keys(REGIONS), 'global']) rails[r] = inRegion(r).slice(0, RAIL + 5).map((o) => [o.id, T.listItem(o)]);
+    const chrome = T.chromeScript(ticker, rails);
+    const chromeFile = `assets/chrome-${code}-${createHash('sha1').update(chrome).digest('hex').slice(0, 10)}.js`;
+    await write(chromeFile, chrome);
+    T.setChrome(`/${chromeFile}`);
     const common = { ticker };
     const cname = (c) => L.country(c);
 
@@ -217,7 +240,7 @@ ${s.catBlocks.map(({ slug, items }) => `<section class="wrap band cat-block">${T
       for (const [country] of countryCounts) {
         const list = all.filter((a) => a.country === country || (a.countries || []).includes(country));
         const r = list[0]?.region;
-        await page(paths.country(country), T.layout({ ...common, path: paths.country(country), title: cname(country), description: t('ui.country_desc', { country: cname(country) }),
+        await page(paths.country(country), T.layout({ ...common, path: paths.country(country), alternates: [...countryEditions.get(country)], title: cname(country), description: t('ui.country_desc', { country: cname(country) }),
           body: `${T.pageHead({ eyebrow: `<a href="${u('/world/')}">${esc(t('nav.world'))}</a> › <a href="${u(`/world/${r}/`)}">${esc(L.region(r))}</a>`, title: cname(country), blurb: esc(t('ui.country_count', { n: list.length, country: cname(country) })) })}<div class="wrap">${listingPage(L, T, list)}</div>` }));
       }
     }
@@ -250,7 +273,6 @@ ${s.catBlocks.map(({ slug, items }) => `<section class="wrap band cat-block">${T
     // ARTICLES
     for (const a of all) {
       const related = relatedMap.get(a.id) || [];
-      const moreRegion = all.filter((o) => o.id !== a.id && o.region === a.region && !related.includes(o)).slice(0, 5);
       const others = a.alsoReportedBy || [];
       const mt = T.tr(a);
       const head = T.title(a);
@@ -280,13 +302,13 @@ ${s.catBlocks.map(({ slug, items }) => `<section class="wrap band cat-block">${T
       ${related.length ? `<section class="related">${T.sectionHead(t('article.related'), null)}<div class="grid grid-2">${related.map((r) => T.card(r, { summary: false })).join('')}</div></section>` : ''}
     </div>
     <aside class="story-rail" aria-labelledby="h-more">
-      <h2 class="rail-title" id="h-more">${esc(a.region === 'global' ? t('article.more_world') : t('article.more_from_region', { region: L.region(a.region) }))}</h2>
-      <ul class="plain">${moreRegion.map((o) => T.listItem(o)).join('')}</ul>
+      <h2 class="rail-title" id="h-more"><a href="${a.region === 'global' ? u('/world/#international') : u(`/world/${a.region}/`)}">${esc(a.region === 'global' ? t('article.more_world') : t('article.more_from_region', { region: L.region(a.region) }))}</a></h2>
+      <ul class="plain" data-kc="r" data-region="${esc(a.region)}" data-skip="${esc([a.id, ...related.map((o) => o.id)].join(' '))}"></ul>
       <p><a class="btn" href="${u('/search/')}?country=${encodeURIComponent(a.country)}">${esc(t('article.more_country', { country: a.region === 'global' ? t('ui.international') : cname(a.country) }))}</a></p>
     </aside>
   </div>
 </article>`;
-      await page(paths.article(a), T.layout({ ...common, path: paths.article(a), title: head, description: dek || `${head} — ${t('article.reported_by_label', { pub: a.publisher })}`, image: a.image, type: 'article', body, bodyClass: 'article',
+      await page(paths.article(a), T.layout({ ...common, path: paths.article(a), alternates: a.lang && a.lang !== 'en' ? 'none' : true, title: head, description: dek || `${head} — ${t('article.reported_by_label', { pub: a.publisher })}`, image: a.image, type: 'article', body, bodyClass: 'article',
         jsonLd: { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: truncate(head, 110), description: dek || undefined, inLanguage: mt ? code : a.lang || 'en', datePublished: a.undated ? undefined : a.date, image: a.image ? [a.image] : undefined,
           isBasedOn: a.url, publisher: { '@type': 'Organization', name: a.publisher }, mainEntityOfPage: `${site.url}${T.articleUrl(a)}`, contentLocation: a.region === 'global' ? undefined : { '@type': 'Place', name: a.country } } }));
     }

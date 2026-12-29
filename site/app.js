@@ -3,6 +3,21 @@
   'use strict';
   var root = document.documentElement;
 
+  // Shared page chrome (menu hub, headline ticker, footer columns) from the cached /assets/chrome file.
+  var C = window.KC_CHROME;
+  if (C) {
+    var put = function (key) { var slot = document.querySelector('[data-kc="' + key + '"]'); if (slot && C[key]) slot.outerHTML = C[key]; };
+    put('m'); put('t'); put('f'); put('n');
+    // "More from <region>" on story pages: newest stories in the region, minus this story and its related ones
+    document.querySelectorAll('[data-kc="r"]').forEach(function (ul) {
+      var list = (C.r && C.r[ul.getAttribute('data-region')]) || [], skip = ' ' + (ul.getAttribute('data-skip') || '') + ' ';
+      ul.innerHTML = list.filter(function (x) { return skip.indexOf(' ' + x[0] + ' ') < 0; }).slice(0, 5).map(function (x) { return x[1]; }).join('');
+    });
+    var langs = document.querySelector('.mega-langs ul'), own = document.querySelector('.lang-menu ul');
+    if (langs && own) langs.innerHTML = own.innerHTML.replace(/ aria-current="true"/g, '');
+    if (C.mt) document.querySelectorAll('.mt-tag:not([title])').forEach(function (el) { el.title = C.mt; });
+  }
+
   // Theme toggle (remembered per browser when storage is available)
   function currentTheme() {
     var t = root.getAttribute('data-theme');
@@ -10,6 +25,7 @@
     return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }
   document.querySelectorAll('.theme-toggle').forEach(function (btn) {
+    if (C && C.th && !btn.dataset.labelDark) { btn.dataset.labelDark = C.th[0]; btn.dataset.labelLight = C.th[1]; }
     var label = function () { btn.setAttribute('aria-label', currentTheme() === 'dark' ? (btn.dataset.labelLight || 'Switch to light theme') : (btn.dataset.labelDark || 'Switch to dark theme')); };
     label();
     btn.addEventListener('click', function () {
@@ -20,6 +36,11 @@
     });
   });
 
+  // Story images that fail to load are removed, leaving the designed placeholder.
+  var dropImg = function (img) { if (img && img.tagName === 'IMG' && img.parentNode && img.parentNode.classList.contains('media')) img.remove(); };
+  document.addEventListener('error', function (e) { dropImg(e.target); }, true);
+  document.querySelectorAll('.media img').forEach(function (img) { if (img.complete && !img.naturalWidth) dropImg(img); });
+
   // Progressive web app: offline reading and installation
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () { /* unsupported */ }); });
@@ -28,6 +49,7 @@
   // Menu hub (all screen sizes)
   var menuBtn = document.querySelector('.menu-btn');
   var mega = document.getElementById('mega');
+  if (menuBtn && C && C.mn && !menuBtn.dataset.labelOpen) { menuBtn.dataset.labelOpen = C.mn[0]; menuBtn.dataset.labelClose = C.mn[1]; }
   if (menuBtn && mega) {
     var setMenu = function (open) {
       if (open) {
@@ -57,8 +79,8 @@
 
   // Language choice: remember it when a language link is used.
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('[data-set-lang]');
-    if (a) { try { localStorage.setItem('kc-lang', a.getAttribute('data-set-lang')); } catch (err) { /* storage unavailable */ } }
+    var a = e.target.closest && e.target.closest('[data-set-lang], .lang-menu a[hreflang], .footer-langs a[lang], .mega-langs a[hreflang]');
+    if (a) { try { localStorage.setItem('kc-lang', a.getAttribute('data-set-lang') || a.getAttribute('hreflang') || a.getAttribute('lang')); } catch (err) { /* storage unavailable */ } }
   });
   document.querySelectorAll('.lang-menu').forEach(function (d) {
     document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
@@ -69,11 +91,14 @@
   var LOCALE = root.lang || undefined;
   var rtf = window.Intl && Intl.RelativeTimeFormat ? new Intl.RelativeTimeFormat(LOCALE, { numeric: 'auto' }) : null;
   var dtf = window.Intl ? new Intl.DateTimeFormat(LOCALE, { day: 'numeric', month: 'short', year: 'numeric' }) : null;
+  var tipFmt = null;
+  try { tipFmt = new Intl.DateTimeFormat(LOCALE, { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'UTC' }); } catch (e) { /* old browser */ }
   function relTime() {
     var now = Date.now();
     document.querySelectorAll('time.rel').forEach(function (el) {
       var d = new Date(el.getAttribute('datetime'));
       if (isNaN(d)) return;
+      if (!el.title && tipFmt) el.title = tipFmt.format(d) + ' UTC';
       var mins = Math.round((now - d) / 60000);
       if (el.classList.contains('abs')) { el.textContent = d.toLocaleString(LOCALE, { dateStyle: 'long', timeStyle: 'short' }); return; }
       if (!rtf || mins >= 60 * 24 * 6) { el.textContent = dtf ? dtf.format(d) : el.textContent; return; }
@@ -91,8 +116,30 @@
 
   // Share bars: copy link, and the device's own share sheet where available
   document.querySelectorAll('.share-bar').forEach(function (bar) {
-    var url = bar.getAttribute('data-share-url'), text = bar.getAttribute('data-share-text');
+    var canon = document.querySelector('link[rel="canonical"]'), h1 = document.querySelector('main h1');
+    var url = bar.getAttribute('data-share-url') || (canon ? canon.href : location.href);
+    var text = bar.getAttribute('data-share-text') || (h1 ? h1.textContent.replace(/\s+/g, ' ').trim() : document.title);
+    if (!bar.firstChild && C && C.sh) {
+      bar.innerHTML = '<span class="share-label"></span><button class="share-btn share-copy" type="button"></button><button class="share-btn share-native" type="button" hidden></button>';
+      bar.firstChild.textContent = C.sh[0];
+      bar.children[1].textContent = C.sh[1]; bar.children[1].setAttribute('data-copied', C.sh[2]);
+      bar.children[2].textContent = C.sh[3];
+    }
     var copy = bar.querySelector('.share-copy'), native = bar.querySelector('.share-native');
+    if (!bar.querySelector('a.share-btn')) {
+      var e = encodeURIComponent, links = [
+        ['whatsapp', 'WhatsApp', 'https://wa.me/?text=' + e(text + ' ' + url)],
+        ['facebook', 'Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + e(url)],
+        ['x', 'X', 'https://twitter.com/intent/tweet?text=' + e(text) + '&url=' + e(url)],
+        ['telegram', 'Telegram', 'https://t.me/share/url?url=' + e(url) + '&text=' + e(text)],
+        ['email', (C && C.email) || 'Email', 'mailto:?subject=' + e(text) + '&body=' + e(text + '\n\n' + url)]];
+      links.forEach(function (l) {
+        var a = document.createElement('a');
+        a.className = 'share-btn share-' + l[0]; a.href = l[2]; a.textContent = l[1];
+        if (l[0] !== 'email') { a.target = '_blank'; a.rel = 'noopener'; }
+        bar.insertBefore(a, copy);
+      });
+    }
     if (copy) copy.addEventListener('click', function () {
       var label = copy.textContent;
       var done = function () { copy.textContent = copy.getAttribute('data-copied'); setTimeout(function () { copy.textContent = label; }, 1800); };

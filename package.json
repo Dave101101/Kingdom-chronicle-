@@ -4,13 +4,16 @@
   "private": true,
   "description": "Kingdom Chronicle — a free, global Christian news publication. Static site generated from automatically discovered news.",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "fetch": "node scripts/fetch-news.mjs",
     "build": "node scripts/build.mjs",
     "check-feeds": "node scripts/check-feeds.mjs",
     "test": "node --test test/*.test.mjs",
-    "dev": "npm run build && node scripts/serve.mjs"
+    "dev": "npm run build && node scripts/serve.mjs",
+    "check-links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "4.5.7"

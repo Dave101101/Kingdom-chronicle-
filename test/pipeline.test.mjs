@@ -125,3 +125,12 @@ test('Vida Nueva publication notice is removed from summaries', () => {
   const s = 'La noticia Sacerdote español es extraditado a México se publicó primero en Noticias religiosas de última hora | Vida Nueva La oficina de Comunicación informó que uno de sus sacerdotes fue extraditado a México.';
   assert.equal(summarize(s, 'Sacerdote español es extraditado a México'), 'La oficina de Comunicación informó que uno de sus sacerdotes fue extraditado a México.');
 });
+
+test('archive keeps the newest stories within each language quota', async () => {
+  const { applyCaps } = await import('../scripts/lib/archive.mjs');
+  const mk = (n, lang) => Array.from({ length: n }, (_, i) => ({ id: `${lang}${i}`, lang: lang === 'en' ? undefined : lang, date: new Date(Date.UTC(2026, 0, 1) + i * 36e5).toISOString() }));
+  const { kept, counts } = applyCaps([...mk(10, 'en'), ...mk(6, 'es'), ...mk(2, 'pt')], { maxEn: 4, maxNative: 3 });
+  assert.deepEqual(counts, { en: 4, es: 3, pt: 2 });
+  assert.deepEqual(kept.filter((a) => !a.lang).map((a) => a.id), ['en9', 'en8', 'en7', 'en6']);
+  assert.deepEqual(kept.filter((a) => a.lang === 'es').map((a) => a.id), ['es5', 'es4', 'es3']);
+});
